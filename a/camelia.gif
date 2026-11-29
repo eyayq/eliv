@@ -1,66 +1,78 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FC HOGO Hertha Wels vs FAC WIEN - Austrian 2.Liga [FT] (0-2) 16:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/06f2336044e0d18e30d7a8ed145fc1a4.png" group-title="live camelia vip [tes]",FC HOGO Hertha Wels vs FAC WIEN - Austrian 2.Liga [FT] (0-2) 16:30 WIB 29-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaZCV9rTbigEhcT.m3u8?txSecret=ae57ce28dfb07620401a911260644238&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sassuolo U20 vs Inter Milan U20 - Italian Campionato Primavera 1 [FT] (0-2) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/3c60ee1a574cac7677530659e963ef47.png" group-title="live camelia vip [tes]",Sassuolo U20 vs Inter Milan U20 - Italian Campionato Primavera 1 [FT] (0-2) 17:00 WIB 29-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKj2pKiWdEpGuY3.m3u8?txSecret=70a9ab54f76cb00489051c9d3a5a1a90&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Neman Grodno vs FC Gomel - Belarusian Premier League [FT] (0-3) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/48159bec0e62ef337e005cc067d75ae0.png" group-title="live camelia vip [tes]",Neman Grodno vs FC Gomel - Belarusian Premier League [FT] (0-3) 17:00 WIB 29-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwd5hbtXawn4KkvkP.m3u8?txSecret=e5eaa3483dc7e19ba9245e0b6a16bff6&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Slavia Mozyr vs Dinamo Brest - Belarusian Premier League [FT] (0-1) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/5d2cb6fdc8934f80107352ea5efb7e64.png" group-title="live camelia vip [tes]",Slavia Mozyr vs Dinamo Brest - Belarusian Premier League [FT] (0-1) 17:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwd5hbtX6NXk621kj.m3u8?txSecret=b4aa204dddc75614d0da72ae12b2ae97&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwd5hbtX6NXk621kj.m3u8?txSecret=fdbe02f8ba3e931de4cba133e8db8ec6&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="FC Torpedo Zhodino vs FC Baranovichi - Belarusian Premier League [FT] (0-1) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/ec6e3233bdb7f61ac0ec2c8464f178d4.png" group-title="live camelia vip [tes]",FC Torpedo Zhodino vs FC Baranovichi - Belarusian Premier League [FT] (0-1) 17:00 WIB 29-11-2026
+#EXTINF:0,tvg-name="FC Torpedo Zhodino vs FC Baranovichi - Belarusian Premier League [FT] (1-1) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/ec6e3233bdb7f61ac0ec2c8464f178d4.png" group-title="live camelia vip [tes]",FC Torpedo Zhodino vs FC Baranovichi - Belarusian Premier League [FT] (1-1) 17:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwd5hbtMhHMu78jiP.m3u8?txSecret=fe0176739c445f799e76c3a7c1484bbe&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwd5hbtMhHMu78jiP.m3u8?txSecret=fa0c6d4e48af0c389ac522abb8f145dc&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Corum FK vs Kocaelispor - Turkish Super League [LIVE] (0-1) 17:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/0f2a369af39d8b5f8de389cca2a217ad.png" group-title="live camelia vip [tes]",Corum FK vs Kocaelispor - Turkish Super League [LIVE] (0-1) 17:30 WIB 29-11-2026
+#EXTINF:0,tvg-name="Neman Grodno vs FC Gomel - Belarusian Premier League [FT] (1-3) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/48159bec0e62ef337e005cc067d75ae0.png" group-title="live camelia vip [tes]",Neman Grodno vs FC Gomel - Belarusian Premier League [FT] (1-3) 17:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6hHRUB4VigheQ7.m3u8?txSecret=434a6780e9c6fd60ab3081e8423713fa&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwd5hbtXawn4KkvkP.m3u8?txSecret=83745080d8dbf07bd4e02b1a825b25be&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Tainan City Steel vs Hang Yuan Football Club - Chinese Taipei Intercity League [LIVE] (1-0) 17:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/490ca64de18b8b5457c1f1079b30d1d1.png" group-title="live camelia vip [tes]",Tainan City Steel vs Hang Yuan Football Club - Chinese Taipei Intercity League [LIVE] (1-0) 17:30 WIB 29-11-2026
+#EXTINF:0,tvg-name="Sassuolo U20 vs Inter Milan U20 - Italian Campionato Primavera 1 [FT] (0-3) 17:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/3c60ee1a574cac7677530659e963ef47.png" group-title="live camelia vip [tes]",Sassuolo U20 vs Inter Milan U20 - Italian Campionato Primavera 1 [FT] (0-3) 17:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZ77w4xSFKCdRFd.m3u8?txSecret=9ad4cc721d9d61b2ffe7961d9c84e8b3&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweKj2pKiWdEpGuY3.m3u8?txSecret=2b01912225468b62d9ea2b628df0e756&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Jiangsu Changjin vs Zhejiang Professional FC U20 - CFA Member Champions League [LIVE] (0-0) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/359d0b2402aac384dd4f406fc0d01811.png" group-title="live camelia vip [tes]",Jiangsu Changjin vs Zhejiang Professional FC U20 - CFA Member Champions League [LIVE] (0-0) 18:00 WIB 29-11-2026
+#EXTINF:0,tvg-name="Corum FK vs Kocaelispor - Turkish Super League [UPC] (0-1) 17:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/0f2a369af39d8b5f8de389cca2a217ad.png" group-title="live camelia vip [tes]",Corum FK vs Kocaelispor - Turkish Super League [UPC] (0-1) 17:30 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk46WCRn67apksuh.m3u8?txSecret=fb516349f2eebea46fbb2d6c128fe1d8&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6hHRUB4VigheQ7.m3u8?txSecret=fd55aa812a092f22e49a51041d70bfed&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Taichung Rock FC vs Kaohsiung Attackers FC - Chinese Taipei Intercity League [LIVE] (0-0) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/9a451473b1e838c66b49ef1871a74cd3.png" group-title="live camelia vip [tes]",Taichung Rock FC vs Kaohsiung Attackers FC - Chinese Taipei Intercity League [LIVE] (0-0) 18:00 WIB 29-11-2026
+#EXTINF:0,tvg-name="Tainan City Steel vs Hang Yuan Football Club - Chinese Taipei Intercity League [UPC] (1-0) 17:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/490ca64de18b8b5457c1f1079b30d1d1.png" group-title="live camelia vip [tes]",Tainan City Steel vs Hang Yuan Football Club - Chinese Taipei Intercity League [UPC] (1-0) 17:30 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZ77w552gve7AiK.m3u8?txSecret=bf3fb680ef15ba830bbc907cd5e316ea&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjZ77w4xSFKCdRFd.m3u8?txSecret=8ccd193b09e348f4958c4cfc84bbda17&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Penafiel vs SL Benfica B - Liga Portugal 2 [LIVE] (0-0) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/c009d759e6bbfbbf59f1fd87d06cfd4f.png" group-title="live camelia vip [tes]",Penafiel vs SL Benfica B - Liga Portugal 2 [LIVE] (0-0) 18:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKnKHsiRPYVcp3R.m3u8?txSecret=6e9a84735cf6127279270c985c6d3b5c&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweKnKHsiRPYVcp3R.m3u8?txSecret=8a488da81df7ac45e28334720196cd39&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="ADO Den Haag vs FC Utrecht - Netherlands Eredivisie [LIVE] (0-0) 18:15 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png" group-title="live camelia vip [tes]",ADO Den Haag vs FC Utrecht - Netherlands Eredivisie [LIVE] (0-0) 18:15 WIB 29-11-2026
+#EXTINF:0,tvg-name="Jiangsu Changjin vs Zhejiang Professional FC U20 - CFA Member Champions League [LIVE] (0-0) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/359d0b2402aac384dd4f406fc0d01811.png" group-title="live camelia vip [tes]",Jiangsu Changjin vs Zhejiang Professional FC U20 - CFA Member Champions League [LIVE] (0-0) 18:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdpr5P4f4LkubsVq.m3u8?txSecret=a283fd5bd458c7a88500a42ea7e2415b&txTime=6B0C0C53&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk46WCRn67apksuh.m3u8?txSecret=c71b284cdd2b6cbb832aa166c0f8b088&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Louletano vs Oliveirense - Portuguese Liga 3 [LIVE] (0-0) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/fbbac4680966793f69b0e380a6c30055.png" group-title="live camelia vip [tes]",Louletano vs Oliveirense - Portuguese Liga 3 [LIVE] (0-0) 18:00 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjZVvuJ8HRRG4Nbq.m3u8?txSecret=c4d3403d014fae1541f52efd77eb2172&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Hutnik Krakow vs Sandecja Nowy Sacz - Poland Liga 2 [LIVE] (0-0) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/47ea07005c2ec3d48a8e09e1b9bc1497.png" group-title="live camelia vip [tes]",Hutnik Krakow vs Sandecja Nowy Sacz - Poland Liga 2 [LIVE] (0-0) 18:00 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwb79PcEysJA9KrhV.m3u8?txSecret=8699895d6029d00464763f75f36ac003&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Taichung Rock FC vs Kaohsiung Attackers FC - Chinese Taipei Intercity League [LIVE] (0-1) 18:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/9a451473b1e838c66b49ef1871a74cd3.png" group-title="live camelia vip [tes]",Taichung Rock FC vs Kaohsiung Attackers FC - Chinese Taipei Intercity League [LIVE] (0-1) 18:00 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjZ77w552gve7AiK.m3u8?txSecret=8465256c1070ddcc0ab16d94b51e9702&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="ADO Den Haag vs FC Utrecht - Netherlands Eredivisie [LIVE] (1-1) 18:15 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png" group-title="live camelia vip [tes]",ADO Den Haag vs FC Utrecht - Netherlands Eredivisie [LIVE] (1-1) 18:15 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdpr5P4f4LkubsVq.m3u8?txSecret=e4dc79ffa45a479c8ab4165b47fcbada&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Goa vs Kerala Blasters FC - Indian Super League [LIVE] (0-0) 18:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/c510dae5d95168f431d517cb0d7fdad9.png" group-title="live camelia vip [tes]",FC Goa vs Kerala Blasters FC - Indian Super League [LIVE] (0-0) 18:30 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjK4UHUNtTyaXNej.m3u8?txSecret=2223c2807562a79d939c0e10ab2c741f&txTime=6B0C0E7A&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
