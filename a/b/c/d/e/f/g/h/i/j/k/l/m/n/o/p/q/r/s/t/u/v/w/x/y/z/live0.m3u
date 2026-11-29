@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 13:07:55 WIB 29-11-2026
-# 🔄 Total Channels: 1033
+# ⏰ Latest Updated: 13:18:58 WIB 29-11-2026
+# 🔄 Total Channels: 1037
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:07:55 WIB 29-11-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:18:58 WIB 29-11-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEplpQQVqoiEPs2_7l6jRQ1TwJBCm6ucbQ0y5A074Ww&s=10" group-title="LIVE EVENT",19:15 WIB MotoGP: Motul Grand Prix of Valencia - Race | TNT SPORTS 2 | Gvision TV
@@ -28,6 +28,16 @@ http://master3.s3stream.top/hls/stream.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEplpQQVqoiEPs2_7l6jRQ1TwJBCm6ucbQ0y5A074Ww&s=10" group-title="LIVE EVENT",19:15 WIB MotoGP: Motul Grand Prix of Valencia - Race | MOTOGP LIVE | Gvision TV
 https://s1.strea.ru/index_src/index.m3u8
+#EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="LIVE EVENT",20:15 WIB thaayth`dsd PREMIER LEAGUE 2026/2027 / khaawainphraraachsamnak | MONO29 | Gvision TV
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=96a14b36335645b391bbbb48c424fec7:e6971b27837a4822832d8215156bb516
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/DN3j9d7vp6heUzKeA3ubCl3wcT4=/960x576/filters:quality(70)/vidio-media-production/uploads/livestreaming/schedule/mobile_headline_image/5458318/indonesia-vs-bhutan-fifa-women-s-matchday-eee731.png" group-title="LIVE EVENT",19:00 WIB INDONESIA WOMEN VS BHUTAN WOMEN | INTERNASIONAL FRENDLY | Rbtv | Gvision TV
+https://stream.rakettv.win/api/sp/wd7CmpE0hn0IzUN5tm1vIn_KAUHY5itvHGykfVxXSTxJ4g350LpQd1-3hqxB2mprhK3JWfloi42-SDJCwUxSIGOXUfk0ACxfgYvs4mT1wYn18U9YVQuJ5nYkHx1-wO0SeXEg5S238mdwMEW6aSY_JPJugIt1hEo7QnYfGYePJRe5hVVdLmsa0m3h4_Nc10extvJqnVx3VYcSWrM_ycjYc7w4cga-OViKQPyiYtjLIIyVpFg7ydesLasoKeS9myPlv-167Q2gId64yt1psVOuh4bPxH6RBCSbsnGhmjnNGIeLgUW80VtLsbCDON_B6cYPzN-GrcPeNLQhcJgwTwyf5ZQDx_iMlmO78GswbuiBwHK3NVW62_NH1e7NNiJVWaV7oZhcCwP0C8Ln7X1A3b6aGbrB3DEEAKXb7YYBSssigVu6NrAiamu9-DVHLspP3L7aMDT25r9yGPNCLA.m3u8
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/DN3j9d7vp6heUzKeA3ubCl3wcT4=/960x576/filters:quality(70)/vidio-media-production/uploads/livestreaming/schedule/mobile_headline_image/5458318/indonesia-vs-bhutan-fifa-women-s-matchday-eee731.png" group-title="LIVE EVENT",19:00 WIB INDONESIA WOMEN VS BHUTAN WOMEN | INTERNASIONAL FRENDLY | Jala | Gvision TV
+https://play.hystreamer.com/live/5010740_F5hd01.m3u8?expire=1795968697&sign=557d1dee2d8388b4de9254f7b30e1201
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg" group-title="LIVE EVENT",17:00 WIB Motogp | Motorsport | FANCODE - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -42,8 +52,6 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/KIKIKI.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8yODBlN2RmNjQwODcyYzk5MDY0YTU2YTMzNjE0NTBhOS5wbmc%253D" group-title="LIVE EVENT",18:15 WIB ado den haag vs fc utrecht | Netherlands Eredivisie | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6Mwdpr5P4f4LkuZqzx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9mNjczOTM1ZDExNWQxOWZkNDEyYmNlZGY5YWMzZjkzNi5wbmc%253D" group-title="LIVE EVENT",18:30 WIB young lions vs lion city sailors | Singapore Premier League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZk7CAJUkdBvo5z/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9mNjczOTM1ZDExNWQxOWZkNDEyYmNlZGY5YWMzZjkzNi5wbmc%253D" group-title="LIVE EVENT",18:30 WIB tampines rovers fc vs fc jurong | Singapore Premier League | KickLive | Gvision TV
@@ -145,10 +153,6 @@ https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=e1af40f6944ec7fa4
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/DN3j9d7vp6heUzKeA3ubCl3wcT4=/960x576/filters:quality(70)/vidio-media-production/uploads/livestreaming/schedule/mobile_headline_image/5458318/indonesia-vs-bhutan-fifa-women-s-matchday-eee731.png" group-title="LIVE EVENT",19:00 WIB INDONESIA WOMEN VS BHUTAN WOMEN | INTERNASIONAL FRENDLY | Rbtv | Gvision TV
-https://stream.rakettv.win/api/sp/wd7CmpE0hn0IzUN5tm1vIn_KAUHY5itvHGykfVxXSTxJ4g350LpQd1-3hqxB2mprhK3JWfloi42-SDJCwUxSIGOXUfk0ACxfgYvs4mT1wYn18U9YVQuJ5nYkHx1-wO0SeXEg5S238mdwMEW6aSY_JPJugIt1hEo7QnYfGYePJRe5hVVdLmsa0m3h4_Nc10extvJqnVx3VYcSWrM_ycjYc7w4cga-OViKQPyiYtjLIIyVpFg7ydesLasoKeS9myPlv-167Q2gId64yt1psVOuh4bPxH6RBCSbsnGhmjnNGIeLgUW80VtLsbCDON_B6cYPzN-GrcPeNLQhcJgwTwyf5ZQDx_iMlmO78GswbuiBwHK3NVW62_NH1e7NNiJVWaV7oZhcCwP0C8Ln7X1A3b6aGbrB3DEEAKXb7YYBSssigVu6NrAiamu9-DVHLspP3L7aMDT25r9yGPNCLA.m3u8
-#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/DN3j9d7vp6heUzKeA3ubCl3wcT4=/960x576/filters:quality(70)/vidio-media-production/uploads/livestreaming/schedule/mobile_headline_image/5458318/indonesia-vs-bhutan-fifa-women-s-matchday-eee731.png" group-title="LIVE EVENT",19:00 WIB INDONESIA WOMEN VS BHUTAN WOMEN | INTERNASIONAL FRENDLY | Jala | Gvision TV
-https://play.hystreamer.com/live/5010740_F5hd01.m3u8?expire=1795968697&sign=557d1dee2d8388b4de9254f7b30e1201
 #EXTINF:-1 tvg-logo="https://iili.io/3cSp4Lu.md.png" group-title="LIVE EVENT",19:15 WIB MotoGP Race: Motul Grand Prix of Valencia - MotoGP 2026 Round 22
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -196,6 +200,8 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyx1KAWVG7f4U/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyx1KAWVG7f4U/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lOGQzODUxNGNiYjA0MDg0OGIzNzNhYjU3MWEwZjExYy5wbmc%253D" group-title="LIVE EVENT",20:00 WIB granada cf vs ad ceuta | Spanish Segunda Division | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjPUPznNYD9z/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zODg4MzQ5NDA0ZTVkNWQwOWY5NzdiMzBkZjBlZTE1MS5wbmc%253D" group-title="LIVE EVENT",20:00 WIB fc otelul galati vs fc ut arad | Romanian Super Liga | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MweaAVS9mVReLPDDS/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9mZTkyOWJlZTcyZWRiYzIxNDYxZjZiMmYyY2ZhNGFlMi5wbmc%253D" group-title="LIVE EVENT",20:00 WIB al-shamal sports club vs al-rayyan sports club | Qatar Stars League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarK5oa2YM5ayn5v/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi83MGRkM2IxZTY5NzA4ODQyNDQwODkzZjVhOGI0NjYzMi5wbmc%253D" group-title="LIVE EVENT",20:00 WIB star city football club vs kuala lumpur city fc | Malaysian Super League | KickLive | Gvision TV
@@ -243,11 +249,11 @@ https://www.rtmpcdn.com/live/7bc4bafc-cd3b-4282-8c2d-766b04de6fd3.m3u8
 #KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Gong Xi Luo Sheng Sheng  u002FWang Can Ni Zhuan Zhan Huo Nan Shuang Guan Jun    2026 Syed Modi India Internasional Badminton | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=f7cdbc782dbd97398f50231f30ec4dbe&wsTime=6b0d7485&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=c632d24964c318fd9c7b4d41f86e0956&wsTime=6b0d76e3&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Gong Xi FrenchMei Ke Er Zhan Huo Nan Dan Guan Jun     2026 Syed Modi India Internasional Badminton | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1-imgplus.flv?wsSecret=97e288f09cb17969054f7c132d552959&wsTime=6b0d7487&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1-imgplus.flv?wsSecret=a0c00a1f57f430f54299db56bd0edad9&wsTime=6b0d76e4&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Mo Di Tiao Zhan Sai +Yu Chao Zhi Bo  BadmintonZhi Bo  | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/1199656255873-1199656255873-5842788851378028544-2399312635202-10057-A-0-1-imgplus.flv?wsSecret=a6b37aeb53b198ecb1c0492dc2b7e973&wsTime=6b0d7489&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1199656255873-1199656255873-5842788851378028544-2399312635202-10057-A-0-1-imgplus.flv?wsSecret=742b48126cd954d9920bf840e7883f7c&wsTime=6b0d76e5&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9XL0JXX01FRElBWF9BVklGX01FQVNVUkVNRU5UXzEzMDY2OTYtVDQvaW1hZ2VzL1MvbGUtdGFyZ2V0LWltYWdlcy1wcm9kL2Ftem4xLmR2Lmd0aS5jZDU1Nzg1YS1mODlkLTRkOTItOTk3Yy0yODM4ZGM4NDg4ZGQvMi9CT1hBUlQtMTZYOS9lbi1VUy5fVVIxOTIwLTEwODBfQ0xzJTdDMTkyMC0xMDgwJTdDL0cvYnVuZGxlL0JvdHRvbVJpZ2h0Q2FyZEdyYWRpZW50MTZ4OS5wbmctL0cvMDEvZGlnaXRhbC92aWRlby9tZXJjaC9zdWJzL2JlbmVmaXQtaWQvcy16L3dpbGxvd3R2L2xvZ29zL2NoYW5uZWxzLWxvZ28td2hpdGUtc3RhY2tlZC5wbmclN0MwLTAtMTkyMC0xMDgwKzAtMC0xOTIwLTEwODArMTcyNC04ODUtMTE3LTExN19rdmViZWQzNmU3OGVhYTAzMzBmMjAwYmI2MDQ1YTUyYWNhX1NYNjI0X0ZNanBnXy5qcGVn" group-title="Live Event: Prime Sports",International League T20 2026 - 11th Match - Abu Dhabi Knight Riders vs Sharjah Warriorz  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -421,8 +427,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=A9A9A9" group-title="Live Event: Badminton",Syed Modi India | Court 1 | Gvision TV
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_6.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8yZGFiOWJmMTI3YzA1NDJmZDY5MzdhNzgxYWU4NTYyNC5wbmc%253D" group-title="Live Event: KickLIve",18:00 WIB jiangsu changjin vs zhejiang professional fc u20 | CFA Member Champions League | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxk46WCRn67apirQp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9mNjczOTM1ZDExNWQxOWZkNDEyYmNlZGY5YWMzZjkzNi5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB young lions vs lion city sailors | Singapore Premier League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZk7CAJUkdBvo5z/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9mNjczOTM1ZDExNWQxOWZkNDEyYmNlZGY5YWMzZjkzNi5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB tampines rovers fc vs fc jurong | Singapore Premier League | KickLive | Gvision TV
@@ -445,34 +449,24 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyx1KAWVG7f4U/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyx1KAWVG7f4U/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lYWI2ZTM0OWNmNTgxMTQwOGMwNjI4YTc3NDcyNDg2OS5wbmc%253D" group-title="Live Event: KickLIve",19:30 WIB 1. fc magdeburg vs energie cottbus | German Bundesliga 2 | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweaDiESrkr6NyRNp/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lYWI2ZTM0OWNmNTgxMTQwOGMwNjI4YTc3NDcyNDg2OS5wbmc%253D" group-title="Live Event: KickLIve",19:30 WIB spvgg greuther furth vs arminia bielefeld | German Bundesliga 2 | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MweaDiESKz7ufQbEG/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lYWI2ZTM0OWNmNTgxMTQwOGMwNjI4YTc3NDcyNDg2OS5wbmc%253D" group-title="Live Event: KickLIve",19:30 WIB eintracht braunschweig vs vfl wolfsburg | German Bundesliga 2 | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweaDiyGNxQk1F5sE/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9iMWUyMjhhZDY5YjZhMmMyMzUwNDdlMGExM2NlYjM5MS5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB borneo fc samarinda vs persatuan sepak bola indonesia kediri | Indonesian Super League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiKavpFergNF7EKi/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",18:00 WIB sukhothai fc vs true bangkok united | Thai League 1 | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxipX9EvqBvXUtSAC/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB ayutthaya united vs rayong fc | Thai League 1 | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxipX9EvuatGSYGTz/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB port fc vs pt prachuap fc | Thai League 1 | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxipX9EvZoZS8725v/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8xY2YyMzBjYWZlYzY4YmRmZmQyZjdlODdkOWY2ZjUxMS5wbmc%253D" group-title="Live Event: KickLIve",18:15 WIB sogdiana jizak vs navbahor namangan | Uzbekistan Super League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MvVdGa9wa5gM1z4WU/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8yODBlN2RmNjQwODcyYzk5MDY0YTU2YTMzNjE0NTBhOS5wbmc%253D" group-title="Live Event: KickLIve",18:15 WIB ado den haag vs fc utrecht | Netherlands Eredivisie | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6Mwdpr5P4f4LkuZqzx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8yZjAzYzE5NzE0YTViYjQ1NTliN2U2MzNkZmI2MjYwNC5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB rukh vynnyky vs fc vilkhivtsi | Ukrainian Second League | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MwarUukFcixxDJsF6/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9kMmY5NTc1Y2FjZjY3ZjQxNDFmYzhkYzYyZjMxMTY5Ni5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB muang loei united vs pt satun fc | Thai League 2 | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZk5iBpY7qpaLRE/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9kMmY5NTc1Y2FjZjY3ZjQxNDFmYzhkYzYyZjMxMTY5Ni5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB pattaya discovery united fc vs nongbua pitchaya fc | Thai League 2 | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZk5iBnLdyLkRGL/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lZDk0ZTYzODk0NTY5NTdkZTc3MmM2MjliNTMzOGFjOS5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB arzignano valchiampo vs trento | Italian Serie C | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiZy7gWJavWLdCTa/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lZDk0ZTYzODk0NTY5NTdkZTc3MmM2MjliNTMzOGFjOS5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB spezia vs asd pineto calcio | Italian Serie C | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZyAecrYmGTLybv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lZDk0ZTYzODk0NTY5NTdkZTc3MmM2MjliNTMzOGFjOS5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB barletta vs inter milan u23 | Italian Serie C | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZuqDnmqkNGvR8t/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB ayutthaya united vs rayong fc | Thai League 1 | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MxipX9EvuatGSYGTz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB port fc vs pt prachuap fc | Thai League 1 | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MxipX9EvZoZS8725v/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8wNWVhMWMzOWQ5M2MwNmQ4MmFjYTBjM2I5NWY4YjQ5Yy5wbmc%253D" group-title="Live Event: KickLIve",18:30 WIB fc goa vs kerala blasters fc | Indian Super League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjK4UHUNtTyaVM9r/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Live Event: KickLIve",18:35 WIB changjiang team vs sansha team | Hainan Football City League | KickLive | Gvision TV
@@ -489,8 +483,6 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweaZK9XwH9kcistt/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweKj2pL26UCerDGL/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9jM2NhNTY3MTc3NzEzZDE5MjRmNjcwZDYyZTVmOWRhOS5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB neftekhimik nizhnekamsk vs fc pari nizhniy novgorod | Russian First League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweKqXKgVwzVbvkTi/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9jM2NhNTY3MTc3NzEzZDE5MjRmNjcwZDYyZTVmOWRhOS5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB rotor volgograd vs kamaz naberezhnye chelny | Russian First League | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MweKqXKgcYS73QVvQ/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8wOGRhOWU3ODNiMTdjMjdiZjBiZjQ1NGFkMzE4YjlmNi5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB nyva ternopil vs ucsa | Ukrainian First League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPME3GATudje4G/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zOGM0MzVhNzI0YjRhYjY5ZTExZWQyYjY1ZWQ5MjNiYi5wbmc%253D" group-title="Live Event: KickLIve",19:10 WIB arda vs cska 1948 sofia | Bulgarian First League | KickLive | Gvision TV
@@ -521,6 +513,18 @@ https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6aof6zUWd91Bma/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarK5oa2YM5ayn5v/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi83MGRkM2IxZTY5NzA4ODQyNDQwODkzZjVhOGI0NjYzMi5wbmc%253D" group-title="Live Event: KickLIve",20:00 WIB star city football club vs kuala lumpur city fc | Malaysian Super League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MwarpUTYkMEYT6BbW/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1804462637155016704/wTbeoAGR_400x400.jpg" group-title="Live Event: Fawa",20:15 WIB Botev Vratsa vs Ludogorets | Bulgaria efbet League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D555A.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Live Event: Fawa",20:15 WIB Ferencvaros vs Zalaegerszegi | Hungary NB 1 Liga | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D555AX.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1597190896885309440/ZVwKqVO3_400x400.jpg" group-title="Live Event: Fawa",20:10 WIB Scotland vs Argentina | Rugby Nations Championship | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D555AAAQQQQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="Live Event: Fawa",20:00 WIB Maniema vs Singida Black Stars | CAF Confederation Cup | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -709,22 +713,6 @@ http://193.47.62.41/hls/D111AAAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D111AAAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Live Event: Fawa",18:00 WIB Penafiel vs Benfica B | Portugal Liga 2 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D111AAAAAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1597190896885309440/ZVwKqVO3_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 20:10 WIB Scotland vs Argentina | Rugby Nations Championship | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D555AAAQQQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1804462637155016704/wTbeoAGR_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 20:15 WIB Botev Vratsa vs Ludogorets | Bulgaria efbet League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D555A.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 20:15 WIB Ferencvaros vs Zalaegerszegi | Hungary NB 1 Liga | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/D555AX.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 20:30 WIB Feyenoord vs Ajax | Dutch Eredivisie | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -753,6 +741,30 @@ http://193.47.62.41/hls/D555AAAQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D555AAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2072189899344613376/DeGLZ4Il_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 20:45 WIB Lech Poznan vs Pogon Szczecin | Poland Ekstraklasa | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/D555AAAQQQQQQA.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9592d1e0be6375b9e6c5ef169b7aa864.png!w80" group-title="Live Event: ColaTV",19:00 WIB Everton vs Liverpool | ColaTV | Gvision TV
+https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c7140efe06d93642fcc9805077c49aa5.png!w80" group-title="Live Event: ColaTV",18:30 WIB Udinese Calcio vs ACF Fiorentina | ColaTV | Gvision TV
+https://live05.wecile.app/live/07428422.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png!w80" group-title="Live Event: ColaTV",18:15 WIB Den Haag vs Utrecht | ColaTV | Gvision TV
+https://live05.wecile.app/live/16226575.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54d8cca610fda7b60925116c3b2aacdb.png!w80" group-title="Live Event: ColaTV",19:00 WIB CLB Swansea City vs CLB Cardiff City | ColaTV | Gvision TV
+https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/ad269016d377a139581206b40ad4a941.png!w80" group-title="Live Event: ColaTV",19:00 WIB Jordan vs Australia | ColaTV | Gvision TV
+https://live05.wecile.app/live/82054853.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e4dba0e2b72f3f545ece098b91b811a1.png!w80" group-title="Live Event: ColaTV",19:30 WIB CLB Magdeburg vs Energie Cottbus | ColaTV | Gvision TV
+https://live05.wecile.app/live/33860426.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/28d423b7ff35b08122bfaa4585931204.png!w80" group-title="Live Event: ColaTV",20:00 WIB Qatar vs Nhat Ban | ColaTV | Gvision TV
+https://live05.wecile.app/live/89756030.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3b54543c1a584e2e9948d655142996d3.png!w80" group-title="Live Event: ColaTV",20:00 WIB Valencia CF vs Osasuna | ColaTV | Gvision TV
+https://live05.wecile.app/live/75915087.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/622951cb622289cb656f2a1a05edcb13.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 20:30 WIB Fortuna Sittard vs SC Heerenveen | ColaTV | Gvision TV
+https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 20:30 WIB Feyenoord vs Cau lac bo AFC Ajax | ColaTV | Gvision TV
+https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
