@@ -1,16 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [01.23 WIB 30/11/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [01.33 WIB 30/11/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557477" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[LIVE 23:30 WIB 29/11/26] Arsenal vs Manchester City",[LIVE 23:30 WIB 29/11/26] Arsenal vs Manchester City (HD1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557477" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[LIVE 23:30 WIB 29/11/26] Arsenal vs Manchester City",[LIVE 23:30 WIB 29/11/26] Arsenal vs Manchester City (HD2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
 #EXTINF:-1 tvg-id="1550207" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[LIVE 00:00 WIB 30/11/26] AS Roma vs Monza",[LIVE 00:00 WIB 30/11/26] AS Roma vs Monza (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -31,52 +21,62 @@ https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1575230" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 0j 6m 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen",[UPCOMING 0j 6m 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen (HD1)
+#EXTINF:-1 tvg-id="1575230" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[LIVE 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen",[LIVE 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1575230" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 0j 6m 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen",[UPCOMING 0j 6m 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen (HD2)
+#EXTINF:-1 tvg-id="1575230" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[LIVE 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen",[LIVE 01:30 WIB 30/11/26] Borussia Dortmund vs Bayer Leverkusen (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1550209" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 21m 02:45 WIB 30/11/26] Como vs Juventus",[UPCOMING 1j 21m 02:45 WIB 30/11/26] Como vs Juventus (HD1)
+#EXTINF:-1 tvg-id="1550209" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 11m 02:45 WIB 30/11/26] Como vs Juventus",[UPCOMING 1j 11m 02:45 WIB 30/11/26] Como vs Juventus (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1550209" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 21m 02:45 WIB 30/11/26] Como vs Juventus",[UPCOMING 1j 21m 02:45 WIB 30/11/26] Como vs Juventus (HD2)
+#EXTINF:-1 tvg-id="1550209" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 11m 02:45 WIB 30/11/26] Como vs Juventus",[UPCOMING 1j 11m 02:45 WIB 30/11/26] Como vs Juventus (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1570471" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 36m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla",[UPCOMING 1j 36m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla (HD1)
+#EXTINF:-1 tvg-id="1552833" tvg-logo="https://media.chuoichientv.net/media/20251115_111256_36f3873d.png" group-title="[UPCOMING 1j 11m 02:45 WIB 30/11/26] Lyon vs Monaco",[UPCOMING 1j 11m 02:45 WIB 30/11/26] Lyon vs Monaco (HD1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="1552833" tvg-logo="https://media.chuoichientv.net/media/20251115_111256_36f3873d.png" group-title="[UPCOMING 1j 11m 02:45 WIB 30/11/26] Lyon vs Monaco",[UPCOMING 1j 11m 02:45 WIB 30/11/26] Lyon vs Monaco (HD2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
+#EXTINF:-1 tvg-id="1570471" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 26m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla",[UPCOMING 1j 26m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1570471" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 36m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla",[UPCOMING 1j 36m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla (HD2)
+#EXTINF:-1 tvg-id="1570471" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 26m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla",[UPCOMING 1j 26m 03:00 WIB 30/11/26] Real Sociedad vs Sevilla (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1651509" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 6j 43m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca",[UPCOMING 6j 43m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca (HD1)
+#EXTINF:-1 tvg-id="1651509" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 6j 33m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca",[UPCOMING 6j 33m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1651509" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 6j 43m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca",[UPCOMING 6j 43m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca (HD2)
+#EXTINF:-1 tvg-id="1651509" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 6j 33m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca",[UPCOMING 6j 33m 08:07 WIB 30/11/26] Guadalajara Chivas vs Pachuca (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1651508" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 8j 36m 10:00 WIB 30/11/26] Cruz Azul vs Leon",[UPCOMING 8j 36m 10:00 WIB 30/11/26] Cruz Azul vs Leon (HD1)
+#EXTINF:-1 tvg-id="1651508" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 8j 26m 10:00 WIB 30/11/26] Cruz Azul vs Leon",[UPCOMING 8j 26m 10:00 WIB 30/11/26] Cruz Azul vs Leon (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1651508" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 8j 36m 10:00 WIB 30/11/26] Cruz Azul vs Leon",[UPCOMING 8j 36m 10:00 WIB 30/11/26] Cruz Azul vs Leon (HD2)
+#EXTINF:-1 tvg-id="1651508" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 8j 26m 10:00 WIB 30/11/26] Cruz Azul vs Leon",[UPCOMING 8j 26m 10:00 WIB 30/11/26] Cruz Azul vs Leon (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
