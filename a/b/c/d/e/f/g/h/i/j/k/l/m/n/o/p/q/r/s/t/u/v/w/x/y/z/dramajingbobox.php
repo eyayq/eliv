@@ -1,3283 +1,3509 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [21:23:22 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [21:26:47 WIB]👰🏻
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP1 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP1 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/1/8mgIfCPD04_E9a-w.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP2 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/2/x5-_2Vm8gJP_JSfN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP3 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/3/8laiGydF8U7-gADg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP4 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/4/8CAOUuBCrLNZOUre.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP5 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/5/ISoHitYaWa1bNZYp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP6 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/6/4qd_dZVABp5W6z1W.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP7 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/7/SiABzLIIgkmVuv9H.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP8 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/8/T-yRe7FQaxojpM8F.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP9 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/9/RTocQEvi5PkH7p7E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP10 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/10/k823mIgrXATkeFrk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP11 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/11/XOyYpP_mMJR6NyvI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP12 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/12/QrDxeNgojrZQst6_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP13 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/13/Zz9DTSclsQvGl9QR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP14 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/14/E_p7aeZLPnCpWaJe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP15 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/15/Lyq-orzZaWahUosq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP16 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/16/-9MAZI2W99Pacyvj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP17 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/17/x7aY1-HvlmRJhrq1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP18 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/18/NJS95wdPmVDxwY8h.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP19 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/19/MQBTWv28YtNKpKP2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP20 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/20/zZL1J8fwauENcDZb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP21 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/21/nmQ0vscq8M-7FNPO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP22 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/22/mTynI9U0zDdM95BQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP23 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/23/U5ZUOxK0R69supEK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP24 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/24/zhTTCQCGjR2wNyyF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP25 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/25/d_29BSJ172n8Bedc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP26 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/26/9vNlvmysiLIcPUY4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP27 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/27/s3sOltF4ynL3BmbC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP28 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/28/uxNDDKSSpcTmLa4E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP29 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/29/IFcOb0Uiv6GskXOW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/58b4d14874b546188402991b98a50c70-1783750186765.png" group-title="👰🏻The Ugly Bride, The Miracle Doctor👰🏻",👰🏻The Ugly Bride, The Miracle Doctor EP30 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3599/1080/30/uL_xuxBRc1EaQZEb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP1 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/1/XwokaEMLuiONZNad.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP2 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/2/S2O1lJXFwWoVSn_B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP3 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/3/kqQXhxUnw6bHo8sk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP4 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/4/sveiuXrIWTwd0hkb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP5 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/5/9HvHjjbYoDLVO7yy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP6 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/6/jVifQVFC-_XfxxLH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP7 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/7/xeJocNG5AG78t5Bi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP8 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/8/8PUVA_-Dy0hhiN0u.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP9 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/9/5vOWvs8dq5CKdR8g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP10 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/10/emlF_LFOblZ-xHld.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP11 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/11/iM9j13GyFV6oadlb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP12 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/12/LIG_cMk6RzAEzpOt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP13 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/13/evfUbjyYeqU3psL4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP14 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/14/-p7_ZYVucbqmBbt0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP15 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/15/r_8rdTKgNJ7ur3KY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP16 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/16/7aexYBn_K2wAfAKw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP17 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/17/QKSOju1Fl96iqJpq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP18 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/18/uu1-UCR8XiAJotDa.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP19 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/19/EJE2RW06FW53_kr8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP20 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/20/qnLKHtc3BO1poC3r.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP21 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/21/phtXXbDsGluT8bGA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP22 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/22/Rh_P_Xm6-za7rZVj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP23 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/23/U-3_YYeEu5XCFcGM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP24 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/24/HEGhohfdEn2TmpOL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP25 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/25/PRWKLBQwG3I-yKNP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP26 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/26/Yfcb95cyNrlQqodl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP27 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/27/iT-nOtcRc_TSHhWD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP28 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/28/TgUE4goBAfmQa6R1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP29 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/29/72oLRHWN5nfloZcA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP30 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/30/VKXFz7TkCC0Vqdyi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP31 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/31/FstRvYYQOeL4H434.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP32 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/32/YfuQLTUYBRh9YiXX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP33 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/33/lPsotb0Gdo1DYgZ2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP34 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/34/wNGFUnhcIyt1z591.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP35 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/35/ZnZaammxsDuPl1C6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP36 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/36/b3XQtF9dV-5xEjdv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP37 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/37/HFnHRzTc8brLKgXx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP38 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/38/24eG9OieGhYWyovX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP39 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/39/60Y0A2fGXxSfRWDS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP40 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/40/6G0sHLXN52d4UmuM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP41 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/41/GILTH1CC_6Vs3dYo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP42 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/42/w5OcWblq02692oH6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP43 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/43/rtSIebln9XaXw9X0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP44 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/44/dKjYYbPGi2hIxdkg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP45 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/45/Y62RmEAzpXvzMRfp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP46 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/46/Eicuio4RysLZS7Yv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP47 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/47/8KJMZggSIRpx9TO0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP48 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/48/XCj826g15j1i03au.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP49 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/49/jOq9HpaCpm92CeI6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP50 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/50/liw6JhDPyIg6TDxE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP51 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/51/_-19kTo_lC5h1HQ4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP52 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/52/BIMyAnxaMPIx1SpF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP53 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/53/G2-ft6gG74TPayup.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP54 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/54/2ZDmw4VApt-YMT0v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP55 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/55/E0jbeI2dPd4qt6dh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP56 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/56/aC60gq-Z1hm-QWo6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP57 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/57/dCIukaJn-7Dt16Qf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP58 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/58/eaX8-66qPVCxXQKZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP59 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/59/r3BmlREnmXdoWrD0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP60 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/60/i_9e__ytNLub9veZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP61 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/61/xNTs2cIxjcK6ViGl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP62 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/62/hs7ywAKsxnn8QU95.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP63 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/63/Zmtz0FyeOwX5W_o-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP64 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/64/OBvGNQ4Wa8-u7Qko.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP65 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/65/XnhsInf3tsfZpqvR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP66 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/66/MFcRClDyv0PQZ6aH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP67 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/67/rSvb2BBNUXSJPuAQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP68 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/68/VpWKk5CL0irlGG3d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP69 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/69/kodf4Xjz1V-0Xizy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP70 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/70/CsGJzxpWx-UsZgX5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP71 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/71/-eoiwIcWYky0FBCC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP72 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/72/9F6MRKPwn7DL3CAA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP73 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/73/Vtdc6lC9BOj5QWH-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP74 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/74/LfDQf9uxdII9WTN9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP75 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/75/TBfrLdcM8KdAoODU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP76 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/76/d6a3sXsK9YGS7W06.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP77 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/77/zvxQ3mO3_EhWmZy-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP78 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/78/uMcmiUpqc2GTzshd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP79 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/79/siT5l5oryYzpJHGt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP80 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/80/51qLOo-g_EJpKZPQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP81 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/81/MUWW7oJ4PGmspkGC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP82 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/82/0fn63v-WxLcw-vPu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP83 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/83/bTq3oWevTaAW_Sca.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP84 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/84/qEUAqhjvju2mK5Zz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP85 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/85/yBxvCr4lQwS7a3AA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP86 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/86/Kcq6AA7fJEKi5h-H.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP87 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/87/262QGeuP28AhXwt2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP88 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/88/P1nuMSKANPhTwgZE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP89 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/89/oaiLDNvLyXgmwxVe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP90 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/90/0yIq9Kd_YTF3TB90.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP91 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/91/b9axmXLri-B-uW6M.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP92 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/92/zkKgghSP3hoeZHPW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP93 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/93/I3elHHeGYrHg3OVE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP94 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/94/PGrqIRlPKIq-WcNL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP95 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/95/pOCITXR_yyVSUb7e.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP96 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/96/IibGZDK5OExlFD3T.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/26bc00c3f6454e7c8b1f4dfbd5d211e1-1783750177801.png" group-title="👰🏻Contract with My Fiancé👰🏻",👰🏻Contract with My Fiancé EP97 [21:26:38 WIB]👰🏻
+https://static.ziptaletv.com/videos/3518/1080/97/hvuYtaRpS7EXZ_ZD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP1 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/1/gW_RgTo3DZ9cdYaP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP2 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/2/tAbJDsXGnaiHczNz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP3 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/3/iO69ZzhyjK4-85Ib.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP4 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/4/aFvB8NomOIKSWfJs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP5 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/5/XObmALOwzeCtJrJ4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP6 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/6/1nx5hYiJyoHG0DES.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP7 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/7/tGkoQCABK7fzDFSK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP8 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/8/M3JfJf_6PcFL7ONy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP9 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/9/f7Ln1FMuop92E5xB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP10 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/10/u-JbNSb0mH4Nm55P.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP11 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/11/6WVnT8eK9vnaXZ5Y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP12 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/12/HBQFtjk85FWJP3v5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP13 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/13/1nD5ZVUA_lO5QoNx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP14 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/14/sdFP7esI6gz14Mf9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP15 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/15/b-klc0Hd-3mqrD9O.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP16 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/16/Gx2AYAE4Cgj1YUBu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP17 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/17/Qc-GpeH2IIvcI2jU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP18 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/18/yMaiBx7l2x6JZum9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP19 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/19/hFJoIWhrjh_spCEj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP20 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/20/mtAS4UYMWwPyWj3d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP21 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/21/BHor4w6wNTAAJ6p7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP22 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/22/vHLOBiCSrztJffmS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP23 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/23/6emj9x6JLyiMMvlx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP24 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/24/Jq13qhdgWJ3Bxezj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP25 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/25/XPzqAvaBR0_V-GBq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP26 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/26/Nlp_2uZgqZKJSuBf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP27 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/27/tJhWxmlKgBM2pJh5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP28 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/28/GxJOjE4iZQVhSNKA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP29 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/29/blHm4zDDv7wwKH2i.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP30 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/30/8XZvgR6S-LYH0o3B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP31 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/31/8kr96VSIgor2nKlK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP32 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/32/HRCGCeU_w_h6REtI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP33 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/33/7Zu3R6enwjRR_Htb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP34 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/34/ifWlVB5nPJUcp9d4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP35 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/35/NZOSV3yJnBlqEWXt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP36 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/36/5lJnHc2M4xs5mz92.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP37 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/37/E-joWKZ5WI8rC9So.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP38 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/38/yomHAvMWsK6ygYGm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP39 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/39/VSwMWeOAYsR2ADYT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP40 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/40/jEcfeEMiCDWDbHSI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP41 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/41/LwJMt3hiN0GICt_A.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP42 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/42/fbn8zNu9St6UnUeY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP43 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/43/6c6xnUnIh1ArO5p6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP44 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/44/XO_NpkOGyf5yV4TE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP45 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/45/8fTScEIFo71s9T3Z.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP46 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/46/0_UPQeBFOumXEVbr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP47 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/47/XNc8VtBtrRQV19vZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP48 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/48/5b0WdjzZhsL3NRoW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP49 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/49/X798lBbl1jroFVWW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP50 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/50/guSXufH5A0AXO-WH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP51 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/51/FyUnJJbP7rzLzX4X.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP52 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/52/Cht7fkk25obizg0Z.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP53 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/53/eC_aXmXGxChmcdHv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP54 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/54/kMp62Wd_oSvlwkGe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP55 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/55/KupaC6Bxs9vwpwft.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP56 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/56/0doHPrHCy_uAXK9q.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP57 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/57/omTNo0IQwpuz5DNr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP58 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/58/mBj9J1dcIVn7ngnt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP59 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/59/YTsxTjTciGdn6G2t.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/abd805e62339428db807ff92654ae705-1783750162628.png" group-title="👰🏻The Return of Shen Anran👰🏻",👰🏻The Return of Shen Anran EP60 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3525/1080/60/L_mJo3TpVYeEydHe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP1 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/1/H4--gRWI_cgKSb0k.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP2 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/2/gnvk4Xsao_-XSII3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP3 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/3/NldzPMULKOG_jLK0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP4 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/4/0vjNm7vs77PrFYSS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP5 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/5/ALVXgasYiPXoXDKB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP6 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/6/3F9CySSA_nvFF-cb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP7 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/7/SI6haOvymycGNx2y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP8 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/8/fN-sg3KMNCZ0k-FX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP9 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/9/WGBxE0CplEO3cBHZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP10 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/10/gGGsJ-oNA2KumMLT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP11 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/11/1qGm0QmPs8u9FyMy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP12 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/12/SWRnzXOkmq8Rt1JT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP13 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/13/3amcFxue2uLOo7jL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP14 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/14/pQf1ZSGQkS0U5IMx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP15 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/15/QE4tQD0_7xLPIdIy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP16 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/16/3N-oRhQpu8qkicfp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP17 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/17/gd1HMmhnkiQkwLX6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP18 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/18/nIbaVlTwHUxQo3qm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP19 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/19/OfuLd9iZDV-4Jy4k.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP20 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/20/RIHBkJQyOUX3tleK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP21 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/21/u_Reqeb-LXA6C_Yw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP22 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/22/cuO-0F0SlXJN_wxl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP23 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/23/D3im4grebDn2sooO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP24 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/24/N6hvH-SgbE3Oa_nK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP25 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/25/AfNlqongm-AfVWAR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP26 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/26/YjD5plp5SGirBif9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP27 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/27/lSuHTCFCXe0kRkIt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP28 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/28/qfVjNoT5tbIbfPH-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP29 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/29/xpAXoJwJZUAFmD33.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP30 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/30/Zo8nYNZQ7_BjhC0e.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP31 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/31/AnnzRys0jtl5HPEW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP32 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/32/x2pUqXXitYyKW_ug.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP33 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/33/AECeJgcMmsu9Z4tR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP34 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/34/7X3NyGXKlQ_QZ8fs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP35 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/35/rUxA06Iks0FJI2em.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP36 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/36/u7ki6KTAk0ZfHZdV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP37 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/37/WT3NyWIHT3Iqkh8N.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP38 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/38/gCF3XD2KkaqNaGMo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP39 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/39/jxivLefX38oXAj6F.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP40 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/40/actl_e5E58rVzUy_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP41 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/41/_y5m8IxxGEf3B_qw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP42 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/42/t80_eFxAF9AMSI38.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP43 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/43/SEkjlFNW1oIxiz_f.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP44 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/44/DMvn26fk0KXSmy2s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP45 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/45/Nz45heA9F_mthV5Q.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP46 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/46/wmwJ0sGFM7XhVcn2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP47 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/47/uhywfFBzggEXdo3Q.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP48 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/48/mem7hMe3AfPR_ZDr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP49 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/49/5UgOvc0pUktHBGtP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP50 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/50/LKXa38vWcpDagqzR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP51 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/51/gQx6868IzmmZK1ZD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP52 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/52/8fPH6id6nt2LDbPy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP53 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/53/42fCam0uEOc03odW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP54 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/54/IPXivBr2jS-XT-bg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP55 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/55/4C8DdZtCTGPXixMS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP56 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/56/u16Jj2nkrv2PAQhb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP57 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/57/jYWIDBr8Kk4OJ-Pz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP58 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/58/6O-UjRdtSfybRb5f.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP59 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/59/V7mg2wMEP9cwTusU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP60 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/60/xVtULEpX0c39bxhI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP61 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/61/9PYqg4IdxZ0cHLbr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP62 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/62/Ja83pEQ2PWRFxMxl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP63 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/63/C63U6Wv_vmI3S1XA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP64 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/64/JSr5kLuY82efA96g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP65 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/65/8pGxBzUgiJGyS2bm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP66 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/66/Zos972DEQd0pUm-H.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP67 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/67/keKuv8cDmiauxDI5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP68 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/68/wg2Q9TjvfUOD7JEY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP69 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/69/mf3JNUK7tso1MOfT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP70 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/70/3_NN_FLFzXDAgHE6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP71 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/71/UvgzSe2kHfMelgpV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP72 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/72/wwqQZteDxksSFukV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP73 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/73/Xr2zfl-9QmfdlMh5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP74 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/74/HxXS1WF-smxS6dhG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP75 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/75/T1wrRmnmd-wBzH1L.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP76 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/76/SB-xag-r_x3tgT98.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP77 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/77/uC649FeXOucaS9lf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP78 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/78/wYUN83UnruJD86rd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP79 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/79/Sek7oogbmdjtTIRC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP80 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/80/ghyhvlpAblU-EknF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP81 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/81/pBGgrstvxnc7ESGR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP82 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/82/lh57Jw6Tr-7Jqcdv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP83 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/83/cu0W1rIpysUS7JBe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP84 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/84/dzqAOw3ThIyxol9E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP85 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/85/zLyRz6FFLBdk79Ef.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP86 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/86/qRYUI1_LTx9kh1C4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP87 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/87/RzsU1yp6xgOc08ca.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP88 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/88/t3He8bl1JB72_Urw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP89 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/89/jp3urkSdgR8nQzoP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP90 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/90/dEbQ2gt8qSE7MEFu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP91 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/91/mcnTQ9XaLkNJHGkW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP92 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/92/leXJENGMg5qVZ4ro.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP93 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/93/zOIPe7MZMVuYPnf-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP94 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/94/ncb0V0fKKIaJTalI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP95 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/95/rgBbOX2wr4T5-cJA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP96 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/96/6imV_WRYD1iapEio.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7112f4e3a93543e299c64ed94cfafaf3-1783750150945.png" group-title="👰🏻The One-Night Boss👰🏻",👰🏻The One-Night Boss EP97 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3485/1080/97/cg7OHAIZIGtmU5Dj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP1 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/1/yGc9Ol98uLnRsVhC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP2 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/2/-k3FGfPpvKpMcMlV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP3 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/3/29pbWdAZUrGKxGgy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP4 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/4/rAFe8pE9TPE8MKKj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP5 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/5/nmrWoluD5n5Znx9s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP6 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/6/R7E3RyNFoulDZ6CY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP7 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/7/qqCu6C7kS7lgpHfQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP8 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/8/4QyQS8p4sQ0Pd8g_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP9 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/9/lwPZAtj5RgLo203c.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP10 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/10/hwBD5PLIklM35B99.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP11 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/11/mPQUxv-BKr9difss.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP12 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/12/ovE9EAGGZukOxW3Y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP13 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/13/6BvxtPi8Tw-J7rK0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP14 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/14/t4-oD1TurONTJTn7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP15 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/15/85_jxEZXk9TbYIqu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP16 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/16/x2iBqk9z7wAwsWJh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP17 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/17/-RJbI3hKHxy8TeKz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP18 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/18/6EHgmZcpkcuv-cmq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP19 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/19/MzW2SfRtAQaW3_rW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP20 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/20/aJqe15ZtcozdB8SE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP21 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/21/9gNEDIt03y6u7bLS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP22 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/22/XG0uRMixbPMN_yFe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP23 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/23/plM_RJtlv6V7zPTB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP24 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/24/E5Tjf-92m2VVuK68.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP25 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/25/zIa0hIDD9wSkTSKr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP26 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/26/Lm89NMeaXftH_qxE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP27 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/27/SdHIvXZldyFVxWvo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP28 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/28/onuITP4fwbEanAsn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP29 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/29/4-1r9Hp6J57C59B1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP30 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/30/vVEuthpRC-fa8EqV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP31 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/31/MSmdwfRCCBaL_STd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP32 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/32/zJsxvGR7Z7sAUspl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP33 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/33/gFGXb_x8JfPRPibb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP34 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/34/uxCVejYAcjLNGeH-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP35 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/35/GfTTGwWaZHoNAjiz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP36 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/36/shL2WF0eshMzQ6kt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP37 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/37/0XdiKc1HFG9kVaYd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP38 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/38/UWINyGn0T29FoYJ6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP39 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/39/gvRmiAifAYhMMmew.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP40 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/40/vIyJQLEq1WHjFn0p.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP41 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/41/dYzH5_zsqUUD1K-N.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP42 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/42/EkrJXQk96wlhcMrV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP43 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/43/DL3Dr4Cy9JbMox8F.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP44 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/44/mi5HnvhndIkGXRO8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP45 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/45/UIC-G6DhmxuAa06m.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP46 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/46/zh4CA7xSSL4BZfZ4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP47 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/47/pUu55S6mcKNtsHcw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP48 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/48/gfu3fygEgzf7aXM_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP49 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/49/jnJprMEQcQF_ORgo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP50 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/50/5Nq3XeOaC6o1EJou.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP51 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/51/UbaPFO_MGlgleNYV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP52 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/52/OfxCCrM3aKVowmsX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP53 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/53/uOsa_CWUe2PNFEAb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP54 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/54/Ipa7F0qcmALOQqtX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP55 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/55/zd27nxFHC-G6Kp36.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP56 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/56/XiNeXQ3pD7yDu5Ha.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP57 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/57/bCk6mmzD1pwhlOtl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP58 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/58/FCkl38orsVB6zVnM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP59 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/59/W2qUPzFnq7ahru7v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP60 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/60/UAetTD7GoowuU__V.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP61 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/61/mWgUYk85cqW1kE3y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP62 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/62/ZHu2GvmAxYqzZBml.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP63 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/63/EUok25IUMQE7ETc2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP64 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/64/Fsl73CcpG9_EPjfL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP65 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/65/Z1uOKCsHO8pxY57w.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP66 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/66/ojsPuvnN69UnbJpK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP67 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/67/HOCuUlGDA4lerzIU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP68 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/68/wXsq7bcMJUCSfbwm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/844831294b8f45e99aed12f1d4b32471-1783750135712.png" group-title="👰🏻Daddy, Please Marry My Mommy!👰🏻",👰🏻Daddy, Please Marry My Mommy! EP69 [21:26:39 WIB]👰🏻
+https://static.ziptaletv.com/videos/3499/1080/69/VQiEKXLEJY6AMybT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP1 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/1/fu1dm3lh4ZvKVeYW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP2 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/2/QdoF9RaZuVS7ijL1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP3 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/3/TRibtoTkeutlKlIR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP4 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/4/7jfi11VwXswOL8pe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP5 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/5/Aq-Sl3kpHNVS2GFg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP6 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/6/O6Be2HPyJTs2u9Ia.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP7 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/7/Oq438z3RVelV6EhW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP8 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/8/qeyKfUOu-59fo9L-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP9 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/9/LmbPB7aPba70MhIO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP10 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/10/SFHlbzM4vFUt2VxK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP11 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/11/m9CLJavIj6CElHQu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP12 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/12/IpmLwMUWEvLaLXWg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP13 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/13/-k0CmevsysLOGpY2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP14 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/14/XYV8zVNBxX-G__Td.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP15 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/15/SeVTjCic1e-DimID.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP16 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/16/pW01SplvspH6yanL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP17 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/17/qV85VVJ4vic6CAZF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP18 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/18/pSun5zsPbzXd0thA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP19 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/19/FIU6rns_6-whxBV1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP20 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/20/630CyPZl8G6MGROV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP21 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/21/qXA3QW1RvW9DZuIZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP22 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/22/YKFEDCVSJhpcD3F-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP23 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/23/29jM8Np13dX3jJa_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP24 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/24/Gxp7x968B8nQJ8KG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP25 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/25/2s3VU3VXqgD46Ite.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP26 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/26/E_vDHUlVhuA0qkEU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP27 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/27/N5sDiYb7jwNB_aPC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP28 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/28/v8f0UrSzTSgRjbvs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP29 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/29/S9d7tDlHAt86g6Mw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP30 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/30/LP0JaUEQ4Y4npzBw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP31 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/31/0d501vfsOBlHEll-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP32 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/32/YfA8TxXT0qXkT7Fg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP33 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/33/RJ-7Ck6tp5f6V1i0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP34 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/34/CyyoRF-ErZp8fSwZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP35 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/35/mGyXget0U0nDGYYO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP36 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/36/6-9K_cGX7NzjOPFH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP37 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/37/SihuHN9aCcttaiiJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP38 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/38/i-dQlLSFUNWBT5_s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP39 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/39/Ixcx-ZcJjlEy_rMR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP40 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/40/jcRmVFWOOZMgjKHv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP41 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/41/WiLExwyw6oSTN9kz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP42 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/42/qaWJ9YE5LFB9PYF5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP43 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/43/JnWY82cmkifXWkUN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP44 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/44/UCwpNAwr9BYZTOtR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP45 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/45/Gar9qDY3dwfCTRwc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP46 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/46/OLT7O8hNjr_hMtvM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP47 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/47/2SK3eRrRbzXT6HY8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP48 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/48/4WmemtdcLLQ11KOz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP49 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/49/fmeKHJv1lJpP4ivh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP50 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/50/w4ltRl6H7JGG7aRF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP51 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/51/E2RvhScytecF7KzI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP52 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/52/m_h6yAkRFA9MScuL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP53 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/53/0xJPeGjyYvzF0kT5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP54 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/54/FpdlxqcRsIYoNilc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP55 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/55/MfxfTOCXk2nzic9i.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP56 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/56/HTpCRuiM3_d7JP4G.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP57 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/57/7L7USyN84P0GW7G3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP58 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/58/f_2VlFHUWw2BhSIW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP59 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/59/Qh-SGZfezaA9-aS-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP60 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/60/CIIRecw6b4sE4stR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP61 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/61/OSHrvkUIsB5BRJ0v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP62 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/62/vBjBMqfICk9HmEnP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP63 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/63/WEuwrSv2eZVmLQY_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP64 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/64/VGC1deXm8aazo-8X.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP65 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/65/NVhMIJgMy_RgMGN4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP66 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/66/sEQRZaN4AOCMjlcr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP67 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/67/x0KFGdZa-Oaw6ykO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP68 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/68/RgiJ0w5wEftvhtI8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP69 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/69/EtVJHCkJtEWRHuiP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/67fe4ef89f414f618be780930029b578-1783750123434.jpg" group-title="👰🏻The Heiress’s Comeback👰🏻",👰🏻The Heiress’s Comeback EP70 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3484/1080/70/gjwSMGueColOxNnP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP1 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/1/IsFlQ7BE6JiWMQDB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP2 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/2/qU1Wws2yP0vqUKkF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP3 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/3/FVilIZldnLM1LNUw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP4 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/4/7lA72Jm1A10c0POK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP5 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/5/Lk_7Qft2mSCYLrue.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP6 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/6/qs7Mdegt934-kEJB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP7 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/7/n7DPbPQfzG6YZojb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP8 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/8/ejdZWMbkxkdOJyN1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP9 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/9/jz3Pyp6LTXQ-EPHr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP10 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/10/hG8K9EdYazjSQQu5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP11 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/11/DZxRUz5epDGjIKsn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP12 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/12/6GoH0y4Ziw8MHM1a.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP13 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/13/Th-VPykRzRIXoiux.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP14 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/14/km-DwuqEKCM_unpJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP15 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/15/bBzfghjibBGKvUs6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP16 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/16/mqCZ31rbsBbsbvbc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP17 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/17/c5zRT0IpVDsl220k.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP18 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/18/lbbxczHE7F3gVarj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP19 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/19/xs4xuHuf8-FrfkH-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP20 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/20/b4pEP4AgtOKZ2HA1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP21 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/21/qyN3li5DF-RkcumO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP22 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/22/lkCUHGKQwZc8y0y0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP23 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/23/cAY7zb_Zyd_ghV_g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP24 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/24/qQecTd6AVkpKb4JS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP25 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/25/oFWXpWvRvtpIE02_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP26 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/26/3-z_PTLdw099OMnN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP27 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/27/vV2HA-umxvNS8mJN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP28 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/28/GFO1mrpQB5HqTobm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP29 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/29/Tf8HXr6p37oDws8-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP30 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/30/c03TdKKozbIK3C6z.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP31 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/31/_C0DHTD0h9zx5zHG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP32 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/32/rYoa50ycI0P5EURf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP33 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/33/I7pT71R4YXkjL65n.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP34 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/34/IaH_RLg5SVu5sawq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP35 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/35/H6N3WSCd_29B9v9v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP36 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/36/TFe9YAd89aMzeGx9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP37 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/37/dGv8YvVKBbpbOMyf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP38 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/38/LXys6Jgr5Vj0YTJs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP39 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/39/rZaJXqur7-yI-5y9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP40 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/40/LPalZKFAndhUKWSw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP41 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/41/EABLVP1g91YBKB_Z.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP42 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/42/2Yi4tzh2_Et9BpOC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP43 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/43/ogLYM1iTbzm-fuTg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP44 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/44/fhVsU5MGocwGgmvF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP45 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/45/pNo3AtlI-L9LfFYX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP46 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/46/OFgOEZheVkuk9z-P.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP47 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/47/IRLJon_FuVFGeOnD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP48 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/48/kI_fXyHued8y25xG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP49 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/49/ySrqKrbCkO5KutZN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP50 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/50/59P4h0S_qYPMmLhY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP51 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/51/8U9RfIYe5BwLec22.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP52 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/52/fUJGam-zvJBUgqFo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP53 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/53/VGLtTvcK-1crjViI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP54 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/54/H6W37kcScgFtaxWk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP55 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/55/9ndk7WkoXpTN8Vtf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP56 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/56/ds8SELkpV9FsYTjR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP57 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/57/cYJOG2KUNtWFype_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP58 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/58/k6iC_vphcYpcB8iN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP59 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/59/N5RTLN4ybXw70k8T.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP60 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/60/l1nIW3_EQJugH9XH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP61 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/61/KBSkVGqqKmjuk4wp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP62 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/62/as8DhSxPXh1DIhf7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP63 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/63/yVICWW74EK55KiK1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP64 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/64/dVSZtXhXnr1yDqmi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP65 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/65/ihA3Iz0QexzIYUg2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP66 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/66/9R7xdTpxH6eHFewx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP67 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/67/CFjbe0kxorwS_CoX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP68 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/68/Uox3ooGE48Io4NKj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP69 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/69/NMhofVbvQfxWlkfu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP70 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/70/WAzwx66aSiIlRKQi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP71 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/71/xVl4A8lBNj-636dv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP72 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/72/557YCyoAYtMJv6k2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP73 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/73/TBm6WXtISYwxMssI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP74 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/74/QQ2hd1UJl26lcHZW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP75 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/75/fssN2ZQIvIqvhZ2V.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP76 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/76/9wGwTbo9f0S3b9KT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP77 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/77/yR4cb0gR3EO-plAT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP78 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/78/kUeEpMU_hw8BG5fV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a39d09a5fefa4c6fb1d1c582c69722a0-1783750111068.png" group-title="👰🏻Souls Entwined👰🏻",👰🏻Souls Entwined EP79 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3498/1080/79/8ux_gsszKHdSbWAf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP1 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/1/hH0-wRNgjQStcTN_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP2 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/2/8Y4fTP8_JuDzFP0L.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP3 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/3/7qbh3OQn2tZ5oIj-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP4 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/4/MqHVgcCiG0yC6Ze5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP5 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/5/FYf-fAi0tPsX93Lv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP6 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/6/WT3W5smnWtR9bad5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP7 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/7/09d35Jk_meL5gMuN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP8 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/8/pEyznWmwgPsIofaV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP9 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/9/gaDNfGkaN5xQej95.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP10 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/10/qI3sc-nfzuUVwCWL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP11 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/11/Jwt5qHd5ufpDWLrP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP12 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/12/KQAqGq9OJ12f2ZvE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP13 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/13/EBf5iHOdRLYVuEUp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP14 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/14/AiyyYi69gJqDO_fH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP15 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/15/z_CtxII3uelFYzII.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP16 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/16/ZMaWdMvhKRNNhrQS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP17 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/17/6YOoMglu0chlWWtG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP18 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/18/CUYW8ysak83D4jWo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP19 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/19/6JM2U_zrCICblvie.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP20 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/20/O_zBuDrSVJAyBnbt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP21 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/21/A6VXCHqXmuXLOMul.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP22 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/22/hzJA-jdl7IJjzbwM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP23 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/23/Y33-eFefNtHSgkCO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP24 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/24/qNR5d0r-Onq2vjJ5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP25 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/25/LWV7WFyFkedkB9ak.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP26 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/26/jTU4qFOS2Oson_9a.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP27 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/27/3uOID0rBeFSpJi9q.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP28 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/28/dbTSWlFFfK6QbOvF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP29 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/29/kiF8XFpAQLElGP-c.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9acef050cb75434e8aeb55fa6da96a01-1783750097528.png" group-title="👰🏻The Unfavored Daughter👰🏻",👰🏻The Unfavored Daughter EP30 [21:26:40 WIB]👰🏻
+https://static.ziptaletv.com/videos/3578/1080/30/AfE7rOaIORnPBmbj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP1 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/1/uP5tOOe90JOtH9hV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP2 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/2/NTQ5dewLvK3O_Qsy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP3 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/3/T38DPilXlGChPcqg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP4 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/4/PjfgKygIS1igMFye.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP5 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/5/Vuj9TGQt1qS55PfL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP6 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/6/y1tJRJuUyFt1XfIS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP7 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/7/USDjzx7gID4QaMLc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP8 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/8/FTXgzjVDzD6zcZLv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP9 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/9/6EjTKXJQLVcvyp1m.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP10 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/10/eSZKCYjUb5F-9Cvt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP11 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/11/F8WgqUmLsDKzeoxB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP12 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/12/I1Jz_6WIqKKhjJUq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP13 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/13/7yWKZK-CvmZMuUyv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP14 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/14/glpGT47M7Fg5FgG3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP15 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/15/u1CgaHAR1QJ1K6nw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP16 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/16/T4pKKHWNLwEHOc5y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP17 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/17/hCBDxJKBJNhjilit.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP18 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/18/M2sDwF9u_MPt3C8F.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP19 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/19/xJ6-sZi8yldOmGX-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP20 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/20/tplrnvf1p8spYWj9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP21 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/21/S7ud7DlM25HCjl-6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP22 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/22/3m5T690Om1lzUrJV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP23 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/23/ASjtPqIOz6cEFAya.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP24 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/24/9vTz_vZ5ofHqRF9E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP25 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/25/OcTfYyoPbyyPVg9X.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP26 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/26/NB_gJZKdQiCdC37l.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP27 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/27/wM0kibiazveMCEJp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP28 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/28/Vz_wm7yzC5FoSHsN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP29 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/29/hxN_wep90777nZzt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP30 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/30/EI1vnsvbKpVRO5cW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP31 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/31/eCDCf_2z4155Tq--.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP32 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/32/ZscYZHWEz9pfO8Ou.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP33 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/33/DvskeCPKjl9Pv3nI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP34 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/34/V00XsgGK7tIqXKgO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP35 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/35/wth8jENCYOVVn0KP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP36 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/36/ptKmrC20nb-mmbMK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP37 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/37/gZfO34a31YT-awsq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP38 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/38/XObo7hulX5clYjqK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP39 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/39/N9Vdad8IwVt1kVmI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP40 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/40/M1QT6-o63tvRIvDw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP41 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/41/p0kXbzTgsfwn7T5n.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP42 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/42/xIs5ywOHDUGzMRZb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP43 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/43/0Ku-f6Lcfxpd9LZE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP44 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/44/8B9g-qjWhbiI8rQT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP45 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/45/QgNayO5agEm9sk5z.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP46 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/46/DOKhRA2FU9c2eiUJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP47 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/47/40Y1NDDHDlzDXhpN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP48 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/48/kXQ9K5f5iJ8hV9ag.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP49 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/49/MyJnA9unNrKEtrUR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP50 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/50/hDXvlAnTThoP92gT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP51 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/51/zLHTjEWuvaKBanKU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP52 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/52/0ZJd7JaTANa0jmAb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP53 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/53/EPCZQof7oEjJFxqt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP54 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/54/ptrY8CuTew-UQRyM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP55 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/55/Bzhu8hc0t3_jtslm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP56 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/56/hKcMyMqlcQLpT1u9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP57 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/57/CJeJdiVHJKj4_K9E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP58 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/58/b-eP8cuGXFn_3Xoi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP59 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/59/gDGDmZUFB7B0XSUQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP60 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/60/FcqVMizxSTXOrrkK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP61 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/61/mDu2zjhUIy4BOigz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP62 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/62/QWhxOG1bivLSKyB6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP63 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/63/lZOPpd1og1cgzd-B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP64 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/64/Lf5_kkQ_Y61bs1PL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP65 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/65/BsWfVZ2RXTfmMM2I.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP66 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/66/YcLIC0Wlmaal8s61.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP67 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/67/tOiyde-mmQJihuTx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP68 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/68/VJTAXULTrFhqAYMp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP69 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/69/a7iIb8zyhr8vXSH-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP70 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/70/Yj7sGfme5_URGFTg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP71 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/71/Q1ht7rAScP3Og2-v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP72 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/72/oWjdmf4Qq0TTFN7u.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP73 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/73/Wx8DHX_K-oBrFEaO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP74 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/74/KBqVdN8K3_L0gLGR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP75 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/75/2K2llh5dFDbUEtrn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP76 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/76/ihJokn4zpkklp042.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP77 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/77/0iFmWxyekRFDmwIX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP78 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/78/h8WMykUxKmZZwCtS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP79 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/79/LZFbu2GCT-vMkyAR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP80 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/80/zHleLJvyLBnFpr_R.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP81 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/81/N1ldwKJqC36wrx82.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP82 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/82/2kNPdo7V0ARE5nsF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP83 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/83/tAIaoJalomq__Sui.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP84 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/84/CgjZdfq9nvU0XqjE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP85 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/85/Kko7-9Y2F31UJH5X.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP86 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/86/x8tt_7nlb4A9Sfbz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP87 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/87/N59j99oP93v-gZJS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP88 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/88/h_7w9yzX43dHd88B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP89 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/89/rTcWjDBp0RUfwaqM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/5c8d6df6e0a0402c95233b06fb0b4404-1783750088948.png" group-title="👰🏻Love’s Grounding👰🏻",👰🏻Love’s Grounding EP90 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3500/1080/90/nUdD_eiK4RdK8Tnz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP1 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/1/S9AsDFz3ISFcX3yT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP2 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/2/1c1wz-21YNO4DeYw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP3 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/3/gRpeDvZei78A4pSw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP4 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/4/hsnCI-tKKh1zmJd4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP5 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/5/6rgJfASfuTNYGSp0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP6 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/6/SX7EHkvGMFNS5Wkn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP7 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/7/WP1oqcMHNUMQY3iu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP8 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/8/eKvMpVznk2pzbkRl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP9 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/9/le8OvoaqMcFf4eMP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP10 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/10/rcLkKeqhFmbALIBB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP11 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/11/GDs-ZAz5vHe3gX97.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP12 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/12/RxWghlufDycPz6n9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP13 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/13/LhtHKOR9hEGxAkL9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP14 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/14/cRBomuvE6IbUaeXN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP15 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/15/tF_DCZ5z1HOv5WUx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP16 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/16/8-hb5GMsY--M36lA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP17 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/17/2tvDhGf8g79NSAbc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP18 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/18/Ro2mX3sUgWB3MsEs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP19 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/19/AuaH3kUz-13p7HBP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP20 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/20/_vSp4xjTrQkJUwCv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP21 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/21/TsSDvpKBxGlYydlx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP22 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/22/OgQ7oIgEwuzcDsRQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP23 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/23/mkf-XouyAIJWF1vv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP24 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/24/1W2rE7TO6CKd_MLD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP25 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/25/6n_dwzBaUaR-K4FI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP26 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/26/Q_u6vU5MBlmQfEMg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP27 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/27/RtkbsHyVfGLunUwD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP28 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/28/sGQRvf6PGHDpGnfF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP29 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/29/zTqQwEYACKxAAIOg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP30 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/30/bD1bPLAeGjdIcszJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP31 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/31/uidvPwAytDhXzf2O.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP32 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/32/RzRp56dHQW11zxiH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP33 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/33/hjtN9RhojscIIk1E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP34 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/34/2pb0K-C58YNeKh2V.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP35 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/35/xKPwaVz9kM3FriaX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP36 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/36/rRz5z7Cs_qcwBNAt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP37 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/37/yJtx4b1rrwltR1jm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP38 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/38/1v50vd0U-CDnUVbf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP39 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/39/12BPduAE9Xmc3Qbr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP40 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/40/CGQNyrtIk-CIodXK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP41 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/41/ZjyPDEVTgjXwohV0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP42 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/42/0lKHfcb6vpTpeQv3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP43 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/43/vE49q7m9uX7iADU-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP44 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/44/a4PhWCpOy4Ip34pQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP45 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/45/w4pgOdSnKyMaJ7nB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP46 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/46/68RDcqrDswxazbpN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP47 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/47/NpdGNLkK-lJHsCyO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP48 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/48/8b-l4qp0XDJkcRGs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP49 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/49/ozc87eOjXUCU-d7U.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP50 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/50/u0fv02suxj6JMVzQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP51 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/51/BrNfssTAHmydXUxd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP52 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/52/fKhFEakYu4H5SD6F.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP53 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/53/Fel8itc_L8WOb0Uz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP54 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/54/g7XrUgT2j0XKIpqh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP55 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/55/0BWvn_PFfky-H8jC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP56 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/56/aSWWzyb4WeGlMktG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP57 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/57/3OqiCvV2Kzet_EMW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP58 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/58/ngDAZfcS3TyeVAaT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP59 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/59/AWeDz5RBKO3VnXjn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dbcdc97d8f294f6f844d3122560e395d-1783750074070.png" group-title="👰🏻A Kidney for a Son👰🏻",👰🏻A Kidney for a Son EP60 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3542/1080/60/ONWZk0MSjrWde_IX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP1 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/1/5cysj5ABvjKuGDS4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP2 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/2/ZBxpicJlQT5GaV3f.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP3 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/3/YHumeTIomLLbeDBG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP4 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/4/InNvE8aCmVotxOE7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP5 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/5/Nd-bT9fOqJv5_3q6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP6 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/6/UKpWpE6Sd1xzQqlT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP7 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/7/xEsehmnomP-WSmFL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP8 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/8/mLA1_daDcD0e-zmb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP9 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/9/02qpv2A-WCPxwRTI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP10 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/10/aeUD_TepXdUqqtA0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP11 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/11/3EBjQJXlwtmxzpbP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP12 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/12/39pHxWLY63xU-knR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP13 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/13/lQB3wPudUedt5K6d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP14 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/14/wjWimPM-mHOr4mov.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP15 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/15/M14N7zvHJiO0MBrE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP16 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/16/tIEl4v-b_tYDlSXU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP17 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/17/CK7tBB2sxB-PptCc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP18 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/18/SNqJkEFUwO58w3Ot.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP19 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/19/n1bpqyNjfJZ46T83.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP20 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/20/YM1_L45PxnVvuxxt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP21 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/21/d3HreWlbf3PggQsH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP22 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/22/jut0-91KS5-BDzF2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP23 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/23/igjkdFiNVty5Xytn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP24 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/24/AEh3OBcEixKOXE5W.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP25 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/25/FIBh0582eUKT7zzy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP26 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/26/EyCVQNA-jCQecBmO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP27 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/27/2yN-WHoPG8bwV0by.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP28 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/28/8PvCQpXdUX92BHPj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP29 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/29/eU936sr5P0_QQLHZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP30 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/30/kc70AmqhlAYApMr-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP31 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/31/RcX61Qsx-I2J38XB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP32 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/32/QSCsqe7CdRvmqlAH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP33 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/33/A1wE41rl-dSaCQeZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP34 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/34/0BpM4kZfXO5yenI5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP35 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/35/jNcyreF2H3Bu-l1n.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP36 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/36/-G_zW6eGdVqx3OLa.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP37 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/37/n13hm4V-BZhBWx79.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP38 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/38/LPofnbxcKT2fJXDr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP39 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/39/XgD7co0b4i5TakDM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP40 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/40/d5McGOtgQRTUvein.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP41 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/41/5dF4jbWUYyr4KjsB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP42 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/42/xTrIeEA8CoevvLpc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP43 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/43/pENEtOTymPONC8zg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP44 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/44/_m9RJ3bV6FWf9RVF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP45 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/45/Dm8ARB7SatCx5nn2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP46 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/46/u_NCL9zs5yi7_89I.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP47 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/47/Ifc5m-44yGUZumLy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP48 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/48/Hgs7f9I_BZk4dC18.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP49 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/49/P3yfs18R5lEWqo2W.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP50 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/50/TkIZ97MXj8AkMhbg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP51 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/51/i9R6FWCTZGAmWL4U.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP52 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/52/MmspePD8QFHJxgBl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP53 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/53/IADzi6E7cWK_HyvZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP54 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/54/uXpVj2PPBYJ8UVoT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP55 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/55/qpqY3xh1QUlGvfub.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP56 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/56/d8qrIIjhgo0rHQ2C.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP57 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/57/MlzerGbGuR_Hrrfu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP58 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/58/vn46CqwHZ7CsGWXL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP59 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/59/cpgN9c3D7OcdXw_y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP60 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/60/BXeXUCjfZKcnhelU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP61 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/61/fIz84K_avYoHPwxC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP62 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/62/62Cs1KPanQJWcLcN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP63 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/63/I6zpHWBf4F1iSNjR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP64 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/64/IJW8yJDqtemQGdJo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP65 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/65/V3USKNjlLnZtbiI-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP66 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/66/RppzKf82fOYy4b23.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP67 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/67/S6Z3P2W-YhvdSobt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP68 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/68/viIDqAG-SQ0guDoy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP69 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/69/l6gVx7o5kun0CiC5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP70 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/70/d-6DNuGCK2NIIVgJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP71 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/71/izZ21vzq77dt5a9S.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP72 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/72/AZrP4JAwQcPddmXb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP73 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/73/Gb1fcOoPnHhv-FRZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP74 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/74/3laoUAOHicXsEEkc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP75 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/75/n_F7TgpMi7UsIbL7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP76 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/76/BEPw1pG8rpjXQ1Mc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP77 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/77/xOKQo_ZIQxmF-0FW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP78 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/78/ruV5d_Bx8kYS17k-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP79 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/79/a4cDADCyXb-L7RtD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP80 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/80/URvPLNqos0qVUW6C.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP81 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/81/Q9x3bKwgKCz3hSjX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP82 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/82/ijIp-Mnm8j3A2Uez.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP83 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/83/W-fz8NhazdlkRcBl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP84 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/84/MnmFSrdg2rMtbsfU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP85 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/85/wCeUfDqs65HhpxHf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP86 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/86/c6xpw9OQqe1Kk04T.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP87 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/87/7xc3bOG5l4Ue2GWC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP88 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/88/DFTodC6CsnhGyHL_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP89 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/89/WbEPamqISkK2yWAf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP90 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/90/HXfQdGeYlTNxtvh_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP91 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/91/kbnfO8xxDPW7yVME.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP92 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/92/2AtUfE81tC7UMAwd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a7663ce4dc024563ac75a2a6db7ea393-1783750062425.png" group-title="👰🏻Too Rich for My Ex-Husband👰🏻",👰🏻Too Rich for My Ex-Husband EP93 [21:26:41 WIB]👰🏻
+https://static.ziptaletv.com/videos/3519/1080/93/INLP43ylGiVIS4FA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP1 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/1/YRoKZ_7mWGDgc9pl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP2 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/2/iAyi2vMqhUjOOoRV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP3 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/3/8zvOFFQAjoMBdjFD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP4 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/4/YV7w9aYwU-YSXM9m.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP5 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/5/whryu9yxZQypExMS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP6 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/6/oOJ-Y8ydw6w9w8FJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP7 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/7/RHDVFCtpcCY0FBd4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP8 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/8/9_yoHwkCIBC-BJQK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP9 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/9/8tRvsb3AT-azuGeS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP10 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/10/Syy9are5sDSQzTSB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP11 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/11/baaDlM-GYz-5ZZ1b.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP12 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/12/ujuN3Y99IY5jPdLm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP13 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/13/spljhylV5IVN3StX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP14 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/14/xEz2ltcRBHNzc0sU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP15 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/15/DeNJhyZuVT-w_NgQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP16 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/16/8h6kLA3c_wwj-Trs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP17 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/17/KOQKqTFYP_MsWmp3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP18 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/18/jSN3RwO_2gcCGetn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP19 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/19/KN3NjyGVg5PIHANq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP20 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/20/qzu2OzKBJZ0emxdD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP21 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/21/abOGKa0BeVWuqeHb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP22 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/22/gW2xwIq3ieeF608N.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP23 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/23/heCHF9rsSEKUbuw5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP24 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/24/x1YGGMrz5oBmD1pF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP25 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/25/G7d3Sx4iC2WM_Y1r.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP26 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/26/UG4qCM9aDOMXWwYt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP27 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/27/t-25s8pSdzjrZL_E.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP28 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/28/VEqxoRLmBiFJoHnc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4a20a96821024d229147c57fdfe1ac27-1783750047489.png" group-title="👰🏻6 Men, 6 Cursed Boxes👰🏻",👰🏻6 Men, 6 Cursed Boxes EP29 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3545/1080/29/dSwy9f3S2WYwIBzT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP1 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/1/B5LaK33XP0skU6M3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP2 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/2/3i0ZKLmXlFWsEu4W.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP3 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/3/qKENcbqaiAG1HJ0R.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP4 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/4/2_7J4bR1YDPhKTqH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP5 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/5/D-J3D2Gey7Oiqv4_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP6 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/6/Dg8uYmRbu0F0EI3n.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP7 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/7/zHA3SlMoQO9EVXvB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP8 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/8/OBUmWLg6e7saTZE6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP9 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/9/xZnp2Z-DVxsE_8FR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP10 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/10/XNp9eAkL8H9vAXgF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP11 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/11/3dHGDlA526l16qR0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP12 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/12/JiRXbIUur_fdhR3k.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP13 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/13/SrLFAD_d0fUAalKH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP14 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/14/mu126Oq8HTVO80D5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP15 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/15/fHaQ-rbItiZuhmcc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP16 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/16/VE50FzSQUlz_Ipbz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP17 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/17/Ic3AoFyqbGcU_d4B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP18 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/18/ctYEhA9iUe4e2-Ia.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP19 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/19/qGFgL2Y_yAKLKi49.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP20 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/20/MYZ95XK7fEsvXej8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP21 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/21/RSWZHGOwrpewo2Lt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP22 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/22/QVFxZoTDyG-UdGsy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP23 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/23/y_YqQQYhGjRM7xvt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP24 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/24/evJWeYm3dRFP7ZdY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP25 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/25/o7ps9e-1sXpCtbLN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP26 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/26/d8jD6LAoAa8CE8EZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP27 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/27/l5ADQagInXCit61I.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP28 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/28/vsnjVyi0HguEiVCd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP29 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/29/hiPu4hTV_bT5MWhF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/f180f0a61bf449a0bc373208fe1f6a18-1783750038780.png" group-title="👰🏻The Runaway Grandma👰🏻",👰🏻The Runaway Grandma EP30 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3544/1080/30/Ug_It6isC0dClUO0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP1 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/1/MsaMgJBtY2xxbPR-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP2 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/2/BWqR-H_YC0Th8cf8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP3 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/3/8BUVw-h-tBHWPhAA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP4 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/4/Ez7betGqVo6Vd4ij.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP5 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/5/HI16khNUtJ64uGoJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP6 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/6/ITc5wH6wvkaBD8J9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP7 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/7/8bjOg6oCX8ZQuAub.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP8 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/8/EVPgjmk1l6JMilv8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP9 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/9/tQijUNUiTtB6vOdZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP10 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/10/1pcDtBTTCe-Ql1WS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP11 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/11/bLBGc0QdcSJmZVED.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP12 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/12/Dk7v40EdlDmn6WSf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP13 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/13/i3im16m2gQbWu1qf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP14 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/14/WP8gdpBAMljkgFoo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP15 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/15/eCwIrqfl8N7h3dvp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP16 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/16/Shnt33Re_pvlnnTt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP17 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/17/TPsqrUZ1DSa_cwKF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP18 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/18/h01DqMP4ITklttxv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP19 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/19/YUtZCjU2oM2iVgGX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP20 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/20/0UDbU-Sah_Vw3JdZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP21 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/21/bxh8FcWMIdscSQC6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP22 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/22/8bsMZluSOkKhczCs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP23 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/23/GNYpSFVlVqgwzk3f.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP24 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/24/y5Je0hLVEVPCxSHM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP25 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/25/8ST3UsDrvBj-umX9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP26 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/26/yGU9WrEgkFjvNjgA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP27 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/27/7PkIqSq0OpocQc6g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP28 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/28/P7RFB4NcM9l7MfXg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP29 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/29/a2A9uyaYNegLnFGx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP30 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/30/Gaf1tK1se-47NZDC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP31 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/31/hCS6AMEso6tNpjNf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP32 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/32/N5DqwDdPq3RRJuoo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP33 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/33/emOLem7D7SoxTCqi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP34 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/34/4eAbb9HczqMf1_sl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/c7feab5a20d641569f1b7d81af0d9c7a-1783750030186.png" group-title="👰🏻The Phoenix Doctor👰🏻",👰🏻The Phoenix Doctor EP35 [21:26:42 WIB]👰🏻
+https://static.ziptaletv.com/videos/3538/1080/35/93tCu53x91iwmmye.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP1 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/1/DYN2CZoGJN1xXnBD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP2 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/2/UDE3iacrPSGqDQ0U.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP3 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/3/c40hUsNlA2QSejOf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP4 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/4/e8ilm9_NL8vv5ACb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP5 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/5/cTNNaG5OTKTe-tAL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP6 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/6/SqbFBnp3cOVirDB1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP7 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/7/M4-goKq4SsYAxXeS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP8 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/8/q0VbGjnH6Ef_xFDH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP9 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/9/kTZK4xjhWRZH4jpb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP10 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/10/EdkXRQ61_1GRjMuc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP11 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/11/CvTME4WmnLeo_6dw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP12 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/12/z0D_9t6UdVku0Xm7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP13 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/13/8d0NRscpxGqyV33i.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP14 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/14/njDPJ3tm2MfU-B6Y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP15 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/15/aKy9sfhZeGtQ29w7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP16 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/16/32xNIWqL6r7VcdZW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP17 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/17/lLkaj3EF0OX1Cs_M.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP18 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/18/oePH5vFJlqcSR08g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP19 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/19/z3lnCx-ZEGJA7Ynj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP20 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/20/ZjFECBJTRuKGpA5c.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP21 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/21/RMLRKS57HhN0Rpp9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP22 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/22/bqJIR5hi0gEEIRFD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP23 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/23/QuPZ-PV_I2wetjRl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP24 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/24/l-ZZseGcZAwnzEQv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP25 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/25/j4TrvD13vJ3lZFPJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP26 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/26/jXvFzfMmG4NnXLJH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP27 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/27/OqHBgPu8v_raQbDv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP28 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/28/6opGZq1gDcIX_-y7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP29 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/29/_M5IpT6RrO0emcDa.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/a866b63567d04a68b51f6a11d630ce0a-1783750020810.png" group-title="👰🏻Love Found a Way👰🏻",👰🏻Love Found a Way EP30 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3600/1080/30/bj78AShpTcXHxh4c.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP1 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/1/b8vcxCBCZHl4w-MS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP2 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/2/qJAIbejF50dDD_li.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP3 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/3/aUOMAyfT6U9P_gX6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP4 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/4/NfAziQedNLZ6VECi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP5 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/5/kZIPrD96dtDCb6Y6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP6 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/6/NraeyXKDF-CFL10e.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP7 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/7/bfF0sWS9OtIUKe7q.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP8 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/8/yAWtYMLJLb9FcZFL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP9 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/9/nC3BEmSnWou8uZhG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP10 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/10/h336ophHuqAfnyKf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP11 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/11/R99drYReVlmXiUll.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP12 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/12/wDSaPaPSx43f8qsz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP13 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/13/jO7QEKjXiYTa5rch.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP14 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/14/YNT22nTJo0IHMRg5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP15 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/15/yJdd5aRZua8fb_XW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP16 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/16/cxBi4KFSa1khp04k.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP17 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/17/PhlCoZNW0hCk_xVy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP18 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/18/46Wzg6j5D9aB1a9K.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP19 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/19/4EyYrYBjzEi2CdOG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP20 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/20/0w5NgVtpgisiPxPh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP21 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/21/6gjlZWp7eWejNTZh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP22 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/22/_DgPmHxGJHk8H3jW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP23 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/23/F1h_BUGUAVwQlllm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP24 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/24/aGO0Uu8hwwMfieK-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP25 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/25/HwihWr_yFes1qdQ4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP26 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/26/X7SDZJyvX8gUTAbd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP27 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/27/L8aCl3bvp1gIQfXS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP28 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/28/Mw_ygmRvf4OU2ePQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP29 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/29/DYxdyhO3PYT29egJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP30 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/30/qp3FoJdsrHYEn9wE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP31 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/31/AhqRNcFWCnmedtjY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP32 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/32/FKlBn4rLDrimxlkq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP33 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/33/_K4PFJFr-Swuy4hS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP34 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/34/x3rR8Kq7Nj_OmGdc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP35 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/35/WOI3gUpkKhMCqTCJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP36 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/36/Z_nxBZ0eRRE19FAi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP37 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/37/dqybqGpk2fF7dmLE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP38 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/38/CtRMeNZL1NoNE8-C.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP39 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/39/YVfYgD96MuAwOfNb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP40 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/40/Wvlly6b1snh3aYl8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP41 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/41/-AG2_rgkr5NsZPuD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP42 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/42/pBbzNDj44p40D__p.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP43 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/43/J5a2ZWSOGM7oK0Hc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP44 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/44/p_M4m5WttuO_-8t_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP45 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/45/jCftGvYmusS1lN54.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP46 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/46/3D9VTPGFnmwJmrcp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP47 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/47/n_D4344kT60AZsle.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP48 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/48/6NDuJ5NDlxRmXSpj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP49 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/49/Ec3ZLrWOCfp2Kx16.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP50 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/50/E-4-gvNJJl5yK-R5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP51 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/51/iI2LgPyZM1sPWYPE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP52 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/52/lCgSr5pigiHVs_BZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP53 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/53/rORBP6eK6Q0F7Gpr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP54 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/54/ffP1NGXtU8etGAVL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP55 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/55/dqE61NW617X7iFXt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP56 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/56/m5cBwX_u98GFI-Bj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP57 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/57/yUVofRuiFcf69L2K.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP58 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/58/96OVvU9eW4bFeJrS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP59 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/59/pmcBkRdTlWJmh1jt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP60 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/60/1K1qwTbHqwS9585-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP61 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/61/y-VSoCbjWTSaVzVK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP62 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/62/CEXwdkoscpFz6HnO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP63 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/63/VbftU2MtEH29QyGU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP64 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/64/C2QmtWIPL6Zcssa5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP65 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/65/woM9MI4uDiEHSeZM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP66 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/66/0S7GzXosc5lMqYjL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP67 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/67/UtFWZQMptShC43wf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP68 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/68/c56DEUVJjMEAxYDP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP69 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/69/sZj5hDqzEoZkXvWR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP70 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/70/_i90Qj5JjdZ0hThU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP71 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/71/8M1kYco8loJq4EAl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP72 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/72/qQg2Itegg1eOi5G0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP73 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/73/10USiwZF_tiGPsaY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP74 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/74/I6ZIjGQSTSO3VRkj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP75 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/75/8diJj-8IxrezShjt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP76 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/76/0yYxlaYkETJQFVa8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP77 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/77/CAWnJfA_TXaI-Jko.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP78 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/78/D0Hy1lxPRcEJpyCj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP79 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/79/0VLtHNUycOesaxzo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP80 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/80/6Yn5tkw70MAwduO6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP81 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/81/E7-ufW7OjQ8z1BD9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP82 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/82/Y0v0JUHmHzFOpvZR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP83 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/83/iXK_hOzxx_6tV-tV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP84 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/84/M2xXL30TLhp285kH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP85 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/85/aHpfUm3OKXTm2E_v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP86 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/86/WP7uMxrNx-XknLpb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP87 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/87/eT3pXDTM0zd5Q69M.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP88 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/88/bZXX3k1M3njoPr8u.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP89 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/89/3u7DGaBZ6qOg6GcT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP90 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/90/wpUNxFmToLQX1a34.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP91 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/91/3ehj6vmu1qOfTvNJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP92 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/92/We3gqu6jITZDjfJz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP93 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/93/27-cq-SvfUnHdueX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP94 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/94/BvLvQy1oGRasa1-5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP95 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/95/bis25NjM-sK3Mi6a.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP96 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/96/XvsAkFrfSWVSHuks.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP97 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/97/QNx9b1mw-SzIeQSz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ce1627f3ab5747b09f69c39a7eaf21db-1783750012426.png" group-title="👰🏻The Janitor's Secret👰🏻",👰🏻The Janitor's Secret EP98 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3486/1080/98/EJF_JQGyyFIGdJYv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP1 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/1/BP5MXkpbPP5SWNlA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP2 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/2/uoofTgpbkGiG3mnw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP3 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/3/kTSTW__Xxn4j3udp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP4 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/4/mB-9VcXfxfJVZSOP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP5 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/5/sjlR48RlfGwbPbtj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP6 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/6/VBcKkfdA0k3gD0Be.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP7 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/7/mg2q_S_qH_lkFABH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP8 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/8/LGPzT7aI6r4ZCNqH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP9 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/9/kzDrHJAVyjV37LwF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP10 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/10/X7gNAhFA20vpwzsj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP11 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/11/WZ2x5rtXZdikRYZD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP12 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/12/DSXi32y5tCY-tCfo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP13 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/13/GEJmRSsRK0bYe5Vn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP14 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/14/C6vQe6XZwapzcIIm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP15 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/15/MDs4yzmXiNNAE6TR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP16 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/16/e6_xN2Mu1QySV2BA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP17 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/17/Jwqk99CwT23lYXLm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP18 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/18/LMYD2KsRkcw7QB4y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP19 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/19/D-sy4yJplPUe2A9U.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP20 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/20/ih-rIDWFVYANNNIw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP21 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/21/kyVv12QVIlKnF4Ab.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP22 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/22/hrEd_q_dxqqQhJO0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP23 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/23/snjCC2BZzM2BVfir.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP24 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/24/XbXYwhQYUXlyYCCZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP25 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/25/78BPgCPLYpZiFHvU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP26 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/26/BhGojSwx6SvT7ULC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP27 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/27/UtxA-Q7e4YYaClPG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP28 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/28/1UTqyO-pK4jzfOMh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP29 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/29/Ycs491ftvqOcPxq_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7d5b0ca1936b438d91225a8afbbbc970-1783749996961.png" group-title="👰🏻Blind Justice👰🏻",👰🏻Blind Justice EP30 [21:26:43 WIB]👰🏻
+https://static.ziptaletv.com/videos/3552/1080/30/SjXBuzj4iOSk7YUr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP1 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/1/TTp1bm0RyVvSdp2i.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP2 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/2/Ce7ksSJgnLzY7jAW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP3 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/3/CPSjLDp9hkil_bTZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP4 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/4/UGd0y6PX3B2HveKQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP5 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/5/APw9SZTkWE8TLbMz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP6 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/6/6m8cC4TQzzDvb9JR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP7 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/7/k71x7Epqz8chDdSk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP8 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/8/KsWVB5ak_i0GuNNS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP9 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/9/0ROWU4T1K_ei0_gA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP10 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/10/EV14b0rLoGlmemyg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP11 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/11/50WmauRginFBx4wq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP12 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/12/Ez0R20lGw4UcsXJO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP13 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/13/7TisjMAOkyEYdMt2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP14 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/14/v_NdCjD1tsgoT3f0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP15 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/15/-9_UK710KGmUEBUt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP16 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/16/YnBETke3NrqLtbuK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP17 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/17/5n8r_stQwHNp4cak.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP18 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/18/CIVbOBwPPNVAHQFM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP19 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/19/SF3LHve3KWmufOVx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP20 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/20/M7qGik34wgvWoW9f.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP21 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/21/IvdCYZZzG7K9aqiK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP22 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/22/JjbE4JPbHD0S6UAb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP23 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/23/r7Zz705UXaYccXBL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP24 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/24/VyQ1F7l8NysxMGeJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP25 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/25/wbwmGFVNPDxiuEUZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP26 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/26/sA6GSw8X29yU5eNP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP27 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/27/U3k32R5K_c8AeMIm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP28 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/28/8ffgNfdtChhZ32GF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP29 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/29/vspJ3oshl21bbF1H.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP30 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/30/SS-u-H_v8yPFNjYG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP31 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/31/aKae3dfHsakaPwbR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP32 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/32/37e2VTKYGmAQcTIo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP33 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/33/XxUJnh2JWlQGRPRA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP34 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/34/u21s5QXk8r_-al2c.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP35 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/35/3zovLURUYvdRqD2d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP36 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/36/Zw9LnrisfYBJ6WA3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP37 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/37/j0SG1fvgtgLLSx4z.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP38 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/38/bTPYOaLVvJajGR5u.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP39 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/39/0H-zz5Iu-FDn2IId.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP40 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/40/ebuq69E87P2rhEKY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP41 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/41/S-DsxxbY0oK-gf6a.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP42 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/42/CDVnVV8YTA9qdhlF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP43 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/43/BuuExVfSjxq6fwFS.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP44 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/44/Qt75HzVOfDMslwpg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP45 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/45/ueIXVOf44H2i9dX8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP46 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/46/uViPhxbtqcfkGXXb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP47 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/47/PcqDUebM9XNIabwT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP48 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/48/FKu2AXFDTSI6UMGQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP49 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/49/AWN5m2cGuNpMOh-t.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP50 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/50/YRB2kH9L0XitUmRB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP51 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/51/7rcv50CFUd767RaZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP52 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/52/eWV8nc-CFEExCkWW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP53 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/53/RRsHUjG24QdGAVp-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP54 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/54/JlgFKP8YXWSpQ5SV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP55 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/55/q6DWnox_JOTV-PWx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP56 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/56/6JsFYQYuTfbXK7c6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP57 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/57/1X5A4LmUCYIEmv27.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP58 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/58/sXcsyehKJaZ9Yj8v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP59 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/59/5l-SkTWH3ulkpiTo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP60 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/60/T9ApcTZiCSge_ViM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP61 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/61/BydFft0NAxJ0BzDu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP62 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/62/6fGveh5Hm8DkjUfu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP63 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/63/Xa16AJ27G-8OoZ-O.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP64 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/64/fndbOzG4hxdMhnTv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP65 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/65/ulvoRHE6DRvGy0Up.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP66 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/66/7ogjeXGKhM-U0N7s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP67 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/67/pldqciLGrJrAYVkU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP68 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/68/WUANTUGM8CIaKEjX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP69 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/69/KDYVy4jDa865aYTY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8a1da581e18840e496f3c2f43646c61c-1783749988152.png" group-title="👰🏻Scam-to-Reality System👰🏻",👰🏻Scam-to-Reality System EP70 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3601/1080/70/7T2G15KyHBvPzJD7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP1 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/1/M_j4V9BHtc8kcVOi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP2 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/2/C5cTDl4ukm2MZKPV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP3 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/3/Ns_4kVaSvL2Z_xEL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP4 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/4/_6cGKZkDaRRTcnr5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP5 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/5/bMW7X6uZyCRPnYY6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP6 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/6/0q69F_CK-YFXfuzu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP7 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/7/S8-bmV53z8_fVKTh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP8 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/8/hkYGGFscvYVTszK1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP9 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/9/2ShkGfuYy2m4gg9q.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP10 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/10/TZJ3OM30XNZSKjjz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP11 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/11/P6pcQsvVM3gUVMkT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP12 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/12/Jy2m3aTOolzqdIuf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP13 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/13/3B2JQNoum_2-7jx5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP14 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/14/MYalgXMGLPv2i3Ar.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP15 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/15/iInXdl1xT0AzVi4s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP16 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/16/omY-DzCPUV9mIj2M.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP17 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/17/h4DVoLUpwg_QypEx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP18 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/18/uoxGfr6GoUOzeBBT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP19 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/19/FrFSjrYz43GJf80I.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP20 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/20/4rx1qAXKB1vyQNVJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP21 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/21/8HclezK1AC66wk52.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP22 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/22/Uw01n8L9pGDj3E1S.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP23 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/23/Hhy3PqVrvDHpZODi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP24 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/24/QJozCr9acfs4MON2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP25 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/25/80QLyVeWEURU3gYZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP26 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/26/2GMLeDuFE8w0RC83.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP27 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/27/_UeLRqOrvtthM2pY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP28 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/28/kooEYE5SBvC--uOW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP29 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/29/7GjAh13SoYy8H-Ff.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP30 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/30/5n9taGcWAfMD4-Y5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP31 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/31/le_CD9n7Izxcg884.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP32 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/32/9CPEm5y0_utT7NEx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP33 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/33/VamqNun67yb9530W.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP34 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/34/YiIt9j6bY-_eHnhI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP35 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/35/umKtwhRmt_YKW4bV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP36 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/36/i9n2cv-EaUTo7nFb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP37 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/37/yqIkiDepwfRsOviT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP38 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/38/n9Y4Rb-fz1Ya-yK9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP39 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/39/He-vpwag2UKq6c9w.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP40 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/40/5qKdJ6NSeuLRWo7V.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP41 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/41/WFhqp5eGM-z2xmD4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP42 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/42/tRufKmEbn1GfOWT3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP43 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/43/bkP1z_P-Zec1Y1Yi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP44 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/44/Q5sks3a251Oi6P-s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP45 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/45/TpFzWPc818GybqxT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP46 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/46/2E6lB06kwnX0BFqD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP47 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/47/bVJjrD9gd4o3li4o.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP48 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/48/S_AEl6sxevtKsX_e.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP49 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/49/ggxGIyGNwdxhgd82.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP50 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/50/sdAsP88RMKS997CD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP51 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/51/botUpSxp2ExgWd0w.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP52 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/52/wjZJpOH4ynfrqDSy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP53 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/53/KNDVlrR-t2yAOgsa.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP54 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/54/SeRgwCLxXMBj8sUa.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP55 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/55/Rm_SRZYlPHS3Eduk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP56 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/56/w6-lq_FFS_6CC24r.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP57 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/57/3ZH1pICAzmPIdzBT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP58 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/58/m7SjhC28zSxrcK0W.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP59 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/59/ubqiunTSTBgKmCZO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP60 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/60/yd_Sk7MNKaGPmUSj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP61 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/61/O1cqgf-DOGLmRhID.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP62 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/62/NaTMu8qoil5iBVKJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP63 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/63/wsX0AJqFOHn4wBOX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP64 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/64/jPcLIs2ylzCCnZtT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP65 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/65/cOvwH78BTQNQMGCr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP66 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/66/xNreZTd_T-M8Pozz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP67 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/67/LFfgrbDhmrT2WHKn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP68 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/68/k8DAQCBkvFMCFJ1J.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP69 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/69/qdF_eedcSAq1R6iZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP70 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/70/xeSLLl1nH2lJ4RZo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP71 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/71/H4cLSQmw1bMUwHJf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP72 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/72/hfVyj9Br94xS-fk8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP73 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/73/mj5Jl1FSjIBu6Esp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP74 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/74/8dIrd0pkqGsKL1IW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP75 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/75/KgtnZBSfgGl2BeYq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP76 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/76/d2grzkMfeP5Jkug8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP77 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/77/hpPV2Pc_1Y2WAUST.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP78 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/78/1v_ddH_z-8X-1-wM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP79 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/79/a17wClJwNwEZEWgV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP80 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/80/XiBRr4V4v6j4WLeM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP81 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/81/TcVjh6_ykZshWOlb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP82 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/82/P4j7MzdRyVnkYF9H.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP83 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/83/wccSgsR_gFXT5K1O.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP84 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/84/DWGl_yG6jTEdvAe4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP85 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/85/wDB5YK1w0OYtTzfH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP86 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/86/WcdI8ufbVpB9sGWJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP87 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/87/G7GlaB1ToxYZ7M4C.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP88 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/88/4hlH65SVtn2uEO6N.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP89 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/89/ppHgmS-iS_bbvi6c.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/bffd389af3a7426998196d0dd1194635-1783749975589.png" group-title="👰🏻The Fateful Proposal👰🏻",👰🏻The Fateful Proposal EP90 [21:26:44 WIB]👰🏻
+https://static.ziptaletv.com/videos/3522/1080/90/jMltniaqkGjkP3Lx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP1 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/1/N74vp7YVgPLFB-4g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP2 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/2/UNJ1i8r7an3hRsRk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP3 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/3/iVnN6t6DL53vgQui.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP4 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/4/YwNZn7V4Xp3Dk1JG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP5 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/5/JCTFp_TiFrP-8yN2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP6 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/6/KvSewdhUzlCdV97y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP7 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/7/qdvj1Lnz25rxHN9H.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP8 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/8/PWQwHqbLgBXiOWCA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP9 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/9/5CdJYh0w3Wis3nWI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP10 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/10/UK-1SdM4pCDIoJw2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP11 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/11/mv6TAn3W1LYRFfMt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP12 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/12/U7OXhM8XJnSB4z9a.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP13 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/13/cR-Ge__5sH6iCxeU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP14 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/14/_3guY9yDdDG0bmLK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP15 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/15/5GK1ZsW9tBB-GEE-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP16 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/16/YYKVh2_hdtGI2BJ1.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP17 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/17/Sid5PwTJ8_16GX8b.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP18 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/18/ula2C2E-f6RTuSLE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP19 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/19/0Zf3Pu8ywBULMaKv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP20 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/20/WfwrU5QfvZuNy1J5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP21 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/21/Z2AXfyfIjMXJH7w_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP22 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/22/-0Y7cnlgYvrgJIKo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP23 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/23/oe7w029HAfHeHIeb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP24 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/24/bhLyROCMjxh4MHpF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP25 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/25/OsbThUCO6GaCdrkj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP26 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/26/dzQ8lX0CQqZvAzic.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP27 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/27/eofS2QEgBoTDMlkR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP28 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/28/RB_mAg5jOG2flFek.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP29 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/29/gwGs2655fwOp7d-x.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP30 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/30/tHGOq02y-eA6eXoA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP31 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/31/jgyEBP7MN-KE_Hmt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP32 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/32/U_qXISNqrOI9X9gR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP33 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/33/tARvZHFsJCXC-tKx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP34 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/34/4_HHI4Rl_SVva-9U.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP35 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/35/J5rh-deckpprshvP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP36 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/36/IZOAqzKXM-CxyEDn.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP37 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/37/rl0uRwXZKX_Fl33S.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP38 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/38/bPiumwuP2QLBlEY4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP39 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/39/caR7kr8vGWOTCl06.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP40 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/40/sBVV9-oD2AMe7Bo2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP41 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/41/lUdcSyG5dQN_b0qs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP42 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/42/kof2hCtu3SC6GDMz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP43 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/43/ea2T4aXmjv7rv49a.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP44 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/44/7KN2GUN-KRCXE_dj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP45 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/45/r2t-kv8KLZu12obq.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP46 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/46/Z_IMvbxrv2RqxWpw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP47 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/47/g4jRhqJTPdcBGr1o.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP48 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/48/ms4cP23fo7CTUF4y.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP49 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/49/Ubh4KE3hjyNYkdqT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP50 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/50/e_PdxN2X_W1xWxez.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP51 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/51/D8mOgqkpdu7hmpnH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP52 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/52/l9Wsgiyv21h_MTi9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP53 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/53/hHVIyzMAGb_6A9MP.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP54 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/54/MpI-zlhhi9FpfX-L.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP55 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/55/lYXuAo-_6UCGgys6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP56 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/56/tcQwekFJsqRAyMGr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP57 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/57/W5Qf8mIcWEpx1Sfo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP58 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/58/-MEfhHiZNMySZ3jK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP59 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/59/vXv5ZKm_0YHKkuC2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/b8e986494e794ecb8ce232a763b1caf2-1783749961174.png" group-title="👰🏻The Luojia Proposal👰🏻",👰🏻The Luojia Proposal EP60 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3524/1080/60/XtPdKzEdaVCfXGyZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP1 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/1/ApwQqzzvtwdiXuXN.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP2 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/2/VdyUpFutvhOaxzPe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP3 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/3/S4e5Yi5IMBqQwc4P.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP4 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/4/Qlg9yYWyMYdIkq9v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP5 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/5/PYbmDocB8pBvzs97.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP6 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/6/bOVtzk4JUzobhq4B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP7 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/7/xp1blN3QFHA9Hdio.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP8 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/8/6Kz4qe2vFpSEscsY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP9 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/9/e_wL9kS2VViX56aK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP10 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/10/3DDUY20LpM7NMDv_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP11 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/11/Bn0u3HHlXWyNGwI_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP12 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/12/1txxuHeoi4QU10mT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP13 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/13/IbkSvFfuhoDSKxaU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP14 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/14/TyzOAfmNNWxbjZ6n.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP15 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/15/Amdr2ntcEn_Vedab.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP16 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/16/1QT-BkKqvprZUNT8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP17 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/17/oDuvbI27Bz1hXfQt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP18 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/18/nWIoWSZ4V5UnWmki.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP19 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/19/8jBgZjFqsVRzUUaU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP20 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/20/6VFTlWlAWihn8l1I.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP21 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/21/uX8w1beryVlYjZEM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP22 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/22/zTD1_LuSbL483Uh5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP23 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/23/VrMjz5zzN07BuhDv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP24 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/24/jmFicgBSts3h5l3L.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP25 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/25/POzUHwiPuvfnCE7r.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP26 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/26/5uvDUnwSNycX7UK9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP27 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/27/xMOM2UjqvMWrXj97.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP28 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/28/EY9pOOQpKXRXE07J.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP29 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/29/MjFME-vK3sBCpGhG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP30 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/30/WJTrJkw3-bps7pCI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP31 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/31/sZlgPEk_mzGo7FiE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP32 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/32/Ze_y5sfzamAZGnus.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP33 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/33/nJkRH0QiFfpHsyY7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP34 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/34/9BG9hg711SX3xYs_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP35 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/35/qRyCQKQUnuVcnj-K.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP36 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/36/_IOMo_u2-mwaL0yc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP37 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/37/UaZU69KcCqa3C-mK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP38 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/38/XxTBtttJKqEZNJLB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP39 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/39/Z4Pv4UlUaTjrj0KI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP40 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/40/8gq4NaiOyYDMhvAL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP41 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/41/Hq5WTjTz7l6CFZYv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP42 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/42/pbLSulCgAqbJBIfG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP43 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/43/5jpt9-hue6jVsrqI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP44 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/44/aLpnQo8-bbVp1kSX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP45 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/45/uff8ysItIjMmPPIy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP46 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/46/ke_JvQoIUnOFCSbf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP47 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/47/eb30UCW89lR1PvLM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP48 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/48/WAC8K8i9X3_bcFlA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP49 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/49/a1Pg2E3z8eBRew9h.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP50 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/50/KzRqhpfZLzvQ-HLI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP51 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/51/2x5PitK5JSdE9ouC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP52 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/52/wZETuIxaHXBdyX0K.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP53 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/53/ptVu-hRpZAVjS-qR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP54 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/54/FcjvVPnZS8lDZfaR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP55 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/55/lDbFvVm3erUPIwzc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP56 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/56/QXuBm8t_3-tra-qZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP57 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/57/UrVJheIRaAQbfPOL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP58 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/58/bv-JYs3Cil_wt_1C.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP59 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/59/pwzSVV-Cmw4sycqx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP60 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/60/YOW49E9YF6TJfqLH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP61 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/61/8wEfb0R70wkLUKI_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP62 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/62/0TLrGIWocjMDuqhl.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP63 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/63/kS282tJ076ixS1wK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP64 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/64/1ijKCwOig9IJiSZc.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP65 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/65/uowLTmCnHZfeiq8j.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP66 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/66/L0wX805bWd1TYldC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP67 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/67/hQllJhcTYox9-nG2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP68 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/68/be633uRzQluzuMdX.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP69 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/69/MaAgjMrWrDTFma3d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP70 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/70/aRYXcuv0jMX_sA9k.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP71 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/71/ABGGdGWW0AUlcVQ8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP72 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/72/GU2RjTulYvMOBI8g.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP73 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/73/kDjFBJR3mu2-xLFs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP74 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/74/n4ISqpjIYftxFfNH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP75 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/75/nZy9cbZruX51YcNr.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP76 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/76/xq3laaIHl9IUrP4l.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP77 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/77/ttONKA4SRLi0d1o0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP78 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/78/Rcynh7eVwZr9okTY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP79 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/79/1T4GYvOUk-87dB7s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP80 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/80/fi7dH5SY5gt7uS4V.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ddf59a0244bc44369e515ca704320784-1783749949817.png" group-title="👰🏻The Lost Jade👰🏻",👰🏻The Lost Jade EP81 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3497/1080/81/bH40TKQNUsKCbnGi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP1 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/1/M24cM1LcKy5hVqqo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP2 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/2/nOrB2cpJtHTLAzPj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP3 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/3/T4ypgRWNBZJ7bKMv.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP4 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/4/pBOrX2wBktMY1DUZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP5 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/5/xbWAz9y0rtrx8pjd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP6 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/6/tPwi5PKvLlQDQgM0.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP7 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/7/rNg1CwXGGpT4uAc9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP8 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/8/o73egxog-1_rGnRs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP9 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/9/CJAbjtISnbQMicXd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP10 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/10/xuYJ9S3wV00r9wbi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP11 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/11/d_2uyvGpYdDPLf6u.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP12 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/12/pxcxPKvV_IqITZVI.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP13 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/13/X8IjEIQ0DEUOwAc8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP14 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/14/8fUY-mg22-4cDcEx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP15 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/15/tNfCpJtVBOt3LR39.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP16 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/16/D702HIeel-9bJtWx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP17 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/17/kW_K8uSZZslxTE3T.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP18 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/18/r_yYNihhI04DGI1v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP19 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/19/5hh8PZE1hqlNlyLp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP20 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/20/4U4Lf_ga88-YW3yz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP21 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/21/bmuTYCrgTvlb6TDQ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP22 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/22/833c3cWDxdQpo--s.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP23 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/23/srLM-vEONF5BlNSp.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP24 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/24/iEnJQ06Vs5KFugbw.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP25 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/25/4KmWPqkxclPgEZna.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP26 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/26/YGeXTZ3-NpVjKNMb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP27 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/27/9V_6nRuO_s68zffe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP28 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/28/2BtCwMGougbtomII.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP29 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/29/moSQY-GZvPltvn_l.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP30 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/30/ECbnkM9wkbuRfne7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP31 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/31/IytGTPGXZ_yZGwXm.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9b4617bb62654ef8b2b161fa8facfbeb-1783749936053.png" group-title="👰🏻The Ex-Wife's Reckoning👰🏻",👰🏻The Ex-Wife's Reckoning EP32 [21:26:45 WIB]👰🏻
+https://static.ziptaletv.com/videos/3576/1080/32/LAqSYBSVQLTDqlaU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP1 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/1/xnIxJOmoGReF5G1D.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP2 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/2/ZTFCiRyXfOAxrZGZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP3 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/3/g_mySpA5kLyC6ndZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP4 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/4/XEXQtqv8r6dHoEmO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP5 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/5/yG05Cpqx1qOBtyU3.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP6 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/6/ICi1rRgIE9z3QhbR.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP7 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/7/Zzui25LoLsNapNHx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP8 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/8/vyOLrsXnC-g_pmXi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP9 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/9/AdpHnujtbU8N9R0-.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP10 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/10/OdD0y4rmLkzif9yb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP11 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/11/h1-0_NUS_y5Jnp2G.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP12 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/12/fZA0X29GFmhUS2WC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP13 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/13/CM_GaP_GwGJdosY7.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP14 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/14/XoFYB2nq2OTCqU4e.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP15 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/15/Qo0GlHJ0fbJzM2ce.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP16 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/16/Cc_UzA_y9DFZFfFE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP17 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/17/f1knSbrc7UEtbPuG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP18 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/18/880PUAY0TEtuWHF8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP19 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/19/LmUzesCUSorTE5LJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP20 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/20/7dvrcWAYE09GpE2d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP21 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/21/8fokyvozLVfr5H4d.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP22 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/22/beV5tpjL39LJ-NMt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP23 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/23/TYMjkygwL0lWIzJ6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP24 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/24/rCCyfF-z7OJYZcib.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP25 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/25/MrxNmtpwf-uqqHah.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP26 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/26/Y-RNQzRJOswVnEP2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP27 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/27/2p5fzmzah9kGiSuD.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP28 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/28/8cImCjtiM0neypES.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP29 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/29/if3iF7P5MD1AAk8v.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP30 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/30/Iwv_xn-h_UqNRlZf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP31 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/31/s4xdOoxbehZowH-N.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP32 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/32/RGfegtqcnpiros6S.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP33 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/33/Yk2SDM2iqzrgXGsd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP34 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/34/IgT9SkXfKy9EorsY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP35 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/35/Q4r29JHLPvharoTt.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP36 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/36/k59sYwoKzyPBpEP6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP37 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/37/7tz_fJQS7XHfmiX5.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP38 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/38/jNh1ua-niEqxasxA.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP39 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/39/R_5fpQlZrst4STQd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP40 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/40/FQq7HKEeVwJt8QO6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP41 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/41/LdLcqEthqbUQnX4B.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP42 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/42/TWzRUqtK6uoGhl67.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP43 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/43/w8J3LFWJ34hKoGaL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP44 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/44/Fxo-a5j1hNr6kGYx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP45 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/45/Hp1NDgKIFd8X6ym_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP46 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/46/HYk5au_1TLylfjvi.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP47 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/47/fp7IeM_OWrZKbaUx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP48 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/48/IqlqXitEW1RnJtIu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP49 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/49/NdCIsgnSMfE_ySdW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP50 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/50/cGZHGCWOw5cNFHoy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP51 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/51/adE2NCeFC5USv1JL.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP52 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/52/jwdoHiCaIyfyTZx9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP53 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/53/dhLYa-dtmpnfs5pz.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP54 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/54/Tjui4ZxD_a5MosI_.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP55 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/55/dOmPO5OsNmZExhVJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP56 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/56/kSPO8PwcAwZvm_jg.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP57 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/57/3Kfpk-Q1RA0LtaWe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP58 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/58/ju-aDqt9PSgHTdUu.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP59 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/59/XwP3MlIPJyCvfFlx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP60 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/60/ovsEHio0G3OgKb_M.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP61 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/61/yug2tBZNf9mfGMjW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP62 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/62/L1LdofEk64vjM890.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP63 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/63/QtZtYE_ZEBlfrPjj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP64 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/64/XSZdkZHYlE3O5_T9.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP65 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/65/fECBE1sQnesfbLcj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP66 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/66/E5XQzH_iCUx2h2pZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP67 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/67/Yvz9MwaUTbnJK8UF.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP68 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/68/OuDG-wen7DjGe7jU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP69 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/69/Iu8tGljAP1P2SlzK.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP70 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/70/M2FvMfrI4E3uvHLy.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP71 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/71/7CdibJ4SmK5Q1YVh.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP72 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/72/_zNBezIoazvQNQrV.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP73 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/73/V6e2WRl7zA-HUjlH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP74 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/74/t3m_sLCp6gamoRDf.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP75 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/75/VHR3Km2AxoC1YXPd.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP76 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/76/1CpmH-MBzwwf9uNO.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP77 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/77/L0xC9Vkyuh6Z0FbG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP78 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/78/rqkGzn72yCXKxgtC.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP79 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/79/GC4xCV8AbVkp8BXY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/dac6d5f2c9964e0f8cf17a0a45ff6759-1783749926787.png" group-title="👰🏻Married to My Enemy👰🏻",👰🏻Married to My Enemy EP80 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3480/1080/80/K9XqtbitQY10wmOs.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP1 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/1/fEPLSZxqsUrwCPdE.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP2 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/2/HBl8OXwOjahWYv4i.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP3 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/3/l1BMqsO-70lmwR50.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP4 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/4/PAmNyc1nIy1vg4Ps.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP5 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/5/9fcP_FoUd0y5Mo4j.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP6 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/6/ctnelt-HzWgnyAUT.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP7 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/7/zdZq0P6bjlnc_KNM.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP8 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/8/722ctvxMwnCXhKa8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP9 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/9/VLMlT0ScTrRn0QLa.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP10 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/10/weS_aSivbPfv52xo.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP11 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/11/Qer3rqpmVmOuBvO4.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP12 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/12/bfFgSvsTJc_pfqg2.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP13 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/13/y8p5BvIZGGKQwmNk.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP14 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/14/3jw2oLt2q52k-Tly.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP15 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/15/4ZLgwBEZt8mcyRMb.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP16 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/16/WMVL8jdvYANWAAba.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP17 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/17/ApsXoOj5mxwnv1YW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP18 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/18/KDLtejxWQuKppFdU.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP19 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/19/_rfsCEbCbPngP0oG.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP20 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/20/ENsJTLsl_sTPvStx.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP21 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/21/wXR-nyigvIS_7zNZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP22 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/22/AfaHDBbJV_7FWa71.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP23 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/23/zL8Cp3A1Arm5q3iZ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP24 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/24/jLc-GW4N1pn7ZwpB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP25 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/25/yquFIAPUu2czjbNW.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP26 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/26/Kxs37x_gnlOQBuhB.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP27 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/27/WOw5aJ457SOO4Lh6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP28 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/28/mp_-GGkRofcQRDoJ.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP29 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/29/gcFovVHLW1dV7g1m.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP30 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/30/1BV8C1_osoebvQsY.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP31 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/31/IVdMP3Qo88mKBvXe.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP32 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/32/YugcKA4EZPpMWVY6.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP33 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/33/OxrcTjliP3N4yYjH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP34 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/34/qW-FOdqTVafkEeqj.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP35 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/35/BVLvJN5Q7j6c7ch8.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP36 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/36/1xKbWLAj27WDBOHH.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/9ea6b65ebe764fd69c20a896b42114ec-1783749913053.png" group-title="👰🏻No More Second Best👰🏻",👰🏻No More Second Best EP37 [21:26:46 WIB]👰🏻
+https://static.ziptaletv.com/videos/3572/1080/37/GiZpU8HOOwDjg_io.m3u8
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP1 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/1/GLJvuOOmd75JC1z2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP2 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP2 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/2/MskAstNDAaOBO2ij.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP3 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP3 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/3/aGywU7xJRcZvTx3D.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP4 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP4 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/4/t5QYGfb9qNxcTR5w.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP5 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP5 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/5/u8IoJ-E7OlnFn1-J.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP6 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP6 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/6/RQjW0FfJe-h0TeAH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP7 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP7 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/7/SbizI4cjgPdZdTJs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP8 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP8 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/8/Qk7nquJtPd1wXiIT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP9 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP9 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/9/4m2QASYaEjee-Xwo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP10 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP10 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/10/-5KhpOY-mQD6Am6n.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP11 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP11 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/11/_NFOXm4b0QTFzHhm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP12 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP12 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/12/JDOA3gwphByp-hjT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP13 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP13 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/13/DD7xr-bpSpEiJagQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP14 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP14 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/14/onoUBGqJzPfCJWnY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP15 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP15 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/15/4Z5bSy-YYEaXAaMA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP16 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP16 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/16/-L6WlcDorMvt0hcl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP17 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP17 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/17/ZM7FPBTvump3WR0w.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP18 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP18 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/18/Umm7tAtCCQGwLgHw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP19 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP19 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/19/2IUV9zMdZClZR3Ht.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP20 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP20 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/20/tve2b4w6m2Rzy2he.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP21 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP21 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/21/-davsPXx9WUYqYHu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP22 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP22 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/22/1dq5ubJbbtZwkRyE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP23 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP23 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/23/qJEuZLTZZaXTsphX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP24 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP24 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/24/y1_-0ExBCWwFqsII.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP25 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP25 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/25/HevFZPmsWFEm95Xz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP26 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP26 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/26/zY5RH6Q4jfS5DeG-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP27 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP27 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/27/7gx8v05XG5AdMXhi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP28 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP28 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/28/02El7ZfVIGzFbiC6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP29 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP29 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/29/Fh1ts0nXPmg-tIjL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP30 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP30 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/30/68rfuek-H0lD4tM7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP31 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP31 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/31/S5zj7PrtiNZkyHdx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP32 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP32 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/32/CcN3dj6hIwTXXZnK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP33 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP33 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/33/ER3rpYnSLTw3t_Uc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP34 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP34 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/34/9hgUOTStk1GcRGAO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP35 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP35 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/35/QoiE7-vvQ-AjUu4l.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP36 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP36 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/36/5Yjo5X1Pg3ZUge-3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP37 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP37 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/37/zxnXVqj2p0LAcQU7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP38 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP38 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/38/fU2SsHZVi_kNSJzn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP39 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP39 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/39/nf1srCMUrNJLL2Hu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP40 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP40 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/40/s7wsvJY6ilBIOZ8D.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP41 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP41 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/41/CYSA6bZb-RmzEOlH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP42 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP42 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/42/03AuaP4MBU1WMDfi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP43 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP43 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/43/YCRCzZUYYdQ8B6k6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP44 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP44 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/44/EIHiITp7UVU9y1ey.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP45 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP45 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/45/WzCvgEp_nhcKEnWy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP46 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP46 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/46/UmRXfK6oeBXb6wQI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP47 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP47 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/47/ThYL2Of7SzTkgWSm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP48 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP48 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/48/WN-rA9MiNOWUT1Bn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP49 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP49 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/49/CyT2E8E6xbXC4UBR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP50 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP50 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/50/R4hjg67538Q-ZqwA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP51 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP51 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/51/EJ1lHynhlY7LHeko.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP52 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP52 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/52/Q-kbQedmn2DBwLva.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP53 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP53 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/53/Zy982zt_CGomA-zy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP54 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP54 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/54/CJHzJvktLua_MGUv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP55 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP55 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/55/B1YUIyq1bagq4El4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP56 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP56 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/56/xUr5Gujl4d2Qqq35.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP57 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP57 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/57/G_zya0xYtmZvN2Fp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP58 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP58 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/58/8yzF0mE9YWLMdqZN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP59 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP59 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/59/0zN8_veOO_m6KW0O.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP60 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP60 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/60/A7kSexlfORKQ4LuZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP61 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP61 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/61/GilR462EPYdzZCv4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP62 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP62 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/62/6EjzcZo9f9eNsHs1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP63 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP63 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/63/HgfI_IukzDvV_8i1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP64 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP64 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/64/RNkNFLIBJclkZ5bA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP65 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP65 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/65/0xSzTq1XZ_55BEEX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP66 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP66 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/66/SFdJLB7s8DG48N3c.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP67 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP67 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/67/rl2wW8pAnaChoxFO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP68 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP68 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/68/rqRoDIsol4cyv-RU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP69 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP69 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/69/yAQltwGP8zjbJasc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP70 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP70 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/70/L1L2szDgYWUbXpJ1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP71 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP71 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/71/lnGPlXWzflQy7cSx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP72 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP72 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/72/R5gUC_VdzM9LovAz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP73 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP73 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/73/rfsIi4U_uoQjAFyX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP74 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP74 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/74/43WSw8as4ylcIun5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP75 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP75 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/75/IMLDrmnI9VMztMV8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP76 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP76 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/76/FmfDMu_cQBSGa5Wg.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP77 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP77 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/77/kRtYtC11DhzVMlXI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP78 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP78 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/78/N5CVuWvcxvM1TzmF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP79 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP79 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/79/zySPd3u8XPuLfYSn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP80 [21:23:15 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/18d5340a4e56493c9bf3d90b22d78e8c-1783749903704.png" group-title="👰🏻My Look-Alike Rival👰🏻",👰🏻My Look-Alike Rival EP80 [21:26:46 WIB]👰🏻
 https://static.ziptaletv.com/videos/3736/1080/80/4A5bBMK967ZMtj7V.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP1 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP1 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/1/H2_wYE5EXtbDsa07.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP2 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP2 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/2/CTtheqHLeqGFgpW3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP3 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP3 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/3/m4CW00AlgJmmQAv2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP4 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP4 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/4/KnvIES4CYH8ViAGQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP5 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP5 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/5/eExLMz8iznzcq_aJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP6 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP6 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/6/ICHk8jY9_7TvPZdK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP7 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP7 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/7/5RKfKO0pL0d317HZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP8 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP8 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/8/7i4EqpkeAMunLrAj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP9 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP9 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/9/cZIWw32sabWL8XxA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP10 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP10 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/10/LDcmpV1RRnZkvwZo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP11 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP11 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/11/4cx5dCk77Se5VUdA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP12 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP12 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/12/pfWf7_zTbW5W-JMq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP13 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP13 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/13/jEtL1TSJkCavgXVr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP14 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP14 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/14/6GZb3blgGhaGG6Te.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP15 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP15 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/15/yXAbCWkrxGDTgHKE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP16 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP16 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/16/YzMyxmEQm8me_h5M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP17 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP17 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/17/4elVPre7p6CcH3BT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP18 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP18 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/18/P18VvYUg1w4uVnvu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP19 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP19 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/19/rh7BgeAkOdHEgS8a.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP20 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP20 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/20/rj2STYcIHy5xs5HM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP21 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP21 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/21/l6cFslsz6jeopWs3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP22 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP22 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/22/H1Yo3kHKgWAHBlhW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP23 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP23 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/23/7cJE3srH9J5u6RdN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP24 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP24 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/24/owmkXZ6kZaWJCLHi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP25 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP25 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/25/uoIkvAaGWo9P-F08.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP26 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP26 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/26/m1KWs1tqSX_D3ZuO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP27 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP27 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/27/vzhG4BW3uGwf4D-A.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP28 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP28 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/28/Y26vLn-9IVrIIL7L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP29 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP29 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/29/kMuUksC9yN33-Axm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP30 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP30 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/30/mbLHtUWnrMbVui13.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP31 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP31 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/31/uOHZJhytuLYcp2wN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP32 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP32 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/32/LV6GIzHa63z_NfuZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP33 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP33 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/33/rDtoPZU_MEV9wj1o.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP34 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP34 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/34/f-V0iqcNtrulb3eB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP35 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3fc4b393819946eba99e3f547334891f-1783749890038.png" group-title="👰🏻The Secret Disciple👰🏻",👰🏻The Secret Disciple EP35 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3870/1080/35/Xy4Po81Wr9j2VQh0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP1 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP1 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/1/4fpH1tL0uzVP_o15.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP2 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP2 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/2/9dwQ6vXIaukACUEN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP3 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP3 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/3/nE2hVZJGi5rB_N-t.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP4 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP4 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/4/rJv_T2MfMbriOdmU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP5 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP5 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/5/5c8z5CyNUZSdr5-3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP6 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP6 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/6/k4nIJWPjN38JGn0i.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP7 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP7 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/7/0VKbSYM3MsjsHikE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP8 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP8 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/8/UI9FQG0gMufNrGQn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP9 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP9 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/9/nNjYvTafi6a9cruO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP10 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP10 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/10/XYD3Qgt3Mwv5Sryt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP11 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP11 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/11/XxZz8itwdlG84cU7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP12 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP12 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/12/SA7P2iQawHsuOWi5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP13 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP13 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/13/nPrxkngdA4VMUjxI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP14 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP14 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/14/rsYRzXc4x2Y0TYUf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP15 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP15 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/15/cVyjn-f0rcwKJ3fq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP16 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP16 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/16/kpODk1TMw_JtnzBC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP17 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP17 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/17/Ufj27jxLq89axiro.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP18 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP18 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/18/P2OKNJO2aYumhIyr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP19 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP19 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/19/AVz_PY4d70XktMyp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP20 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP20 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/20/kZ5JMdoRt89o_J7U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP21 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP21 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/21/c1RDLN2X02DOOUSI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP22 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP22 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/22/zRj8eXo-C0t7WCyO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP23 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP23 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/23/_91MxziLAx57jrcL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP24 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP24 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/24/QB1Ga1puZy2RRvq7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP25 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP25 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/25/X5YF__2qqoAkVbQq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP26 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP26 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/26/9DBheBC7XgFIzpIU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP27 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP27 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/27/OvrL6gITVO_MSmfx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP28 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP28 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/28/A4tjy-sUzDvk0BvI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP29 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP29 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/29/LiJHvzkNxShcpH7C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP30 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP30 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/30/bgAOa0vWIoaJGqEI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP31 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP31 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/31/c3woQsZhEJmbODK_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP32 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP32 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/32/ZESa_LflscfBMk51.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP33 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP33 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/33/_jIRNQRQzE7_LIja.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP34 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP34 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/34/drjdMGDwmtDoUv8B.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP35 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP35 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/35/RtHIek47Rz01nRFI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP36 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP36 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/36/IqmTB8NAdatdjQDY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP37 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP37 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/37/nwqogrsosZCFGIKY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP38 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP38 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/38/TVayK0wfNIEvC9AV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP39 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP39 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/39/tFOYnuwbeLuedvH7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP40 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP40 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/40/Q1xl7yUsoa5dEoIY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP41 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP41 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/41/_gxPGhktViQoUu9r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP42 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP42 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/42/kRAl7AMQsLuIJlXm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP43 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP43 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/43/ztuNxpeSOfEHLG07.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP44 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP44 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/44/_PDgs6zhP0CK6gJx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP45 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP45 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/45/-6FAJ8Yz6ofRth9H.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP46 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP46 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/46/YoU5jSmj3HJgnb28.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP47 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP47 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/47/E0khvV8WUtA_hurE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP48 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP48 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/48/NBKyRoVk226-GAIJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP49 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP49 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/49/ToAjpTBbw4g9VJtQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP50 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP50 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/50/Cs0bcMs7zg6bBD4r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP51 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP51 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/51/eZHb_BDtgCWB4obd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP52 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP52 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/52/5gAhYULKkZE0kUbq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP53 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP53 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/53/nGl2Jc4aGaEuRXH5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP54 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP54 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/54/QWV46Vk-wSgSoQ4Y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP55 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP55 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/55/TgYqaNsT8apyjorH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP56 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP56 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/56/AuG57a230GvDp5B_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP57 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP57 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/57/B3-RtyTb1W33_s0O.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP58 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP58 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/58/t7mZG4sU8xIRyNj2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP59 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP59 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/59/upyaTmg6WkIvyWhl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP60 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP60 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/60/ClgSkSRkTpz91RG5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP61 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP61 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/61/TGoYtgDBxurrCgLG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP62 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP62 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/62/5GsbkzDRoKfCgUHo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP63 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP63 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/63/vDwpgStd5K4P2Xr9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP64 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP64 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/64/0XG8if0UC9jaCGk7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP65 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP65 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/65/diTLuyJeZQUCVpYt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP66 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP66 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/66/ouFVHVpanQtmQpH9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP67 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP67 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/67/C8ulSsMAsZYYNc9H.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP68 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP68 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/68/E_MlsPgRNhX89ccv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP69 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP69 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/69/3pLCDadPJIJbDH2N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP70 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP70 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/70/dlvtyDG_Stg0M5l-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP71 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP71 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/71/QQkQW0QHZSVgCY1f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP72 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP72 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/72/rP_GQcjJpLd9vwvH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP73 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP73 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/73/G1WMXl8STzWYLhQw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP74 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP74 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/74/jzswjLz-Mtd0uYHD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP75 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP75 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/75/8UHBPWVzvG10asGs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP76 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP76 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/76/urEhV33cdpN1kNbj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP77 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP77 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/77/SQy9toqpIkTp3dxw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP78 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP78 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/78/Jbma8kyzBisDWvVn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP79 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP79 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/79/j2AGW0mzxlfA6_Dc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP80 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/224d19c7727a4436809177a201370e96-1783749880666.png" group-title="👰🏻Billionaire CEO Proposed to Me👰🏻",👰🏻Billionaire CEO Proposed to Me EP80 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3764/1080/80/d2sG6_ZWL-Mh0IiY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP1 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP1 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/1/ch1ziLxregMKDbYX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP2 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP2 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/2/GuQZFbyY0Jh_1WT-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP3 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP3 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/3/YQaZ84JC_KjiDzYh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP4 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP4 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/4/VFe4-AVVLq2uqztY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP5 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP5 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/5/akdxj4z-4Zb6Ez07.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP6 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP6 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/6/l5eSFh7A0-nV-hej.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP7 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP7 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/7/nA6GntmdincKmx9z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP8 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP8 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/8/MkxFQuJkRL0Kyu55.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP9 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP9 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/9/rJpd_UBRrhO-qEEh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP10 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP10 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/10/YgP1T31g5xy_H5Ax.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP11 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP11 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/11/jNFgVQ_bfI-2EI43.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP12 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP12 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/12/u30i4gsNtvCBrvZ_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP13 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP13 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/13/LssIUo4POUOk-QcU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP14 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP14 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/14/cOz9f4KV8_osiSE9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP15 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP15 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/15/P5fEqjy8IwEKG5ZR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP16 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP16 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/16/WVA7oPuqIY6D_31p.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP17 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP17 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/17/LptmNa5Ya0J2QSSn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP18 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP18 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/18/odV0htW4OfSQaibt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP19 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP19 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/19/JnUngwIK0XOK955L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP20 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP20 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/20/kcFK1c0grcrC8_jO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP21 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP21 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/21/k1BATH0IrCwC9c5y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP22 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP22 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/22/S87rqdMGHzydjIRi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP23 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP23 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/23/-C3qTER1032vYZEy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP24 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP24 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/24/jI6YklweilpB0ong.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP25 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP25 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/25/4CoeHgHuEb6NqZar.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP26 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP26 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/26/oAmpZn8xvKVFzKvt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP27 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP27 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/27/Y5-k6hTnuSCJVZB-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP28 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP28 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/28/jiRmjtSFI0jnGfq6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP29 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP29 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/29/QneikCph_6BUHyVy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP30 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP30 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/30/WRupHlbHv9vp6aen.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP31 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP31 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/31/fMiIRCGUCSHKxXgU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP32 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP32 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/32/SI8x_klF3QvLurGH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP33 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP33 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/33/Svi_QN4CPaC_8ef9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP34 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP34 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/34/s5LUz0cro2Udr7z0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP35 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP35 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/35/zKg4GcD4xGWyikcR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP36 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP36 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/36/p0FK_mxJPIvXVbat.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP37 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP37 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/37/8sQwAcTix5emqQxA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP38 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP38 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/38/mkWLK0urX5Dycdv7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP39 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP39 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/39/iiEbDKoFlmjpefGt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP40 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP40 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/40/m29l7LV4faXAUAkf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP41 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP41 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/41/xB8qGtTqgZv9hT8k.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP42 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP42 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/42/V5SImIEAjKXYrsUx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP43 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP43 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/43/RdBu6EQjYiojW3-3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP44 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP44 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/44/jFNldLLKgNK5sunr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP45 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP45 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/45/Dmki3CbdIrnu03k_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP46 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP46 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/46/jR0lBgfvehBB-Eyt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP47 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP47 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/47/o0ZFanV1NaO47tGm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP48 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP48 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/48/HdG6QXkWHuwalb08.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP49 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP49 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/49/VgzwjvUWU9SbAnj8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP50 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP50 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/50/AqXq25HVhlNuAtqB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP51 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP51 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/51/0f58XTBS89mv_Foz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP52 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP52 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/52/5N_1M7xchIjZUHpO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP53 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP53 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/53/yQVOsGoNEj-iQJqc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP54 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP54 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/54/VO9f0WxGmF3KzafU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP55 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP55 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/55/IBk0Sqo4iR49qORv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP56 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP56 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/56/nNoyzmIZMGr1JIQt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP57 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP57 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/57/TL8lWxHCNikZTwXf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP58 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP58 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/58/XWN9fnOmV0dtHMwz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP59 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP59 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/59/vwRZyEdulW4-BGDn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP60 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP60 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/60/VPS8hMd5GAkkC_k7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP61 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP61 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/61/iCujLJmo91FXCbVx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP62 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP62 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/62/P_Of-HqTM9H8HozV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP63 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP63 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/63/DwSDeRirl9ANEI3-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP64 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP64 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/64/Kjm1jnBJd362EMlN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP65 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP65 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/65/0K9YWSZdgVBGIJV5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP66 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP66 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/66/dXeM5ywHys_1bvDZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP67 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP67 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/67/wNd0kizRKqPEJ3cz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP68 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP68 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/68/10w-FGu2couPJoBu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP69 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP69 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/69/VvJW0VPZD6w-0p98.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP70 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP70 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/70/EPRvn03PHcG2b-l-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP71 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP71 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/71/ykX-poMNURJ_QGgG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP72 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP72 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/72/telE9pzU1egVz1Ae.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP73 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP73 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/73/dvL1yyTbg5UBwbgd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP74 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP74 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/74/CJI6Vw2WP7pnPe9p.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP75 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP75 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/75/0bS3v_0f3b81JZOq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP76 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP76 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/76/I46LOGaSI2td-mKZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP77 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP77 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/77/dHZVKb9AqAplEAfu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP78 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP78 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/78/acoGvpifywLBgV_W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP79 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP79 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/79/C0jzXcBBHi96ro4d.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP80 [21:23:16 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/425d5ad286c74c1494a55ee521980211-1783749866738.png" group-title="👰🏻The Spoiled & The Rough👰🏻",👰🏻The Spoiled & The Rough EP80 [21:26:47 WIB]👰🏻
 https://static.ziptaletv.com/videos/3741/1080/80/RX4f44MxcgoZGHvZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP1 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/1/V9eF__-2_EjQ5fd6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP2 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/2/GSmw7YFybA2BqdH4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP3 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/3/OWf-vS3C7dEZOnm9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP4 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/4/aPT7eviQLhM0mwyV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP5 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/5/qcJSTSlQRNNRSQph.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP6 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/6/GtoQMC_KI8qXDPWv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP7 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/7/Qt5pY5TK1sJ0zLyr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP8 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/8/EkyEeI5aOgnjYDtX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP9 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/9/7L6BizJyK3a7JJ62.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP10 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/10/6GRLtgYDQHlr-tlQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP11 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/11/GqfbCHApPDlCvLDe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP12 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/12/HJg-iBqoKj23vTbv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP13 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/13/q-v7KXUI-p89zrHH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP14 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/14/FLqOjgkf_--BEpiu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP15 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/15/0-KI-PQhG_qnU5ZT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP16 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/16/ALe9I6fwneKh1juj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP17 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/17/o7s1FpFM33Xh0htU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP18 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/18/1NbXTilgxmS4FTsv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP19 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/19/xip5EXKwu8YxbQl9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP20 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/20/yDcXQNJqjClPxubN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP21 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/21/3Qf_EO9gHPh5Z16I.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP22 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/22/SbBf-mbMDX5IW2XA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP23 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/23/4GwwgLWZuhqy1KC4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP24 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/24/RihjwAEOlfBoEvcZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP25 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/25/wu8QY74dDWSuScms.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP26 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/26/BLODJ8A3-k51Av_o.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP27 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/27/veTau8E4wOhHlTdi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP28 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/28/1PzX_IKybGGobBsk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP29 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/29/7m8ymlR-5Zrqd9k2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP30 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/30/i4kKnoDbgNN-wYPK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP31 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/31/8FxMjLfDzGsBGZH4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP32 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/32/VZs2r-C3z01jBNzK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP33 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/33/9yNo9WqupvPpc1pI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP34 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/34/MoAwA9Ba8Znh6Jwf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP35 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/35/sDqaU5rEolkpHYv8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP36 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/36/tSMmiusQcxhZMZsx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP37 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/37/5Ay9GJ_zOx14uYzr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP38 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/38/HuC3ydPp5j5w1rdB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP39 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/39/NId7uugOSbJ7zqOE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP40 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/40/oa6G_jTvEzy0Pagw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP41 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/41/u__C2ZlQGkAl9nm2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP42 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/42/RwcjueLlohqdwpgo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP43 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/43/iuGu8D-aIeEXgag0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP44 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/44/Z0EmCWHF7KVCalWX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP45 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/45/yugwp13vR93r2XpT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP46 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/46/ica3BGzzv9UZBjPQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP47 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/47/AS_FSbLuW7qO1Zxj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP48 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/48/I0Sipkk71Od_U2Wh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP49 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/49/5SbfllfFX3sfsn8-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP50 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/50/vWVGCzZ_Pyy-6bMt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP51 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/51/erVTrUW3rZC0lGP3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP52 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/52/E8TpFQQHnfUjo6zk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP53 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/53/x66azl8SbZC3sA-M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP54 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/54/8f2Xs-xECz2pgPgj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP55 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/55/9d1nOONRWDWvXQsH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP56 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/56/QEm6VxALQbRDkM1L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP57 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/57/GDnPuSN3Cov2IsGq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP58 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/58/twb03c6dcMFFYDQ-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP59 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/59/KoClAUo2KPbyWBDC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP60 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/60/pgtEiq8H4t0B8pGN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP61 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/61/vOlqMFS-DCY-Dam9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP62 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/62/ikwwx2p2xWMC0GZU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP63 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/63/zgv-W7POfGq_OuhC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP64 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/64/MUDtNJZCDcmINnry.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP65 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/65/UOhV_ZcnMdfSXH8M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP66 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/66/D0BG8n3H8U8ogFlJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP67 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/67/TXHQf7z-YzoJ4zta.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP68 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/68/8R3Hstw36h16E7qH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP69 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/69/l_MOz6QkS7ZuPBwu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP70 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/70/mdGkiYPVB1JMOTg8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP71 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/71/KWDEDGhY-rv_yNSO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP72 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/72/MUY-Fy39vqQI7g0u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP73 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/73/ZePVkjB1_EJCECuB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP74 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/74/lJRKiSYmOCHhtnN0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP75 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/75/0cWBg1WXdLYmrxkZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP76 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/76/AdqAlDFk9yWL9lWj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP77 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/77/5IyofBOwoQK44Ozf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP78 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/78/CK9mNIMo7MfaCPJD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP79 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/79/-X12dfhEaog8ZaKb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP80 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/80/mOBRhLrZkXJ8B67H.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP81 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/81/Z3j16E8mLSuuUDgW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP82 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/82/499FJFSHu5WEdVYG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP83 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/83/W1RXodGtv83rOyyz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP84 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/84/bfOg5cl3RpjJTxc0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP85 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/85/rmSXVsrQXgthJNAq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP86 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/86/FMvbAJD4VrQ_iYD-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP87 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/87/ZYPWQK0QCetMzp4g.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP88 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/88/E6-23n3MmenHT4_f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP89 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/89/pjvGjmWgLSTkRUWI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3206a3ad7b224e539aa2c5797238c4b4-1783749852891.png" group-title="👰🏻Untouchable👰🏻",👰🏻Untouchable EP90 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3729/1080/90/LmUWusWzMtMGliIk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP1 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/1/S_3UIyjC1gge8qti.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP2 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/2/Gsk2yd1YdRZPweGb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP3 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/3/kwg_Y4ECMOyXmuuf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP4 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/4/b6I1Wnjqa7DcM469.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP5 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/5/-4FQMGprQ5jW4EcK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP6 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/6/u_JH9zifVzN-UdwF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP7 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/7/f0f3emE64H89CDEO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP8 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/8/ay1CC72d4CpWNfmh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP9 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/9/A1Uo-2ssTz6p9HDD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP10 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/10/W6vGSlJ75NuYZ-JC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP11 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/11/77cW3slGKCXdACCf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP12 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/12/ZDwGyviFiDwmnD74.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP13 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/13/D7AwRgWPunOcnnQr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP14 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/14/kTFSU9IirRukhx2C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP15 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/15/ZeiEM5kidrtJ_zWY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP16 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/16/fx4UrrLDIFqyuogd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP17 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/17/ddMppktCb5uVFRaP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP18 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/18/u0BuEz6hXqxvO5Nx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP19 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/19/ytPNmJaJLSGRDKso.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP20 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/20/uVTLtVbIEk0b7BFS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP21 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/21/mmxl_k2vcb_pDRCA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP22 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/22/iFIxDeLY9xDLwKvI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP23 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/23/9PUvP6fYJl8NzXnc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP24 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/24/K6T5XWG1cWqypfmZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP25 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/25/2zfzwza1fUaeoUfl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP26 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/26/Rw2tWi4m8xzlMUDo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP27 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/27/OpZtunWkcS6IkLri.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP28 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/28/j_VdAhVvfzmBgfn6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP29 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/29/vaQqbpBVbvZsxxkx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP30 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/30/5QmFcM4HbwXy9YMJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP31 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/31/8RmWGjNswJwILhdG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP32 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/32/19cPnPhyVVSvRQvF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP33 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/33/-24Vc7xKAVfuLenK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP34 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/34/8xGG6h1basrnIq7Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP35 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/35/cv4n1VdACKh5hLu8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP36 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/36/2CafMvg58zw-WApt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP37 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/37/xWP2Y-Ct-zZf4skU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP38 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/38/ZBYgX_aWxSFG96HJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP39 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/39/xoY_6SeQn0dL3b6k.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP40 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/40/lLQX5VJuaPDjET4D.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP41 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/41/V2-wzGhbTX4qRWzp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP42 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/42/2R6o9E8ideUQvXUJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP43 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/43/Vm03lxxTfMotLSkB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP44 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/44/dAE45k8HW4lRBvN4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP45 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/45/DzttwrGtbIEKhpGs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP46 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/46/vg6YfRDlDiyqprjf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP47 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/47/KYwPNxvdIA7LvEe5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP48 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/48/-cXvWXeYXSeiSZmu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP49 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/49/wlEiI_QQ-ROJpT0p.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP50 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/50/ax_TsIKpedM4mW4r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP51 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/51/5Wjpz_zO9be9hMq3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP52 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/52/mLkkLxH58M6L8CIY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP53 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/53/bJkRZ7tBEqds04JM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP54 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/54/0nmrA5vkgmGrDP4K.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP55 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/55/HTIZf8p0-LDEIPlG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP56 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/56/yp70QEwb515L4N5s.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP57 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/57/Ox_hGGmH8aSVDRq9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP58 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/58/t5-IKoCtrNibLo8k.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP59 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/59/XSs0L8bjsA2sFo8Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP60 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/60/CowRAePFOW-oTL4j.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP61 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/61/jojrEdMwBL-oL5GU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP62 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/62/CL03guyLeGEShLhL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP63 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/63/xGtpfmRcMpuLpAmx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP64 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/64/awI_CKvi4IHv-fRE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP65 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/65/W4kC0TTIApDNLOs1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP66 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/66/nUPFAu6wZY_mvqVQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP67 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/67/3MNBc_CXnSA6g_Fy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP68 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/68/RB47hJIOdXTsMl57.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP69 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/69/drOtc2d-7rvusvAj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP70 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/70/_fdKuP11_CFL1ElF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP71 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/71/M6Qd5hinl5fHyswi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP72 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/72/cd4gwc0UaGipzQaL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP73 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/73/o_lN92kYNqOD6fai.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP74 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/74/1OvaSln6hjfY6N2Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP75 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/75/3I47QKEj0vNg6MWB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP76 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/76/NDIeDXS_nnES76t-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP77 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/77/uAPvFEPMwfCdXKlV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP78 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/78/08oRGFN9NgiJKq8b.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP79 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/79/uiKmEwwxP06mfrwg.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP80 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/80/Izvq0XZZtue29dqs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP81 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/81/7rQIuV-JH-kVTA0C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP82 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/82/JZ6DCFLnTsxMp9ir.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP83 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/83/9vOK0GLkcDrxqIpB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP84 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/84/MTRekVBapXg2mKVy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP85 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/85/IKtprA1SxRhEECJn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP86 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/86/k4ZoCcJ_cBuZ09nv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP87 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/87/b9tSuJHUm97AEQsd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP88 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/88/NgHobcYATRSFELj1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP89 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/89/2mS0LG1iB-UC9PBw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP90 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/90/u4JnfxrUsK1eDURk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP91 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/91/7uxZPOXE2LfBq2VS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7bbb82f3a0eb4908b1fef5cfa8ff087c-1783749838287.png" group-title="👰🏻Mr. Ji's Warm, Devoted Love👰🏻",👰🏻Mr. Ji's Warm, Devoted Love EP92 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3628/1080/92/gpF0hxjC0TMFBtP_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP1 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/1/sfLYXf_LNmtl5p_-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP2 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/2/IW84hjFSWCSvFOZY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP3 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/3/rcMVz9FZ2inKJiiQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP4 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/4/rmWfp_I1nGsJBZ6u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP5 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/5/HeTcSLLLeQSTvmxs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP6 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/6/HkuTC8H5XqMF1Zuq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP7 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/7/geS36xurmP63b7T-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP8 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/8/-wTnuXW9FmhJuofW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP9 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/9/x4zBRIjSTkgyePLz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP10 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/10/TgkKSEH4acmOUP3O.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP11 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/11/MtF-N9pw71VzD8XP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP12 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/12/U_wwJ8vSJHE9CtkV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP13 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/13/2VOb4_d5UffkMKCk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP14 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/14/hf6Pl8JVIWMjgnIe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP15 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/15/ZvmUOpTLtn7YqSZ9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP16 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/16/9Wxox-sfP-IFDX4d.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP17 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/17/VYPkGOFhykEN8uY2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP18 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/18/8FinTr9MA8mfMcqv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP19 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/19/LTRbY89UnBQNWlU_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP20 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/20/QhAH1RnWJBOwmh2W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP21 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/21/k8Kr1kHWhQ3vzieO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP22 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/22/j74WGhw6FQ7UYI37.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP23 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/23/uGHcnZK6Njpt8bqm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP24 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/24/VA8WrWbJrUaRdmZo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP25 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/25/mq75Rxrg3FegBCms.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP26 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/26/POlM37C19UY1EGmR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP27 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/27/gGCzn0txOXkQQR09.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP28 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/28/rQWTNUDJCU2eVaWb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP29 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/29/A8lm8ZcFnmCoClVB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP30 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/30/MBPCFc95y72pk0O3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP31 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/31/BMpPzQsZbH1oiG72.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP32 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/32/8kpI4lpUtDlqAya0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP33 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/33/i_gjw7900uJLrzbJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP34 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/34/aKOew-e91YccFmDe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP35 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/35/oMLsyYw2fGyg3-cU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP36 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/36/DxPgI3B6AwpStmAq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP37 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/37/MkZ9jobfq80Caej6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP38 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/38/Bi7qQHIEhCDyriT-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP39 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/39/lVQvcql0t2if9GF3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP40 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/40/MYpowgMx5Jc4PfH7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP41 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/41/AUhP2TGY5Wc8UOP2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP42 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/42/zfZH73tCarLK131V.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP43 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/43/ZMQTCU76mqgZl2a9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP44 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/44/voN7KHYdxIE4VO52.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP45 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/45/rEvsNv3rO74-ZxKq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP46 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/46/p8kp9d8YQ8rcTxt9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP47 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/47/A-jwpuzn4_lJFsDT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP48 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/48/_38tzHuaqsI79X9i.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP49 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/49/6qYOlAn9GGl7PyYK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP50 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/50/2O525jru8-x7L6I7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP51 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/51/2o7OyIJLmwI-1DKS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP52 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/52/8nBeneQhyI8rX73X.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP53 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/53/vrxW_T7eHkOmTho6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP54 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/54/dOektGP0GLG9-r3f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP55 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/55/K5nUp_A3h1L6Lxeo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP56 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/56/W6MPVec_qjgDUvVl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP57 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/57/WavmMPtSd6cLrerm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP58 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/58/IZBOiSFtvZRpZqDE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP59 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/59/SLasMTmhJbDOZMBJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/60ecd1af597e41edae735a3f59d7edbf-1783749823355.png" group-title="👰🏻Masked Gambler: All In For Revenge!👰🏻",👰🏻Masked Gambler: All In For Revenge! EP60 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3695/1080/60/VstyAE0_eNJcwrQm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP1 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/1/P1p3lPkm8599nG9T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP2 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/2/25-3_agPRmag91kK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP3 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/3/jZ91Cv1rv9fH8gwa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP4 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/4/n94yB_rdN6AXDk1M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP5 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/5/AoNaustLBdAzASOd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP6 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/6/EtaMGxiiTPYBenKr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP7 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/7/YhPtVHqertGWXZi2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP8 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/8/-jhxJs_TvbRkAr7Z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP9 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/9/zlbrIgEfGU2y-MnH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP10 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/10/Nt2BNDKjcfUlZ4N9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP11 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/11/YfFmhrZtVleF8qz8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP12 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/12/_jnItl3_SLYJC90b.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP13 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/13/KqelxEtKgyNT7jrx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP14 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/14/EZDAyZlyRYdmtfmO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP15 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/15/Y2rtmTCv6OZ0x0j2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP16 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/16/JbbZjgDQyItJ4gJG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP17 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/17/QYKgllM12EE2woc2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP18 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/18/J2EgNnqCS58O3TYQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP19 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/19/8WfVrW6zwLaRXod4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP20 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/20/imjwQuQXqshKbQQC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP21 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/21/85HQZGnlaeMF3dyV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP22 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/22/jsyjrgiQui-LwJfj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP23 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/23/VYSMqgGCLFfoDJPh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP24 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/24/lweLOLju_ezcj0wi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP25 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/25/tm_WyNobsy4ZaxUr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP26 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/26/xGLYfG09iVCNSzRR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP27 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/27/0c7ltxEVZy_YLoIQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP28 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/28/_I8fF-OcoVP3Dz6E.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP29 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/29/XDoWxdPO4642IWtW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP30 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/30/nWdkwxXW1qt4JqND.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP31 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/31/q7VyUFe0j7TeZfTm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP32 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/32/jrvdOtzXPOuWp0hj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP33 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/33/5qm1QegXvNznsof0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP34 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/34/ctJPQHkaZdyD-u-6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP35 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/35/g0vGy8nQFwQy4_On.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP36 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/36/joTkrRkTB37nJWem.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP37 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/37/Wub7m1cAUUsigH4Y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP38 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/38/ZbbZLaGBv9WHW19M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP39 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/39/gTWxNuM8aKdpGyCT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP40 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/40/D9h8V4_xIJFojcxb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP41 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/41/i8K6QYEWFxnEZkSl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP42 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/42/o4VxiC9jhO9FeRzj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP43 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/43/yXxFcNifTpoWNIPO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP44 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/44/iM_g9d4d5JaUxZm5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP45 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/45/Q5BuX_qRnBHUQoj_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP46 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/46/vRvZbAaa2YwTqX96.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP47 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/47/ox40QNCHTZBwM0JT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP48 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/48/qhRXA_CQrOLeZwgS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP49 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/49/kZbjU0daGww75yp2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP50 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/50/n23u8mUkO6QCNQEM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP51 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/51/mtNVghHnoE9GClv9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP52 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/52/D-X6dxV4wVToEMhf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP53 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/53/YyDrGdVuUfaz8JFr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP54 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/54/FtaBxuIjD3omNMg6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP55 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/55/OeOzokqtarrlTIKg.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP56 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/56/66nHmaUyb9OEaXK3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP57 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/57/NhihqXW4F2LR-EVY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP58 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/58/GyqDgRpEiST44aUI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP59 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/59/oydFkSc8HTr3Fm1O.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP60 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/60/LKtbCDE1xlmxSIHz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP61 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/61/rS1iGACXg9-VZA3T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP62 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/62/-1e94tIkXbvjfXlE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP63 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/63/tqFJKNY7LkEEP2Y-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP64 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/64/DX4SoVGIoC7P60l6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP65 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/65/Xwf9bwgSOSSFdTcG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP66 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/66/W-J6c2DthuNww8tx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP67 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/67/R08qy_Pf23oBs1p_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP68 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/68/Ha3FZ6Z94ergDJkX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP69 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/69/-0gwtvw3g1waXEu2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP70 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/70/vldn6QDgAWud4P40.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP71 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/71/mGgO0y3xrXPaIqnl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP72 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/72/nFpsJDs03vd3rpN3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP73 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/73/-bGkACeLZnxBwhrS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP74 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/74/4bczWjHVqHir5Cd3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP75 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/75/cRQQljVLYEplN80e.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP76 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/76/6P53Edt6EqamJhRi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP77 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/77/A9JqCGPMnuei9NrP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP78 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/78/wcvf5tFVcC-Ulf64.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP79 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/79/2cQnAm369BLVKZBT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP80 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/80/6pzrhrtDxcPvB-pb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP81 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/81/pIy8dEf1Piodgiye.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP82 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/82/0FF1UMNbcIh6MfGs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP83 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/83/GprGXjCz6CT2iL7N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP84 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/84/AiIm5p8pcQ6b7_GX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP85 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/85/EbgJEfxn9wdRqsw4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP86 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/86/GEEGNgCOYdu7C7ji.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP87 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/87/eMR0ND1MVnCZIoyl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP88 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/88/jhK-C8WRUdfId6jD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ea6f4c5148854532b859117dd9345758-1783749811539.png" group-title="👰🏻The Lost Heiress👰🏻",👰🏻The Lost Heiress EP89 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3769/1080/89/pQ5vqYgVWuVn1a9e.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP1 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/1/_jKYFCOIymz8BgLN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP2 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/2/kNKELx0uPgQ6bB2a.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP3 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/3/AbFKn71lRAZHbYy2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP4 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/4/pFkV45E7LIp2DJYN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP5 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/5/2otWpV1puOvOLQgw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP6 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/6/FhXQYHo-sXcDJXhe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP7 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/7/ZzQdDW9SsDrevykZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP8 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/8/tzm7Ph-aEVe4ZFnj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP9 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/9/l2AvzXhwOlfl_oRa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP10 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/10/5BIKX0qsBna7kiMD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP11 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/11/w5lS4DzDra-bhMhD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP12 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/12/2OBQbxRFp1qk00uJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP13 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/13/K6h192dvGRPmndW9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP14 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/14/LR6wJ-9o8ankYHGU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP15 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/15/FVKA-VJCUDkm7-tn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP16 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/16/3AE7GftSg0VyC8rL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP17 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/17/CdaMtRvVvrDGNuT8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP18 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/18/g0MuKiP-d77sksKb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP19 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/19/7ahTuf4SbQjWb4TB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP20 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/20/zzcf7MspMuFA46hV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP21 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/21/7hOyjxVKM_K9Pm5z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP22 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/22/lDYi_5DZzjbHu2Rl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP23 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/23/Ctc2Xs8CU5a0ekPH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP24 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/24/SB5ccZw_oxX_ZP0N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP25 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/25/2Rsq_gyHMp6Jb6rH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP26 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/26/ZpXAKWc1g3WRNWMi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP27 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/27/K9Zr-THwT1RwQO7z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP28 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/28/o7begB_z9x9KS40d.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP29 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/29/dnrv-UY7SjfDGD-r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP30 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/30/zPq8CJ1GZSbobMEA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP31 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/31/b24y5wSbtq0z8w7N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP32 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/32/R9GfA5_Vj06mcs64.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP33 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/33/NHQjHRNRRVGt8R6T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP34 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/34/u8kL_9K9vhPuwBEZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP35 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/35/LJ8eOPXnc3aF8LR_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP36 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/36/GM896LpR7wsd5R3T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP37 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/37/Wj_B2PDULDgEHI6m.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP38 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/38/CKwSQTHFEaaaviT5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP39 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/39/xu63mUXpPjTil0GP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP40 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/40/dPeLwQggvblY3PEt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP41 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/41/PUbuIfOclw-HKEqj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP42 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/42/dpttF3SgYEI52Qg5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP43 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/43/a5RC2MYEmuHrboO2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP44 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/44/G_tFD-llHAC0dWRo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP45 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/45/e3BkOC-0Ukbk3BRa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP46 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/46/Q-oD7pCSpLFAxwri.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP47 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/47/DHca1FiQTV_meWij.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP48 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/48/hUQHeuoVPSyStGhz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP49 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/49/R2FslJx6Gsnhf16D.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP50 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/50/KQt5P2dNsR65Xovf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP51 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/51/2z9kGm89RV1ub8qj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP52 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/52/6VlMqpcWaEpKn0vy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP53 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/53/3hEG5QevHhEoK5G5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP54 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/54/ne_euGxSa13J-0Fl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP55 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/55/uHGmJmY7mp_WYrbm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP56 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/56/PziNQKq8EA8G46Wb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP57 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/57/Gq_nGtKg73FemMuw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP58 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/58/TlaCLLI4ELBAY4fi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP59 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/59/rJe55fVHI95JcnfT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP60 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/60/y49I9iBbqSjdFGsl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP61 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/61/YjEFBxffKUbBJgYR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP62 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/62/hqzTA9vx8bc06VU_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP63 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/63/wIc1-hIyLXnHyVnm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP64 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/64/4aE-EIsGINSa6-Cn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP65 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/65/aKNUBlKJcA7TbTkC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP66 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/66/RgQPiijFbKpaXs1M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP67 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/67/uipI-0w1a3zZ_WI0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP68 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/68/Tb8o5hLsqJnM3V-0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP69 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/69/WgeTFySR670Rgy4E.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/210f76b97b794fdfb633edc17fb80fad-1783749796967.jpg" group-title="👰🏻Crash-landing in Love👰🏻",👰🏻Crash-landing in Love EP70 [21:23:17 WIB]👰🏻
-https://static.ziptaletv.com/videos/3744/1080/70/Qhd2vlohlCS3TtLK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP1 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/1/rUwcKzuGq69ZYpXu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP2 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/2/ZegbiPgi7sHvQ6U_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP3 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/3/WOADMtGFGGsMw4YU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP4 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/4/XhSnSOfkRH2jocfo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP5 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/5/MzhVMlzdFbA1FTZk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP6 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/6/4Oj_97-xSo3VGXh2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP7 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/7/6MFFvD-yd9nM58E_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP8 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/8/9f2gKjvLbKoVF5ww.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP9 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/9/HP-0wMSAkFp8c8BV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP10 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/10/NIkUrniPJhWhKHRn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP11 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/11/Cu7lcAbt9HdYU53v.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP12 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/12/u_SNwrOJfdnjZh3h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP13 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/13/1Sl8m_FOll0g6Ia5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP14 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/14/rt9V5lqGGtJoZRec.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP15 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/15/tf4hViDucrTm4hDc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP16 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/16/4zSNpVkCV85XOkPF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP17 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/17/-yg_C6_iclPOPT8h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP18 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/18/HKah56NoEBOHMqVy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP19 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/19/gICjn1nhz6sNiL4r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP20 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/20/KBR4J2YDbbC8qc_Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP21 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/21/_BnkJxd-RvTpkonC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP22 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/22/G-vqmATELHgyE7kc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP23 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/23/ByJskmf2-XsIRdxf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP24 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/24/Of4FLpV-9JGzZz46.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP25 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/25/MpSmDjbYNFMBWMMK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP26 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/26/yRzWbc0DhZyPfqLM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP27 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/27/K68swIerttIJBi8g.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP28 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/28/5o8MflR3K9Ef_GGo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP29 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/29/SrfN3VF1vAP0KsaK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8f45fb743a794c53953cd1aaa7002965-1783749784849.png" group-title="👰🏻Your Favor Is a Deadly Weapon👰🏻",👰🏻Your Favor Is a Deadly Weapon EP30 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3620/1080/30/pBS0VKr8CiM8PzNH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP1 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/1/WGtQ4H-8T1saXUYy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP2 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/2/mfpeW3y60Mm2z8Hp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP3 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/3/36AzpZdq_lYqKddk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP4 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/4/OunWxbfgyKIuN4aq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP5 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/5/_1yh3nLRshA9Ln8Y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP6 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/6/_3BLn1LU-rhUW9U6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP7 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/7/ak74oRlPgk5xeL6r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP8 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/8/WEQgex3qjUMSFP3K.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP9 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/9/pOnGvk0oHuzMgdQJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP10 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/10/J1xT2sGHHVa-Qaxw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP11 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/11/u3Vd_EsAzxWJWX1r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP12 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/12/fGsd16Y0TYsDuR62.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP13 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/13/2XmswgLbsiyyCcYu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP14 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/14/egaMIz_WlXEMA_1L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP15 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/15/SgNwJWUVlA9ElVox.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP16 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/16/BEL79Uz5HN3Tut1p.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP17 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/17/hFo5ZefHuwy_ciJt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP18 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/18/CkCJ8_9rK28zq6vM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP19 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/19/oqlZBqDTbo-UBzxv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP20 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/20/u7FFPUIkgxZHklbH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP21 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/21/nl-jijJA65dTmYaX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP22 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/22/nA3y_wsPY_EYINeC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP23 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/23/-CBjon07GFnriI6j.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP24 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/24/DThVm4N44DHweD8i.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP25 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/25/ktOhNMChfF9vWM8C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP26 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/26/h6D-EpsC17qND53u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP27 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/27/Mz1AAaa9Vpq62Pwk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP28 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/28/9hkqVXScC7_OOkZI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP29 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/29/E6NEY3LN5l1uKO1h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP30 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/30/T3Rr6Hbldbfr1a2i.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP31 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/31/mdfy_UxrfturxB5Z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP32 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/32/9o_ZPallM6Ew7Fll.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP33 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/33/dagI46-LXcbesQkI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP34 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/34/ThzV4b9PjmW_LqQb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/ee61ba51cfca48c88cac9ed312b8bb12-1783749776402.jpg" group-title="👰🏻Blood and Betrayal👰🏻",👰🏻Blood and Betrayal EP35 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3845/1080/35/nWJiW0QWUzFZ039h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP1 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/1/3bzvGjIGmpZfhmsN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP2 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/2/W5IKCRc8ipd6rEfF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP3 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/3/B0CKpqbmsFfsVtg9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP4 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/4/4vMz4HF3gTcQsMym.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP5 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/5/1zR0tsG9G2MSo64O.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP6 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/6/bH3-0T0OmOSSBppc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP7 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/7/tCytO6XzpX3toYEO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP8 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/8/IUVZy4JWr68pFA2Y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP9 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/9/0PiBKrRNJTgu-zkn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP10 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/10/WqF0qwD_st7kzagB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP11 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/11/w_hbME6mMGCfBBaz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP12 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/12/WwbkpAtfLEN4z2zN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP13 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/13/z9gY76wOT0rycmQu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP14 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/14/U9nr7kb9lnDmoAJG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP15 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/15/fxTNNCVeRPp3kIOS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP16 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/16/lN9s_PFk4bddlkIP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP17 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/17/WIMpfz_aXRBnOkj_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP18 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/18/4FImdkKNjkoR7JF1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP19 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/19/4wkE1tpYx0U03L3z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP20 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/20/IA9-02dxirCFdJey.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP21 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/21/jGKZsBK37Zwsa4nz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP22 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/22/6Y9Pcqy0LQOtKocc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP23 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/23/QWTxvYS4O49ES2Yj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP24 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/24/xkrOhBQF2ewEklaC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP25 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/25/Fswp8LPHFa4mcFVr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP26 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/26/8zFyc61jLnefapiq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP27 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/27/094NICEkxdPoSdtj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP28 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/28/UjrhP29aouBT91XD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP29 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/29/_i9LsQLpbGn479U4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP30 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/30/25-3S80IFnz25Obh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/3e364c5702cc4746b73404e8de0d6cc2-1783749767757.png" group-title="👰🏻My Country Husband Made Me Rich👰🏻",👰🏻My Country Husband Made Me Rich EP31 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3842/1080/31/r9DEwRxwxleF8NDv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP1 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/1/mU3jogbL7FYXYNM0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP2 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/2/I_I3tP6zeX0w3Uh6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP3 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/3/MSPK4FTnep1yDMc-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP4 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/4/itt81ZE1-jRSl6p4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP5 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/5/_uOXtbaO2XTADTSY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP6 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/6/SQAaY6pgRZmDNkPY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP7 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/7/8XCWtlo_GczRxiTF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP8 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/8/SEi5ejgOMFqYOwMz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP9 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/9/Bwpr5G7Ev0JN5TWN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP10 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/10/OBrS4ZJtRhaWH30_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP11 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/11/j-VonKG3Ao4brSZP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP12 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/12/PyGM69GUdGCMGRbz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP13 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/13/b8DJhxKE9W5_xYzp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP14 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/14/4hDyO0vkuG3HtWnY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP15 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/15/TnapW-bHMpolIH8A.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP16 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/16/vzmecvCC3RhDEPYz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP17 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/17/MQMeIQ5GbDWUxGr-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP18 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/18/ndfw4CmOpMe-2696.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP19 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/19/DroTI0_MBRe1VAWu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP20 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/20/nXnSaPbnTp7S1Npp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP21 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/21/tfcyesfYCUd3Krjj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP22 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/22/KZyVMnnjWxmvyM6W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP23 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/23/oQGFpP78vKLoqr6o.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP24 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/24/CnFnybLV4GVduBgy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP25 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/25/ncguCV6oIyNcz1xs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP26 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/26/839RuyD4XfWt9NMA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP27 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/27/s5u5VhKVUR9kdrg8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP28 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/28/Wm004qVmCDrTHQEy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP29 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/29/-tBueCyENCT1z-__.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP30 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/30/s06Qtdg64WAstTPW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP31 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/31/kPHnU2WjM6qxc4n9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP32 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/32/GXEjHHXLeiP3QmIs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP33 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/33/QB9STxYYDDf3YGN8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP34 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/34/iUQdBrEU151r9GTw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP35 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/35/3G6Otav2bElRGz9N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP36 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/36/jC3SxLmExjoLqlvh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP37 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/37/d-zE3InV3h90Tzk_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP38 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/38/SQNJWMNOwVL-a23I.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP39 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/39/3wxckrNbL-GwCcHo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/be9b2bcfc30a4eada42029965411b68b-1783749759289.jpg" group-title="👰🏻Home for the Holidays👰🏻",👰🏻Home for the Holidays EP40 [21:23:18 WIB]👰🏻
-https://static.ziptaletv.com/videos/3841/1080/40/9WRZoq-aO1TK_PLZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP1 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/1/g8bBDCq09QUBQ6Oi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP2 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/2/L_UNl8ln4e7TsmIu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP3 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/3/XQcw3NRVeVhw-lso.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP4 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/4/zizePXU_he65ryzn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP5 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/5/xvNmnh7RC736TO2a.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP6 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/6/Gh-BAZ7qy2kuYSga.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP7 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/7/5gmdxaRFmFxsiRD3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP8 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/8/BJjaiiRu5g74oCH5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP9 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/9/L_WgPkCt0N-riBYH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP10 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/10/OjrueFnczKrAzuE3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP11 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/11/3mmGH_zSi-SL9tB1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP12 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/12/T7f7d_s48lWgqtRD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP13 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/13/bV2xuNu6t6SD3dX1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP14 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/14/NDjSIvgp_-XM48Ka.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP15 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/15/yoVQAgk7gxX-ndoL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP16 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/16/nukuOfSZNv1ClmQL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP17 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/17/uCOjL4yMjk9LGWXr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP18 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/18/zdy_xhMD0IVglXJS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP19 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/19/ryyUQ-VLqnZIsMF_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP20 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/20/lIj6k-cldyuNUO4P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP21 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/21/DJQISMokLtP0vc_U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP22 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/22/XnOXP1YcEziPUMBb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP23 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/23/talPzMOGVdJ3C2fF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP24 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/24/u_RLXDozd30ipZYn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP25 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/25/1iTPDGKo1HhuAHJw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP26 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/26/7QcvnqW7EHe9OrPs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP27 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/27/LLn-DvPAIq5M8vtV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP28 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/28/DHNtbgrmqcJMHqw8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP29 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/29/VdAcaI7zCGX52bt5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP30 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/30/LVsrOiMOlB9c82OD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP31 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/31/2a9nJAB6eSvVdhoK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP32 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/32/B2lWt3hD4nodbw8R.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP33 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/33/vLfxzTAde1r-Y_bP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP34 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/34/XTd8RJh5wEoW8G6J.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP35 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/35/sluEKr1xopMA-4qS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP36 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/36/br9K-iXUPJdS0T-A.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP37 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/37/9BzSZeVGJyfdr5He.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP38 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/38/LRuvmx-RsKZMOpfB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP39 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/39/mXNYM9Z4xLHq21U_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP40 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/40/3gJ1FLBaWRTRWs2-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP41 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/41/Bd0t6bXknI5YBe0C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP42 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/42/xi4lfkbExjlo7-N7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP43 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/43/xfxIbdgPWnoHZb_E.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP44 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/44/0eegJ1pPq7dPCqsG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP45 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/45/nf8hbHDwpz-4rT_m.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP46 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/46/yGAC5WP1uphdASqY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP47 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/47/00JI-LTKUqCCpw57.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP48 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/48/FxgCoKI9iujbf5_p.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP49 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/49/TOZ38Dxluwoji1wy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7c4e37c9ad434b46a4c6dbf2b217f267-1783749750479.png" group-title="👰🏻My Accidental Tycoon👰🏻",👰🏻My Accidental Tycoon EP50 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3635/1080/50/DWZ6rza32P4SwXGd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP1 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/1/__2Od4V_BzlVjH3V.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP2 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/2/p1mEdKSTBZRsnaqC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP3 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/3/BLJOp3wcNRSsc2Qq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP4 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/4/IeEupOHtsGdP7xPf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP5 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/5/tGWFXptk16JH9LwG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP6 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/6/qsY5L5CKyeFy03i6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP7 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/7/rnJlyT3W3ZoSesT-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP8 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/8/povo-idmgqPlacLO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP9 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/9/-fTGb71GSqZuFOzt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP10 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/10/0lYj94A4A8AKS7Wh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP11 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/11/tWbZ6T3_kaiGssuT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP12 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/12/OdzEAQ1mrpGFcX1W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP13 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/13/iZKMFCmR7by4RoG_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP14 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/14/LPhAgkwxwKu_V9Zf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP15 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/15/CgqTEMI5CUQ2-gsx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP16 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/16/uckdnHZ62NzAFfXk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP17 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/17/OledNufDdy27q93K.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP18 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/18/kdpM050bbXcd12vA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP19 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/19/EOfkf0Erk6MrNN7_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP20 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/20/Bbkuv4uN-zqzoxs_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP21 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/21/jF1UC3DE01-sPVSK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP22 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/22/xkMkginhR4TXJOdJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP23 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/23/86DH21UFr2h-Ao5l.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP24 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/24/GggDC5JHI3uveOyq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP25 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/25/WWVok0wnKA_lkiCR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP26 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/26/QnO5vNCiAUgEXkC8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP27 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/27/gTLmSfI5nMxiVqWA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP28 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/28/lVpl3fFBKb4m6mjx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP29 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/29/xO8StXSJX7BIj7u7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP30 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/30/nNjzEPiCLnZ_9usZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP31 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/31/FMKSynFgx1WvcPni.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP32 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/32/QROXzEWvvRBN1H_z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP33 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/33/3f3YJtzVWVksabWw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP34 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/34/vOiOHT3exi0sV8TM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP35 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/35/Y4kYs8hp3_zZW2bO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP36 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/36/ZTZjZx8xWSA7XCWN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP37 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/37/Nfj4rbgpyct0SOgf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP38 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/38/qepDKPBF9NrrSDlb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP39 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/39/jJhISr1MXK9TcQos.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP40 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/40/Ets5HB-6swA0_-3P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP41 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/41/6zQYUxdQIsMsHcQf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP42 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/42/kFL5Vd4YK8ROwa3u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP43 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/43/NeJY9dMFA5PTeWci.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP44 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/44/6Frc4ej56aWLTscl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP45 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/45/jSK0VpP4Y4Ilj9aK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP46 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/46/X9-bQY1i3Cvy7PVX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP47 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/47/d5fTQQjJ04_JPB1F.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP48 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/48/9Ea-u4qBnith1ldJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP49 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/49/Cinhggf-U2ESRXk7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/aebdfdccfdb54802bd7da8fa19a3b8f8-1783749740019.png" group-title="👰🏻My Maid, My Wife👰🏻",👰🏻My Maid, My Wife EP50 [21:23:19 WIB]👰🏻
-https://static.ziptaletv.com/videos/3636/1080/50/ZAagwBB5uwIZPnNz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP1 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/1/Z2IBnAa2rBLVrgzO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP2 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/2/MbYpW5Zeis2vaayM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP3 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/3/CLENw1KyLZMWd361.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP4 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/4/IEp6O7Q_c_EChbCs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP5 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/5/SQOFWIuzOAVBRO7-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP6 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/6/0V7G8ZNXbWC3bshh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP7 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/7/b1pWRhS2ybc0pTc5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP8 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/8/VCFFiEByFdOdbWaH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP9 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/9/eYcUdWy--JXPs5xh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP10 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/10/mPGZN-L9TVwvG7j-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP11 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/11/HJ7eO1T4T963inpd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP12 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/12/xCR9n3RUN0K53ZuA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP13 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/13/vRUpBokwTX7m33tY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP14 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/14/HVEKgf1yRuYDVRTU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP15 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/15/XZnetHgKlZ_HXtvK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP16 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/16/Ni_GfSpjC_7N2Ttp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP17 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/17/mhrX_MPhLeYKD-0-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP18 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/18/k6lN0sGm0OBaS2Ww.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP19 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/19/mvqc_TClzeefa5ZE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP20 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/20/ATo_WbnvUd3B0ngX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP21 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/21/lVqmF3fTXI0KFmdf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP22 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/22/CiU36u3d7mGvMSET.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP23 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/23/dYvfANUeqJXnmImD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP24 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/24/HsBYCZXRRXkpE8mB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP25 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/25/oTDPZpqRJTJWI4th.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP26 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/26/RlKPcU3n3BLrj1fT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP27 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/27/QOLNBmaX4reFG4N4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP28 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/28/HMdRaw4zrZBIWt_w.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP29 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/29/aWfdvWY7GEy5RvUo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP30 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/30/b3RHZYwE1OLMKh1P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP31 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/31/fLYVDR-475yE9l7P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP32 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/32/9GEGAfTN6Oaj6nyh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP33 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/33/joHzYXm9WLOBS33M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/08560c5ce5144c8fa8fe626c6f5208b6-1783749729422.png" group-title="👰🏻Five Sweethearts Regret It👰🏻",👰🏻Five Sweethearts Regret It EP34 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3843/1080/34/EORScIA4U-aRyD9x.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP1 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/1/iABf1iJpzAyzyatX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP2 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/2/OCsXhvfYWjGEyZHr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP3 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/3/th32xagXm1npEiLr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP4 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/4/xEWzofs0UqQhGadW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP5 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/5/Kel3kozOU4zYjjlf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP6 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/6/5Al4pZnwPkhc85yV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP7 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/7/NnP8z4Xi-_T060OU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP8 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/8/zLZZu6SHU_1GhiJQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP9 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/9/eHmvW8lBEasBFyBr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP10 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/10/Fdi6qlDfrx1FzX9M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP11 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/11/DLV6W1zPDV9VwNzH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP12 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/12/HAI_e1x5_R5A5mvr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP13 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/13/6b2vBGDKK6OyDc0x.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP14 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/14/2cDvqBIcrUI6yxYQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP15 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/15/iyW_Cik8zGq9yo5V.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP16 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/16/ZiIj7MtBW2L2cXnc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP17 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/17/bNyLbmJRJN0S0XzY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP18 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/18/xcWZEVwMunyLNQFP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP19 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/19/6w1v1Tx4yGma8Fxn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP20 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/20/niDergnurUsC-gk9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP21 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/21/0mAI6ZFPVnwQrhMY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP22 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/22/a7pEOZ81EQMkZxT8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP23 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/23/AkwqiirwZxebp2D6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP24 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/24/DUCh1SHhJEX_XTLQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP25 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/25/XiIc_gFP53P2d9Xb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP26 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/26/20KhY86SknCMBxQI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP27 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/27/m8wJdtjIXKp3zkjN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP28 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/28/ijKpW13ecm2y9qed.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP29 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/29/NUlRw8YpAzb1zm22.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP30 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/30/L5CIaXQITGauQd2S.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP31 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/31/TNkWGIIvsUtV-QsZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP32 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/32/4BlZl1SXMslmHOec.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP33 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/33/13xw-c-SeuQGbJoN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP34 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/34/hk-L94AO_wuerraS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP35 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/35/uf2mCPjumznawXlZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP36 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/36/dfltHTlrRR62rVwJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP37 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/37/IV2yu_k14ry_65gV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/0fa51c6030e9485291eb12002e232499-1783749720501.jpg" group-title="👰🏻Not Who You Think👰🏻",👰🏻Not Who You Think EP38 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3822/1080/38/lcDyn26uwLCs-_xz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP1 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/1/hjrRMw-GinpjFZUI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP2 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/2/aOKhDqvvfa8LpJIK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP3 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/3/H5fwltTash21ME60.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP4 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/4/blze0yuzFpfr9lm_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP5 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/5/R4OFoxqOQSvZ2YK7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP6 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/6/iemqbn1_XRgfHEtY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP7 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/7/V1_hhb-yLqEfs0pR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP8 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/8/Xq21ymR5EfPIUB-u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP9 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/9/JM8zKc-0UpgMBGp-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP10 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/10/uigSSFsWK7CsY7Li.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP11 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/11/EhykkcoZwGihpY6s.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP12 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/12/vgp9WSQJPjZ1gGI9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP13 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/13/idXaFn6dmkJ6IB1P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP14 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/14/CA9atp5dup-kGiA4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP15 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/15/1BiCRlTtSDqCFiq0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP16 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/16/EnBanUDSxRxCalra.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP17 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/17/gS7Lvtdk0Y8wUGOq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP18 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/18/XeSVIOga92tgifUC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP19 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/19/dnPhBkt9wTs0GEhm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP20 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/20/-9wai7422J3Ja2SH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP21 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/21/N3N3P3OmOiApPRvZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP22 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/22/GJdx71jRYhRMPsek.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP23 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/23/hybYrmUJIIeZqHKj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP24 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/24/yOml_oQKEMv_PwqA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP25 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/25/5k7-cluHpiJMes4u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP26 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/26/g0XXX_oLLZ5Jjibs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP27 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/27/w7_Wt_Sigp1MSxxh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP28 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/28/Adda66d-izhV5Q0t.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP29 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/29/GoteCX3HbicH6LF8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP30 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/30/To7nT4T8t8h0b_cD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP31 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/31/7GZQxduWibS75RG0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP32 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/32/O_Njycmdq9p-hZLB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP33 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/33/SqVKu9N3blPfe-DJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP34 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/34/DH-4BKTGcjn22VzM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP35 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/35/UoNvZUvsxJEHTaCS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP36 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/36/IHCbYq3VvSO1Itti.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP37 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/37/Yt_I3OP3fLklyDn1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP38 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/38/nHAAGKgcU9A8ljKH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP39 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/39/koqF2aHpw-szPMUV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP40 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/40/h5d8COK_2POLYnEm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP41 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/41/NTz6f18r55uu9FJH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP42 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/42/W6grWg7bzpFaCl3t.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP43 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/43/o8bzMSUV5SeVr62L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP44 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/44/rb7QeD7HCtLs_QEO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP45 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/45/QHk1uxfoYDhWLxSU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP46 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/46/o76ZEY7WDu2hyCFK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP47 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/47/ulsMb7ii0bbgrex3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP48 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/48/QndePEuQnT4sOCNN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP49 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/49/hGcs6v9hIibs0NpR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP50 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/50/Edadb07ewtUH42nN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP51 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/51/ejb7espiZvgEPK6U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP52 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/52/OG-nsSqeOq0ikFra.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP53 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/53/uiTfY1Nuzxg-ntaM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP54 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/54/bGOuhMegfCqGQsOH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP55 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/55/3W49wka7CdKlH76b.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP56 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/56/Zne0OPjlnXwOF0cZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP57 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/57/4_HD6FgcYbkPUPIA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP58 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/58/x2RIEmZXk648RTK2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP59 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/59/1KTPMOVT95fHlI5Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP60 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/60/uPLYYrURlVgjDDLD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP61 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/61/ZezNP98CSkWaeU9c.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP62 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/62/7av_wsZpyqJ-cbMC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP63 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/63/jm45tFtx53Fi13jZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP64 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/64/hR_J8tIUZmV6Cfxm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP65 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/65/Vlm_pNW_xWVrxQOF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP66 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/66/3xPmCfJNEMJjfHbs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP67 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/67/lSJmuuLqlgif-j6H.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP68 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/68/6slb13-QQs5-5DAF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP69 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/69/09oXSYQ0AY7njqiX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP70 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/70/BP1aI6DWMXABCbtp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP71 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/71/C9-pTd76Q0v9-_yc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP72 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/72/pL8DwdI9qEIuevGf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP73 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/73/Xs0M7RhxN33uFj5S.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP74 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/74/LigqsD36tfRoq-Gu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP75 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/75/4svCV0xwM4GpwJLY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP76 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/76/m245z8Zq8fFVE-7U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP77 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/77/iK-JhzW0grY0lTWn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP78 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/78/oNiCCHKOL8csXOHo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP79 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/79/ND8ius_LBghzVXXs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP80 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/80/FUUH3PpKGUpdzp6C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP81 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/81/Lw_w6QuD43jJ0HX3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP82 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/82/HxJZnlG_QszLmYst.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/440def0cc9e6475b96c51eae95a6628a-1783749711722.png" group-title="👰🏻Boss, Husband, Lover👰🏻",👰🏻Boss, Husband, Lover EP83 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3768/1080/83/nLBPjRfmq5JWe3SH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP1 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/1/N_7YQaxy3tND0y8W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP2 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/2/VbOi6V0F-bPS1N7e.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP3 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/3/RXhnMDSjAtkLyFVC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP4 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/4/nz9m1s_ivrwi2c4T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP5 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/5/XvYlBySW9CxmgwFr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP6 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/6/97XsuU1jSPQGJLqd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP7 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/7/ubyl3MB_7wk2m-HL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP8 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/8/l09OGBN3WGGOK0qv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP9 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/9/h4oi0y0AHL5M46jf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP10 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/10/ODME_D2V5Zv_nIRO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP11 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/11/tv0OWasVgg5xrBu_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP12 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/12/qQqszZb9NfAkHkTy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP13 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/13/_4_vUSdAy0rGsWlk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP14 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/14/gvdPwoAcn0yS2JNF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP15 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/15/kfikZd2-qgCxfxNC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP16 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/16/o279UH5zjWWuKK_-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP17 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/17/9dONO9a1-tZdS8_i.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP18 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/18/vUaB6TjUjWZraFtI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP19 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/19/p_3EOrn43jeqO7Zb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP20 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/20/xXTPl89BTHgfkltI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP21 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/21/plNqPGsnmOlBXhji.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP22 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/22/4q9shOvQk78tiCzy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP23 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/23/jFgumvPLmKcRLf8T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP24 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/24/Kfs4ApOgE1puAxjh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP25 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/25/WZxif8Bdf4cehaiQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP26 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/26/tcDF67o_bltwOi4g.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP27 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/27/jDtsaABks-hHzKzW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP28 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/28/P9R8fg6Zml1xFrwo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP29 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/29/x1O6_lYrsCSNW7R_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP30 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/30/kdcP3UQx7KR3Ncwk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP31 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/31/FWZ--kS0p5tUKCPt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP32 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/32/HrUwvZ3btiDfANe4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP33 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/33/cINhSgOEMSVhmpMe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP34 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/34/WXX4lNEXi0wxbfDc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP35 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/35/Gfnkf0PAHfn2Me1j.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP36 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/36/5y5jSTJEAPIPRh26.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP37 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/37/UHkNawaSXFXZ6AUB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP38 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/38/iD3fIut98B1Iiphp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP39 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/39/pI33U1Zuh5RbH5e4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP40 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/40/Uq4d8NajUR2QXPrT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP41 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/41/EZMBDkniGbVu0WVn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP42 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/42/JSr0ct2D4Dqdvg9i.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP43 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/43/pEs2-VyzRaWapvYZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP44 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/44/_VzvB99a6KCopNv1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP45 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/45/W0rGqylxn9vMUtFd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP46 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/46/A383tGUl6Dnr2ms-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP47 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/47/A9b8Y2oKt8_YaWPk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP48 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/48/vqsRsI6k4593ZuOd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP49 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/49/KErWOyyApDg_gZWe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP50 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/50/klI03JitHWatGiZX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP51 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/51/7B772OoTIfAUkYG2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP52 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/52/4S0IUTSAwA-iehsz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP53 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/53/eLDiHe8JJnzjd4RR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP54 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/54/RaHQWDetLBD4_2-b.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP55 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/55/qA5iNpBKKLTcXsr4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP56 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/56/R5QR3jWake_Jg-SV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP57 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/57/mtkZdPYSsTJc77WJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP58 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/58/--_UGHT2RajC3Wmo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP59 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/59/swe-5dIOCgTFlz9K.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP60 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/60/FD0MJYogRghzIU2Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP61 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/61/fTj9o--rMlkqKIc3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP62 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/62/4Sb0ZliT7HxYKVcB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP63 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/63/fehG-d45tSPCf-C4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP64 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/64/8RAl0PrKP3LBrYe_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP65 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/65/ECcU2BKJlNHmsfvJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP66 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/66/nFPhrtdSXKWuR2rY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/562197e6d94349c0897100c811e01997-1783749697554.png" group-title="👰🏻Love in the Ashes👰🏻",👰🏻Love in the Ashes EP67 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3634/1080/67/enBxsqAI3tHhK1hI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP1 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/1/tWOvJQQf4zO4KjqQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP2 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/2/CHAxzsEJ4yEZXPVb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP3 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/3/W_dc5CzLUP3DIBVh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP4 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/4/_lt-01lClWl4FBWA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP5 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/5/xx9o0iTDlJWZAVhU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP6 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/6/TqexdDG2bhIoNNi9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP7 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/7/PzCMOnji0htpOBxV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP8 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/8/IwC0nHOc11hPj5v5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP9 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/9/jf-b-MNo8SQOoYRh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP10 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/10/iiQdDSlCCWtYDoNj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP11 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/11/M7PP8fT8VlEppdOK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP12 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/12/CpGDAqh6mSkZYoEo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP13 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/13/vA-H3LtrhU6zltkf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP14 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/14/Uh5wQAu11wns9T6w.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP15 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/15/3jKjAVPioG82x3it.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP16 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/16/5o_8jGhzJjyBBbUi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP17 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/17/V5lvruqyt_Kqy_cc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP18 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/18/OAZlLiE_eu772y_I.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP19 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/19/JJEApNqw9Ggcrdyh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP20 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/20/l6J4ibtl1KGjS0y0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP21 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/21/jtKPj1zqU3Eidvi4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP22 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/22/qi9PjFfitDwZzvkv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP23 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/23/efpcYoSk7MKi6hAE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP24 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/24/DtHCay5Fda4jwf0u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP25 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/25/u1-Hr9Tf2jzE2iEM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP26 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/26/sCEkBrCwVaC_VX6N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP27 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/27/hGgyPidJT41759r8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP28 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/28/fDQilR3IFyh5D9NS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP29 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/29/RXLtUrtXvgMiFJvC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP30 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/30/KKjciy-nTkJJ52SD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP31 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/31/aU0z6-JlTjM5vkn2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP32 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/32/B4kzzPTB4Jy1Xzft.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP33 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/33/wVWXS9tLFRlSRlNi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP34 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/34/y0AVngGjrtqS5ovU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP35 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/35/Lhcy16SEaGovoa18.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP36 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/36/7bkhJiKER8CQbhFM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP37 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/37/Z4QJ39mThR6X_yfk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP38 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/38/LuD39qlYvXQjRbsa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP39 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/39/B2UQ5j42Dc6hpldn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP40 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/40/qh0NEkankONLAhLq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP41 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/41/7BwzZowjasoqGYRc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP42 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/42/dKGrbfoUnDSHIwgS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP43 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/43/27_-lEXSyakPw5Ax.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP44 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/44/Y4oj30zRwgHeD10B.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP45 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/45/i8-uGqS0te9UgNPQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP46 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/46/AFw82MHn7psNL6WD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP47 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/47/4_kcOEuXE1h2uA9p.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP48 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/48/YMT2zngPk6yOpxUj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP49 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/49/USa4PWZOLf4CSUke.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP50 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/50/IKmVN9m_ZCDCTHL_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP51 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/51/RST1Vs72WgjZ4zwP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP52 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/52/XqSSi7aEHs80QNdv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP53 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/53/xWqZtdM6-LlbyEpP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP54 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/54/nOowb1vpa2kxgpjP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP55 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/55/9AU8BZ5ED_DoUeYJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP56 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/56/eEacVcL7g32uu3Tf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP57 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/57/JYkdu04nw4HxSJLl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP58 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/58/FjZ-mZBgIzDJtCFC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP59 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/59/J2t-6DrzpcjwN4El.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP60 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/60/Pf8u6JGesCLqsY_r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP61 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/61/8Z5B_bub7z3nKq5v.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP62 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/62/8aZcXKSiEbbFShDw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP63 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/63/8wQVeKcx11pS8FMU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP64 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/64/Niihmp_ZygnlDYKg.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP65 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/65/TpaUSgZ2yBseHBHW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP66 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/66/AjLEoGTIYTrURVxx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP67 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/67/azRbJXIwzpC5YMjD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP68 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/68/jIOV-fH2G0bNh7V8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP69 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/69/H0KEz_pt8YwBjNit.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP70 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/70/Ms_Qe23BvRHyG-Bh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP71 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/71/1snAhJhDFkGWl5ND.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP72 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/72/iJgParZLeM-g3RNt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP73 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/73/i2t4Es03l8tdbMgV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP74 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/74/3qpcG27_CAEB7ci2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP75 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/75/CW0pToMPK1FPiQlO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP76 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/76/VNDedk3OadjflgXT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/cbd300e87a1047479611d7c15ad7ef28-1783749685411.png" group-title="👰🏻The Genius Son of CEO👰🏻",👰🏻The Genius Son of CEO EP77 [21:23:20 WIB]👰🏻
-https://static.ziptaletv.com/videos/3674/1080/77/jEuEY9BvhVSO6CqO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP1 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/1/mln0hDjKVMH1zNrC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP2 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/2/vu8OLLLeW04EebBl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP3 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/3/VB9dZQYjPQmReqWB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP4 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/4/MBeDoRl9bLGZyd9K.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP5 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/5/HIVrcGooG7Ygv1A7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP6 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/6/p_KFQgUNA7VX5jJe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP7 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/7/0xmLNZEMXB12RMe9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP8 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/8/2zw3TaFcOK2WJ-cl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP9 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/9/asIub7lS9mSKfGhD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP10 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/10/KTjPnGN6Ajy6GLCc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP11 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/11/fPB7aqP90HAVQuhj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP12 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/12/xWCSqF0Q7DZxjQCA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP13 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/13/WPejk7ZG2p0nRI4m.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP14 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/14/Ij4ExvDXv3ToI31O.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP15 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/15/jxVT9vSRIAh3sw3f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP16 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/16/bS_SP5KTTvn_gJU5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP17 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/17/Oy9S26c87lM3fFsd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP18 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/18/ak2WHBXDMpNr1qaq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP19 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/19/dMGRp4X5aGwHZQqW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP20 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/20/7FEPEfsvA2bQDNDe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP21 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/21/O6CXOa1FfmqzMpNZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP22 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/22/W1HhHXsSOFdb0w-A.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP23 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/23/v_lJuHkIvLKRZ6Kl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP24 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/24/K2StdZH3IMRYYLki.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP25 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/25/qZhxtUoZ-L_XhNG5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP26 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/26/18r1ng4q523lLP-s.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP27 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/27/eMM73ppo2RSSWUW-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP28 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/28/wdUcIBepqKDtdOLi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP29 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/29/Y2tiOdl3DVTNZZki.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP30 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/30/eExeaPkXG424vDy7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP31 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/31/8993WLiMqC6bWl19.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP32 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/32/4NSBTBZ4QgUPPRJX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP33 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/33/omlzNGPV701CUMSm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP34 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/34/swS48q2xYR6Iixvx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP35 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/35/IhkvW6Q9y0_YcITh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP36 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/36/JSPr2ymQegoEbzHf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP37 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/37/9A1NZ_x7sSzwc3-r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP38 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/38/bXrYJE-gSdWE9oFx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP39 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/39/etbDZDMsUwoyByqb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP40 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/40/50_cAM-hsEJI--pu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP41 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/41/1WVgGTXbRydLnKKH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP42 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/42/1iB9y_ItxwamsTD3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP43 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/43/8Gi1llZoQ_QYabVI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP44 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/44/B0UaEofAl2SfiGss.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP45 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/45/fBQodofdThc30Ekr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP46 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/46/HreXA-6IcVwrj_by.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP47 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/47/rNhvCYYbY7K2t-em.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP48 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/48/9cDkFVh8ByGDg0_b.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP49 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/49/cUItTVgDFxtTVvxc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP50 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/50/_8ImupQfyprJyu8N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP51 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/51/cTyHzu2pIuWI4GOa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP52 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/52/S8HX6fUUrlLYZG6L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP53 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/53/lG0UPlnTeFBi4ZYn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP54 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/54/4GM1GuFlRXQkJJ2U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP55 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/55/l2VeI9lamabsmS2r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP56 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/56/8yMLCqHNb_sKkhLo.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP57 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/57/4osrAIz9CEi4FoKk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP58 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/58/rt0dzltMbQlta2Fx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP59 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/59/0RiaKIvvyANX6rzm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP60 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/60/J9tBKuLikY0Zy6ZJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP61 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/61/ySNyaQqQTk0dX98U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP62 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/62/8yZLvVAzbvTt8P7l.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP63 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/63/KTwColnklqX7ql92.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP64 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/64/IuMy2ocHF8i3bWhe.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP65 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/65/8yo-cu3CSFBXwGF3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP66 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/66/NFW0rRGAwBP-0ZSk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP67 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/67/iG3ozK--VciN-GCn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP68 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/68/BFzSI-jDX4iX5XoK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/83f633259a2a447e854b3c00ebd85823-1783749672347.png" group-title="👰🏻Taming My Playboy Billionaire Dad👰🏻",👰🏻Taming My Playboy Billionaire Dad EP69 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3656/1080/69/xIngwYOA5L5WPe-T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP1 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/1/cG-vmWvjUts1Z651.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP2 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/2/bBq-XDglXKsikIRT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP3 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/3/2X0xR7M0EZ8yNAgH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP4 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/4/63f1kPGEFCUqWNig.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP5 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/5/_b9U05YYyKH0NJuw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP6 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/6/ZdKFeNGHulqes24R.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP7 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/7/K_vuSQ-cFncyv7W8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP8 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/8/Cy2MatGScNzGZ-Lv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP9 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/9/smIiv0eAN0ScV6iB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP10 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/10/vY-K5R-8dptzsR2b.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP11 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/11/fYBgWeHkiAhxfBsH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP12 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/12/Qm8bXqUITuSMk15u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP13 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/13/faM2732X7uSCF72f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP14 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/14/_yWL8ZEDHEExeIx3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP15 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/15/zvJeGyZkQxTYYm-k.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP16 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/16/nmkSuFiMpGz9o8Me.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP17 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/17/QhjfiurmnOBwmn3U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP18 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/18/SqEY1AU2KtaqjxoI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP19 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/19/BLg8vfK6lLQPZt8N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP20 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/20/SIUzQcHH9Nxn_ElE.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP21 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/21/jNu9LdR1s6J7FkjB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP22 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/22/XMtmiKd7MIYRRWE_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP23 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/23/baxfaO3MqStXOOMj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP24 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/24/7GpRIlzBWynAwTp7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP25 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/25/_whzxFZYPPQ2jk3Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP26 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/26/OpR5RW0oYVgmLoYN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP27 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/27/bFyINdNTUqztP4Vt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP28 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/28/Tf4aTg8JYcwVZrL8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP29 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/29/b2EUZbFWVucOqt5e.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP30 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/30/zMfeLIf5wpIYgYob.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP31 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/31/BQwSutnrcpbvoc7D.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP32 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/32/S-_kBegA_uIN_B-9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP33 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/33/IHSPMSgPaDSdb4ZQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP34 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/34/K1tvf3lNVx5RohX3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP35 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/35/f9PczNBApfkb4DSL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP36 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/36/TYZwrt3XyaTgyVR3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP37 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/37/-NQlO8IyyGDXuVKx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP38 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/38/z-yDtOpmS0P5ePNO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP39 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/39/8PfMXUkx8uPLBBpy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP40 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/40/SD16-4G5lafbRait.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP41 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/41/IMh7Ff8JHNJHzFYR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP42 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/42/imfxMjd1ej0xr-c2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP43 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/43/UaHqeOeBw1XHW-lv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP44 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/44/9yXNc58fM-dhILS3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP45 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/45/IFC9J9pdKZXXyXSK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP46 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/46/T7iNl18M11Je-6gh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP47 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/47/Opu_qoefzgR6d5gJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP48 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/48/tkbpmsnDyAZzGC_d.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP49 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/49/9_j7mBIuME_zR259.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/d8d4487abd0f40d0a091a1611edd0452-1783749659619.png" group-title="👰🏻Love, Lies, and Liberation👰🏻",👰🏻Love, Lies, and Liberation EP50 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3965/1080/50/9q_sC487fdYvAxDS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP1 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/1/qicP_HrPMwMJ9pzf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP2 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/2/kn6SqNQzyqvOLFVX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP3 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/3/3ESkSHTQHax4jb0A.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP4 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/4/cBD3X3rXrMpb-ccm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP5 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/5/Cmwh7b63VIg4sd20.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP6 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/6/mGqCMit4J2j85O7y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP7 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/7/-YfxivsrBL1-3xgs.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP8 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/8/7NsF4fH-qUYIS69m.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP9 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/9/FoiuCR73EdNOpCBQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP10 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/10/3hEjQEVA8LiWNXBT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP11 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/11/nPQBI7iCkKtXTkZr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP12 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/12/X9ftbdswbNEZcG20.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP13 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/13/CQvuGKw0_o7YfaBt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP14 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/14/7z4a9Nw0qHRWJb1-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP15 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/15/f34KLSdmpp2y4tv2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP16 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/16/y6hrnbwyaWIJA48E.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP17 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/17/4Ha-CINuU_KU5RZ7.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP18 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/18/6xNfi0JjAjGP1o2R.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP19 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/19/KLXxAdEVRnw1py-D.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP20 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/20/lZ54ZaSIumUqws-W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP21 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/21/GYJrowpoFx2rmhea.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP22 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/22/CcRecAi1DoJZLkrW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP23 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/23/cmxjsgPBCFoX9R52.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP24 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/24/cFkGXtWV9sT7PwSL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP25 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/25/TBC9kOW1KwOtmZ60.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP26 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/26/MrhxRz0eogbK0lUO.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP27 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/27/M23LK0Ax0QKIBBcY.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP28 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/28/R_jIcNgUEijjtO8z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP29 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/29/VSEPbCkMRfVYDyqf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP30 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/30/_mEV7zieA01kATu8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP31 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/31/fVT7F8XyLeTZJQDC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP32 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/32/oCflyOl-6j2Zm_vn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP33 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/33/Ubgmz_llQkyo8uXz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP34 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/34/DgDnQzWSHPsptlJU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP35 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/35/S4dS4FFU0fyllPmy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP36 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/36/nW9KBdSqARAwgUHm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP37 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/37/FsynkhdCr9fx9k-L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP38 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/38/srNU7cCJJzUY-DAk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP39 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/39/ZnVciTLWBwFr9HR9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP40 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/40/BaoulK9rJU0Al-1F.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP41 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/41/cH7dbsbXI3E_44v6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP42 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/42/bTqrumCKxoqKfSjR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP43 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/43/HnS_Gjir0BpJH_Zp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP44 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/44/iMDo2coSQ_mQkD0f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP45 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/45/AIRMNY8KGoIhe_UU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP46 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/46/rRNItmqFS9k9KggV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP47 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/47/EHIi6buRbiJn7apl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP48 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/48/W_ZhUfG-HRiMFj3y.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP49 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/49/-MAWzhdQgiIykCeM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP50 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/50/CbsbRJsO7tQNNOHq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP51 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/51/VvRgdzYFAXSa-j_o.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP52 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/52/-pbU45V7Rlir7Tvw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP53 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/53/CxgWBpaxfZNOldJb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP54 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/54/ag96eO0oqoBg10hj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP55 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/55/Sof6K6i8MxneyEgz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP56 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/56/XtC2-1FdIBGHs00a.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP57 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/57/Ytre3WN4VxfTJEA0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP58 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/58/n3HyGvFMm4MLVonU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP59 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/59/TehWIMlb_hB9ow6d.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP60 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/60/G_giG5hOQp5P7yTa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP61 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/61/NWc6B3LeWiX0ce-k.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP62 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/62/uBjKMDkf97tIHl30.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP63 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/63/F4BplBXKRYw-ZwEv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP64 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/64/NRN3Z0mmcCSsB71N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP65 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/65/cA2ruV1SjfBuU8Ij.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP66 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/66/epmPPfkJ_XKIf51z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP67 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/67/lf25lbuOfTgUP0iw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP68 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/68/oaLuelFL2wWaO49l.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP69 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/69/LTxP9crCoDnWjiVB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP70 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/70/BzsEDzQagLxmifNh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP71 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/71/nh1-nwit-GrzuuRu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP72 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/72/BGeIiEkZv5M4-juA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP73 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/73/AAwd9cZIi9kyzA4U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP74 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/74/QCMIyw1Ur0CrUUtt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP75 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/75/JdP4wl-wZ4U4WaqN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP76 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/76/J21NKxIvpgdudRlL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP77 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/77/sVi3SPd7GveghDXl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP78 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/78/DOO-kghEYa90HYnR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP79 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/79/ysLGD-qxfoqyz6ne.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP80 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/80/2ncxLMgUx8TDFULI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP81 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/81/BQpgvihXhykQEF8m.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP82 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/82/6Wf0lo6yv7OOjF04.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP83 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/83/dntE9t_S_36-w4So.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/8d2fb4559d0749048773b92669209d47-1783749648750.png" group-title="👰🏻Sinful Love: Torturing His Soulmate👰🏻",👰🏻Sinful Love: Torturing His Soulmate EP84 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3754/1080/84/D2mjNR5MgOAJsG80.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP1 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/1/Q74A7Q6WqVGUD9LL.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP2 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/2/hDdoIIHY6yzMG54M.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP3 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/3/_3Q6Zz4A9h493on4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP4 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/4/iO3Y86c12TXb5Nf2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP5 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/5/5IUyFsnKzMRnleni.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP6 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/6/p4oDalEiFa6eTfn9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP7 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/7/Lg2sRRdIWxl7ouNr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP8 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/8/oli70V2Pr0plnkmr.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP9 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/9/_4v31qJcdYVU7y88.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP10 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/10/jZWjU_a048co4a9C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP11 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/11/_Wgoh2_8u1wgi-Jf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP12 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/12/k4zlbHiUBBKg_YFI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP13 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/13/wIycDQ-HyGGmeOyk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP14 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/14/oSvHGTynzr7MJqu4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP15 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/15/O1T5xr8lr8WVOoq3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP16 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/16/HM6XUPZ37rfClvqy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP17 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/17/tfy_gD4QvIfgPtz1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP18 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/18/IZMx4Ias570zqYU5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP19 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/19/yYIFzmaocWQXIx7z.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP20 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/20/pIQlMXT1CHw8G7i4.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP21 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/21/K0JBMQdJ-DNCj10h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP22 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/22/8RxTcvJl0KgyWmgX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP23 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/23/tGVQs3FDYJZEHE6U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP24 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/24/pyj80S3LSwg10ZRK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP25 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/25/yMn98Fs2BtgsJAlX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP26 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/26/Xe6Pet-PrJ3WShjT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP27 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/27/BhhCTMMlG86uujlq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP28 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/28/Fzw1Kspfx9fgolqS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP29 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/29/gSvKvEc69sPsKr5f.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP30 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/30/a_20oGz4cOo9yge0.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP31 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/31/FnTKs52G_9rTg9zH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP32 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/32/HMBjSumdmLNKoO0h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP33 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/33/T4_CZiGERxS_y4hc.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7e7f579d4ced4268b646975e3170f1e6-1783749635014.jpg" group-title="👰🏻In the Blink of an Eye👰🏻",👰🏻In the Blink of an Eye EP34 [21:23:21 WIB]👰🏻
-https://static.ziptaletv.com/videos/3694/1080/34/Nn8CUS4sJcT_Axff.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP1 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/1/3gxVKyNpJVMp1QOy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP2 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/2/sivPtDGcI_AAPyDb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP3 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/3/p7p0wmlWrcpaveS_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP4 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/4/Q9DZJkAKUS1ciJOt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP5 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/5/FNmrQZOD9v7i0Ddt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP6 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/6/047ak9tctvKbyGs9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP7 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/7/hmCchUQfr7xA4e1r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP8 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/8/rGtzg-Wz2ECyYS-B.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP9 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/9/mBLKH-XYSyb47Uqd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP10 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/10/iOeBU4rRAhkGZKSS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP11 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/11/Ukh2EiG-L6MDwdyS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP12 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/12/4yN4fI4Zrf_iTzVD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP13 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/13/MKT8u9LnW2W_6jzK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP14 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/14/2aBPoR1LmK2dOcra.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP15 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/15/RNIBuBCP_5bovoi_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP16 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/16/hc2oU91mdgOeS3JS.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP17 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/17/PUzcVZyBKSDwZBMV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP18 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/18/tq_VWJrHmnmSgE3h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP19 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/19/UJ2X68y08PZZRGW-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP20 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/20/g3kNSHahnl5JhtFn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP21 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/21/7wl_8-K8Z1dOilEd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP22 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/22/6xGyC6qJ3NSrdAAT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP23 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/23/iyRqleohzLHAx_Uy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP24 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/24/I1KxPcAwBKsg4DDx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP25 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/25/HmJ9g_CAL4X6VQGp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP26 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/26/hYZ6wOZIUplzRvcG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP27 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/27/Togb6VkjywTLWq8c.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP28 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/28/tgtbmFfeQWp3v_Me.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP29 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/29/ZLcXGGUcsgYByoJa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP30 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/30/3K-FUk8rkU6Zwjsq.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP31 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/31/bSQ5vgVz0vbWooOy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP32 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/32/soKKlFCB8goxXVjN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP33 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/33/c3RKltiiGEedrF8x.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP34 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/34/yY30708Oeo16JGCP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP35 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/35/Xl5pcA0TjewpO-SI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP36 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/36/GIesk3QkIExbMwrp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP37 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/37/oRce6BgYSzDsvNtl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP38 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/38/g4qqpz0QuogbONwn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP39 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/39/mQsZWigv4Err7g6K.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP40 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/40/JfSIda_PYvvLsllC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP41 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/41/2LDF_I9XU1TVr74u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP42 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/42/M1TiT_vK0676FFts.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP43 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/43/admSeZMfo8CHeSbw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP44 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/44/WtR43flaw1o2_MOj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP45 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/45/t_iHscwra1tucu3h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP46 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/46/mwsW-k8SScKqFy17.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP47 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/47/QuWSMp0Yw8WKS3cJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP48 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/48/n9B5GV9PXB5ACVP_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP49 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/49/qcO9J3936Xv23KD-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP50 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/50/wRRUhPxfLy-c28K1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP51 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/51/pRm1PL_UmVeD4g_c.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP52 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/52/W3BGM_isiOWJtrXA.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP53 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/53/1eiyEjyj-PauRdNP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP54 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/54/VDaO1zs_9a8fPAsG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP55 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/55/DNy_eMQ_Gc2usUDT.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP56 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/56/xydl0lBd8ucb2zt3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP57 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/57/TXPoRnj5HG03Aw2w.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP58 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/58/cxWtzraCS__PREDK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP59 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/59/j1sqwsagVT2WlHKU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP60 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/60/7mJ3PtKnM_VWGYJQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP61 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/61/bn2ojM5mh648xYZQ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP62 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/62/rDDZNJSeYns93f20.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP63 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/63/F0STpp1DPnFsuh8c.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP64 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/64/gtWp0rIiT1VP577N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP65 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/65/GgITkphbNr4Jx29r.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP66 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/66/yelOwqAYUvoX5lUH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP67 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/67/SPe2ls-xAlFD084S.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP68 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/68/b69qfOPau6_Etxq6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP69 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/69/I0sOnmzovRe_swwP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP70 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/70/Dt6zYczXwKSBooTf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP71 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/71/iA6Rg2-zUJFwyAq1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP72 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/72/zKq576JaVFlH1oEi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP73 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/73/xcgcpjPRAmfOCK6L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP74 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/74/uoOMhvpBcRmfx852.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP75 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/75/vX1ULoD3XZHic1kh.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP76 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/76/KojZC1wDpxKPI7H8.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP77 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/77/s9EPwWBBVkO5uFMt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP78 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/78/fAhsrqumQZ2khEAF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP79 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/79/LTcnA73FEQq6vvA_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP80 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/80/OmsTg1Hgh-l5Zv8N.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/7f3b4f61090f4cf1a6433ba4cb5e439b-1783749626377.png" group-title="👰🏻My Contract with the Movie King​👰🏻",👰🏻My Contract with the Movie King​ EP81 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3818/1080/81/q9ipsWVczzdznY8e.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP1 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/1/bfpQBBv-5mGI1X21.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP2 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/2/yNJOQ3ENAozK8AHz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP3 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/3/UGSSXeYDWCosqzWy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP4 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/4/aNhq5T4bNQIoCqRz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP5 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/5/_2cfIjscKlsMWs3T.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP6 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/6/qEc5zGJACu5VBqzz.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP7 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/7/bnELKfXbrvhG451C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP8 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/8/tubcur7SSKtvH01C.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP9 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/9/23cDwEyRKdt9nmI_.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP10 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/10/KukZmwoXGqDPO-8-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP11 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/11/Cy2NRc-o4pNWSLNF.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP12 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/12/rifZ7X83-kO1kXhW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP13 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/13/KpfFw6jmTQFeRMVN.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP14 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/14/Ny3aalDlf1ICLM2t.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP15 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/15/qw5tdwdqsGQQXzIv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP16 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/16/WWdIcV0biTu7t86P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP17 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/17/nGl2eatL5EA1dDJu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP18 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/18/P2jz6jywwKY_S3nn.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP19 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/19/k4F7v1B-Myx7ZhFx.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP20 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/20/kPGoqTkHrLwJ8_Fk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP21 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/21/Wnb-Uqj0v6pqtDTJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP22 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/22/JhiS0HwJ3Q_O0VGd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP23 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/23/3aQFzro7JGX3H7_o.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP24 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/24/EVvKVN0WZT9whq2u.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP25 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/25/jONcSUSHaSsWvo1U.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP26 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/26/dJ99Zud_hdGqMbTb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP27 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/27/EIEmWzYRYtyWuEo5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP28 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/28/jJmRbcq6Izn7l4Vt.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP29 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/29/S83APIvDD9xvQNKZ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP30 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/30/Y5Qw4Tgczyq9obzb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP31 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/31/oULspbDvnHgegQiv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP32 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/32/3Hkp6BYkuH12QnyG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP33 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/33/W5fKYZjhOCSVs3Q6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP34 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/34/IT-pBNIgUzI8N4Br.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP35 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/35/LjBISWZlbKu84d5h.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP36 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/36/aje3IfH0QspcArY1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP37 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/37/PB-mYspxwtl7H1HX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP38 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/38/ynP7U0aE876t2c_F.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP39 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/39/ZNWZ7JTRc1vjIXXK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP40 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/40/VoVNOsNTBk2wrR5-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP41 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/41/TZcnjXXRCILhloIl.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP42 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/42/RHTRBA2gO07btrxa.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP43 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/43/Ny_9-d9uxQ23fylf.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP44 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/44/1pu6WDxMi5sEXv9s.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/97655e1620e44d2797082373d4dedb7e-1783749612963.jpg" group-title="👰🏻The Hidden Madam👰🏻",👰🏻The Hidden Madam EP45 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3844/1080/45/AG0U4ORL-QmT0osw.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP1 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/1/MTOKl0_cGeRskhYu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP2 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/2/NQ10zvIieIVQ3FcB.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP3 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/3/oip3sUh-0plOFt4P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP4 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/4/Sf6zbz3qIqRLZzjM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP5 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/5/_lZ1lXHvTxOpE62L.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP6 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/6/1FDnhYgkDqbJc8lR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP7 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/7/5VLOM3mM5lVzV78W.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP8 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/8/kEANtxhk3wQlDouW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP9 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/9/5lsuP9QyVeb1DBlj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP10 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/10/7pVLqP4hjTnsuYda.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP11 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/11/HN8Vp33JT6u084yj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP12 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/12/BClrJtgfKrpuMs38.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP13 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/13/d9BB3_dUpJufYqE9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP14 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/14/HF8ViYbyYTHM_hHJ.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP15 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/15/VQ8JUtovv4UiuCP2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP16 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/16/8aqi_MqaLhsHcx5t.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP17 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/17/M31NgLpfmUlE3MWd.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP18 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/18/d4NFgTYLog5WZH9Q.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP19 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/19/jP9vtVyX5TA9ZruR.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP20 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/20/MYPjGbFC2wrlpWaC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP21 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/21/vD4ITHM8H2DG-NwX.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP22 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/22/IXJqm_O0IJJ_MRu9.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP23 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/23/oqmK8h1zc74_iUhH.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP24 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/24/nvlAOEfU0-Jtnv0P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP25 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/25/6b7Sh8J6FQPODyfW.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP26 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/26/yw8QuKvPtWQJmt-6.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP27 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/27/Z6KnfJ3MpXhgBhmk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP28 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/28/0ux4CcjJZtMqEG_R.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP29 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/29/qdDdtqN_tQrHA-3F.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP30 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/30/z2Avj8-X1iay8prk.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP31 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/31/dEBMuw6UzjIO5h0j.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP32 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/32/uAfj3c_EyNkPVurm.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP33 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/33/KtKNF2eev5ZRvexj.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP34 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/34/Jjm9MHnuzxf7IWPb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/1fd18d45fb9f48c78b66bfeb43a58a7a-1783749603271.png" group-title="👰🏻Tang's Lost Daughter👰🏻",👰🏻Tang's Lost Daughter EP35 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3765/1080/35/FtWyzSA_-a4Z9v73.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP1 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/1/8iXGsDrVnjjDFwEv.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP2 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/2/9pYXxYzqvBvOBqFu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP3 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/3/g6DaEFtbPOBbwZX1.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP4 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/4/A-WEDWNYR1e2M9Z3.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP5 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/5/BZjUp-wR8bjMda_P.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP6 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/6/fpkpP32t8K35wLhb.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP7 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/7/bjc32EfiTrTbabN5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP8 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/8/NohBoSgVdQCmAY7-.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP9 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/9/6tqYWuSJsSEEccA5.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP10 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/10/DmuGQSRtfo-sLW32.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP11 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/11/qZO3Tr-eN4-hgA99.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP12 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/12/NiNuGsiBrFAObbpM.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP13 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/13/OeiGa9whEvNwd-qi.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP14 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/14/Zbm-XbSxTB-QsXDK.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP15 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/15/bEgLO3ZCIOO8375F.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP16 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/16/oFKIwpKcgdckf60o.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP17 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/17/gZ-aqerb0x6Tuzdp.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP18 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/18/qC4uIMFFzs35etjG.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP19 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/19/pLsQEES0hR5WeQJI.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP20 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/20/0GTyehx6B0kP1QLV.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP21 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/21/AcJs-z3Yw9oAmkfu.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP22 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/22/koB3RNmkdNyimype.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP23 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/23/5wTnnYu3_UGswxUD.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP24 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/24/wzZPGpSmzR4ah2Ah.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP25 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/25/LuICPLzT6Pr654WU.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP26 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/26/9PlOBQZc9ewYb9a2.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP27 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/27/7rHOGPIK9pHQNKvC.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP28 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/28/ANzBbe3v2LjRwgWP.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP29 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/29/s_96DHdYHoEJ2nOy.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/47/4956c25b1ef14a499d2ce52295c1a1db-1783749593954.png" group-title="👰🏻The Ticket She Never Delivered👰🏻",👰🏻The Ticket She Never Delivered EP30 [21:23:22 WIB]👰🏻
-https://static.ziptaletv.com/videos/3752/1080/30/HM2efWMFonC2HMxh.m3u8
-#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [21:23:22 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [21:26:47 WIB]👰🏻
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
