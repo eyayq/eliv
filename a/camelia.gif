@@ -1,42 +1,54 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Machida Zelvia vs Tokyo Verdy - Japanese J1 League [UPC] (2-0) 14:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="live camelia vip [tes]",Machida Zelvia vs Tokyo Verdy - Japanese J1 League [UPC] (2-0) 14:00 WIB 29-11-2026
+#EXTINF:0,tvg-name="Machida Zelvia vs Tokyo Verdy - Japanese J1 League [FT] (2-1) 14:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="live camelia vip [tes]",Machida Zelvia vs Tokyo Verdy - Japanese J1 League [FT] (2-1) 14:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8NMdTmLB1ccSs.m3u8?txSecret=3d4e9a2837af35b82624f6e0de5d9c2d&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwdq8NMdTmLB1ccSs.m3u8?txSecret=9a09dff27310a1c9009ab2f314030b2e&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Kowloon City vs Eastern District - Chinese Hong Kong Premier League [UPC] (0-1) 14:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/f7f89db4df9b2fed5ebbda7b1b015873.png" group-title="live camelia vip [tes]",Kowloon City vs Eastern District - Chinese Hong Kong Premier League [UPC] (0-1) 14:00 WIB 29-11-2026
+#EXTINF:0,tvg-name="Kowloon City vs Eastern District - Chinese Hong Kong Premier League [FT] (0-1) 14:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/f7f89db4df9b2fed5ebbda7b1b015873.png" group-title="live camelia vip [tes]",Kowloon City vs Eastern District - Chinese Hong Kong Premier League [FT] (0-1) 14:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiZdYxYHsdwsFeEB.m3u8?txSecret=f61a3f3f93a9617279faa9f9a2664c03&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiZdYxYHsdwsFeEB.m3u8?txSecret=469c5288475f2cb2d172b9621c54d206&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Verspah Oita vs Okinawa SV - Japanese Football League [UPC] (0-1) 14:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/778a55c75fcc204d5bb048507d47b94d.png" group-title="live camelia vip [tes]",Verspah Oita vs Okinawa SV - Japanese Football League [UPC] (0-1) 14:00 WIB 29-11-2026
+#EXTINF:0,tvg-name="Verspah Oita vs Okinawa SV - Japanese Football League [FT] (0-1) 14:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/778a55c75fcc204d5bb048507d47b94d.png" group-title="live camelia vip [tes]",Verspah Oita vs Okinawa SV - Japanese Football League [FT] (0-1) 14:00 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWL3dFRQP8bq.m3u8?txSecret=98623e511fb3f69e0fe2f6b45914da3c&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Ding an Team vs Chengmai Team - Hainan Football City League [LIVE] (1-0) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/3adb8f58d0c1724a8a80180ce7efb7a9.png" group-title="live camelia vip [tes]",Ding an Team vs Chengmai Team - Hainan Football City League [LIVE] (1-0) 14:30 WIB 29-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiKGF1j67mCbZ.m3u8?txSecret=a1c81b66b28524abc9f3f22ea2447448&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Dongfang Team vs Sanya Team - Hainan Football City League [LIVE] (0-1) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/b98a8fe9fbbd82e6378c6a1e20b3782b.png" group-title="live camelia vip [tes]",Dongfang Team vs Sanya Team - Hainan Football City League [LIVE] (0-1) 14:30 WIB 29-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiKm7qtHhHXUj.m3u8?txSecret=2a82e6c41d90048f9acca774081dd713&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWL3dFRQP8bq.m3u8?txSecret=12c31df74570c2b4b36fdbe32f0386c2&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Incheon United Club vs Gangwon FC - Korean K League 1 [LIVE] (0-0) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/36559689046e7d1d4f597c1a0bf9c5d6.png" group-title="live camelia vip [tes]",Incheon United Club vs Gangwon FC - Korean K League 1 [LIVE] (0-0) 14:30 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk3vjxWdnr45aTRZ.m3u8?txSecret=b1c67669765c6ee46a2451052d2381bc&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk3vjxWdnr45aTRZ.m3u8?txSecret=5e98fa0d8149c9ef0740d7e14bfd7f6e&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Wenchang Team vs Qionghai Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/6cb37d81286de8ac6297e4470efe2a54.png" group-title="live camelia vip [tes]",Wenchang Team vs Qionghai Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 29-11-2026
+#EXTINF:0,tvg-name="Dongfang Team vs Sanya Team - Hainan Football City League [LIVE] (0-2) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/b98a8fe9fbbd82e6378c6a1e20b3782b.png" group-title="live camelia vip [tes]",Dongfang Team vs Sanya Team - Hainan Football City League [LIVE] (0-2) 14:30 WIB 29-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiKFkSUmt2Hbu.m3u8?txSecret=bf095d3e891f4d01710048110c17319f&txTime=6B0BDD33&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjKLiKm7qtHhHXUj.m3u8?txSecret=5042ff2d32abd1d1edf9add9abca45a1&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ding an Team vs Chengmai Team - Hainan Football City League [LIVE] (2-0) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/3adb8f58d0c1724a8a80180ce7efb7a9.png" group-title="live camelia vip [tes]",Ding an Team vs Chengmai Team - Hainan Football City League [LIVE] (2-0) 14:30 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjKLiKGF1j67mCbZ.m3u8?txSecret=7a25589239991e02b6575be32bbb0caa&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Wenchang Team vs Qionghai Team - Hainan Football City League [LIVE] (0-1) 14:30 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/6cb37d81286de8ac6297e4470efe2a54.png" group-title="live camelia vip [tes]",Wenchang Team vs Qionghai Team - Hainan Football City League [LIVE] (0-1) 14:30 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjKLiKFkSUmt2Hbu.m3u8?txSecret=1734cc330e13f01fab2993912b1840e7&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Tuloy FC vs Azkals Development Team - Philippines Football League [LIVE] (0-0) 15:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/cc52312b693e424017d7d2fff01a44e3.png" group-title="live camelia vip [tes]",Tuloy FC vs Azkals Development Team - Philippines Football League [LIVE] (0-0) 15:00 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjZAJVZLx9B6twf5.m3u8?txSecret=29dd92a02486e289c86bb193c58b1da1&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Taichung Futuro vs Tatung FC - Chinese Taipei Intercity League [LIVE] (0-1) 15:00 WIB 29-11-2026" tvg-logo="https://img.thesports.com/football/team/281687892ead577283b511ff3e2626be.png" group-title="live camelia vip [tes]",Taichung Futuro vs Tatung FC - Chinese Taipei Intercity League [LIVE] (0-1) 15:00 WIB 29-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjZ77w4zdjBgTLQX.m3u8?txSecret=44917a8dbcc1e95070921e0f480febc5&txTime=6B0BDFC4&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
