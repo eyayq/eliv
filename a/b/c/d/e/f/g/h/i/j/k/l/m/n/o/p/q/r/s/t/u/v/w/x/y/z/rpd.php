@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [10.26 WIB 29/11/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [10.30 WIB 29/11/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St.Louis City | Server 1",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St.Louis City | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
@@ -7,93 +7,87 @@ https://hls.lauthaitv.cc/live/lafc-louis-mls/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St.Louis City | Server 2",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St.Louis City | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://flv.lauthaitv.cc/live/lafc-louis-mls.flv
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-fas-7eee34.webp" group-title="[LIVE 08:30 WIB 29/11/26] CD FAS vs CD Platense Zacatecoluca | Server 1",[LIVE 08:30 WIB 29/11/26] CD FAS vs CD Platense Zacatecoluca | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/bd984a65efccc63c.m3u8?wsSecret=0887CC530DA5C49835D59E41B25184EE&wsTime=1795922441
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 1",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af04f3b8b0323bfec6edbd0.m3u8?auth_key=1795944002-0-0-763a47862fcc5774b3a074586748c80e
+https://pull.fmp.live/sla/1-6af04f3b8b0323bfec6edbd0.m3u8?auth_key=1795944361-0-0-90ba8c23eb702d8f4325d9aaa6282d7a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 2",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912146_lsd.m3u8?auth_key=1795926009-0-0-9331fa72aaeaa33e5db0386f40206134
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912146_lsd.m3u8?auth_key=1795926369-0-0-55659280c4e6bb9938c9ee087038d763
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 3",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1795926009-0-0-598e4b92e10bed971d7259a6352ab92d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1795926369-0-0-adfeb3de60b60c6c77b680271f41822f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 4",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-235232_lsd.m3u8?auth_key=1795926009-0-0-6af92b54f44ea239d903a4ecdb050c38
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912009_lsd.m3u8?auth_key=1795926369-0-0-c0c2a37fbbd9f0ee01ef0f5ffe6106ee
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 5",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1795926009-0-0-1de9424d5d08ffc3c01daa55e7587eca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1795926369-0-0-fcc0f63786d45ad038c692618e185c82
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 6",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1795926009-0-0-5d3a838a7727ea9c880eab2a9a37db11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1795926369-0-0-69bd761dd1afaf6fbabc2835aca13b4d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 7",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1795926009-0-0-faa1c75499e9f1d0378377d4a9b09521
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1795926369-0-0-6808c222f172af09a810bf1e443d4eaa
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 8",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912009_lsd.m3u8?auth_key=1795926009-0-0-2f4614bf087c2bf23338fbb10ae17150
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-235232_lsd.m3u8?auth_key=1795926369-0-0-428224ee7bd2d2429c49895f21a7af23
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 9",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1795926009-0-0-3b502631c2b94c1a43ba67c9a87821ff
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1795926369-0-0-2171862828f3c27fef0537c750c2a0d0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 10",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912138_lsd.m3u8?auth_key=1795926009-0-0-aed64ade569693e77a1d71ea28b71a6e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912138_lsd.m3u8?auth_key=1795926369-0-0-afbe07b0ceaad060e2ad27870a078f47
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 11",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1795926009-0-0-d4b55bc38f046b9f586daabac2372e42
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912138_lhd.m3u8?auth_key=1795926369-0-0-17e26d7e98dfed3ef527aa3d24068961
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 12",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912132_lsd.m3u8?auth_key=1795926009-0-0-74814ce9295d720dda45eab8796c3f02
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912132_lsd.m3u8?auth_key=1795926369-0-0-8b79102927ea87928cf7172aaf507ceb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 13",[LIVE 08:30 WIB 29/11/26] Los Angeles FC vs St. Louis City SC | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795926009-0-0-c97ab8eab3c21cccac51cab1806d5919
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fc-tokyo-u21-36bfbe.png" group-title="[LIVE 08:30 WIB 29/11/26] FC Tokyo U21 vs V-Varen Nagasaki U21 | Server 1",[LIVE 08:30 WIB 29/11/26] FC Tokyo U21 vs V-Varen Nagasaki U21 | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/29ebd39c0117786b.m3u8?wsSecret=C1BAEA1257E883F8685B0C0A1F938B46&wsTime=1795922441
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1795926369-0-0-ad160e19d99416265a32d7594d1911c2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 1",[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1795926009-0-0-19529af3a3c3412ee935399a9d4d6d1b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1795926369-0-0-eff61751ac62a11d7e631619eafa3f1c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 2",[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795926009-0-0-3989c96177d946c36960b7b3c76bb58e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1795926369-0-0-e70273f6261e729524903108abf7fb34
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 3",[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1795926009-0-0-36c8a71845954a5cfb6138aa65c8c666
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1795926369-0-0-034fd339547d48795f5d008022d9f08a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 4",[LIVE 08:30 WIB 29/11/26] Houston Rockets vs Philadelphia 76ers | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795926009-0-0-8e36c62c6e01bd834d5c8735082b5780
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1795926369-0-0-6248001451706400c08a3fdf22a5c47b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/los-angeles-fc-8a30a1.webp" group-title="[LIVE 08:40 WIB 29/11/26] Los Angeles FC vs Saint Louis City FC | Server 1",[LIVE 08:40 WIB 29/11/26] Los Angeles FC vs Saint Louis City FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/8c24eced2cc8587d.m3u8?wsSecret=F1E1D6BB45A64073906AC1523308F63E&wsTime=1795922441
-#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/7e16680bbd661fd90dbf08501ae7a98e.png" group-title="[LIVE 10:00 WIB 29/11/26] Atlético La Paz vs Atl. Morelia | Server 1",[LIVE 10:00 WIB 29/11/26] Atlético La Paz vs Atl. Morelia | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjof3bSgr9f9zunU.m3u8?txSecret=56ebe76ddac1e6ac18287f8f9c84bd1e&txTime=6B0C4394
+https://play.lacrima2000.com/live/8c24eced2cc8587d.m3u8?wsSecret=44BB14169B108A581F04D03D9F9EEFBB&wsTime=1795922802
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/birkenhead-united-350e55.png" group-title="[LIVE 10:00 WIB 29/11/26] Birkenhead United vs Miramar Rangers | Server 1",[LIVE 10:00 WIB 29/11/26] Birkenhead United vs Miramar Rangers | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/78f962346b0e4dea.m3u8?wsSecret=D5B17236A248EFC01F9EA1CA369926FF&wsTime=1795922441
+https://play.lacrima2000.com/live/78f962346b0e4dea.m3u8?wsSecret=69ABC71A4240F607E32DB533288CC908&wsTime=1795922802
+#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/7e16680bbd661fd90dbf08501ae7a98e.png" group-title="[LIVE 10:00 WIB 29/11/26] Atlético La Paz vs Atl. Morelia | Server 1",[LIVE 10:00 WIB 29/11/26] Atlético La Paz vs Atl. Morelia | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6Mxjof3bSgr9f9zunU.m3u8?txSecret=b8bc7a32dc823ceb2482b0fa1d737dad&txTime=6B0C4447
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-la-paz-c460b0.png" group-title="[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 1",[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6aff869a0bd04a161fa381af.m3u8?auth_key=1795944002-0-0-d320bae53a1a66bff27097441f5dd563
+https://pull.fmp.live/sla/1-6aff869a0bd04a161fa381af.m3u8?auth_key=1795944422-0-0-53a31426c748d42ae07b38c10619cadc
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-la-paz-c460b0.png" group-title="[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 2",[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/a47dc61463abcaf2.m3u8?wsSecret=BFD645CAA7932669471F35C77BE8A94F&wsTime=1795922441
+https://play.lacrima2000.com/live/a47dc61463abcaf2.m3u8?wsSecret=482CFD450B3B856BBF17914469866F34&wsTime=1795922802
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-la-paz-c460b0.png" group-title="[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 3",[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-485739_lsd.m3u8?txSecret=7a20d552e1f32fc8c7e9fbe9fad6d4c6&txTime=6b0bee49
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-485739_lsd.m3u8?txSecret=5e356b4f5e6bc55e0656c91be0c8741a&txTime=6b0befb1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-la-paz-c460b0.png" group-title="[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 4",[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=aa225e7ebc5e4798a4cab4042880a396&txTime=6b0bee49
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-485739_lhd.m3u8?txSecret=a5e15c5fcea30f568c8ae6de03680d1e&txTime=6b0befb1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-la-paz-c460b0.png" group-title="[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 5",[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1795926009-0-0-f2f9dcbd117e61c92eb2224e35ef60ae
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1795926369-0-0-275a3055beafa9dfb6cf510f4cfb61d1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-la-paz-c460b0.png" group-title="[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 6",[LIVE 10:00 WIB 29/11/26] Atletico La Paz vs Atletico Morelia | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1795926009-0-0-14cb4e9d6cd73806ae7e54aa747d9887
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1795926369-0-0-43bf9dcf36df8b4517a00192950c92b6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 1",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjobpoV5KiZi3kTv.m3u8?txSecret=3ffad965a0390f8c2cbb5eb62a20cc72&txTime=6B0C4394
+https://live.cds78y11d.org/live/sd-6MxjobpoV5KiZi3kTv.m3u8?txSecret=73c17d68225a32ce661104a0d028221b&txTime=6B0C4447
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 2",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/clubamer-rayados-mexliga/index.m3u8
@@ -102,43 +96,43 @@ https://hls.lauthaitv.cc/live/clubamer-rayados-mexliga/index.m3u8
 https://flv.lauthaitv.cc/live/clubamer-rayados-mexliga.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 4",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b049455018287f1ce1f4582.m3u8?auth_key=1795944002-0-0-d6a2ad46ce5068c9f73a341a2ffecc01
+https://pull.fmp.live/sla/1-6b049455018287f1ce1f4582.m3u8?auth_key=1795944361-0-0-bbf18ec2b2842c8d9d8fe7f7d2868159
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 5",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/80ee0dedf98d95da.m3u8?wsSecret=7DDBE899FE41F18FD8872FD51CE3E141&wsTime=1795922441
+https://play.lacrima2000.com/live/80ee0dedf98d95da.m3u8?wsSecret=173A856EEFB89840A0556904DE9E3653&wsTime=1795922802
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 6",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-387694_lsd.m3u8?auth_key=1795926009-0-0-b6e6e5ca4a08bba924cc9b034b1252ca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-291277_lsd.m3u8?txSecret=ad705523f469b538319277898fba2773&txTime=6b0befb1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 7",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1795926009-0-0-83363b2bb366d6f45bbe7fde1dfcfbc6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-291277_lhd.m3u8?txSecret=e103cd4fe35b922bc373695cecf33070&txTime=6b0befb1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 8",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-291277_lsd.m3u8?txSecret=eb338870fef0daedd04f14e53fb37a1b&txTime=6b0bee49
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1795926369-0-0-b87e62e8693afb070268aacc60c0ee54
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 9",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-291277_lhd.m3u8?txSecret=310ceeb86e236b2f32e5d8bf4ea7bbe6&txTime=6b0bee49
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1795926369-0-0-bcc057f5b554595458d5850c42a097c3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 10",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1795926009-0-0-f42d57648783653c0cc134a8f978fada
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-387694_lsd.m3u8?auth_key=1795926369-0-0-8336da07ea6bc22dae1fc7eab83b27f1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 11",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1795926009-0-0-881f06fa4f04c998144b03b49271cab9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1795926369-0-0-3c24754f029ea0ebfaac872ece82b751
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 12",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1795926009-0-0-9fb91b7739203345c272ae72b095daca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1795926369-0-0-ce73510577757894b319ecbdead7745c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 13",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1795926009-0-0-a797a4059fc14d46fd44bdddcc4216be
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1795926369-0-0-7e69e505583fc75e6da765cbd0ab2215
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 14",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1795926009-0-0-5b3427e8267f09506c556b6c4352c217
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1795926369-0-0-cc1e8d134fd210902cf4d7586ead6df1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 15",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 15 (SVR-BHNS 15)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1795926009-0-0-1de623bfa56145000f778e3b64196212
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1795926369-0-0-d4f30610a8b74bc28b4bddac93a6051d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 16",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 16 (SVR-BHNS 16)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1795926009-0-0-7f5999cbaf57ed0fa1dc6a8817ded594
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1795926369-0-0-f480daece606cbad2294452f2f993842
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/club-america-a1ab2b.webp" group-title="[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 17",[LIVE 10:10 WIB 29/11/26] Club America vs Rayados de Monterrey | Server 17 (SVR-BHNS 17)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_1_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1795926009-0-0-bdc072a04fd91f713ae0533ceaf714b4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1795926369-0-0-cb1243b6997ce0079fb7b4efbdf06cb2
