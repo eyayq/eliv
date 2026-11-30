@@ -1,42 +1,39 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [10.38 WIB 30/11/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [10.42 WIB 30/11/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/golden-state-warriors-57943b.webp" group-title="[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 1",[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796013309-0-0-fea66ce06ccffe3edf34185768111587
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796013489-0-0-0145f7cba82ac4db91c6a1fb0b1f9600
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/golden-state-warriors-57943b.webp" group-title="[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 2",[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796013309-0-0-c87a42cda8f8c4092bdd7f60264a058c
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796013489-0-0-8f21f2f76690209b34ea684c26120250
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/golden-state-warriors-57943b.webp" group-title="[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 3",[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796013309-0-0-ca70286e32449e55dfe8bd809095d0bc
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796013489-0-0-26c7b951cf6fd8635090522777aa40c9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/golden-state-warriors-57943b.webp" group-title="[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 4",[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796013309-0-0-05d778d9b651158d7fd2d6bcfb2ed0e7
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796013489-0-0-cd7e07c1f17316e674f2bcc15283e5e8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/golden-state-warriors-57943b.webp" group-title="[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 5",[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796013309-0-0-a7e344f33fd30f57e03b2e2fb82dc099
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796013489-0-0-09026c53c26a00a19e98db91542cdb30
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/golden-state-warriors-57943b.webp" group-title="[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 6",[LIVE 08:50 WIB 30/11/26] Golden State Warriors vs Los Angeles Clippers | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796013309-0-0-6604e06e753aff6ac790debce0f31e16
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796013489-0-0-34c00ee3a7f25844ae21cfd77e664db7
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sacramento-kings-ffcf3f.webp" group-title="[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 1",[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796013309-0-0-c902660aafc2c99c1987abfdd8933610
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796013489-0-0-b14e38cca9f7a8cc9c5c6028ba5e45c5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sacramento-kings-ffcf3f.webp" group-title="[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 2",[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796013309-0-0-4c7d418f21bce2643c7b9dc2cdb8d5ce
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796013489-0-0-dbdd81c0b543d488d8dee8b0c22b357c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sacramento-kings-ffcf3f.webp" group-title="[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 3",[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796013309-0-0-c26d0c9125535ba1f44875edb4fdfe99
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796013489-0-0-489ebc97dbf21cb9721ab507291845c2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sacramento-kings-ffcf3f.webp" group-title="[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 4",[LIVE 09:00 WIB 30/11/26] Sacramento Kings vs Minnesota Timberwolves | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796013309-0-0-debeebac817a9ad02d66c23607ece907
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/korea-dpr-u15-w-dc2cd3.png" group-title="[LIVE 09:00 WIB 30/11/26] Korea DPR U15 (W) vs Korea Republic U15 (W) | Server 1",[LIVE 09:00 WIB 30/11/26] Korea DPR U15 (W) vs Korea Republic U15 (W) | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/4cfd40bcce45c208.m3u8?wsSecret=FA812DF71ECE5E7AE7946111588E0FBF&wsTime=1796009542
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796013489-0-0-8ae70b1a44ba19a037316103d4382e1b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 1",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjobpoUxjGxGa11E.m3u8?txSecret=20d4f6b832abd8ecf605310641e30226&txTime=6B0D97E4
+https://live.cds78y11d.org/live/sd-6MxjobpoUxjGxGa11E.m3u8?txSecret=05a5599016673fbac4f7e850f8778753&txTime=6B0D9898
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 2",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/azul-leon-mexliga/index.m3u8
@@ -45,43 +42,43 @@ https://hls.lauthaitv.cc/live/azul-leon-mexliga/index.m3u8
 https://flv.lauthaitv.cc/live/azul-leon-mexliga.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 4",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b049455018287f1ce1f457f.m3u8?auth_key=1796031181-0-0-1666971db6d3959afcf4b40853a7bd31
+https://pull.fmp.live/sla/1-6b049455018287f1ce1f457f.m3u8?auth_key=1796031542-0-0-1caa57faf788a93c51b42b8e56a207fa
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 5",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/617aa9321af6d33d.m3u8?wsSecret=AC5E21312EBCC9E2A7B547A7EC65851C&wsTime=1796009542
+https://play.lacrima2000.com/live/617aa9321af6d33d.m3u8?wsSecret=0C913F39A51192E20DC319935A68F11D&wsTime=1796009902
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 6",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796013309-0-0-1332f025073df47be6fec8ab4cc93c70
+https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796013489-0-0-e259ff4b0445652cd1cf336a3f140611
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 7",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 7 (SVR-BHNS 7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796013309-0-0-9faaad5c8c05d0e8e970434639d441de
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796013489-0-0-32c515d4c262d69a749ba1d25114a63b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 8",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 8 (SVR-BHNS 8)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niur.live/live/stream-387694_lsd.m3u8?txSecret=a1af18a134aebf5c34086196104a2383&txTime=6b0d434d
+https://pull.niur.live/live/stream-9912116_lsd.m3u8?txSecret=e00a9601b73a43d9ce45ca21bc2c3c5f&txTime=6b0d4401
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 9",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 9 (SVR-BHNS 9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=e6d97470f713daadb443aa313a601cdb&txTime=6b0d434d
+https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=db69af6535229599dfb60ad32ccf3780&txTime=6b0d4401
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 10",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 10 (SVR-BHNS 10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niur.live/live/stream-9912116_lsd.m3u8?txSecret=0730d92f3e31fa44bf7f401f16ec9790&txTime=6b0d434d
+https://pull.niur.live/live/stream-9912145_lsd.m3u8?txSecret=2f9ff72c2826874ad8af1f97864c2912&txTime=6b0d4401
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 11",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 11 (SVR-BHNS 11)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=65c3ab6bbc60b1aefb66bd9c6b970740&txTime=6b0d434d
+https://pull.niur.live/live/stream-9912145_lhd.m3u8?txSecret=4dc42ed80ec9628e1c3f042b73293cb4&txTime=6b0d4401
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 12",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 12 (SVR-BHNS 12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niur.live/live/stream-9912145_lsd.m3u8?txSecret=eb989d7d8cb7ad590a6cac38cc2317b9&txTime=6b0d434d
+https://pull.niur.live/live/stream-387694_lsd.m3u8?txSecret=26e7b80312a397a94f45012fa85116e7&txTime=6b0d4401
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 13",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 13 (SVR-BHNS 13)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niur.live/live/stream-9912145_lhd.m3u8?txSecret=024de044a0f654bd6f9dd97f932a40ab&txTime=6b0d434d
+https://pull.niur.live/live/stream-387694_lhd.m3u8?txSecret=039451607eb73ce1af140fd85127abaf&txTime=6b0d4401
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 14",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 14 (SVR-BHNS 14)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796013309-0-0-07279a52c497a680c7e7883c34ac80d1
+https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796013489-0-0-b864283c22ad9b46d963c6ebe1999db4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 15",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 15 (SVR-BHNS 15)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796013309-0-0-73f6e2dfae9a7ae6133d788afd9dc01f
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796013489-0-0-b841befdb1d4566eec2f268b6f3737f9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 16",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 16 (SVR-BHNS 16)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1796013309-0-0-f5902035530856d5763e8cdc96070619
+https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1796013489-0-0-64d5d4092aff3fd1ec92e6e89b5fb2dc
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 17",[LIVE 10:00 WIB 30/11/26] Cruz Azul vs Club Leon | Server 17 (SVR-BHNS 17)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796013309-0-0-3914f492dcacb061948c501687dbc3c8
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796013489-0-0-71d9d77bde75d407fef62f04dfc38139
