@@ -1,42 +1,30 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Audax Italiano vs Palestino - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/7a8bb950293508aeb3199de3c45dd418.png" group-title="live camelia vip [tes]",Audax Italiano vs Palestino - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026
+#EXTINF:0,tvg-name="Union La Calera vs Universidad de Concepcion - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/5e2db890ff3abaf6db387f1e324a25af.png" group-title="live camelia vip [tes]",Union La Calera vs Universidad de Concepcion - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MvYquVr6KQM3LcrqM.m3u8?txSecret=e70a569a42801ea89e3509bd1377e2a8&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MvYquVr5uE4U4Xn9V.m3u8?txSecret=24bb250e37c48f415de1c0b2b35e4da9&txTime=6B0CD1F0&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Everton CD vs O.Higgins - CHI Liga de Primera [FT] (2-2) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/a15d3c8133c8468043cc3ba9ad2dd4e9.png" group-title="live camelia vip [tes]",Everton CD vs O.Higgins - CHI Liga de Primera [FT] (2-2) 06:30 WIB 30-11-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MvYquVr6UCGXFvXSw.m3u8?txSecret=def2ccf7627e497729bd7915dd7a914f&txTime=6B0CD1F0&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Nublense vs Cobresal - CHI Liga de Primera [FT] (2-0) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/1cc8fde7becd389f88e35e0b498202bd.png" group-title="live camelia vip [tes]",Nublense vs Cobresal - CHI Liga de Primera [FT] (2-0) 06:30 WIB 30-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MvYquVr6Rznen6cJ3.m3u8?txSecret=ab6a118b10ab308dad7f7b1856cadf5c&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MvYquVr6Rznen6cJ3.m3u8?txSecret=360b68814853d59edebbf155e254e4e5&txTime=6B0CD1F0&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Everton CD vs O.Higgins - CHI Liga de Primera [FT] (1-2) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/a15d3c8133c8468043cc3ba9ad2dd4e9.png" group-title="live camelia vip [tes]",Everton CD vs O.Higgins - CHI Liga de Primera [FT] (1-2) 06:30 WIB 30-11-2026
+#EXTINF:0,tvg-name="Audax Italiano vs Palestino - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/7a8bb950293508aeb3199de3c45dd418.png" group-title="live camelia vip [tes]",Audax Italiano vs Palestino - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MvYquVr6UCGXFvXSw.m3u8?txSecret=ba7fa347ebc8654b30b06f4e8f17a69e&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Union La Calera vs Universidad de Concepcion - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/5e2db890ff3abaf6db387f1e324a25af.png" group-title="live camelia vip [tes]",Union La Calera vs Universidad de Concepcion - CHI Liga de Primera [FT] (2-1) 06:30 WIB 30-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MvYquVr5uE4U4Xn9V.m3u8?txSecret=c4ebaf2d3d882b9611fae3da14c9474f&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Boca Juniors vs Gimnasia La Plata - Argentine Division 1 [FT] (0-0) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/dadc7fc58b2f470a8986ee1bee0cccbe.png" group-title="live camelia vip [tes]",Boca Juniors vs Gimnasia La Plata - Argentine Division 1 [FT] (0-0) 06:30 WIB 30-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoYZnuAL6r5xkP1.m3u8?txSecret=9bb5540523c2548bae488eec30e6ed06&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Dep.Independiente Medellin vs Deportiva Once Caldas - Categoría Primera A [FT] (1-0) 06:30 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="live camelia vip [tes]",Dep.Independiente Medellin vs Deportiva Once Caldas - Categoría Primera A [FT] (1-0) 06:30 WIB 30-11-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjobiAGycDvTdJzK.m3u8?txSecret=cfcc5385f1b2492cfa2bf377149a3887&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MvYquVr6KQM3LcrqM.m3u8?txSecret=7262fd17aed19c8f03c2fc19288c9d5e&txTime=6B0CD1F0&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Club Deportivo Guadalajara vs Pachuca - Mexico Liga MX [LIVE] (0-0) 08:00 WIB 30-11-2026" tvg-logo="https://img.thesports.com/football/team/872867a492989e6a9a0785cfd0a40680.png" group-title="live camelia vip [tes]",Club Deportivo Guadalajara vs Pachuca - Mexico Liga MX [LIVE] (0-0) 08:00 WIB 30-11-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjobpoV38EhEDWSK.m3u8?txSecret=63bcf83d5b2e209322812ad6db26e2df&txTime=6B0CD118&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjobpoV38EhEDWSK.m3u8?txSecret=081dd5aac960cc9f9e5857da5d54644f&txTime=6B0CD1F0&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
