@@ -1,90 +1,87 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.27 WIB 01/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.31 WIB 01/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 1",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af4198ce607ff5ae44a482d.m3u8?auth_key=1796109661-0-0-c92a9ebe210d64203ecd50ff8ead5a41
+https://pull.fmp.live/sla/1-6af4198ce607ff5ae44a482d.m3u8?auth_key=1796109722-0-0-76efc4c178d8b87326ba28ce16880d6b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 2",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/e1ac3465f0ac8aae.m3u8?wsSecret=6E4CF83F5836B1328E330A29961A5BAE&wsTime=1796088044
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-485739_lsd.m3u8?auth_key=1796091946-0-0-ea8879e18922387a5290362a8dd33458
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 3",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1796091609-0-0-a7cd6c7d4b9cf187cb3e74af54381798
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796091946-0-0-b8ed79e398c4e630225dc757e370cf3d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 4",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796091609-0-0-e337adff340886880d82b3c3b4d38bd8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912009_lsd.m3u8?auth_key=1796091829-0-0-13f0efddedd8023340ea0d0f91aff2c4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 5",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-485739_lsd.m3u8?auth_key=1796091609-0-0-621555f6b754255a7f8a3e0a8d8c7798
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796091829-0-0-d322f6b39d4252f60d2b41910ee580cb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 6",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796091609-0-0-ee78485df6d8ef084812d01124f8dd22
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1796091718-0-0-4329b26bdac4b53431f955e84452d6f5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 7",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912009_lsd.m3u8?auth_key=1796091609-0-0-8fd9750b7fa24f40f1150f72e6102f8d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796091718-0-0-3e6de498afba76c8c0eb65d8db9b18df
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 8",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796091609-0-0-a9afc66e7499899c363d84dad528d142
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796091845-0-0-531b72fc9c18e5f088d3bfdfa2df1005
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 9",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796091609-0-0-4af4aa4bf9a98ea24efc469889dc4c7f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796091845-0-0-b42441811d2f81d22beb352eb9c76241
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 10",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796091609-0-0-5a657f7d7f2d04ace540f3b7ea0d53b2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796091759-0-0-a2584e37cec3dd0d5efe8097fb5873a0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 11",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-632877_lsd.m3u8?auth_key=1796091609-0-0-b83f4f59e16e8bac694a55a7143f7121
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796091759-0-0-72bb5ce0e9c43baebb21d7194bc7f886
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 12",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796091609-0-0-53ffed094f536d6dd914652ae2a5d70d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-632877_lsd.m3u8?auth_key=1796091753-0-0-c5df0ad8a09231729702f413bb7be990
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 13",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796091609-0-0-3543048ba17f7fb8390acc3cc9940bac
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/danubio-fc-fb1528.webp" group-title="[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 14",[LIVE 06:30 WIB 01/12/26] Danubio FC vs CA Juventud | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796091609-0-0-340cd93abb32fcbdd7e06f637d112ced
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796091753-0-0-8235ca4e8bb6a014afd474e28997d5eb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 1",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796091609-0-0-208fc8468ee64c642c0c732630c209aa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796091969-0-0-bba55c05c9e6e9b7928a0cee4694bfe3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 2",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796091609-0-0-fa198740d23056088bf183f0cdc7b8c9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796091969-0-0-bd4de4dc5fe43f5493edfc77d5e65483
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 3",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796091609-0-0-3a350cedb611bec80554005cffc347ee
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796091969-0-0-467f2ec819c511ffeec0fb6a690c9daa
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 4",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796091609-0-0-9ccfbf7d98797a2945c9b985756c1769
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796091969-0-0-99c9b1ec4b6f73701efa4a675bf74153
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 1",[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796091609-0-0-c774add32d29c8a1a27a848b4f0bc853
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796091969-0-0-a1e18fc4815707c8a9929b8106110a83
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 2",[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796091609-0-0-137df7ff50ae405bd98848a3b195fc35
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796091969-0-0-ac8bf0038c7cabe21ec5733afef80932
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dallas-mavericks-6c5eb6.webp" group-title="[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 1",[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796091609-0-0-55ad50c49b355d911947985cdace252e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796091969-0-0-60822050c734e0711692801f94349e50
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dallas-mavericks-6c5eb6.webp" group-title="[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 2",[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796091609-0-0-7c431a8e760f7ff496113ee22c1d64da
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796091969-0-0-ade873804f89d06f6ffbaee7927623b3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 1",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjoVFs3hCqqECnkk.m3u8?txSecret=afe0858f4a890337687b349864879ffe&txTime=6B0ECA73
+https://live.cds78y11d.org/live/sd-6MxjoVFs3hCqqECnkk.m3u8?txSecret=38f008ea4fabbed650a164ed8d243d85&txTime=6B0ECB27
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 2",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b0b01abe4f896100ffa4c46.m3u8?auth_key=1796109661-0-0-b58ec4350c040d51b718fd2a4a0ee278
+https://pull.fmp.live/sla/1-6b0b01abe4f896100ffa4c46.m3u8?auth_key=1796110021-0-0-829880e6c5112f43801631511dee53b3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 3",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/e4475e7b1aa4871b.m3u8?wsSecret=040B249AA0D2885C4916B58FD682786F&wsTime=1796088044
+https://play.lacrima2000.com/live/e4475e7b1aa4871b.m3u8?wsSecret=51B63FE6081B0250362FE76A5E044338&wsTime=1796088405
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 1",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796091609-0-0-d5750786b875ac8d4888de1f87695216
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796091969-0-0-a89c3c8b0894c7c5b96a8fefef240b6b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 2",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796091609-0-0-04c759b757c29bb941fa94d8b8ca5973
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796091969-0-0-ee51318306451ee85fe9e84f2457f8c6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 3",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796091609-0-0-c287693001917f403f186478ed124dd2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796091969-0-0-aff0687c97bc7a3281d3c9729e869871
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 4",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796091609-0-0-76aeed2d87378850a5ee183cc35fc219
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796091969-0-0-499ad5e3674c8128a2e62e9e38096976
