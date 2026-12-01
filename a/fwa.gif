@@ -314,10 +314,15 @@ https://play.aarray.cn/rrty/hd-zh-1-4646640_gqzm.m3u8?auth_key=1796158686-0-0-2a
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/HYYYAAQQQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="live & nantikan" tvg-name="Numancia vs Athletic Bilbao",Numancia vs Athletic Bilbao - 02/12/2026 03:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="live & nantikan" tvg-name="Numancia vs Athletic Bilbao --- CH 1",Numancia vs Athletic Bilbao --- CH 1 - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/HYYYAAQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="live & nantikan" tvg-name="Numancia vs Athletic Bilbao --- CH 2",Numancia vs Athletic Bilbao --- CH 2 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://www.rtmpcdn.com/live/aa3dc7b3-cb89-46ba-9216-400351312a47.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="live & nantikan" tvg-name="FC Cartagena SAD vs Elche",FC Cartagena SAD vs Elche - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
