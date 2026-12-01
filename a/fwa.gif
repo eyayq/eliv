@@ -279,6 +279,11 @@ http://193.47.62.55/hls/YUUUAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/YUUUAA.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="live & nantikan" tvg-name="Coventry vs Ipswich Town --- CH 2",Coventry vs Ipswich Town --- CH 2 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://play.aarray.cn/rrty/hd-zh-1-4558559_gqzm.m3u8?auth_key=1796158746-0-0-88a0239d6ddc93d5ef0bb0f768447d55&token=61053f07f5183a93&device=4&platform=rrty
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="live & nantikan" tvg-name="Reading vs Doncaster",Reading vs Doncaster - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
