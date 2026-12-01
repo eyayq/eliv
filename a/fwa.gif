@@ -9,15 +9,25 @@ http://193.47.62.41/hls/QUUUAAQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/QUUUAAQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Philadelphia 76ers vs Memphis Grizzlies",Philadelphia 76ers vs Memphis Grizzlies - 01/12/2026 07:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Philadelphia 76ers vs Memphis Grizzlies --- CH 1",Philadelphia 76ers vs Memphis Grizzlies --- CH 1 - 01/12/2026 07:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.59/hls/KIKIKIQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Cleveland Cavaliers vs Indiana Pacers",Cleveland Cavaliers vs Indiana Pacers - 01/12/2026 07:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Philadelphia 76ers vs Memphis Grizzlies --- CH 2",Philadelphia 76ers vs Memphis Grizzlies --- CH 2 - 01/12/2026 07:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://www.rtmpcdn.com/live/8892fd24-f0fc-436d-ab03-98c0798f06e7.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Cleveland Cavaliers vs Indiana Pacers --- CH 1",Cleveland Cavaliers vs Indiana Pacers --- CH 1 - 01/12/2026 07:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/KIKIKI.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Cleveland Cavaliers vs Indiana Pacers --- CH 2",Cleveland Cavaliers vs Indiana Pacers --- CH 2 - 01/12/2026 07:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://www.rtmpcdn.com/live/f63bb67f-bb90-4e0e-bbf3-122afab37334.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan" tvg-name="Washington Capitals vs Vancouver Canucks",Washington Capitals vs Vancouver Canucks - 01/12/2026 07:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
