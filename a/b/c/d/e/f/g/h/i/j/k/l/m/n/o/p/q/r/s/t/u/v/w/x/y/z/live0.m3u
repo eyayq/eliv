@@ -1,15 +1,15 @@
 #EXTM3U
-# ⏰ Latest Updated: 16:58:00 WIB 01-12-2026
+# ⏰ Latest Updated: 17:02:05 WIB 01-12-2026
 # 🔄 Total Channels: 881
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:58:00 WIB 01-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:02:05 WIB 01-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://shorter.me/sFEQL" group-title="LIVE EVENT",[Belum Mulai] 00:00 WIB Stuttgart vs Dynamo Dresden
+#EXTINF:-1 tvg-logo="https://shorter.me/sFEQL" group-title="LIVE EVENT",00:00 WIB Stuttgart vs Dynamo Dresden
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -17,7 +17,7 @@ https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-#EXTINF:-1 tvg-logo="https://shorter.me/sFEQL" group-title="LIVE EVENT",[Belum Mulai] 00:00 WIB Holstein Kiel vs Koln
+#EXTINF:-1 tvg-logo="https://shorter.me/sFEQL" group-title="LIVE EVENT",00:00 WIB Holstein Kiel vs Koln
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
