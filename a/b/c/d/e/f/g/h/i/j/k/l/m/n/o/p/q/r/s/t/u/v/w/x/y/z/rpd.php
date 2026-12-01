@@ -1,48 +1,45 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.50 WIB 01/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.54 WIB 01/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 1",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796093049-0-0-ea97b27b58e07831a669c12cb6f1f44b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796093409-0-0-6c20c30917bbde54fdc65b1fb374b490
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 2",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796093049-0-0-8b52e8d6453531e0da73ececa75cc5b6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796093409-0-0-c647625fdfcb1bc95a5e05fcba3eb799
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 3",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796093049-0-0-2f8cfebb7589bb01f737f9974025edf1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796093409-0-0-d26449e60ea2117adb4cc548ca738ec2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 4",[LIVE 07:00 WIB 01/12/26] Detroit Pistons vs Denver Nuggets | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796093049-0-0-6cb31ca59d8676f7f906197446e70c3c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796093409-0-0-30ca56f3d48b5736d8e8005eb5d1844b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 1",[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796093049-0-0-a68394209e9f3a60516d6783c2c39a71
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796093409-0-0-f33c6779fa5f0072e46766cb86e6e7c0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 2",[LIVE 07:30 WIB 01/12/26] Houston Rockets vs Los Angeles Lakers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796093049-0-0-7308188c1a85fab7bedd8a7d55e393fa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796093409-0-0-b16b6724bbc0db4c9205695fd9aa1346
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dallas-mavericks-6c5eb6.webp" group-title="[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 1",[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796093049-0-0-87689fb4d875786a72f147ecffd2a1ea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796093409-0-0-a6ebe377b4d75e82cb7de890aea5201b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dallas-mavericks-6c5eb6.webp" group-title="[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 2",[LIVE 08:00 WIB 01/12/26] Dallas Mavericks vs Boston Celtics | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796093049-0-0-ca95fa0c6c31ae06e7634c519bbb72f2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796093409-0-0-141c3f28942fac6717ef582c89edca97
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 1",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjoVFs3hCqqECnkk.m3u8?txSecret=3d9531740c48cc0afc8206ddf244a4e4&txTime=6B0ED014
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 2",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b0b01abe4f896100ffa4c46.m3u8?auth_key=1796110082-0-0-359ddc1c5646568dec0f8e2f0bfe2bf4
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 3",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 3 (SVR-BHNS 3)
+https://pull.fmp.live/sla/1-6b0b01abe4f896100ffa4c46.m3u8?auth_key=1796111462-0-0-4e235d975ba66c939dc413cce35fc0c2
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/arnett-gardens-fc-83dbcd.png" group-title="[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 2",[LIVE 08:00 WIB 01/12/26] Arnett Gardens FC vs Chapelton Maroons FC | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/e4475e7b1aa4871b.m3u8?wsSecret=0F9C98CC1E0F217A6912C390DB45D0A6&wsTime=1796089487
+https://play.lacrima2000.com/live/e4475e7b1aa4871b.m3u8?wsSecret=AF1EA7C6722A3945A453F4EA0B438D5C&wsTime=1796089847
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 1",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796093049-0-0-b8a9889e6ac0d6e58ae585df34317e69
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796093409-0-0-068390445868c4a6ececa2f952605fef
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 2",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796093049-0-0-93ed173a3c49d9ab3728a9f198067e63
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796093409-0-0-e8803dadfe4bee4ce1b7bae9ae92907c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 3",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796093049-0-0-4b310b9d6cacb68f6add0595e8dc35fa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796093409-0-0-f688d1f23c2ddc9907cf9d349e389f4d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/colombia-254467.png" group-title="[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 4",[LIVE 08:10 WIB 01/12/26] Colombia vs USA | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796093049-0-0-06120f90320e88c4cda23284c5f87121
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/135.0.7049.53 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796093409-0-0-f7407d7450c74db178d13e1aa43fcc74
