@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [19.36 WIB 01/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [19.40 WIB 01/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1629994" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[LIVE 19:15 WIB 01/12/26] Beijing Guoan vs Ratchaburi",[LIVE 19:15 WIB 01/12/26] Beijing Guoan vs Ratchaburi (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -31,62 +31,62 @@ https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1653251" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 23m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17",[UPCOMING 0j 23m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17 (HD1)
+#EXTINF:-1 tvg-id="1653251" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 19m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17",[UPCOMING 0j 19m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17 (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1653251" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 23m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17",[UPCOMING 0j 23m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17 (HD2)
+#EXTINF:-1 tvg-id="1653251" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 19m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17",[UPCOMING 0j 19m 20:00 WIB 01/12/26] Korea Republic U17 vs Japan U17 (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1653252" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 53m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17",[UPCOMING 0j 53m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17 (HD1)
+#EXTINF:-1 tvg-id="1653252" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 49m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17",[UPCOMING 0j 49m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17 (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1653252" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 53m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17",[UPCOMING 0j 53m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17 (HD2)
+#EXTINF:-1 tvg-id="1653252" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 49m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17",[UPCOMING 0j 49m 20:30 WIB 01/12/26] Serbia U17 vs China PR U17 (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1653255" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 2j 53m 22:30 WIB 01/12/26] France U17 vs Uganda U17",[UPCOMING 2j 53m 22:30 WIB 01/12/26] France U17 vs Uganda U17 (HD1)
+#EXTINF:-1 tvg-id="1653255" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 2j 49m 22:30 WIB 01/12/26] France U17 vs Uganda U17",[UPCOMING 2j 49m 22:30 WIB 01/12/26] France U17 vs Uganda U17 (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1653255" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 2j 53m 22:30 WIB 01/12/26] France U17 vs Uganda U17",[UPCOMING 2j 53m 22:30 WIB 01/12/26] France U17 vs Uganda U17 (HD2)
+#EXTINF:-1 tvg-id="1653255" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 2j 49m 22:30 WIB 01/12/26] France U17 vs Uganda U17",[UPCOMING 2j 49m 22:30 WIB 01/12/26] France U17 vs Uganda U17 (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1648358" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 4j 23m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden",[UPCOMING 4j 23m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden (HD1)
+#EXTINF:-1 tvg-id="1648358" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 4j 19m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden",[UPCOMING 4j 19m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1648358" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 4j 23m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden",[UPCOMING 4j 23m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden (HD2)
+#EXTINF:-1 tvg-id="1648358" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 4j 19m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden",[UPCOMING 4j 19m 00:00 WIB 02/12/26] VfB Stuttgart vs Dynamo Dresden (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1648353" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 7j 8m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98",[UPCOMING 7j 8m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98 (HD1)
+#EXTINF:-1 tvg-id="1648353" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 7j 4m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98",[UPCOMING 7j 4m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98 (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1648353" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 7j 8m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98",[UPCOMING 7j 8m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98 (HD2)
+#EXTINF:-1 tvg-id="1648353" tvg-logo="https://media.chuoichientv.net/media/20251115_115443_850c47c5.png" group-title="[UPCOMING 7j 4m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98",[UPCOMING 7j 4m 02:45 WIB 02/12/26] Borussia Mönchengladbach vs SV Darmstadt 98 (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557491" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 7j 23m 03:00 WIB 02/12/26] Coventry vs Ipswich",[UPCOMING 7j 23m 03:00 WIB 02/12/26] Coventry vs Ipswich (HD1)
+#EXTINF:-1 tvg-id="1557491" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 7j 19m 03:00 WIB 02/12/26] Coventry vs Ipswich",[UPCOMING 7j 19m 03:00 WIB 02/12/26] Coventry vs Ipswich (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1557491" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 7j 23m 03:00 WIB 02/12/26] Coventry vs Ipswich",[UPCOMING 7j 23m 03:00 WIB 02/12/26] Coventry vs Ipswich (HD2)
+#EXTINF:-1 tvg-id="1557491" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 7j 19m 03:00 WIB 02/12/26] Coventry vs Ipswich",[UPCOMING 7j 19m 03:00 WIB 02/12/26] Coventry vs Ipswich (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
