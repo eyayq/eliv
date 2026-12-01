@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Reus FC Reddis vs Racing Santander - Copa del Rey [LIVE] (0-0) 01:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/9cbf9acbfe6fea03015207e2b5d97a84.png" group-title="live camelia vip [tes]",Reus FC Reddis vs Racing Santander - Copa del Rey [LIVE] (0-0) 01:00 WIB 02-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568363_3glrw7h41wp9qdy.m3u8?txSecret=ab933e8816c801799f029c06224ecf29&txTime=6B0F1090&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Antequera CF vs Levante - Copa del Rey [LIVE] (0-0) 01:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/6b4e377974d6bd4cfa5486987a614a66.png" group-title="live camelia vip [tes]",Antequera CF vs Levante - Copa del Rey [LIVE] (0-0) 01:00 WIB 02-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568348_vjxm8ghkg4w7r6o.m3u8?txSecret=86d2f66bd1867162872f593b8ee4518a&txTime=6B0F1090&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568348_vjxm8ghkg4w7r6o.m3u8?txSecret=5a347fc0bc0848f0d04b7a3c84b5525e&txTime=6B0F1197&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Reus FC Reddis vs Racing Santander - Copa del Rey [LIVE] (0-0) 01:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/9cbf9acbfe6fea03015207e2b5d97a84.png" group-title="live camelia vip [tes]",Reus FC Reddis vs Racing Santander - Copa del Rey [LIVE] (0-0) 01:00 WIB 02-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568363_3glrw7h41wp9qdy.m3u8?txSecret=134b45913445d50d11a56939487d3d8d&txTime=6B0F1197&lat=9000&auth=2dc9cbb0c3f3e8da4271be8ce7f2af65&d=liveplay1.camel4.live
