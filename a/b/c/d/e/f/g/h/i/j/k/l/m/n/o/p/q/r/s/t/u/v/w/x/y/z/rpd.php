@@ -1,57 +1,57 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.39 WIB 02/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.43 WIB 02/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 1",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796182689-0-0-902de66f292b0b70c777bca9a7c4a4f1
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 2",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796182689-0-0-b95fabe8219e8d68df567cd391cd5fd7
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 3",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796182689-0-0-d0c34009f347a1b8ef45848b2ed3c756
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 4",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796182689-0-0-86f513f2f99a39d6c7a237c6f53385e4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 1",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b0c53175c0020a9978e720d.m3u8?auth_key=1796200382-0-0-55bb43035cef61392ae4031e5ee9d670
+https://pull.fmp.live/sla/1-6b0c53175c0020a9978e720d.m3u8?auth_key=1796200741-0-0-31b6520110fcb700d7ed4fb1563592de
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 2",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-327159_lsd.m3u8?auth_key=1796182329-0-0-e89f116a938372356649ba2f4aa4f36d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-327159_lsd.m3u8?auth_key=1796182689-0-0-ef2e59fbc8aaa1af88b491b458aa1be3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 3",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1796182329-0-0-6334723a410287e842ef89a753c7c63c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1796182689-0-0-0d398d7cfd419485bac70c475cf1f6a7
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 4",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-552832_lsd.m3u8?auth_key=1796182329-0-0-6d09c358784c98e5853b8e507687ae07
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912102_lsd.m3u8?auth_key=1796182689-0-0-e28f35d86b32c378cd1e539131262945
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 5",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1796182329-0-0-986700bffeacb293fa1571b2cad253d9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1796182689-0-0-7b7ed82ff0fd2f63d23660c5803de389
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 6",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796182329-0-0-7c21404ea39ad562b64e8781dfdb980b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796182689-0-0-440f56329a3940950ba29968acbbf070
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 7",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796182329-0-0-131c531e7b642588dd70f4f09fca47a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796182689-0-0-f55249d78ec591c6b04068d95d28d588
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 8",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912102_lsd.m3u8?auth_key=1796182329-0-0-b15c3ee75947faa7c6ed43cb806a1156
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-552832_lsd.m3u8?auth_key=1796182689-0-0-e449e28fdc4c316d63132b7220f3f6cf
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 9",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1796182329-0-0-735d4f9c1e39ca93a2f1928023bd6eba
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1796182689-0-0-1a251fc22da3073394e5ddeafb64dbe0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 10",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912110_lsd.m3u8?auth_key=1796182329-0-0-aa97b3b3ee9f5e43727a0cafa07de215
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912110_lsd.m3u8?auth_key=1796182689-0-0-6c4bd3a3b0bee861ed869b16d59e7fcb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 11",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796182329-0-0-41bd97555557cae178d6e67dc0203042
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796182689-0-0-f38327442e16f243cd992130cda99987
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 12",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niur.live/live/stream-9912127_lsd.m3u8?txSecret=fac03b03167279873eaa396ba996b101&txTime=6b0fd789
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912127_lsd.m3u8?txSecret=f19dd17ac7f38580cb473605f794355a&txTime=6b0fd8f1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-women-de99dc.jpg" group-title="[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 13",[LIVE 08:30 WIB 02/12/26] USA Women vs Jamaica Women | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=069a51c18145b37e5d2c91ad6e972c8a&txTime=6b0fd789
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 1",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796182329-0-0-ce3ccfdcc80c4de858374b83383c7c7b
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 2",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796182329-0-0-2abf8d4ac2b53f311390af7b6db33e42
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 3",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796182329-0-0-c863985eee89f03012788c48586f07c3
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 4",[LIVE 08:30 WIB 02/12/26] Houston Rockets vs Toronto Raptors | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796182329-0-0-54aa6e84c234bd32848c1637b26e0054
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=5990b6eb3c3155e0ef23158aca081d78&txTime=6b0fd8f1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 1",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/acali-millon-cate/index.m3u8
@@ -60,64 +60,64 @@ https://hls.lauthaitv.cc/live/acali-millon-cate/index.m3u8
 https://flv.lauthaitv.cc/live/acali-millon-cate.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 3",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b00f43fb29a32ad12f3f8c0.m3u8?auth_key=1796200382-0-0-dac278d64c81d2425bea04aac9af4037
+https://pull.fmp.live/sla/1-6b00f43fb29a32ad12f3f8c0.m3u8?auth_key=1796200741-0-0-0cad1de8f9271dd5bad34274a41735a9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 4",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/8a88e74fb31324d1.m3u8?wsSecret=1D805E6459EE188AF98139EBB5C29CB6&wsTime=1796178730
+https://play.lacrima2000.com/live/8a88e74fb31324d1.m3u8?wsSecret=37D04A1099F200959ABA96958023E16D&wsTime=1796179090
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 5",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796182329-0-0-f505fcbc998b3a2817240fec9ed32903
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796182689-0-0-4411734977fd8ba19f1db179d2f47dc1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 6",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796182329-0-0-94461a40b77ee8fe5c749d1f91826cb0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796182689-0-0-6309b966058a42dda19cc0dd015ba2bd
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 7",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796182329-0-0-c0a3a9ba0cda25fd3c5fc1e1eb6ab439
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1796182689-0-0-e9a6145922caa1ad714ba0df63614f11
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 8",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796182329-0-0-da730fc123944618184685f6d5ac2159
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796182689-0-0-15d48944e0e2b62a0be0e63f51a8baf3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 9",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1796182329-0-0-4adbac6f4b1c051b9ec4044e0e896536
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796182689-0-0-6a23ad667d358b2f40362c0ef8d7ce29
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 10",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796182329-0-0-f9835f1eb3e017fd402308610db26a63
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796182689-0-0-ad99ed89a6e9256a80792273b2ed0ed9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 11",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796182329-0-0-8e917620824f10fba3728ede837b9792
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796182689-0-0-daac59840401d04a7807052fc66b6420
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 12",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796182329-0-0-f90851d458bbb913573eaa3656eb7ecf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796182689-0-0-99603e2da1643534e594add12bfb358d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 13",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796182329-0-0-172e6a616d8f4b8e12b8cd62e57a14de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796182689-0-0-dce10fa5bfe6af5f62e8d51be9e04a84
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 14",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796182329-0-0-9577e810fcf515b887f207ee9d2c3516
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796182689-0-0-b91186c7e43008912e000453415db633
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 15",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 15 (SVR-BHNS 15)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912131_lsd.m3u8?auth_key=1796182329-0-0-a4bbc770ce874978cb433ce5125d14d3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912131_lsd.m3u8?auth_key=1796182689-0-0-bbafe0504856b2453f85e87596d14ba4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 16",[LIVE 08:30 WIB 02/12/26] America de Cali vs Millonarios | Server 16 (SVR-BHNS 16)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796182329-0-0-3b8bdc1cd90cf4cd6039572e9d5ddcb9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796182689-0-0-8cfe22dafacd42d1c75319975372bd4b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/usa-w-544c0d.png" group-title="[LIVE 08:36 WIB 02/12/26] USA (W) vs Jamaica (W) | Server 1",[LIVE 08:36 WIB 02/12/26] USA (W) vs Jamaica (W) | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/ceedd0be6d28e461.m3u8?wsSecret=36A4311031799809A4846EB83AA47E38&wsTime=1796178730
+https://play.lacrima2000.com/live/ceedd0be6d28e461.m3u8?wsSecret=A61448856B25ED283F57BEACA65396B4&wsTime=1796179090
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/phoenix-suns-689313.webp" group-title="[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 1",[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796182329-0-0-013b8f8253778d7fd31530bc9780519b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796182689-0-0-df4d2ad773948f07d4a6e70fd13643f5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/phoenix-suns-689313.webp" group-title="[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 2",[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796182329-0-0-52b61827fc1fb04938d4c488befcef77
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796182689-0-0-f30f3e97aca9e4c09cb46403a456f23c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/phoenix-suns-689313.webp" group-title="[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 3",[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796182329-0-0-07e29abc32ed4066fe60ae5faf2d249f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796182689-0-0-37ae58ebd5a5b95ddca5fa468048661f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/phoenix-suns-689313.webp" group-title="[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 4",[LIVE 09:00 WIB 02/12/26] Phoenix Suns vs Los Angeles Clippers | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796182329-0-0-1297e54c3e944d362343e7dad22555ef
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796182689-0-0-ce30c2902fee5364f69cbf408f1a2067
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/shandong-taiyao-480fd6.png" group-title="[LIVE 09:00 WIB 02/12/26] Shandong Taiyao vs Jiangsu Xuanyuan | Server 1",[LIVE 09:00 WIB 02/12/26] Shandong Taiyao vs Jiangsu Xuanyuan | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjot5ZbF34Hybfdv.m3u8?txSecret=59e9d5837843731a5aab71fedace58dc&txTime=6B102CD3
+https://live.cds78y11d.org/live/sd-6Mxjot5ZbF34Hybfdv.m3u8?txSecret=503187cb866fd275728b59426a4ab03a&txTime=6B102D87
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangjiang-zhaixing-ec75aa.png" group-title="[LIVE 09:00 WIB 02/12/26] Yangjiang Zhaixing vs Nantong Luohua | Server 1",[LIVE 09:00 WIB 02/12/26] Yangjiang Zhaixing vs Nantong Luohua | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjot5ZbMdVuR5R6c.m3u8?txSecret=ae9fd379d557c2944e323785241462a2&txTime=6B102CD3
+https://live.cds78y11d.org/live/sd-6Mxjot5ZbMdVuR5R6c.m3u8?txSecret=74e9818e15ba235bc4188e385a06b2b0&txTime=6B102D87
