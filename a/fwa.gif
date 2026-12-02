@@ -324,10 +324,15 @@ https://play.aarray.cn/rrty/sd-1-4557645_gqzm.m3u8?auth_key=1796243487-0-0-317de
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/grrraaqqqa.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Eintracht Frankfurt vs Borussia Dortmund",Eintracht Frankfurt vs Borussia Dortmund - 02/12/2026 02:45
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Eintracht Frankfurt vs Borussia Dortmund --- CH 1",Eintracht Frankfurt vs Borussia Dortmund --- CH 1 - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/grrraaqqqaqqq.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Eintracht Frankfurt vs Borussia Dortmund --- CH 2",Eintracht Frankfurt vs Borussia Dortmund --- CH 2 - 02/12/2026 02:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://play.aarray.cn/rrty/sd-1-4664524_gqzm.m3u8?auth_key=1796243486-0-0-a198b5cc650522d03fa0e720c82b16e7&token=92b626a5801c7309&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Bochum vs Augsburg",Bochum vs Augsburg - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
