@@ -1,6 +1,12 @@
 #EXTM3U
+#EXTINF:0,tvg-name="Bayer 04 Leverkusen vs RB Leipzig - DFB Pokal [LIVE] (1-0) 00:00 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/dde60194018144009e079fc9c0af9090.png" group-title="live camelia vip [tes]",Bayer 04 Leverkusen vs RB Leipzig - DFB Pokal [LIVE] (1-0) 00:00 WIB 03-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568363_jw2r09h5l0xwrz8.m3u8?txSecret=e3f6a5dfae85af5b015865afe0d80a26&txTime=6B10580B&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
 #EXTINF:0,tvg-name="1. FC Kaiserslautern vs SC Freiburg - DFB Pokal [LIVE] (0-0) 00:00 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/5d8b2f958223b59ec464a63215087764.png" group-title="live camelia vip [tes]",1. FC Kaiserslautern vs SC Freiburg - DFB Pokal [LIVE] (0-0) 00:00 WIB 03-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_318q66h8ogvoqo9.m3u8?txSecret=f4a602f9153ecd5aa68089fb9d91b14f&txTime=6B105718&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568347_318q66h8ogvoqo9.m3u8?txSecret=dcd76b82d7c2c5e0ec050e8253f15611&txTime=6B10580B&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
