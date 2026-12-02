@@ -3,16 +3,22 @@
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551404_vjxm8ghe6x33r6o_md.m3u8?txSecret=029d551046457ad06564fa0ac03c2e88&txTime=6B1074A6&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Hull City vs Nottingham Forest - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="live camelia vip [tes]",Hull City vs Nottingham Forest - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568345_n54qllhny68xqvy_md.m3u8?txSecret=b16d86ebf0b9b0e5d3e0b9073d67e2fb&txTime=6B1074A6&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551404_vjxm8ghe6x33r6o_md.m3u8?txSecret=043b02815666282d0e57963f460a4d44&txTime=6B1075B0&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Chelsea vs Crystal Palace - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/e498984443da45129524c96731153e82.png" group-title="live camelia vip [tes]",Chelsea vs Crystal Palace - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551405_8yomo4h1jo2pq0j_md.m3u8?txSecret=a18714a3ccbef466ec1df59a5f5aad7a&txTime=6B1074A6&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551405_8yomo4h1jo2pq0j_md.m3u8?txSecret=30b818dc15a910c2e2ff5f342bd003e8&txTime=6B1075B0&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Liverpool vs Sunderland - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/b3df4496e857030cbd50532969bad9a6.png" group-title="live camelia vip [tes]",Liverpool vs Sunderland - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12385000_1l4rjnh9p0xem7v_md.m3u8?txSecret=8f188e51ccfa2f6b38b18e9c6737ac99&txTime=6B1075B0&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Hull City vs Nottingham Forest - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="live camelia vip [tes]",Hull City vs Nottingham Forest - Premier League [LIVE] (0-0) 02:30 WIB 03-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568345_n54qllhny68xqvy_md.m3u8?txSecret=b79de265d6d7ddb76ccd53be077210a0&txTime=6B1075B0&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
