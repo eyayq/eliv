@@ -71,7 +71,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [HD] | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [HD] | 03-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [HD] | Video 1 | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [HD] | Video 1 | 03-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -79,7 +79,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [Deutsch] [HD] | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [Deutsch] [HD] | 03-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [HD] | Video 2 | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [HD] | Video 2 | 03-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [Deutsch] [HD] | Video 1 | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [Deutsch] [HD] | Video 1 | 03-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -87,6 +95,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [Deutsch] [HD] | Video 2 | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [Deutsch] [HD] | Video 2 | 03-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Real Sociedad vs Real Madrid [Português] [HD] | 03-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Real Sociedad vs Real Madrid [Português] [HD] | 03-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -231,3 +247,747 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Español] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Español] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Español] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Español] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Deutsch] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Chelsea vs Crystal Palace [Italiano] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dac20cce7c6e65aaf21406acc75a465c:2057bbb7595bac88e2c95d1e9b9e3a6a
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hull City vs Nottingham Forest [HD] | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hull City vs Nottingham Forest [HD] | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hull City vs Nottingham Forest | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hull City vs Nottingham Forest | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hull City vs Nottingham Forest [Español] | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hull City vs Nottingham Forest [Español] | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Italiano] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Italiano] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Italiano] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Italiano] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Español] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Español] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Español] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Español] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Deutsch] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Italiano] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Italiano] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Liverpool vs Sunderland [Italiano] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Liverpool vs Sunderland [Italiano] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Español] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Español] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Français] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Français] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Français] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Français] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Italiano] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Italiano] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Italiano] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Italiano] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Português] [HD] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Español] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Español] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Español] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Español] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Deutsch] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Français] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Français] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Français] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Français] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Italiano] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Italiano] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Italiano] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Italiano] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Português] | Video 1 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Português] | Video 1 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Manchester City vs Leeds United [Português] | Video 2 | 03-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Manchester City vs Leeds United [Português] | Video 2 | 03-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ca8dd4f3dc4d0043360a44fa858a2c4:34fe0a4e527f7ecd678c1e40e094b1c6
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
