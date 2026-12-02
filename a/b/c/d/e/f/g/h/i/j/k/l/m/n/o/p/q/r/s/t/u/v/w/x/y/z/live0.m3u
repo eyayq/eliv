@@ -1,22 +1,16 @@
 #EXTM3U
-# ⏰ Latest Updated: 11:57:23 WIB 02-12-2026
-# 🔄 Total Channels: 882
+# ⏰ Latest Updated: 12:01:32 WIB 02-12-2026
+# 🔄 Total Channels: 880
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:57:23 WIB 02-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:01:32 WIB 02-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://shorter.me/uSWbs" group-title="LIVE EVENT",17:00 WIB Viettel vs Persib
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://nontonlagi.rctiplus.id/abvia/jualan/manifest720.m3u8
 #EXTINF:-1 tvg-logo="https://shorter.me/yDHTs" group-title="LIVE EVENT",17:00 WIB Cheonan Skywalkers vs Busan OK Savings Bank Okman
 https://nvelop-livecloud.pstatic.net/chzzk/lip2_kr/cflexnmss2u0002/k10vkxhqdhgy9q73cexyonbb1hl14uw38hsn/b1icviojnrcu0vne2acsfjzhl14uw38c3f_hls_playlist.m3u8?hdnts=st=1796205145~exp=1796266355~acl=*/k10vkxhqdhgy9q73cexyonbb1hl14uw38hsn/*~hmac=348ea746ddf27cae080ff74bb37421aeeb1e46c81c2147acfdc92f65bcf19b83
-#EXTINF:-1 tvg-logo="https://shorter.me/yDHTs" group-title="LIVE EVENT",17:00 WIB Korea Expressway (W) vs KGC Daejeon (W)
-https://livecloud.pstatic.net/chzzk/lip2_kr/cflexnmss2u0008/zjx7tjjrspjievtsebpfqvakp7554nb5iv72/uclz9hl5inlfeozkjobotbz7554nb5isbv_hls_playlist.m3u8?hdnts=st=1796205041~exp=1796266251~acl=*/zjx7tjjrspjievtsebpfqvakp7554nb5iv72/*~hmac=d8ff0d9f7613a9289e948c724b30c0e2c1dab8e399809b6c736b2b4a9dbff7bc
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9XL0JXX01FRElBWF9BVklGX01FQVNVUkVNRU5UXzEzMDY2OTYtVDQvaW1hZ2VzL1MvbGUtdGFyZ2V0LWltYWdlcy1wcm9kL2Ftem4xLmR2Lmd0aS4xOTMxM2Y4OS1jNWZhLTRhOWMtOTM2NS0zNjc4YzA2YmJhNTgvMTUvQk9YQVJULTE2WDkvZW4tVVMuX1VSMTkyMC0xMDgwX0NMcyU3QzE5MjAtMTA4MCU3Qy9HL2J1bmRsZS9Cb3R0b21SaWdodENhcmRHcmFkaWVudDE2eDkucG5nLS9HLzAxL2RpZ2l0YWwvdmlkZW8vbWVyY2gvc3Vicy9iZW5lZml0LWlkL3Mtei93aWxsb3d0di9sb2dvcy9jaGFubmVscy1sb2dvLXdoaXRlLXN0YWNrZWQucG5nJTdDMC0wLTE5MjAtMTA4MCswLTAtMTkyMC0xMDgwKzE3MjQtODg1LTExNy0xMTdfa3ZlYmVkMzZlNzhlYWEwMzMwZjIwMGJiNjA0NWE1MmFjYV9TWDYyNF9GTWpwZ18uanBlZw" group-title="Live Event: Prime Sports",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
