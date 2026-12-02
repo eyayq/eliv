@@ -184,6 +184,21 @@ http://193.47.62.41/hls/BBBBAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/BBBBAA.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Snooker UK Championship --- Table 1",Snooker UK Championship --- Table 1 - 02/12/2026 02:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/SASASAAQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Snooker UK Championship --- Table 2",Snooker UK Championship --- Table 2 - 02/12/2026 02:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/SASASAAQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1100735945916248064/hFs16Vt6_400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Eindhoven FC vs Quick Boys",Eindhoven FC vs Quick Boys - 02/12/2026 02:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/fiiia.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Zamora vs Valladolid",Zamora vs Valladolid - 02/12/2026 02:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -213,11 +228,6 @@ http://193.47.62.41/hls/fiiiaaa.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/fiiiaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1100735945916248064/hFs16Vt6_400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Eindhoven FC vs Quick Boys",Eindhoven FC vs Quick Boys - 02/12/2026 02:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/fiiia.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2098622913641414665/OqB33HYM_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Always Ready vs Blooming",Always Ready vs Blooming - 02/12/2026 02:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
