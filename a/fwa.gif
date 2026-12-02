@@ -44,7 +44,7 @@ http://193.47.62.41/hls/QRRR.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://www.rtmpcdn.com/live/526f2778-f59b-4b0d-a782-6300e6a4307c.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="live & nantikan" tvg-name="Kahramanmaras Spor vs Erzurumspor",Kahramanmaras Spor vs Erzurumspor - 01/12/2026 17:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="live & nantikan" tvg-name="Turkey Cup Simulcast",Turkey Cup Simulcast - 01/12/2026 17:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/GMMMAAA.m3u8
@@ -59,7 +59,17 @@ http://193.47.62.55/hls/vavavava.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/vavavavaq.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="live & nantikan" tvg-name="Batman Petrolspor vs Yesilyurt Belediyespor",Batman Petrolspor vs Yesilyurt Belediyespor - 01/12/2026 17:30
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1546980409699102720/gU1veo3__400x400.jpg" group-title="live & nantikan" tvg-name="Migori vs 3K FC",Migori vs 3K FC - 01/12/2026 18:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/JUJUJU.m3u8
+http://193.47.62.41/hls/G666AA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/840207581444464640/O24jzJBh_400x400.jpg" group-title="live & nantikan" tvg-name="Dynamo Kyiv vs Livyi Bereg",Dynamo Kyiv vs Livyi Bereg - 01/12/2026 18:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/G666A.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="live & nantikan" tvg-name="Mashal Muborak vs Neftchi Fargona",Mashal Muborak vs Neftchi Fargona - 01/12/2026 18:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/G666.m3u8
