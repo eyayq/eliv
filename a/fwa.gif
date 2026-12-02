@@ -109,10 +109,15 @@ http://193.47.62.41/hls/QUUUAAQQAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/QUUUAAQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Phoenix Suns vs Los Angeles Clippers",Phoenix Suns vs Los Angeles Clippers - 01/12/2026 09:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Phoenix Suns vs Los Angeles Clippers --- CH 1",Phoenix Suns vs Los Angeles Clippers --- CH 1 - 01/12/2026 09:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.59/hls/KIKIKIQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan" tvg-name="Phoenix Suns vs Los Angeles Clippers --- CH 2",Phoenix Suns vs Los Angeles Clippers --- CH 2 - 01/12/2026 09:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://www.rtmpcdn.com/live/8214a731-d0d5-44e6-8aea-230ce748ef0b.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan" tvg-name="Seattle Kraken vs Dallas Stars",Seattle Kraken vs Dallas Stars - 01/12/2026 09:40
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
