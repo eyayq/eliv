@@ -1,92 +1,92 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [10.39 WIB 02/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [10.43 WIB 02/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1648394" tvg-logo="https://media.api-sports.io/football/leagues/1250.png" group-title="[UPCOMING 4j 50m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC",[UPCOMING 4j 50m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC (HD1)
+#EXTINF:-1 tvg-id="1648394" tvg-logo="https://media.api-sports.io/football/leagues/1250.png" group-title="[UPCOMING 4j 46m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC",[UPCOMING 4j 46m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1648394" tvg-logo="https://media.api-sports.io/football/leagues/1250.png" group-title="[UPCOMING 4j 50m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC",[UPCOMING 4j 50m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC (HD2)
+#EXTINF:-1 tvg-id="1648394" tvg-logo="https://media.api-sports.io/football/leagues/1250.png" group-title="[UPCOMING 4j 46m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC",[UPCOMING 4j 46m 15:30 WIB 02/12/26] Pesik Kuningan vs Persikad Depok FC (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1629997" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 6j 20m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka",[UPCOMING 6j 20m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka (HD1)
+#EXTINF:-1 tvg-id="1629997" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 6j 16m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka",[UPCOMING 6j 16m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1629997" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 6j 20m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka",[UPCOMING 6j 20m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka (HD2)
+#EXTINF:-1 tvg-id="1629997" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 6j 16m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka",[UPCOMING 6j 16m 17:00 WIB 02/12/26] Jeonbuk Motors vs Gamba Osaka (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1635030" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 6j 20m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh",[UPCOMING 6j 20m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (HD1)
+#EXTINF:-1 tvg-id="1635030" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 6j 16m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh",[UPCOMING 6j 16m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1635030" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 6j 20m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh",[UPCOMING 6j 20m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (HD2)
+#EXTINF:-1 tvg-id="1635030" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 6j 16m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh",[UPCOMING 6j 16m 17:00 WIB 02/12/26] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1637496" tvg-logo="https://media.chuoichientv.net/media/20251115_115647_2d8873ff.png" group-title="[UPCOMING 6j 20m 17:00 WIB 02/12/26] Viettel vs Persib Bandung",[UPCOMING 6j 20m 17:00 WIB 02/12/26] Viettel vs Persib Bandung (HD1)
+#EXTINF:-1 tvg-id="1637496" tvg-logo="https://media.chuoichientv.net/media/20251115_115647_2d8873ff.png" group-title="[UPCOMING 6j 16m 17:00 WIB 02/12/26] Viettel vs Persib Bandung",[UPCOMING 6j 16m 17:00 WIB 02/12/26] Viettel vs Persib Bandung (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1637496" tvg-logo="https://media.chuoichientv.net/media/20251115_115647_2d8873ff.png" group-title="[UPCOMING 6j 20m 17:00 WIB 02/12/26] Viettel vs Persib Bandung",[UPCOMING 6j 20m 17:00 WIB 02/12/26] Viettel vs Persib Bandung (HD2)
+#EXTINF:-1 tvg-id="1637496" tvg-logo="https://media.chuoichientv.net/media/20251115_115647_2d8873ff.png" group-title="[UPCOMING 6j 16m 17:00 WIB 02/12/26] Viettel vs Persib Bandung",[UPCOMING 6j 16m 17:00 WIB 02/12/26] Viettel vs Persib Bandung (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1635031" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 7j 20m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh",[UPCOMING 7j 20m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh (HD1)
+#EXTINF:-1 tvg-id="1635031" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 7j 16m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh",[UPCOMING 7j 16m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1635031" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 7j 20m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh",[UPCOMING 7j 20m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh (HD2)
+#EXTINF:-1 tvg-id="1635031" tvg-logo="https://media.chuoichientv.net/media/20251115_115933_f82a4e9f.png" group-title="[UPCOMING 7j 16m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh",[UPCOMING 7j 16m 18:00 WIB 02/12/26] Quy Nhơn FC vs Becamex Hồ Chí Minh (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1629998" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 8j 35m 19:15 WIB 02/12/26] Port FC vs Kashima",[UPCOMING 8j 35m 19:15 WIB 02/12/26] Port FC vs Kashima (HD1)
+#EXTINF:-1 tvg-id="1629998" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 8j 31m 19:15 WIB 02/12/26] Port FC vs Kashima",[UPCOMING 8j 31m 19:15 WIB 02/12/26] Port FC vs Kashima (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1629998" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 8j 35m 19:15 WIB 02/12/26] Port FC vs Kashima",[UPCOMING 8j 35m 19:15 WIB 02/12/26] Port FC vs Kashima (HD2)
+#EXTINF:-1 tvg-id="1629998" tvg-logo="https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png" group-title="[UPCOMING 8j 31m 19:15 WIB 02/12/26] Port FC vs Kashima",[UPCOMING 8j 31m 19:15 WIB 02/12/26] Port FC vs Kashima (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1648058" tvg-logo="https://media.chuoichientv.net/media/20251115_115853_8f760790.png" group-title="[UPCOMING 12j 20m 23:00 WIB 02/12/26] Zlin vs Plzen",[UPCOMING 12j 20m 23:00 WIB 02/12/26] Zlin vs Plzen (HD1)
+#EXTINF:-1 tvg-id="1648058" tvg-logo="https://media.chuoichientv.net/media/20251115_115853_8f760790.png" group-title="[UPCOMING 12j 16m 23:00 WIB 02/12/26] Zlin vs Plzen",[UPCOMING 12j 16m 23:00 WIB 02/12/26] Zlin vs Plzen (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1648058" tvg-logo="https://media.chuoichientv.net/media/20251115_115853_8f760790.png" group-title="[UPCOMING 12j 20m 23:00 WIB 02/12/26] Zlin vs Plzen",[UPCOMING 12j 20m 23:00 WIB 02/12/26] Zlin vs Plzen (HD2)
+#EXTINF:-1 tvg-id="1648058" tvg-logo="https://media.chuoichientv.net/media/20251115_115853_8f760790.png" group-title="[UPCOMING 12j 16m 23:00 WIB 02/12/26] Zlin vs Plzen",[UPCOMING 12j 16m 23:00 WIB 02/12/26] Zlin vs Plzen (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557490" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 15j 50m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace",[UPCOMING 15j 50m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace (HD1)
+#EXTINF:-1 tvg-id="1557490" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 15j 46m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace",[UPCOMING 15j 46m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1557490" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 15j 50m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace",[UPCOMING 15j 50m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace (HD2)
+#EXTINF:-1 tvg-id="1557490" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 15j 46m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace",[UPCOMING 15j 46m 02:30 WIB 03/12/26] Chelsea vs Crystal Palace (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557487" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 16j 35m 03:15 WIB 03/12/26] Aston Villa vs Everton",[UPCOMING 16j 35m 03:15 WIB 03/12/26] Aston Villa vs Everton (HD1)
+#EXTINF:-1 tvg-id="1557487" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 16j 31m 03:15 WIB 03/12/26] Aston Villa vs Everton",[UPCOMING 16j 31m 03:15 WIB 03/12/26] Aston Villa vs Everton (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1557487" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 16j 35m 03:15 WIB 03/12/26] Aston Villa vs Everton",[UPCOMING 16j 35m 03:15 WIB 03/12/26] Aston Villa vs Everton (HD2)
+#EXTINF:-1 tvg-id="1557487" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 16j 31m 03:15 WIB 03/12/26] Aston Villa vs Everton",[UPCOMING 16j 31m 03:15 WIB 03/12/26] Aston Villa vs Everton (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
