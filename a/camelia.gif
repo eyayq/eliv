@@ -1,42 +1,42 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FC Neftci Baku vs Safa Baku - Azerbaijan Cup [UPC] (1-0) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/2d9ea2234c3ada82b3d0355791c45669.png" group-title="live camelia vip [tes]",FC Neftci Baku vs Safa Baku - Azerbaijan Cup [UPC] (1-0) 19:00 WIB 02-12-2026
+#EXTINF:0,tvg-name="BSK Banja Luka vs NK Siroki Brijeg - Bosnia and Herzegovina Premier League [FT] (1-0) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/1a2f05327ec2b4d5eb57eefe4bcdeada.png" group-title="live camelia vip [tes]",BSK Banja Luka vs NK Siroki Brijeg - Bosnia and Herzegovina Premier League [FT] (1-0) 19:00 WIB 02-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoYZ3v1rV8brJvs.m3u8?txSecret=0f16fa39304909f23bdb7d3b49328361&txTime=6B10197F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjJwy3JXdJWvUqaX.m3u8?txSecret=ea45a24397891f87897e9d561575e97e&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Neftci Baku vs Safa Baku - Azerbaijan Cup [FT] (1-0) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/2d9ea2234c3ada82b3d0355791c45669.png" group-title="live camelia vip [tes]",FC Neftci Baku vs Safa Baku - Azerbaijan Cup [FT] (1-0) 19:00 WIB 02-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjoYZ3v1rV8brJvs.m3u8?txSecret=9891c48c5f583f986ee3015c761d21d9&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Slavonija Pozega vs Hajduk Split - Croatian Cup [FT] (0-3) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/b84649478a04b2f48b3ba79eb19a34c6.png" group-title="live camelia vip [tes]",Slavonija Pozega vs Hajduk Split - Croatian Cup [FT] (0-3) 19:00 WIB 02-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjZfgQPNQKbahy4b.m3u8?txSecret=ecdeb1d30dd2ecd848b49d152b09e29b&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="FK Gilan Gabala vs Shahdagh Qusar - Azerbaijan Cup [FT] (1-0) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/01b36d0eae3771391455661b45834805.jpg" group-title="live camelia vip [tes]",FK Gilan Gabala vs Shahdagh Qusar - Azerbaijan Cup [FT] (1-0) 19:00 WIB 02-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoYZ3v8Svk3L4PZ.m3u8?txSecret=6fb544ddb2a05555afa8735c37e12250&txTime=6B101980&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoYZ3v8Svk3L4PZ.m3u8?txSecret=f86d5610e7037d6576f20a0cfa4afea7&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Slavonija Pozega vs Hajduk Split - Croatian Cup [FT] (0-2) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/b84649478a04b2f48b3ba79eb19a34c6.png" group-title="live camelia vip [tes]",Slavonija Pozega vs Hajduk Split - Croatian Cup [FT] (0-2) 19:00 WIB 02-12-2026
+#EXTINF:0,tvg-name="Port FC vs Kashima Antlers - AFC Champions League Elite [UPC] (0-0) 19:15 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="live camelia vip [tes]",Port FC vs Kashima Antlers - AFC Champions League Elite [UPC] (0-0) 19:15 WIB 02-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZfgQPNQKbahy4b.m3u8?txSecret=9ff3ec3058433f77b5ada2c8042fc9d2&txTime=6B10197F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="BSK Banja Luka vs NK Siroki Brijeg - Bosnia and Herzegovina Premier League [FT] (1-0) 19:00 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/1a2f05327ec2b4d5eb57eefe4bcdeada.png" group-title="live camelia vip [tes]",BSK Banja Luka vs NK Siroki Brijeg - Bosnia and Herzegovina Premier League [FT] (1-0) 19:00 WIB 02-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjJwy3JXdJWvUqaX.m3u8?txSecret=600232cfc25cddebcf2b555669d135c2&txTime=6B101980&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Port FC vs Kashima Antlers - AFC Champions League Elite [LIVE] (0-0) 19:15 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="live camelia vip [tes]",Port FC vs Kashima Antlers - AFC Champions League Elite [LIVE] (0-0) 19:15 WIB 02-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4TDDGrCbKKM8ST.m3u8?txSecret=0528cb412181984cbb3f712ec8d1f422&txTime=6B10197F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4TDDGrCbKKM8ST.m3u8?txSecret=d47d076145e1e72966261fe294b70280&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="KF Laci vs FC Dinamo City - Albanian Super league [LIVE] (1-0) 19:30 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/8ead3f356012e9bb657e2e77eb4d4f96.png" group-title="live camelia vip [tes]",KF Laci vs FC Dinamo City - Albanian Super league [LIVE] (1-0) 19:30 WIB 02-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6s4Qi4Aovx7Jdu.m3u8?txSecret=c27d99987312db65dbeefdacf8447553&txTime=6B10197F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6s4Qi4Aovx7Jdu.m3u8?txSecret=a20dc12f969473c7a4bca7de0328c0b8&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Brabrand vs Aarhus AGF - Danish Cup [LIVE] (1-2) 19:30 WIB 02-12-2026" tvg-logo="https://img.thesports.com/football/team/2a0ee4bb9a8ac3e6268fbe6bc2710314.png" group-title="live camelia vip [tes]",Brabrand vs Aarhus AGF - Danish Cup [LIVE] (1-2) 19:30 WIB 02-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoYZ3v6FSsZW9Ef.m3u8?txSecret=3fef4cc7ef10964a854e15ee121867f8&txTime=6B101980&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoYZ3v6FSsZW9Ef.m3u8?txSecret=8ae4c0b8e837cb94fafd815a650d2e7f&txTime=6B101A74&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
