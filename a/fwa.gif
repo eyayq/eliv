@@ -149,15 +149,25 @@ http://193.47.62.44/hls/neeeqAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/neeeqA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Kaiserslautern vs Freiburg",FC Kaiserslautern vs Freiburg - 02/12/2026 00:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Kaiserslautern vs Freiburg --- CH 1",FC Kaiserslautern vs Freiburg --- CH 1 - 02/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/7UUUAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Bayer Leverkusen vs RB Leipzig",Bayer Leverkusen vs RB Leipzig - 02/12/2026 00:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Kaiserslautern vs Freiburg --- CH 2",FC Kaiserslautern vs Freiburg --- CH 2 - 02/12/2026 00:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://www.rtmpcdn.com/live/6745ed8c-f57b-4798-b53b-d94bb8e70247.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Bayer Leverkusen vs RB Leipzig --- CH 1",Bayer Leverkusen vs RB Leipzig --- CH 1 - 02/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/7UUUA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Bayer Leverkusen vs RB Leipzig --- CH 2",Bayer Leverkusen vs RB Leipzig --- CH 2 - 02/12/2026 00:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://www.rtmpcdn.com/live/85cfa1cf-92f3-4b6b-8019-b7545ed81814.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2072189899344613376/DeGLZ4Il_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Odra Opole vs Ruch Chorzow",Odra Opole vs Ruch Chorzow - 02/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
