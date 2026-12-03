@@ -119,6 +119,11 @@ http://193.47.62.59/hls/KKKKA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/jtttaaaqqqq.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018292396694372354/nBdWXvtu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="AEL vs Zrinjski Mostar",AEL vs Zrinjski Mostar - 02/12/2026 00:15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/KIKIKIAAQQa.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/793023578895548416/ZQISsJe_.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Golf Hero World Challenge",Golf Hero World Challenge - 02/12/2026 00:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
