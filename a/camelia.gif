@@ -1,12 +1,18 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Tottenham Hotspur vs Fulham - Premier League [FT] (1-1) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="live camelia vip [tes]",Tottenham Hotspur vs Fulham - Premier League [FT] (1-1) 03:00 WIB 04-12-2026
+#EXTINF:0,tvg-name="Coquimbo Unido vs Universidad de Chile - Chilean Cup [UPC] (0-1) 04:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/e62f69a9de87796972eb59d19c27e59c.png" group-title="live camelia vip [tes]",Coquimbo Unido vs Universidad de Chile - Chilean Cup [UPC] (0-1) 04:00 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551406_dn1m1ghldz3lmoe_md.m3u8?txSecret=4f5c8874b2289fca63e6403f83e999a9&txTime=6B11E66D&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVFs3vPj479xoR.m3u8?txSecret=62a742791469bacbdc3488a6e341bebe&txTime=6B11E771&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Juventus vs Sassuolo - Coppa Italia [FT] (2-1) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png" group-title="live camelia vip [tes]",Juventus vs Sassuolo - Coppa Italia [FT] (2-1) 03:00 WIB 04-12-2026
+#EXTINF:0,tvg-name="Deportivo San Pedro vs Deportivo Mixco - Guatemala Liga Nacional [UPC] (1-0) 04:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/ed0464386ae3c5c4c6a47088011722ad.png" group-title="live camelia vip [tes]",Deportivo San Pedro vs Deportivo Mixco - Guatemala Liga Nacional [UPC] (1-0) 04:00 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_vjxm8gheyk25r6o_md.m3u8?txSecret=65bb9591d1da4c1288c6925da52722f7&txTime=6B11E66D&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot1tL9QK5wi4ej.m3u8?txSecret=0894d8dd7ea8835edbb6e62050869a27&txTime=6B11E771&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Independiente Reserves vs Boca Juniors Reserves - Argentine Reserve League [LIVE] (0-1) 04:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/591cd3c2ab45ee154bada8fba71e55aa.png" group-title="live camelia vip [tes]",Independiente Reserves vs Boca Juniors Reserves - Argentine Reserve League [LIVE] (0-1) 04:30 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot19Lr8mtYHxb1.m3u8?txSecret=8be0bd2902c00c13424ede64376fceb9&txTime=6B11E771&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
