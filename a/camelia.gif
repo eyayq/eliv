@@ -1,30 +1,24 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Gornik Leczna vs Wisla Plock - Polish Cup [FT] (2-3) 18:00 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/6e439947a099fe7afb6f67968dd48ac2.png" group-title="live camelia vip [tes]",Gornik Leczna vs Wisla Plock - Polish Cup [FT] (2-3) 18:00 WIB 03-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk49gkRbMhCz7Qf9.m3u8?txSecret=e8872b7876b85d72f1909b0c733c372f&txTime=6B11677A&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Semen Padang vs PSPS Riau - IDN LC [UPC] (0-0) 19:00 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/9e3f239ce165426aad6cbcd64b7679da.png" group-title="live camelia vip [tes]",Semen Padang vs PSPS Riau - IDN LC [UPC] (0-0) 19:00 WIB 03-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk4GC2GLkZ8PcGwq.m3u8?txSecret=fd856bce535ecbd75fdfc3a696ba9dce&txTime=6B11677A&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Kitchee vs Kuching City FC - AFC Champions League Two [LIVE] (0-0) 19:15 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/8d9561a580262bbe28642af67c42cf83.png" group-title="live camelia vip [tes]",Kitchee vs Kuching City FC - AFC Champions League Two [LIVE] (0-0) 19:15 WIB 03-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4TBiJADsh332Ab.m3u8?txSecret=890a8183810bcb82a511528696756040&txTime=6B11677A&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk4GC2GLkZ8PcGwq.m3u8?txSecret=4507d8a98c779dac471ae8abb80431c6&txTime=6B116873&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Phnom Penh Crown FC vs Gangwon FC - AFC Champions League Two [LIVE] (0-1) 19:15 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/03dd1707147dbd5897a8dcae40991e2c.png" group-title="live camelia vip [tes]",Phnom Penh Crown FC vs Gangwon FC - AFC Champions League Two [LIVE] (0-1) 19:15 WIB 03-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4TBiJEcqRzgrUP.m3u8?txSecret=a7bdd775921a8c131ac97e9e1afe7544&txTime=6B11677A&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4TBiJEcqRzgrUP.m3u8?txSecret=7f4d407772dad842c89aec784d432e0e&txTime=6B116873&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Kitchee vs Kuching City FC - AFC Champions League Two [LIVE] (0-0) 19:15 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/8d9561a580262bbe28642af67c42cf83.png" group-title="live camelia vip [tes]",Kitchee vs Kuching City FC - AFC Champions League Two [LIVE] (0-0) 19:15 WIB 03-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxj4TBiJADsh332Ab.m3u8?txSecret=7b99dd23d7b0bbfd145d8c4f18a67ca0&txTime=6B116873&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Al Wahda(UAE) vs Al-Wasl SC - United Arab Emirates Adnoc Pro-League [LIVE] (0-0) 19:45 WIB 03-12-2026" tvg-logo="https://img.thesports.com/football/team/21da55d164e80f29bdfd9f8cef55a76b.png" group-title="live camelia vip [tes]",Al Wahda(UAE) vs Al-Wasl SC - United Arab Emirates Adnoc Pro-League [LIVE] (0-0) 19:45 WIB 03-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK1E3NzpYymeSc7.m3u8?txSecret=3a1398f46a9dc3afbf4d1eb5eafb6638&txTime=6B11677A&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjK1E3NzpYymeSc7.m3u8?txSecret=990c967663115c844cc14fbd2029cd8c&txTime=6B116873&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
