@@ -1,18 +1,18 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Juventus vs Sassuolo - Coppa Italia [LIVE] (1-0) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png" group-title="live camelia vip [tes]",Juventus vs Sassuolo - Coppa Italia [LIVE] (1-0) 03:00 WIB 04-12-2026
+#EXTINF:0,tvg-name="Tottenham Hotspur vs Fulham - Premier League [LIVE] (0-1) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="live camelia vip [tes]",Tottenham Hotspur vs Fulham - Premier League [LIVE] (0-1) 03:00 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_vjxm8gheyk25r6o.m3u8?txSecret=81ee92dc7e3556f1932a669349917773&txTime=6B11CFCB&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551406_dn1m1ghldz3lmoe_md.m3u8?txSecret=c1c041c14749c93baeef2a8ea220ff69&txTime=6B11D0C7&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Juventus vs Sassuolo - Coppa Italia [LIVE] (1-1) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png" group-title="live camelia vip [tes]",Juventus vs Sassuolo - Coppa Italia [LIVE] (1-1) 03:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568347_vjxm8gheyk25r6o.m3u8?txSecret=b2b3038009e8b8148389ed41de1ace9c&txTime=6B11D0C7&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="AFC Ajax vs Den Bosch - Netherlands KNVB Cup [LIVE] (0-0) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/187929503752357480bce47813a9741f.png" group-title="live camelia vip [tes]",AFC Ajax vs Den Bosch - Netherlands KNVB Cup [LIVE] (0-0) 03:00 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551404_y0or5jh9lzknqwz.m3u8?txSecret=5aa766bb8227d34c31d20ff7560f89f2&txTime=6B11CFCB&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Tottenham Hotspur vs Fulham - Premier League [LIVE] (0-0) 03:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="live camelia vip [tes]",Tottenham Hotspur vs Fulham - Premier League [LIVE] (0-0) 03:00 WIB 04-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551406_dn1m1ghldz3lmoe_md.m3u8?txSecret=7f17653a52bd5f31028fe350db21f8d2&txTime=6B11CFCB&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551404_y0or5jh9lzknqwz.m3u8?txSecret=8183b8c81ea42d5b7cf5c89fd5f6edb3&txTime=6B11D0C7&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
