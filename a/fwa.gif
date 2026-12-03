@@ -4,16 +4,6 @@
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/vavavavaq.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Omonia vs Pafos",Omonia vs Pafos - 02/12/2026 00:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.59/hls/KKKKAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Krasava vs Nea Salamis",Krasava vs Nea Salamis - 02/12/2026 00:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.59/hls/KKKKA.m3u8
-
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1673315739833364480/Pv1mGpOB_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Rijeka vs Dinamo Zagreb",Rijeka vs Dinamo Zagreb - 02/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
