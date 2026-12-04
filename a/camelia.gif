@@ -1,6 +1,60 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Bhayangkara Presisi Indonesia FC vs Persija Jakarta - Liga 1 [FT] (0-0) 19:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/837cf9a178940067578b7343018e003a.png" group-title="live camelia vip [tes]",Bhayangkara Presisi Indonesia FC vs Persija Jakarta - Liga 1 [FT] (0-0) 19:00 WIB 04-12-2026
+#EXTINF:0,tvg-name="Neom SC vs Al Kholood - Saudi Pro League [FT] (0-1) 19:40 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/e5516d35314acec9169f33834a199842.png" group-title="live camelia vip [tes]",Neom SC vs Al Kholood - Saudi Pro League [FT] (0-1) 19:40 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551404_x7lm7phj1ywpm2w_md.m3u8?txSecret=515ac706b6752fef5be8d97f1a72b9e6&txTime=6B12C6A2&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwarmCiz3i1SBCQej.m3u8?txSecret=55b9be83431beb390fd74898425f38c5&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ajman vs Dubai United - United Arab Emirates Adnoc Pro-League [FT] (1-1) 19:45 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="live camelia vip [tes]",Ajman vs Dubai United - United Arab Emirates Adnoc Pro-League [FT] (1-1) 19:45 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjK1E3P5DWijJGuu.m3u8?txSecret=2ac33d1d8dae7a2a8a086981acc4b7ae&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Al Khaleej vs Al Ittihad - Saudi Pro League [UPC] (1-1) 19:55 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/6d48cbd483dee74ed9aef387bb082d64.png" group-title="live camelia vip [tes]",Al Khaleej vs Al Ittihad - Saudi Pro League [UPC] (1-1) 19:55 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarmCiyw7ZpjifC3.m3u8?txSecret=0348506ea64c8ee7bcd23d14d4884d67&txTime=6B12C8A0&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Mali U17 vs Venezuela U17 - FIFA U17 World Cup [UPC] (2-0) 20:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/db7fa72bbe01029db8dbcfa06b9bf9b6.png" group-title="live camelia vip [tes]",Mali U17 vs Venezuela U17 - FIFA U17 World Cup [UPC] (2-0) 20:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot73EMq9LBnW3q.m3u8?txSecret=6fbd4f91d3e049ce74bff30dd2446cb5&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Al-Shahaniya Sports Club vs Al-Gharafa Sports Club - Qatar Stars League [UPC] (1-1) 20:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/d86556602af9974ced37e34b19f974fe.png" group-title="live camelia vip [tes]",Al-Shahaniya Sports Club vs Al-Gharafa Sports Club - Qatar Stars League [UPC] (1-1) 20:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjobp5AhLgD25W4F.m3u8?txSecret=80ae31c687431cb9398789ad4a65abdc&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ironi Modiin vs Hapoel Raanana - Israel Leumit League [UPC] (0-1) 20:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/bdf69c486a1262693c151f73ff9f4a3d.png" group-title="live camelia vip [tes]",Ironi Modiin vs Hapoel Raanana - Israel Leumit League [UPC] (0-1) 20:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq1rNyC4niXgJC7.m3u8?txSecret=37fd2bb080139f2f8a581966b80a757f&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ashdod MS vs Maccabi Ahi Nazareth - Israel Leumit League [UPC] (0-0) 20:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/a0fa07d4cd85aa708a6e887bbc55270e.png" group-title="live camelia vip [tes]",Ashdod MS vs Maccabi Ahi Nazareth - Israel Leumit League [UPC] (0-0) 20:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq1rNTpfPCiR4KH.m3u8?txSecret=05d573c0c30f4007507b6b7fee0df427&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Hapoel Kfar Saba vs Hapoel Akko - Israel Leumit League [UPC] (0-0) 20:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/e95c7637c80c7da5845b4a6f93e79f77.png" group-title="live camelia vip [tes]",Hapoel Kfar Saba vs Hapoel Akko - Israel Leumit League [UPC] (0-0) 20:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq1rNyEGGb1WDM1.m3u8?txSecret=c0726ae12fe0b281d2d7c0cdd3471a21&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Al-Ramtha SC vs Shabab Al Ordon - Jordan Premier League [UPC] (0-0) 20:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/c2e153d0aab300e5ef811234c98cdbe6.png" group-title="live camelia vip [tes]",Al-Ramtha SC vs Shabab Al Ordon - Jordan Premier League [UPC] (0-0) 20:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot18g7qgQDyMpj.m3u8?txSecret=0a435d58a426c90ac7223b524403f5e7&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Beroe Stara Zagora vs FK Chernomorets 1919 Burgas - Bulgarian Vtora Liga [LIVE] (0-2) 20:15 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/197710e96433ca507120d5fc3ebfbc58.png" group-title="live camelia vip [tes]",Beroe Stara Zagora vs FK Chernomorets 1919 Burgas - Bulgarian Vtora Liga [LIVE] (0-2) 20:15 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweKZC9AK4KJ3Ghef.m3u8?txSecret=9a09e61bfac2c0c3f557bbf5de8334b6&txTime=6B12C89F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
