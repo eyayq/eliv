@@ -79,10 +79,20 @@ https://tedesco.formaturamaxi.com.br/dep.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://tedesco.formaturamaxi.com.br/nba.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Louisiana Tech vs Georgia Southern",Louisiana Tech vs Georgia Southern - 04/12/2026 23:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin.formaturamaxi.com.br/ncaa2.m3u8
+
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="San Jose Sharks vs New York Islanders",San Jose Sharks vs New York Islanders - 04/12/2026 23:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://tedesco.formaturamaxi.com.br/nhl.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Texas Tech vs Utah",Texas Tech vs Utah - 05/12/2026 00:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin.formaturamaxi.com.br/ncaa3.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Chicago Blackhawks vs St. Louis Blues",Chicago Blackhawks vs St. Louis Blues - 05/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -108,6 +118,11 @@ https://admin2.formaturamaxi.com.br/nba2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/nhl4.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Jacksonville State vs Liberty",Jacksonville State vs Liberty - Dec 4, 2026 LIVE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin.formaturamaxi.com.br/ncaa.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice 3",Formula 1 - Free Practice 3 - 05/12/2026 09:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
