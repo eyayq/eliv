@@ -1,51 +1,51 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.56 WIB 04/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.00 WIB 04/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/aurora-99c8ef.webp" group-title="[LIVE 07:00 WIB 04/12/26] Aurora vs Independiente Petrolero | Server 1",[LIVE 07:00 WIB 04/12/26] Aurora vs Independiente Petrolero | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
-https://hls.lauthaitv.cc/live/aurora-petrolero-bolprom/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/aurora-99c8ef.webp" group-title="[LIVE 07:00 WIB 04/12/26] Aurora vs Independiente Petrolero | Server 2",[LIVE 07:00 WIB 04/12/26] Aurora vs Independiente Petrolero | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
-https://flv.lauthaitv.cc/live/aurora-petrolero-bolprom.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/miami-heat-e6d85e.webp" group-title="[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 1",[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796352790-0-0-79425f8eaa07879cd6cd1bf71607e2d5
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796353150-0-0-5f414446f2dec9dc66f73ebbcbb82451
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/miami-heat-e6d85e.webp" group-title="[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 2",[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796352790-0-0-d5305ca527368f20dd8187a23317f8e6
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796353150-0-0-47128278d77e1b5814a2ca94184e739e
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/miami-heat-e6d85e.webp" group-title="[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 3",[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796352790-0-0-40584bd4a8448f73e2d1fd41384d6b5a
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796353150-0-0-0040b97d7e3510ab5d1e4e45160d4f05
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/miami-heat-e6d85e.webp" group-title="[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 4",[LIVE 07:30 WIB 04/12/26] Miami Heat vs Washington Wizards | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796352790-0-0-043b33eecc501e93da22be61ed671ed1
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796353150-0-0-21805506a47349cde6a764a501c49734
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 1",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-491873_lsd.m3u8?txSecret=001f8bfab8fe6c555c6ee478f2a6f54e&txTime=6b127166
+https://pull.niur.live/live/stream-491873_lsd.m3u8?txSecret=5c49c74f0d931653ee347b082be44569&txTime=6b1272ce
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 2",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=35123cc60d192606171800ef34fd262f&txTime=6b127166
+https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=7653575a3b07aa278d05c295002b9635&txTime=6b1272ce
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 3",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796352790-0-0-8af601282939fe3acdaf500b89c4593e
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796353150-0-0-a574c2a174b6d3069026ce357b85dc07
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 4",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796352790-0-0-115bbd56ca2208d65628dd95da26347d
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796353150-0-0-2fe1c0d9429754ad723f1d7f085b23d2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 5",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796352790-0-0-b5e1db15a338983aa7c2ea95029d6c9d
+https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796353150-0-0-8825f3da534361cfea25153110aa957e
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 6",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796352790-0-0-be67eb34603ed1f0f324eb849d8f0806
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796353150-0-0-e4ad7f328f6755de576e4a1774a15ccf
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 7",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796353150-0-0-a5b127929b86683c89b4ddff7007e236
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/estrella-roja-ef5998.png" group-title="[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 8",[LIVE 08:00 WIB 04/12/26] Estrella Roja vs Real Espana | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796353150-0-0-0ea8aae235c49640c03b4383935b0f6f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chicago-bulls-04150c.webp" group-title="[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 1",[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796352850-0-0-22d59752b2dd3be14f42ab2014eb3d6c
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796353150-0-0-f6f9beae1cba22aa509753a158c7c7d6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chicago-bulls-04150c.webp" group-title="[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 2",[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796352850-0-0-6c440e83c749c3d852c5d192683043fe
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796353150-0-0-c11b0cfe32a24c093a2fcf1f6376e31b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chicago-bulls-04150c.webp" group-title="[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 3",[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796352850-0-0-f67d5ea690bc3dc5b82b686e31d6a5f3
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796353150-0-0-894f9e704a809ad2668b7568e202507c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chicago-bulls-04150c.webp" group-title="[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 4",[LIVE 08:00 WIB 04/12/26] Chicago Bulls vs Cleveland Cavaliers | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796352850-0-0-cb3b96299859a5187e1eae196293140d
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796353150-0-0-4c989cc4124e8cc50139427270246d60
