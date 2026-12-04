@@ -1,34 +1,24 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b3cbf4f941dde90e9e0e131853d1a9c3.png" group-title="live yls [vip tes]",Football New Zealand Women vs Philippines Women [04 Dec 2026 11:10] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088060_1.m3u8?auth_key=1796450434-0-0-f72f937ea5248717c84ba8bc34c040b8
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b3cbf4f941dde90e9e0e131853d1a9c3.png" group-title="live yls [vip tes]",Football New Zealand Women vs Philippines Women [svr2] [04 Dec 2026 11:10] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088060_1.flv?auth_key=1796450434-0-0-d5bcd34a640cb21a5ccd28788de6ad02
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Nihon University vs Tokoha University SC [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132674_1.m3u8?auth_key=1796450434-0-0-539fe2fd6fa3bf04df3926f187f45ead
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132674_1.m3u8?auth_key=1796450674-0-0-a907b02eb4dc76e9c8e169f88094d333
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Nihon University vs Tokoha University SC [svr2] [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132674_1.flv?auth_key=1796450434-0-0-1bc5585482b22672c7b04af19f900b3f
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132674_1.flv?auth_key=1796450674-0-0-c96c90ce690797bdf71a356949cf9e30
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Kyoto Sangyo University vs Waseda University [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132675_1.m3u8?auth_key=1796450434-0-0-c32342eb5771a365e9db17a24989ca15
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132675_1.m3u8?auth_key=1796450674-0-0-e5ed838f4717c17c14a15d41609d3b76
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Kyoto Sangyo University vs Waseda University [svr2] [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132675_1.flv?auth_key=1796450434-0-0-cefa8f5251fa0644c028cb3ffd9fc6ed
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132675_1.flv?auth_key=1796450674-0-0-32226e19e197e37ed3c094f7f747c236
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Universitas Kokushikan FC vs Niigata University [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -53,29 +43,29 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132676_1.flv?auth_key=179644
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball University of Taipei vs Fu Jen Catholic University [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063838_1.m3u8?auth_key=1796450434-0-0-848d5413965dcdbe478418d27e8cfca3
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063838_1.m3u8?auth_key=1796450674-0-0-67569275d946ddfe12e0430d8db15573
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball University of Taipei vs Fu Jen Catholic University [svr2] [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063838_1.flv?auth_key=1796450434-0-0-867d15c33e6314bbd54922a011edd098
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063838_1.flv?auth_key=1796450674-0-0-d498badb8a4211f0bc6c5a3bf146e7bb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Conquerors vs Sentinels [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136568_1.m3u8?auth_key=1796450454-0-0-3ab9c6a151023866752c8709a7cc0fa2
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136568_1.m3u8?auth_key=1796450694-0-0-1b9ba88c9dcd3d36dc95016002ba62b8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Conquerors vs Sentinels [svr2] [04 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136568_1.flv?auth_key=1796450454-0-0-f944acc114e8108c3d6a403423422815
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136568_1.flv?auth_key=1796450694-0-0-832a3ec609ec62c6d3f1ccbd1e9aad7b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f796ed10cad6c2ea262cc4e7a9647cc9.png" group-title="live yls [vip tes]",Football FC United Stars vs MEG [04 Dec 2026 12:40] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6097755_1.m3u8?auth_key=1796450434-0-0-c2f71e18d68588b6b2c2db3d7f13539a
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6097755_1.m3u8?auth_key=1796450674-0-0-3cad6f73c1c424cfce1bddf552cb682d
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f796ed10cad6c2ea262cc4e7a9647cc9.png" group-title="live yls [vip tes]",Football FC United Stars vs MEG [svr2] [04 Dec 2026 12:40] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6097755_1.flv?auth_key=1796450434-0-0-f4437739d9098ba011d892c0cac8eb18
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6097755_1.flv?auth_key=1796450674-0-0-6bf3f0f9483f7d87a54504d17efbb233
