@@ -1,48 +1,54 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FC Meshakhte Tkibuli vs Gagra FC - Georgia Erovnuli Liga [FT] (1-1) 16:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/6c4026b1738fc21db081f031cf8c8d39.png" group-title="live camelia vip [tes]",FC Meshakhte Tkibuli vs Gagra FC - Georgia Erovnuli Liga [FT] (1-1) 16:30 WIB 04-12-2026
+#EXTINF:0,tvg-name="FC Meshakhte Tkibuli vs Gagra FC - Georgia Erovnuli Liga [FT] (2-1) 16:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/6c4026b1738fc21db081f031cf8c8d39.png" group-title="live camelia vip [tes]",FC Meshakhte Tkibuli vs Gagra FC - Georgia Erovnuli Liga [FT] (2-1) 16:30 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MvYrBoYyYHrgcRSUF.m3u8?txSecret=303f4d9973ed2a5ca8aaad8f4208eac4&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="FC Tokyo vs Kawasaki Frontale - Japanese J1 League [FT] (1-0) 16:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/333df39860930a21cf72b4e9664723ab.png" group-title="live camelia vip [tes]",FC Tokyo vs Kawasaki Frontale - Japanese J1 League [FT] (1-0) 16:30 WIB 04-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8P67Rpwj5bPnf.m3u8?txSecret=a9c203fbce915d331cc9c1fa69e1bcd1&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MvYrBoYyYHrgcRSUF.m3u8?txSecret=0271a863039215f18cdda98be4d8eb7b&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Dila Gori vs Spaeri FC - Georgia Erovnuli Liga [FT] (2-2) 16:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/8d37df65ec99136141521145783ba119.png" group-title="live camelia vip [tes]",Dila Gori vs Spaeri FC - Georgia Erovnuli Liga [FT] (2-2) 16:30 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MvYrBoYyW6Np8bXKM.m3u8?txSecret=b5c970edc7aa29bcbc9885ae6c273b81&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MvYrBoYyW6Np8bXKM.m3u8?txSecret=7253ee744674a2d5ccab1aaa7c74680e&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Tokyo vs Kawasaki Frontale - Japanese J1 League [FT] (1-0) 16:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/333df39860930a21cf72b4e9664723ab.png" group-title="live camelia vip [tes]",FC Tokyo vs Kawasaki Frontale - Japanese J1 League [FT] (1-0) 16:30 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq8P67Rpwj5bPnf.m3u8?txSecret=0f7bf4fbfa591b8145b00c55520f0596&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Metalist Kharkiv vs Kulykiv - Ukrainian First League [FT] (1-0) 17:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/fa5d6f819f80d876248bc7baf7df964f.png" group-title="live camelia vip [tes]",Metalist Kharkiv vs Kulykiv - Ukrainian First League [FT] (1-0) 17:00 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarNKLBEQSnxnXCs.m3u8?txSecret=00237373b25fa49a13e7aa4fe33f7f9c&txTime=6B12A420&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Karbon Cherkasy vs Rebel Kyiv - Ukrainian Second League [UPC] (3-0) 17:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/53bf4a3ff30a22ad2fa00383839d5ceb.png" group-title="live camelia vip [tes]",Karbon Cherkasy vs Rebel Kyiv - Ukrainian Second League [UPC] (3-0) 17:30 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarUtzRvgoL9wVoM.m3u8?txSecret=ad665c44a07d82d27cc7a0729a4d89ba&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Slavia Sofia vs Botev Vratsa - Bulgarian First League [UPC] (0-0) 17:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/e087c9b939975c0cb726253fc3c3e418.png" group-title="live camelia vip [tes]",Slavia Sofia vs Botev Vratsa - Bulgarian First League [UPC] (0-0) 17:30 WIB 04-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdqBccj1fr9FdGwh.m3u8?txSecret=4f56b0276184de1d08e9c71229ea6822&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="ASC vs Rebels FC - Indian Bangalore Super Division [LIVE] (0-0) 17:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/65c03c5fa9d46a3874fa1bdc2388cf9c.png" group-title="live camelia vip [tes]",ASC vs Rebels FC - Indian Bangalore Super Division [LIVE] (0-0) 17:30 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVDekz56B6BkHu.m3u8?txSecret=df7d7798654cfd01dd72a50ca0ab4ee4&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVDekz56B6BkHu.m3u8?txSecret=e6b2a2d371e750e5cb8944a91c17dc09&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Slavia Sofia vs Botev Vratsa - Bulgarian First League [LIVE] (0-0) 17:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/e087c9b939975c0cb726253fc3c3e418.png" group-title="live camelia vip [tes]",Slavia Sofia vs Botev Vratsa - Bulgarian First League [LIVE] (0-0) 17:30 WIB 04-12-2026
+#EXTINF:0,tvg-name="Zhongxian Fengyan vs Yuzhong - Chongqing City Football Super League [LIVE] (0-1) 18:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/ddd069943e7a2c01baf4acd4bb164a33.png" group-title="live camelia vip [tes]",Zhongxian Fengyan vs Yuzhong - Chongqing City Football Super League [LIVE] (0-1) 18:00 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdqBccj1fr9FdGwh.m3u8?txSecret=d5537d10a1219efd39e38de6f2566918&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Karbon Cherkasy vs Rebel Kyiv - Ukrainian Second League [LIVE] (2-0) 17:30 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/53bf4a3ff30a22ad2fa00383839d5ceb.png" group-title="live camelia vip [tes]",Karbon Cherkasy vs Rebel Kyiv - Ukrainian Second League [LIVE] (2-0) 17:30 WIB 04-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarUtzRvgoL9wVoM.m3u8?txSecret=f3e3e9001860211618ad219c48bda3a9&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Zhongxian Fengyan vs Yuzhong - Chongqing City Football Super League [LIVE] (0-0) 18:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/ddd069943e7a2c01baf4acd4bb164a33.png" group-title="live camelia vip [tes]",Zhongxian Fengyan vs Yuzhong - Chongqing City Football Super League [LIVE] (0-0) 18:00 WIB 04-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot5ZkZjGPzpnVm.m3u8?txSecret=49b2b1403c6a1cd184da8d1c8a45ed33&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot5ZkZjGPzpnVm.m3u8?txSecret=7dd2aa1aafaadbf1531744a39fe50ca9&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Turkiye Women vs Cameroon Women - International Friendly [LIVE] (0-0) 18:00 WIB 04-12-2026" tvg-logo="https://img.thesports.com/football/team/6833e74cc7e961e3226632bf805e36c7.png" group-title="live camelia vip [tes]",Turkiye Women vs Cameroon Women - International Friendly [LIVE] (0-0) 18:00 WIB 04-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoYWr8BYtg3MvDu.m3u8?txSecret=2146f23504e587d2167985b5e1bc37f7&txTime=6B12A328&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoYWr8BYtg3MvDu.m3u8?txSecret=f6c6a45221e6b133c9549aa0b3a4aff1&txTime=6B12A41F&lat=9000&auth=5c826ca8f14524dc358e2ab57312d459&d=liveplay1.camel4.live
