@@ -1,41 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ef46798e93f98e9f189cc0a38ef7cb20.png" group-title="live yls [vip tes]",Football Olimpia Asuncion vs Sportivo San Lorenzo [05 Dec 2026 03:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5743962_1.m3u8?auth_key=1796509434-0-0-3b0ea88bb347c87f2e8ce508f05e56dc
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ef46798e93f98e9f189cc0a38ef7cb20.png" group-title="live yls [vip tes]",Football Olimpia Asuncion vs Sportivo San Lorenzo [svr2] [05 Dec 2026 03:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5743962_1.flv?auth_key=1796509434-0-0-9f3888f73ada4522b9daa3ead8b868f7
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f33f29b9ac76095ce51c5c0183018134.png" group-title="live yls [vip tes]",Football Envigado FC vs Real Cartagena [05 Dec 2026 04:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6123826_1.m3u8?auth_key=1796509474-0-0-584ddd090b6fa4f2f13c1ead8fa0905c
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6123826_1.m3u8?auth_key=1796509734-0-0-7fa28839565c96a0f3912c3415eef8a8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f33f29b9ac76095ce51c5c0183018134.png" group-title="live yls [vip tes]",Football Envigado FC vs Real Cartagena [svr2] [05 Dec 2026 04:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6123826_1.flv?auth_key=1796509474-0-0-b9c97db8e14c34cd76559ed27a8f2c44
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6123826_1.flv?auth_key=1796509734-0-0-b8bee6ace49b4a611738eba99e0297d4
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b3cbf4f941dde90e9e0e131853d1a9c3.png" group-title="live yls [vip tes]",Football Germany Women vs Peru Women [05 Dec 2026 04:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088068_1.m3u8?auth_key=1796509474-0-0-807fbaea44f9eb9ebbd05fe455b18096
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088068_1.m3u8?auth_key=1796509734-0-0-5a26c603763850e8e4b7a211416f581b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b3cbf4f941dde90e9e0e131853d1a9c3.png" group-title="live yls [vip tes]",Football Germany Women vs Peru Women [svr2] [05 Dec 2026 04:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088068_1.flv?auth_key=1796509474-0-0-870077ed57b844935333f8973f777976
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088068_1.flv?auth_key=1796509734-0-0-c8647802c5b31480312b7b8b173efddc
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b3cbf4f941dde90e9e0e131853d1a9c3.png" group-title="live yls [vip tes]",Football Argentina Women vs Uruguay Women [05 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088073_1.m3u8?auth_key=1796509474-0-0-af034f8d3e99c7962f3ad0f0691c2a17
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088073_1.m3u8?auth_key=1796509734-0-0-af3c3214376ee339c96d008f1b03e7f2
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b3cbf4f941dde90e9e0e131853d1a9c3.png" group-title="live yls [vip tes]",Football Argentina Women vs Uruguay Women [svr2] [05 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088073_1.flv?auth_key=1796509474-0-0-aef60455c9d78eaa5221b6b90a7f1aa5
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6088073_1.flv?auth_key=1796509734-0-0-f11c51ed3f37e853b627855b0ce1472e
