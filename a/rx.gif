@@ -1,120 +1,105 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Tottenham vs Fulham",Tottenham vs Fulham - 03/12/2026 19:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice",Formula 1 - Free Practice - 04/12/2026 08:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/f1.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice 2",Formula 1 - Free Practice 2 - 04/12/2026 12:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/f1.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Al-Ahli vs Al Faisaly",Al-Ahli vs Al Faisaly - 04/12/2026 14:15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://tedesco.formaturamaxi.com.br/fsp.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Al Nassr vs Al Quadisiya",Al Nassr vs Al Quadisiya - 04/12/2026 16:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/totts.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Tottenham vs Fulham",Tottenham vs Fulham - 03/12/2026 19:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Al Nassr vs Al Quadisiya",Al Nassr vs Al Quadisiya - 04/12/2026 16:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/wwe.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Juventus vs Sassuolo",Juventus vs Sassuolo - 03/12/2026 19:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="MC Alger vs Zamalek",MC Alger vs Zamalek - 04/12/2026 18:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://tedesco.formaturamaxi.com.br/golazo.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Juventus vs Sassuolo",Juventus vs Sassuolo - 03/12/2026 19:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="MC Alger vs Zamalek",MC Alger vs Zamalek - 04/12/2026 18:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://tedesco.formaturamaxi.com.br/prem.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Florida Panthers vs Toronto Maple Leafs",Florida Panthers vs Toronto Maple Leafs - 03/12/2026 23:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/nhl.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="New Jersey Devils vs Ottawa Senators",New Jersey Devils vs Ottawa Senators - 03/12/2026 23:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/nhl2.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="San Jose Sharks vs New York Rangers",San Jose Sharks vs New York Rangers - 03/12/2026 23:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/nhl4.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Basketball_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Washington Wizards vs Miami Heat",Washington Wizards vs Miami Heat - 03/12/2026 23:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/nba.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Basketball_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Cleveland Cavaliers vs Chicago Bulls",Cleveland Cavaliers vs Chicago Bulls - 04/12/2026 00:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/nba2.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/UFC_Logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="TNA",TNA - 04/12/2026 00:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/ppv.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Kansas City Chiefs vs Los Angeles Rams",Kansas City Chiefs vs Los Angeles Rams - 04/12/2026 00:15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Kansas City Chiefs vs Los Angeles Rams",Kansas City Chiefs vs Los Angeles Rams - 04/12/2026 00:15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/nflalt.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Kansas City Chiefs vs Los Angeles Rams",Kansas City Chiefs vs Los Angeles Rams - 04/12/2026 00:15
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/nfl.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Monterrey vs Chivas",Monterrey vs Chivas - 04/12/2026 02:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Wimborne Town vs Bradford City",Wimborne Town vs Bradford City - 04/12/2026 18:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/aztecadeportesmx.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Basketball_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Utah Jazz vs Portland Trail Blazers",Utah Jazz vs Portland Trail Blazers - 04/12/2026 02:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Bayern MÃ¼nchen vs Paderborn",Bayern MÃ¼nchen vs Paderborn - 04/12/2026 18:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/nba3.m3u8
+https://admin2.formaturamaxi.com.br/plus.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice",Formula 1 - Free Practice - 04/12/2026 08:30
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Toulouse vs PSG",Toulouse vs PSG - 04/12/2026 18:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/prem.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Bologna vs Roma",Bologna vs Roma - 04/12/2026 18:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/dortmund.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Sheffield United vs West Ham United",Sheffield United vs West Ham United - 04/12/2026 19:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/ply.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Deportivo AlavÃ©s vs Espanyol",Deportivo AlavÃ©s vs Espanyol - 04/12/2026 19:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/f1.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice",Formula 1 - Free Practice - 04/12/2026 08:30
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Basketball_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Philadelphia 76ers vs Atlanta Hawks",Philadelphia 76ers vs Atlanta Hawks - 04/12/2026 23:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/tsn.m3u8
+https://tedesco.formaturamaxi.com.br/nba.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice 2",Formula 1 - Free Practice 2 - 04/12/2026 12:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="San Jose Sharks vs New York Islanders",San Jose Sharks vs New York Islanders - 04/12/2026 23:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/f1.m3u8
+https://tedesco.formaturamaxi.com.br/nhl.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice 2",Formula 1 - Free Practice 2 - 04/12/2026 12:00
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Chicago Blackhawks vs St. Louis Blues",Chicago Blackhawks vs St. Louis Blues - 05/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/tsn.m3u8
+https://tedesco.formaturamaxi.com.br/nhl2.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/UFC_Logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="WWE Smackdown",WWE Smackdown - 05/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/wwe.m3u8
 
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Basketball_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="San Antonio Spurs vs Dallas Mavericks",San Antonio Spurs vs Dallas Mavericks - 05/12/2026 01:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Seattle Kraken vs Anaheim Ducks",Seattle Kraken vs Anaheim Ducks - 05/12/2026 02:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/nhl4.m3u8
+
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice 3",Formula 1 - Free Practice 3 - 05/12/2026 09:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/f1.m3u8
 
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Free Practice 3",Formula 1 - Free Practice 3 - 05/12/2026 09:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/tsn.m3u8
-
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Qualifying",Formula 1 - Qualifying - 05/12/2026 13:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/f1.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Qualifying",Formula 1 - Qualifying - 05/12/2026 13:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.formaturamaxi.com.br/tsn.m3u8
