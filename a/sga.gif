@@ -335,7 +335,7 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -343,15 +343,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -359,15 +351,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -375,15 +359,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -391,15 +367,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -407,15 +375,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -423,15 +383,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -439,15 +391,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] [HD] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] [HD] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -455,15 +399,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] [HD] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] [HD] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -471,15 +407,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -487,15 +415,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -503,15 +423,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Español] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -519,15 +431,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Deutsch] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] | Video 1 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] | Video 1 | 06-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -535,14 +439,6 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ce4084f660b18c2cd8fb2465843a0ef0:0db3bcba1c39453c732fa2c82261a906
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/687cbi2z7g/out/v1/3b736bef730f4930942c6aec7824bd65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] | Video 2 | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Brighton & Hove Albion [Português] | Video 2 | 06-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e01ac275478fa1865567c0df327c6c0:58b543a9f15d3f3bd7cff07921212e2a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/r2b2c2x3lr/out/v1/539df2ab2af44afa904b14664b6c501e/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Real Sociedad [HD] | 06-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Real Sociedad [HD] | 06-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
@@ -807,7 +703,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/r6oigrovm8/r6oigrovm8/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -815,7 +711,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -823,7 +727,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -831,7 +743,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -839,7 +759,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -847,7 +775,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -855,7 +791,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -863,7 +807,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -871,7 +823,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] [HD] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -879,7 +839,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -887,7 +855,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -895,7 +871,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -903,7 +887,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] | 06-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Español] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] | Video 1 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] | Video 1 | 06-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -911,6 +903,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ac61848bd3f03b1759750d25648c8905:6cb000e3525b6300debb8ef3c89493ea
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ybabhrfu80/out/v1/658fbb238d4b489b9c639c47c7dad70a/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] | Video 2 | 06-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC Fight Night: Israel Adesanya vs Roman Kopylov [Português] | Video 2 | 06-12-2026 01:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b351b0b2d15653f475a90c761d69d6d:3c6cf2b63f6d8ff761481f62f86cd12f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/dqfh4lk5z4/out/v1/8d338ea0879a4b508652740126642f4a/cenc.mpd
 #EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -959,59 +959,51 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/miijwxjhep/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=81aa843697b83ec31c7a8a3d265c3b4a:a188f4809f941e9da8cdd5220a6a6d6b
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/miijwxjhep/out/v1/bb25f503ba084ea69b6e4b9ff03d3d1a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hannover 96 vs Hertha Berlin [Deutsch] [HD] | 06-12-2026 02:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Hannover 96 vs Hertha Berlin [Deutsch] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Hannover 96 vs Hertha Berlin [Deutsch] | 06-12-2026 02:30 WIB
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hannover 96 vs Hertha Berlin [Deutsch] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hannover 96 vs Hertha Berlin [Deutsch] | 06-12-2026 02:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | UPCOMING | Drake vs 8 Michigan State | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | UPCOMING | Drake vs 8 Michigan State | 06-12-2026 02:30 WIB
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d7d78ea2021a29541136bd5dc8352fe7:6425ac4c0cdf906fe0cce5cf40dc8933
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | UPCOMING | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | UPCOMING | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cizlveblk4/out/v1/e5c36c41621e4384b80427d87199433a/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d7d78ea2021a29541136bd5dc8352fe7:6425ac4c0cdf906fe0cce5cf40dc8933
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | UPCOMING | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | UPCOMING | Drake vs 8 Michigan State [HD] | 06-12-2026 02:30 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cizlveblk4/out/v1/e5c36c41621e4384b80427d87199433a/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Drake vs 8 Michigan State | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Drake vs 8 Michigan State | 06-12-2026 02:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d7d78ea2021a29541136bd5dc8352fe7:6425ac4c0cdf906fe0cce5cf40dc8933
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | UPCOMING | Drake vs 8 Michigan State | 06-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | UPCOMING | Drake vs 8 Michigan State | 06-12-2026 02:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7d78ea2021a29541136bd5dc8352fe7:6425ac4c0cdf906fe0cce5cf40dc8933
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cizlveblk4/out/v1/e5c36c41621e4384b80427d87199433a/cenc.mpd
