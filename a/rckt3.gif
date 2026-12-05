@@ -19,10 +19,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292178-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292186-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d755466d685841fd87ee306cd197285f.png!w80",tvg-name="George Mason Women vs Liberty Women vs George Mason Women",Basketball - George Mason Women vs Liberty Women vs George Mason Women [04:00 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295122-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/59020.png",tvg-name="Rensselaer Engineers vs Dartmouth Big Green vs Rensselaer Engineers",Hockey - Rensselaer Engineers vs Dartmouth Big Green vs Rensselaer Engineers [04:00 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -139,3 +135,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912124&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=soco-9912124&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261204/57ec32d9313869a13f39f7e74d7e7e73.png",tvg-name="WWCQ CONC: Jamaica Women vs Canada Women",Football - WWCQ CONC: Jamaica Women vs Canada Women [06:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-372746&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261204/57ec32d9313869a13f39f7e74d7e7e73.png",tvg-name="WWCQ CONC: Jamaica Women vs Canada Women",Football - WWCQ CONC: Jamaica Women vs Canada Women [06:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-372746&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261204/57ec32d9313869a13f39f7e74d7e7e73.png",tvg-name="WWCQ CONC: Jamaica Women vs Canada Women",Football - WWCQ CONC: Jamaica Women vs Canada Women [06:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-372746&ch=4
