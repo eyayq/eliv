@@ -239,6 +239,16 @@ http://193.47.62.41/hls/hvvvAAAaAQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/hvvvAAAaAQ.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Brentford vs Manchester City --- CH 2",Brentford vs Manchester City --- CH 2 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Barcelona vs Celta Vigo --- CH 2",FC Barcelona vs Celta Vigo --- CH 2 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live01-cn-ali.kdptepw.cn/live/92977782_tsc.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120895223911927809/AnYSXCag.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Barrow vs Kidderminster",Barrow vs Kidderminster - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
