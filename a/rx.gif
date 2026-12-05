@@ -72,7 +72,7 @@ https://admin2.formaturamaxi.com.br/aston.m3u8
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Bournemouth vs Hull",Bournemouth vs Hull - 05/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.shadow-ran.online/usa.m3u8
+https://tedesco.formaturamaxi.com.br/usa.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Leeds vs Ipswich",Leeds vs Ipswich - 05/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -82,12 +82,12 @@ https://admin2.formaturamaxi.com.br/leeds.m3u8
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Manchester United vs Coventry City",Manchester United vs Coventry City - 05/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.shadow-ran.online/prem.m3u8
+https://admin2.formaturamaxi.com.br/prem.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Manchester United vs Coventry City",Manchester United vs Coventry City - 05/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://tedesco.shadow-ran.online/nbcsn.m3u8
+https://tedesco.formaturamaxi.com.br/nbcsn.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Charlton Athletic vs Birmingham City",Charlton Athletic vs Birmingham City - 05/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -173,6 +173,11 @@ https://admin2.formaturamaxi.com.br/main.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/nbc.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="St. Mirren vs Hearts",St. Mirren vs Hearts - 05/12/2026 16:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/prem.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Frankfurt vs Werder Bremen",Frankfurt vs Werder Bremen - 05/12/2026 16:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
