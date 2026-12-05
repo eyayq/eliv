@@ -359,3 +359,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733082_1.m3u8?auth_key=17965
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733082_1.flv?auth_key=1796585415-0-0-a5f215a61bdac29eed80e1b7359fc490
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Michigan State vs Drake [06 Dec 2026 02:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5962942_1.m3u8?auth_key=1796585434-0-0-6d6f76d5a2faeca063663cfe5dc44055
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Michigan State vs Drake [svr2] [06 Dec 2026 02:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5962942_1.flv?auth_key=1796585434-0-0-7eb2d5f073cd7ab71210529446d8f425
