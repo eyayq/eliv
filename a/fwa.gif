@@ -342,6 +342,11 @@ http://193.47.62.41/hls/rrrrQQ.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Montreal Canadiens vs Florida Panthers",Montreal Canadiens vs Florida Panthers - 02/12/2026 01:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ddb2875c-c32b-4c79-9335-e437fa5c200d/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Boston Bruins vs Detroit Red Wings",Boston Bruins vs Detroit Red Wings - 02/12/2026 01:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e87c3daa-944c-40c4-bd71-d8fa72f82810/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Denmark W vs Turkey W",Denmark W vs Turkey W - 02/12/2026 01:00
@@ -388,6 +393,11 @@ http://193.47.62.41/hls/RKKKAQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/rrrr.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Nashville Predators vs Columbus Blue Jackets",Nashville Predators vs Columbus Blue Jackets - 02/12/2026 02:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b45a17d2-28bf-49c6-8a1a-e89482e483e0/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2072189899344613376/DeGLZ4Il_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="GKS Katowice vs Legia Warsaw",GKS Katowice vs Legia Warsaw - 02/12/2026 02:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
