@@ -1,18 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [17.06 WIB 05/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [17.10 WIB 05/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 1",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796468530-0-0-f0154afeb5448c4d74acfa960bfbbef7
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 2",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796468530-0-0-a37ab004ad7f799eb86dcf7d9756c65d
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 3",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796468530-0-0-d2608d7453c2233d5d55d38fbf5dc4d7
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 4",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796468530-0-0-c16ff1e2627d1b47e676f8b8f0fae4f8
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/abahani-limited-dhaka-dfbbb3.png" group-title="[LIVE 15:30 WIB 05/12/26] Abahani Limited Dhaka vs Bashundhara Kings | Server 1",[LIVE 15:30 WIB 05/12/26] Abahani Limited Dhaka vs Bashundhara Kings | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/df2d8a80c61d0ef4.m3u8?wsSecret=4DE039E2342D55543BFEAA87213076CB&wsTime=1796465139
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 1",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/jepara-arema-idnsup/index.m3u8
@@ -21,49 +12,58 @@ https://hls.lauthaitv.cc/live/jepara-arema-idnsup/index.m3u8
 https://flv.lauthaitv.cc/live/jepara-arema-idnsup.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 3",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/869d8ad91180104e.m3u8?wsSecret=737DC85E58004AC3476845926C6407F4&wsTime=1796464959
+https://play.lacrima2000.com/live/869d8ad91180104e.m3u8?wsSecret=D8290FA5C04B29918B156AA192CF9697&wsTime=1796465139
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 4",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912110_lsd.m3u8?auth_key=1796468530-0-0-65cc886013447cd65bdc7a0159ec4ba0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niur.live/live/stream-622240_lsd.m3u8?txSecret=68e8cdbab1331ad24119f51b2aba45a7&txTime=6b143636
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 5",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796468530-0-0-fcee0499bc04ae779f42ccd48b7594ec
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=d38754b4d40caa120615b44d8b75a96b&txTime=6b143636
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 6",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-622240_lsd.m3u8?txSecret=212a0143e39c9fe8100197b7a4ff4aab&txTime=6b143582
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796468710-0-0-172807d424e521296e2dd69dc060e9da
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 7",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=203d757d7aaa600fd9d0db39c66597d5&txTime=6b143582
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796468710-0-0-eaea552fa9dcd14f2f0c69b85b9ecb49
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 8",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-603255_lsd.m3u8?auth_key=1796468530-0-0-a6ef723c5d318befb15561f6979800eb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912110_lsd.m3u8?auth_key=1796468710-0-0-c21f22d46837ac6d7485d6087ef82764
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 9",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796468530-0-0-1c5dde3035353d6b27cc9b1f36f57c96
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912110_lhd.m3u8?auth_key=1796468710-0-0-a6f8c1dcb7de08b0a7b738a5486b6cd6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 10",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796468530-0-0-1ab01e5919af8741911fc60a658c2f86
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-603255_lsd.m3u8?auth_key=1796468710-0-0-7414204b67867c90b4c19bd13f8befb5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/persijap-jepara-6bbf42.webp" group-title="[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 11",[LIVE 15:30 WIB 05/12/26] Persijap Jepara vs Arema FC | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796468530-0-0-2aeafcdd3d275f76cca07598dbf17e71
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/abahani-limited-dhaka-dfbbb3.png" group-title="[LIVE 15:30 WIB 05/12/26] Abahani Limited Dhaka vs Bashundhara Kings | Server 1",[LIVE 15:30 WIB 05/12/26] Abahani Limited Dhaka vs Bashundhara Kings | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/df2d8a80c61d0ef4.m3u8?wsSecret=6842DB2CC865E78E8A69C2D342FE21B8&wsTime=1796464959
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/lam-dong-a6795a.webp" group-title="[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 1",[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac2208ffa.m3u8?auth_key=1796486521-0-0-ba5981d4165e7e0b7ba352d0075ddad5
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/lam-dong-a6795a.webp" group-title="[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 2",[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/08d0064890724740.m3u8?wsSecret=9B02F57B6FE0F58DEFFB0D4F957D959B&wsTime=1796464959
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/rahmatganj-mfs-9ef8a2.png" group-title="[LIVE 15:30 WIB 05/12/26] Rahmatganj MFS vs MSPCC City Club | Server 1",[LIVE 15:30 WIB 05/12/26] Rahmatganj MFS vs MSPCC City Club | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/e8142fb3587d118c.m3u8?wsSecret=7DF9EDED4AC89C77F12740A15FE27746&wsTime=1796464959
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796468710-0-0-0b7851e838a23c971ae866eb1ca288e8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fortis-fc-ltd-edfa80.png" group-title="[LIVE 15:30 WIB 05/12/26] Fortis FC LTD vs Dhaka Wanderers Club | Server 1",[LIVE 15:30 WIB 05/12/26] Fortis FC LTD vs Dhaka Wanderers Club | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac2208ff7.m3u8?auth_key=1796486521-0-0-841b670091712e5fe0956e05234cef47
+https://pull.fmp.live/sla/1-6af33894008ae97ac2208ff7.m3u8?auth_key=1796486702-0-0-03dd64b407abb57375401e147849bb7a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fortis-fc-ltd-edfa80.png" group-title="[LIVE 15:30 WIB 05/12/26] Fortis FC LTD vs Dhaka Wanderers Club | Server 2",[LIVE 15:30 WIB 05/12/26] Fortis FC LTD vs Dhaka Wanderers Club | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/620dbcd8578379ae.m3u8?wsSecret=33459219C900C54E9FDA85C371624102&wsTime=1796464959
+https://play.lacrima2000.com/live/620dbcd8578379ae.m3u8?wsSecret=52795054051D42754B9AD3C0C25E5FB2&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/rahmatganj-mfs-9ef8a2.png" group-title="[LIVE 15:30 WIB 05/12/26] Rahmatganj MFS vs MSPCC City Club | Server 1",[LIVE 15:30 WIB 05/12/26] Rahmatganj MFS vs MSPCC City Club | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/e8142fb3587d118c.m3u8?wsSecret=3E0FF3D77A02D3944E04179A581FF750&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/lam-dong-a6795a.webp" group-title="[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 1",[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pull.fmp.live/sla/1-6af33894008ae97ac2208ffa.m3u8?auth_key=1796486702-0-0-453ef9b65b4c9310f79998ff16a94181
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/lam-dong-a6795a.webp" group-title="[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 2",[LIVE 15:30 WIB 05/12/26] Lam Dong vs Hung Yen | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/08d0064890724740.m3u8?wsSecret=E6CD63F60C781CD85C623AD8D7F6418E&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 1",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796468710-0-0-e4ac20b06cfa2a49fa7c9c39da236066
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 2",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796468710-0-0-9926862d47d628bf88703be7923afd62
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 3",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796468710-0-0-b624a3364a1bbb6fc089cb9d37724382
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/adelaide-851819.webp" group-title="[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 4",[LIVE 15:30 WIB 05/12/26] Adelaide vs Tasmania JackJumpers | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796468710-0-0-e9e8478d05f215394081bdf7a3561be5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 1",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/western-perth-aleague/index.m3u8
@@ -72,118 +72,166 @@ https://hls.lauthaitv.cc/live/western-perth-aleague/index.m3u8
 https://flv.lauthaitv.cc/live/western-perth-aleague.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 3",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac2208ffc.m3u8?auth_key=1796486521-0-0-810399fdb3b3864ba8252a5e9d748de6
+https://pull.fmp.live/sla/1-6af33894008ae97ac2208ffc.m3u8?auth_key=1796486702-0-0-8a99584faf97c6f97ceb646186c918db
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 4",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/c45a9cecc112fd9f.m3u8?wsSecret=4C66443606CF2E52298EC0F130E83EA6&wsTime=1796464959
+https://play.lacrima2000.com/live/c45a9cecc112fd9f.m3u8?wsSecret=4216F4647F6C056DBC5A206CC51B88B7&wsTime=1796465139
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 5",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1796468530-0-0-efcce4d892ba42ea4b091d30f97eb4bf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1796468710-0-0-96bcc2491fa4d66c4e2520207a1a4dca
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 6",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796468530-0-0-66e57abdd55efbeb1aefd108a1d19fa6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796468710-0-0-90f697cb160de6c5bdbb9ceaa84922d8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 7",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796468530-0-0-304b0b3149766efdce693ae749c02fc7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912122_lsd.m3u8?auth_key=1796468710-0-0-50f884f9067270bfea98207f0fe89b54
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 8",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796468530-0-0-055615eca9254bcae652cd5544001316
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796468710-0-0-58da9d9ca3f9cf76674d15c2a5a28d18
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 9",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1796468530-0-0-a908830021153307163b85c0b7a12784
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796468710-0-0-fa740fa8636d85acd0730559e987fc69
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 10",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796468530-0-0-3b802efaef812b581551e2ce2e8e2356
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796468710-0-0-9dd392c5671c30e9b95d553d23a9ad6a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 11",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-582342_lsd.m3u8?auth_key=1796468530-0-0-e3296148b2ebd282aa8729b8473ba187
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-582342_lsd.m3u8?auth_key=1796468710-0-0-ed05d673e32db017d06ad1828a41c4ab
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 12",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796468530-0-0-b3e2b03bd2ed6e24b17145409a6647bd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796468710-0-0-774c3e42bfeffe3464acbf76bb968d1c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 13",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796468530-0-0-8f10d6a777e9408765cd450b7fd1324a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796468710-0-0-ef2fdeb786ecd862d05016469624c2f0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 14",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796468530-0-0-c3bb58529028443a07b9f0fd2928d8ed
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796468710-0-0-3f69f2fdc6592dad1fa54c7f9f8342b3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 15",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 15 (SVR-BHNS 15)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796468530-0-0-b5d3bd193369dab3eed0f5e2bfe1dbb7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796468710-0-0-043471c0a0649461b450be1b8556048e
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/western-sydney-wanderers-fc-bc049c.png" group-title="[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 16",[LIVE 15:40 WIB 05/12/26] Western Sydney Wanderers FC vs Perth Glory | Server 16 (SVR-BHNS 16)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796468530-0-0-2e36715075982190c827cb1fd0cb0758
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796468710-0-0-cd6671ebc709d1fb2a1d8dd1efc7bfd5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/penang-fc-b87e3e.webp" group-title="[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 1",[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/f94199712751ad48.m3u8?wsSecret=D280EC7EC72D113B4106AF08698AD2A9&wsTime=1796464959
+https://play.lacrima2000.com/live/f94199712751ad48.m3u8?wsSecret=88D3BCCBF95FBB35E9E09CDBA07BC6E2&wsTime=1796465139
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/penang-fc-b87e3e.webp" group-title="[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 2",[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-372746_lsd.m3u8?auth_key=1796468530-0-0-e79c76b0a44a704005db6f5664da6f7d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-372746_lsd.m3u8?auth_key=1796468710-0-0-202ff25969cab08222e974105154d465
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/penang-fc-b87e3e.webp" group-title="[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 3",[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796468530-0-0-879b98f9a5917685c71870291f7f7e8e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796468710-0-0-5e289a64916280b22ce5e9a3e1bac0a7
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/penang-fc-b87e3e.webp" group-title="[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 4",[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-620504_lsd.m3u8?auth_key=1796468530-0-0-ba195b6b3b7914ddfbcfa7185b9374ef
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-620504_lsd.m3u8?auth_key=1796468710-0-0-eaac59d1073aba9fccdb51ac24af44d1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/penang-fc-b87e3e.webp" group-title="[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 5",[LIVE 15:45 WIB 05/12/26] Penang FC vs Star City Football Club | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796468530-0-0-fb2ee8e2f7d4432a712049928b5e7dd6
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fiorentina-u20-626635.png" group-title="[LIVE 16:00 WIB 05/12/26] Fiorentina U20 vs Cagliari U20 | Server 1",[LIVE 16:00 WIB 05/12/26] Fiorentina U20 vs Cagliari U20 | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac2209013.m3u8?auth_key=1796486521-0-0-4b9776e2b758a6e83982ff749bc05c16
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 1",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af48a07d83fdbd7c35b73a7.m3u8?auth_key=1796486521-0-0-ce71fadd3b7351b722484ff9e2c63b68
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 2",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1796468530-0-0-ae8f649108368cd6ee9e536af7c99b6e
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 3",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796468530-0-0-66f96bf8a0686c0cd3c58d7525fb8337
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 4",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912129_lsd.m3u8?auth_key=1796468530-0-0-cf1181304620d91b7257140e371cfc1a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 5",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1796468530-0-0-a4fff74d2a511021fe441e3de030b9e3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796468710-0-0-bae377bbe65ba4ecc9a1868cd5bdb9c9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sabah-fc-bcbff9.webp" group-title="[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 1",[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac2208ffe.m3u8?auth_key=1796486521-0-0-7ec347efde3d6d6cc3b15d9cda619c16
+https://pull.fmp.live/sla/1-6af33894008ae97ac2208ffe.m3u8?auth_key=1796486702-0-0-6aca911c9cd58cc70a832a35151d348a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sabah-fc-bcbff9.webp" group-title="[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 2",[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/2347107ee5dbac08.m3u8?wsSecret=2CC5C3CE078B17432DEA355E927FECFE&wsTime=1796464959
+https://play.lacrima2000.com/live/2347107ee5dbac08.m3u8?wsSecret=6AF787C64CE9879F614E643873A33DAD&wsTime=1796465139
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sabah-fc-bcbff9.webp" group-title="[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 3",[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-387694_lsd.m3u8?auth_key=1796468530-0-0-3d75ff4666124092ea890f2081349711
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912131_lsd.m3u8?auth_key=1796468710-0-0-1603a9b8def9c9122ee6a17e06549862
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sabah-fc-bcbff9.webp" group-title="[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 4",[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1796468530-0-0-9ce6bf3f9a1df0fa1a9470c47fb46bee
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796468710-0-0-d8a252736641591d80cb91bbcd50fb4c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sabah-fc-bcbff9.webp" group-title="[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 5",[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912131_lsd.m3u8?auth_key=1796468530-0-0-16f2ac3ce51c435508ec218c95cad163
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-387694_lsd.m3u8?auth_key=1796468710-0-0-4ff91169bf88dbc02aa9c06e059b0e06
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sabah-fc-bcbff9.webp" group-title="[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 6",[LIVE 16:00 WIB 05/12/26] Sabah FC vs Melaka FC | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796468530-0-0-5dac32eaa2579c182167d23f35b2fe31
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/slutsksakhar-slutsk-da921e.png" group-title="[LIVE 16:30 WIB 05/12/26] Slutsksakhar Slutsk vs Arsenal Dzerzhinsk | Server 1",[LIVE 16:30 WIB 05/12/26] Slutsksakhar Slutsk vs Arsenal Dzerzhinsk | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1796468710-0-0-643f62151f94d3e15002eb6581871daf
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 1",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b0e313370a52b8b4e2c1929.m3u8?auth_key=1796486521-0-0-9960bf3f306bc9ae6260d9684298121b
-#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/3325b113293eb88e285eee071941783f.png" group-title="[LIVE 16:30 WIB 05/12/26] Sagaing vs Hantharwady Utd | Server 1",[LIVE 16:30 WIB 05/12/26] Sagaing vs Hantharwady Utd | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjZGtu8y2wkDR4eQ.m3u8?txSecret=e68b6b405f8905001c49def2664ad08a&txTime=6B148A17
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fiorentina-u19-7d42d3.png" group-title="[LIVE 16:30 WIB 05/12/26] Fiorentina U19 vs Cagliari U19 | Server 1",[LIVE 16:30 WIB 05/12/26] Fiorentina U19 vs Cagliari U19 | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MweKj2pqGuS72g444.m3u8?txSecret=70be5fa6e3d3dd3aa9b487824b8d0a9c&txTime=6B148A17
+https://pull.fmp.live/sla/1-6af48a07d83fdbd7c35b73a7.m3u8?auth_key=1796486702-0-0-61d956d0308638009f0d3adcf2978ed7
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 2",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912129_lsd.m3u8?auth_key=1796468710-0-0-e4d68cf3938f4fa5de15cb1f9fd3c9cb
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 3",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1796468710-0-0-6e668461e0a345787514f890a1dc0aeb
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 4",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1796468710-0-0-556b51f07db2415b29b34d9871a359d6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yangon-united-d9254b.webp" group-title="[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 5",[LIVE 16:00 WIB 05/12/26] Yangon United vs Thitsar Arman FC | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796468710-0-0-36db7b5e06a207c78633b8de0d2fc0d5
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fiorentina-u20-626635.png" group-title="[LIVE 16:00 WIB 05/12/26] Fiorentina U20 vs Cagliari U20 | Server 1",[LIVE 16:00 WIB 05/12/26] Fiorentina U20 vs Cagliari U20 | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pull.fmp.live/sla/1-6af33894008ae97ac2209013.m3u8?auth_key=1796486702-0-0-7bee8b0c0d04e94317792722d66802ec
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sagaing-united-a2ec8e.webp" group-title="[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 1",[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac220900c.m3u8?auth_key=1796486521-0-0-0e2cff714d2919e513a817983d732337
+https://pull.fmp.live/sla/1-6af33894008ae97ac220900c.m3u8?auth_key=1796486702-0-0-37822f7479f1d847ea26a995f3134060
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sagaing-united-a2ec8e.webp" group-title="[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 2",[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/5c633592815566ba.m3u8?wsSecret=CA3A5774C5968DDB478F10A0220EBCD4&wsTime=1796464959
+https://play.lacrima2000.com/live/5c633592815566ba.m3u8?wsSecret=7CD8D4B302FBC73C712F0ABC678BEF1F&wsTime=1796465139
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sagaing-united-a2ec8e.webp" group-title="[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 3",[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-602019_lsd.m3u8?auth_key=1796468530-0-0-108fb2c35279840ff8cedd49580a1bc2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-602019_lsd.m3u8?auth_key=1796468710-0-0-05adccf3fa707cb3a05c7f3b65c7844d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sagaing-united-a2ec8e.webp" group-title="[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 4",[LIVE 16:30 WIB 05/12/26] Sagaing United vs Hantharwady United FC | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1796468530-0-0-7b94507a914baa095a8dc31ea6418d9a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1796468710-0-0-59b84e63124c643543f0e4b29fe29d07
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fiorentina-u19-7d42d3.png" group-title="[LIVE 16:30 WIB 05/12/26] Fiorentina U19 vs Cagliari U19 | Server 1",[LIVE 16:30 WIB 05/12/26] Fiorentina U19 vs Cagliari U19 | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6MweKj2pqGuS72g444.m3u8?txSecret=b60a733ad5b935e8a2b97e1d8d62abf9&txTime=6B148ACB
+#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/3325b113293eb88e285eee071941783f.png" group-title="[LIVE 16:30 WIB 05/12/26] Sagaing vs Hantharwady Utd | Server 1",[LIVE 16:30 WIB 05/12/26] Sagaing vs Hantharwady Utd | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6MxjZGtu8y2wkDR4eQ.m3u8?txSecret=8b6e54bbb684c960bc5f327bce95f97f&txTime=6B148ACB
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/slutsksakhar-slutsk-da921e.png" group-title="[LIVE 16:30 WIB 05/12/26] Slutsksakhar Slutsk vs Arsenal Dzerzhinsk | Server 1",[LIVE 16:30 WIB 05/12/26] Slutsksakhar Slutsk vs Arsenal Dzerzhinsk | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pull.fmp.live/sla/1-6b0e313370a52b8b4e2c1929.m3u8?auth_key=1796486702-0-0-081a0b2c9b88a1bd7809bb0a20ba48ac
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 1",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6MweaLBEpVqjH8UY4L.m3u8?txSecret=c3df4d25cc9838c569bac7b9b760a229&txTime=6B148ACB
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 2",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/d9ae92c96af7a51f.m3u8?wsSecret=5B3EA1F18BC8BFEC9AEADBBE652FB4F5&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 3",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912135_lsd.m3u8?auth_key=1796468710-0-0-b1f52ee3d7bd9bcb03c1b5e64a12e67d
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 4",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796468710-0-0-5a69305ca1e5cfc8a1531c7ccaf3902b
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 5",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niur.live/live/stream-9912132_lsd.m3u8?txSecret=fa952cc71629e25987dd12d9b8700455&txTime=6b143636
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 6",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=663c9f8973b13bd07c756511f0bef0ee&txTime=6b143636
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 7",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-632735_lsd.m3u8?auth_key=1796468710-0-0-c7e7aab126324272338d8a7be61fe9cb
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 8",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1796468710-0-0-e3ee8408c9d0f5c410d6e4e9ecf80564
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 9",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 9 (SVR-BHNS 9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912102_lsd.m3u8?auth_key=1796468710-0-0-b07b60bfad83dba637ff98b142a3c162
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 10",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 10 (SVR-BHNS 10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1796468710-0-0-c054ee516621d28d42d9f4df1d039082
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Thanh Pho Dong Nai FC | Server 1",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Thanh Pho Dong Nai FC | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/c8e853a31c771ae3.m3u8?wsSecret=587DC162418E5BCA095A2C711DCB90A1&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fc-slutsk-aed1df.png" group-title="[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 1",[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6Mxjot4qSe7zV4nBgG.m3u8?txSecret=793d86df474536b43108a822e0838343&txTime=6B148ACB
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fc-slutsk-aed1df.png" group-title="[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 2",[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/0a62d3d0292d5398.m3u8?wsSecret=80F3BF293E14F8023C8E288B022EA93A&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/9610ddd41e9e46f5db6a61850e1e0183.png" group-title="[LIVE 17:00 WIB 05/12/26] Đại học Văn Hiến vs Đồng Tâm Long An | Server 1",[LIVE 17:00 WIB 05/12/26] Đại học Văn Hiến vs Đồng Tâm Long An | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6MxipX9FbnfuEgCtDS.m3u8?txSecret=e39098f7617e2a8969ef4fda44689e70&txTime=6B148ACB
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dai-hoc-van-hien-fc-39dcd5.png" group-title="[LIVE 17:00 WIB 05/12/26] Dai Hoc Van Hien FC vs Dong Tam Long An FC | Server 1",[LIVE 17:00 WIB 05/12/26] Dai Hoc Van Hien FC vs Dong Tam Long An FC | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/255a82b2d18c8292.m3u8?wsSecret=AB386073A788A7119D53EE2B44A02337&wsTime=1796465139
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoàng-anh-gia-lai-abd7c2.png" group-title="[LIVE 17:00 WIB 05/12/26] Hoàng Anh Gia Lai vs Bình Phước | Server 1",[LIVE 17:00 WIB 05/12/26] Hoàng Anh Gia Lai vs Bình Phước | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6MxipEp4k83EgWsm4g.m3u8?txSecret=61efd244800e57facfe447f6b724c160&txTime=6B148ACB
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 1",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/hagl-ttdn-vleague/index.m3u8
@@ -192,88 +240,40 @@ https://hls.lauthaitv.cc/live/hagl-ttdn-vleague/index.m3u8
 https://flv.lauthaitv.cc/live/hagl-ttdn-vleague.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 3",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6af33894008ae97ac220900e.m3u8?auth_key=1796486521-0-0-e5bb5e1e87533233d10f91ffe6a35d66
+https://pull.fmp.live/sla/1-6af33894008ae97ac220900e.m3u8?auth_key=1796486702-0-0-903cf57fc76e5f71340faec4a2cd2ea9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 4",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796468530-0-0-4033c2b4e91d02d37e86901ec31dd6ea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796468710-0-0-31db6b33d976a44d6ec20dc0a8ca00ea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 5",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796468530-0-0-fcbf6a6d949cc68fcd0d334cdb5b3ebc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796468710-0-0-e2b98e650d90377a5e053354dd52cf57
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 6",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912146_lsd.m3u8?auth_key=1796468530-0-0-c1e5268442095bba48b10aaec18862e2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-291277_lsd.m3u8?auth_key=1796468710-0-0-e718490c7d3ab4d1561cbef103f65809
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 7",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1796468530-0-0-7bec922cc22ceafd789b36dc59c3a2b1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796468710-0-0-e238fb91c0eec70730b0b708dfd106b8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 8",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912140_lsd.m3u8?txSecret=48ae32b7b31c1205aff54176e667027d&txTime=6b143582
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912146_lsd.m3u8?auth_key=1796468710-0-0-29a98ed6d5fc98bb08019c55506f45eb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 9",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=2f14dc98af389d8e9f97c99190906f99&txTime=6b143582
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1796468710-0-0-f2c1cc436a5e626379c1e8869a1f1bde
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 10",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-291277_lsd.m3u8?auth_key=1796468530-0-0-129123b6e0677e15532eabbb02b8613a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niur.live/live/stream-9912140_lsd.m3u8?txSecret=87643626c519f774b713df96fe561a0d&txTime=6b143636
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 11",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796468530-0-0-e99a4131adcd7ad7f3e2bf28ad9742a9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=e35be257d44debc9e8a39b9cea9c7dd9&txTime=6b143636
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 12",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912142_lsd.m3u8?auth_key=1796468530-0-0-b4d7107bb2626bc12d082bc8b1afd4f1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912142_lsd.m3u8?auth_key=1796468710-0-0-8ebdbac02a20a5fd1b8ed88787ef6842
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 13",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796468530-0-0-21daf1f7a6719559c24ecb6b3fc5f475
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796468710-0-0-057eaba1f960a5f27b5fe5889d66c318
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 14",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796468530-0-0-882cb307db2c6a11768e682ed4e95fcf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796468710-0-0-37c41bb8b4ab17c1bfe351c9d5686b11
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 15",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Truong Tuoi Dong Nai | Server 15 (SVR-BHNS 15)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796468530-0-0-b543c627d4a1ed09a322768820286eb3
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dai-hoc-van-hien-fc-39dcd5.png" group-title="[LIVE 17:00 WIB 05/12/26] Dai Hoc Van Hien FC vs Dong Tam Long An FC | Server 1",[LIVE 17:00 WIB 05/12/26] Dai Hoc Van Hien FC vs Dong Tam Long An FC | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/255a82b2d18c8292.m3u8?wsSecret=3C6F8F87AEE7A6718D9234F4F6D01AFC&wsTime=1796464959
-#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/9610ddd41e9e46f5db6a61850e1e0183.png" group-title="[LIVE 17:00 WIB 05/12/26] Đại học Văn Hiến vs Đồng Tâm Long An | Server 1",[LIVE 17:00 WIB 05/12/26] Đại học Văn Hiến vs Đồng Tâm Long An | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxipX9FbnfuEgCtDS.m3u8?txSecret=9cebf0c5147d37f75bd053f058135eba&txTime=6B148A17
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fc-slutsk-aed1df.png" group-title="[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 1",[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjot4qSe7zV4nBgG.m3u8?txSecret=85a6847cd3852abc9a4b725c9d72c727&txTime=6B148A17
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/fc-slutsk-aed1df.png" group-title="[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 2",[LIVE 17:00 WIB 05/12/26] FC Slutsk vs FK Arsenal Dzyarzhynsk | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/0a62d3d0292d5398.m3u8?wsSecret=A835A75EB13A43C03E925EEF3118D7C1&wsTime=1796464959
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 1",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MweaLBEpVqjH8UY4L.m3u8?txSecret=c7f3198869b1fbb9cfdd891e1a7d3a59&txTime=6B148A17
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 2",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/d9ae92c96af7a51f.m3u8?wsSecret=11273708D68E1953A2878C9E4D66278F&wsTime=1796464959
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 3",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-632735_lsd.m3u8?auth_key=1796468530-0-0-e5afec1c79366b43307fd1ba55e3d5a2
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 4",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1796468530-0-0-8dbe1700934a77b25343b5b53c54af00
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 5",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912135_lsd.m3u8?auth_key=1796468530-0-0-5e4add0376195e9f23494eb787b258fc
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 6",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796468530-0-0-6e9142007db96421ef36ff077cae9479
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 7",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912102_lsd.m3u8?auth_key=1796468530-0-0-de421e1a689771545a266829dd05a6e7
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 8",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1796468530-0-0-a1c11e0dbe8156f26ce71880a005407a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 9",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912132_lsd.m3u8?txSecret=b2868dad7ae0d16efdbca3ee4e04ba7d&txTime=6b143582
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/akron-togliatti-116217.png" group-title="[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 10",[LIVE 17:00 WIB 05/12/26] Akron Togliatti vs FC Orenburg | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=4279524b3318139332808f1a2a3c4f42&txTime=6b143582
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoang-anh-gia-lai-6b04eb.webp" group-title="[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Thanh Pho Dong Nai FC | Server 1",[LIVE 17:00 WIB 05/12/26] Hoang Anh Gia Lai vs Thanh Pho Dong Nai FC | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/c8e853a31c771ae3.m3u8?wsSecret=ABA6B81C8FD8E00A446BFDF1F5F3963D&wsTime=1796464959
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/hoàng-anh-gia-lai-abd7c2.png" group-title="[LIVE 17:00 WIB 05/12/26] Hoàng Anh Gia Lai vs Bình Phước | Server 1",[LIVE 17:00 WIB 05/12/26] Hoàng Anh Gia Lai vs Bình Phước | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxipEp4k83EgWsm4g.m3u8?txSecret=5723faed42ac72781d69bea3d77ed82e&txTime=6B148A17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796468710-0-0-8298b138394a10eb624c68a4f772a2a9
