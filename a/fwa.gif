@@ -444,10 +444,15 @@ http://193.47.62.44/hls/spppAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563724_gqzm.m3u8?auth_key=1796486339-0-0-5072c1de3e603c9e0119935da8a1e22e&token=7adbb86420dea830&device=4&platform=rrty
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Norwich City vs Wrexham",Norwich City vs Wrexham - 01/12/2026 22:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Norwich City vs Wrexham --- CH 1",Norwich City vs Wrexham --- CH 1 - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/nssssAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Norwich City vs Wrexham --- CH 2",Norwich City vs Wrexham --- CH 2 - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563731_gqzm.m3u8?auth_key=1796486339-0-0-1a9afba5e15eb405a8be29eb2a8aacec&token=c4ce2ad026049a64&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Charlton vs Birmingham --- CH 1",Charlton vs Birmingham --- CH 1 - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -559,11 +564,6 @@ http://193.47.62.41/hls/A555AAQQQQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/A555AAQQQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="live & nantikan [tes vip 1]" tvg-name="Queens Park vs Arbroath",Queens Park vs Arbroath - 01/12/2026 22:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/A555AAQQQ.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="live & nantikan [tes vip 1]" tvg-name="Partick Thistle vs Dunfermline",Partick Thistle vs Dunfermline - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -573,11 +573,6 @@ http://193.47.62.41/hls/A555AAQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/A555AAQ.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lierse vs Hasselt",Lierse vs Hasselt - 01/12/2026 22:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/A555AA.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Genk U23 vs Francs Borains",Genk U23 vs Francs Borains - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
