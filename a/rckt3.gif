@@ -342,15 +342,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=5292200472575625064&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/09/dd4ec91feab8542877dd0549a9f37116.jpg",tvg-name="Leeds United vs Ipswich Town",Football - Leeds United vs Ipswich Town [22:00 05/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=7217489313276512104&ch=4
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/09/dd4ec91feab8542877dd0549a9f37116.jpg",tvg-name="Leeds United vs Ipswich Town",Football - Leeds United vs Ipswich Town [22:00 05/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=7217489313276512104&ch=5
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/09/dd4ec91feab8542877dd0549a9f37116.jpg",tvg-name="Leeds United vs Ipswich Town",Football - Leeds United vs Ipswich Town [22:00 05/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=7217489313276512104&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=7217489313276512104&ch=6
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/09/dd4ec91feab8542877dd0549a9f37116.jpg",tvg-name="Leeds United vs Ipswich Town",Football - Leeds United vs Ipswich Town [22:00 05/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=7217489313276512104&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/03/13/0cf890fdc1c1863b0d9f7f2d132f9c85.jpg",tvg-name="Aston Villa vs Crystal Palace",Football - Aston Villa vs Crystal Palace [22:00 05/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
