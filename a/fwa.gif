@@ -4,25 +4,10 @@
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/VNNNAAAAQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2061372235508494338/LKV69QHd_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FIA Formula 2 Abu Dhabi",FIA Formula 2 Abu Dhabi - 01/12/2026 16:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/H000AAA.m3u8
-
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1197049056243138561/383X3oDx.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Nedbank Golf Challenge",Nedbank Golf Challenge - 01/12/2026 16:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/afffa.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Termez Surkhon vs Kokand 1912",Termez Surkhon vs Kokand 1912 - 01/12/2026 16:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/CDCDCD.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Bacau vs Chindia Targoviste",FC Bacau vs Chindia Targoviste - 01/12/2026 17:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/CDCDCDA.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/b/b7/Psl-logo.png" group-title="live & nantikan [tes vip 1]" tvg-name="Orlando Pirates U23 vs Mamelodi Sundowns U23",Orlando Pirates U23 vs Mamelodi Sundowns U23 - 01/12/2026 17:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
