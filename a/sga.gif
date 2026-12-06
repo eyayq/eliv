@@ -327,22 +327,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers [HD] | 07-12-2026 01:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=83a08ead96817777c1a3b3e49e9853f2:e07b3743ed53c4d03cf513b722a4b3f3
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9vrzxovuca/out/v1/5e4147261f7d44a0923fb0abfe461656/cenc.mpd
 #EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs San Francisco 49ers | 07-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
