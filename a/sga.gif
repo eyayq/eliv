@@ -383,7 +383,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/mszily5msq/mszily5msq/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | 06-12-2026 07:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 1 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 1 | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -391,7 +391,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [HD] | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [HD] | 06-12-2026 07:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 2 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 2 | 06-12-2026 07:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=714e91f7b4e61b303d886cd67124e26a:da7d8341214ee9faf159033665046f5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3byiqwjkq/out/v1/1a5cb393818e42468985cc2e2cb851bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [HD] | Video 1 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [HD] | Video 1 | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -399,7 +407,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | 06-12-2026 07:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [HD] | Video 2 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [HD] | Video 2 | 06-12-2026 07:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=714e91f7b4e61b303d886cd67124e26a:da7d8341214ee9faf159033665046f5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3byiqwjkq/out/v1/1a5cb393818e42468985cc2e2cb851bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 1 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 1 | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -407,7 +423,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew | 06-12-2026 07:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 2 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] [HD] | Video 2 | 06-12-2026 07:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=714e91f7b4e61b303d886cd67124e26a:da7d8341214ee9faf159033665046f5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3byiqwjkq/out/v1/1a5cb393818e42468985cc2e2cb851bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew | Video 1 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew | Video 1 | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -415,7 +439,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] | 06-12-2026 07:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew | Video 2 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew | Video 2 | 06-12-2026 07:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=714e91f7b4e61b303d886cd67124e26a:da7d8341214ee9faf159033665046f5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3byiqwjkq/out/v1/1a5cb393818e42468985cc2e2cb851bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] | Video 1 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] | Video 1 | 06-12-2026 07:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -423,6 +455,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=53d3fa27512898424d1eaf893cfc40df:0cb1b40e97d8a4b47e8c1fc716c6e517
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtmi6cn0i8/out/v1/29e45f90077c4664903a9b20495dee6d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | New England Revolution vs Columbus Crew [Español] | Video 2 | 06-12-2026 07:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | New England Revolution vs Columbus Crew [Español] | Video 2 | 06-12-2026 07:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=714e91f7b4e61b303d886cd67124e26a:da7d8341214ee9faf159033665046f5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3byiqwjkq/out/v1/1a5cb393818e42468985cc2e2cb851bd/cenc.mpd
 #EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | North Texas vs UTSA [HD] | 06-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -471,7 +511,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
-#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 1 | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 1 | 06-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -479,6 +519,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 2 | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | Video 2 | 06-12-2026 08:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/9jiie2ephv/out/v1/9e895e2c1c894a75ac6d21a4deddd5d3/cenc.mpd
 #EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | 14 Indiana vs 9 UCLA [HD] | 06-12-2026 08:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
