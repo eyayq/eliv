@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Kispest Honved vs Ferencvárosi" tvg-logo="https://static.flashscore.com/res/image/data/jHYI6seM-0bbECxUd.png" group-title="live bola SR [tes vip]",Sepak Bola - Hungary NB1 LIVE - Kispest Honved vs Ferencvárosi [Hungary NB1] (07-12 01:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pull.rmacdr.cn/sport/202_5732994_1.m3u8?txSecret=e8f45021450f13cfa5f1f888b2b793ea&txTime=6B1650B9
-#EXTINF:-1 tvg-id="" tvg-name="PAOK Thessaloniki vs Volos New Football" tvg-logo="https://t.resfu.com/img_data/escudos/medium/1919.jpg?size=120x&ext=jpeg" group-title="live bola SR [tes vip]",Sepak Bola - Greece Super League LIVE - PAOK Thessaloniki vs Volos New Football [Greece Super League] (07-12 00:30 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4590651.m3u8?txSecret=0c405e7402289c65e3bf7d4a50066497&txTime=6B16EE09
-#EXTINF:-1 tvg-id="" tvg-name="Getafe vs Valencia" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/1UDHZMdKZD15W5gus7dJyg_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Spain Primera LaLiga LIVE - Getafe vs Valencia [Spain Primera LaLiga] (07-12 00:30 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565657_gqzm.m3u8?auth_key=1796581608-0-0-2be3f37d0af7c75036b0548f65842ff8&token=c76e31c7d58ea6dc&device=4&platform=rrty
-#EXTINF:-1 tvg-id="" tvg-name="Ceuta vs Albacete Balompie" tvg-logo="https://www.flashscore.com/res/image/data/xIxIQ3f5-thCRPplN.png" group-title="live bola SR [tes vip]",Sepak Bola - Spain LaLiga 2 LIVE - Ceuta vs Albacete Balompie [Spain LaLiga 2] (07-12 00:30 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4567393.m3u8?txSecret=3b7476d6ef72030d74ca20b425f89c74&txTime=6B16EE09
 #EXTINF:-1 tvg-id="" tvg-name="Estoril vs Vitoria Guimaraes" tvg-logo="https://static.flashscore.com/res/image/data/W6lzPAoe-8GL0cHSF.png" group-title="live bola SR [tes vip]",Sepak Bola - Portugal Primeira Liga LIVE - Estoril vs Vitoria Guimaraes [Portugal Primeira Liga] (07-12 01:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -23,10 +7,30 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4578260_gqzm.m3u8?auth_key=1796583634-0-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4567398.m3u8?txSecret=524f8ef8153ccb97ac515b44560dc433&txTime=6B16EE09
+#EXTINF:-1 tvg-id="" tvg-name="Getafe vs Valencia" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/1UDHZMdKZD15W5gus7dJyg_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Spain Primera LaLiga LIVE - Getafe vs Valencia [Spain Primera LaLiga] (07-12 00:30 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565657_gqzm.m3u8?auth_key=1796581608-0-0-2be3f37d0af7c75036b0548f65842ff8&token=c76e31c7d58ea6dc&device=4&platform=rrty
+#EXTINF:-1 tvg-id="" tvg-name="Ceuta vs Albacete Balompie" tvg-logo="https://www.flashscore.com/res/image/data/xIxIQ3f5-thCRPplN.png" group-title="live bola SR [tes vip]",Sepak Bola - Spain LaLiga 2 LIVE - Ceuta vs Albacete Balompie [Spain LaLiga 2] (07-12 00:30 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4567393.m3u8?txSecret=3b7476d6ef72030d74ca20b425f89c74&txTime=6B16EE09
 #EXTINF:-1 tvg-id="" tvg-name="Petrolul Ploiesti vs CS Universitatea Craiova" tvg-logo="https://www.flashscore.com/res/image/data/lOM85M6k-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Romania Super Liga LIVE - Petrolul Ploiesti vs CS Universitatea Craiova [Romania Super Liga] (07-12 01:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://live.hztx2020.com/live/14075855_01727fbffdd7043a5e7f70958b554011_h1080p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kispest Honved vs Ferencvárosi" tvg-logo="https://static.flashscore.com/res/image/data/jHYI6seM-0bbECxUd.png" group-title="live bola SR [tes vip]",Sepak Bola - Hungary NB1 LIVE - Kispest Honved vs Ferencvárosi [Hungary NB1] (07-12 01:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pull.rmacdr.cn/sport/202_5732994_1.m3u8?txSecret=e8f45021450f13cfa5f1f888b2b793ea&txTime=6B1650B9
+#EXTINF:-1 tvg-id="" tvg-name="Entella vs Empoli" tvg-logo="https://static.flashscore.com/res/image/data/bwrsJUXg-EcAnNUJp.png" group-title="live bola SR [tes vip]",Sepak Bola - Italy Serie B LIVE - Entella vs Empoli [Italy Serie B] (07-12 01:30 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4594735.m3u8?txSecret=87be7623eaa8fc4fe775fdd4e01f515a&txTime=6B16FB29
+#EXTINF:-1 tvg-id="" tvg-name="Gremio Porto Alegrense vs Palmeiras" tvg-logo="https://www.flashscore.com/res/image/data/QPdJscAr-4WCh0hzo.png" group-title="live bola SR [tes vip]",Sepak Bola - Brazil Cup LIVE - Gremio Porto Alegrense vs Palmeiras [Brazil Cup] (07-12 02:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4666849.m3u8?txSecret=0a0eb0328bfd2b69d9baa31dd9d926aa&txTime=6B170321
 #EXTINF:-1 tvg-id="" tvg-name="Moghreb Athletic Tetouan vs Union Touarga" tvg-logo="https://www.flashscore.com/res/image/data/fTN1kBBr-YNIR18rg.png" group-title="live bola SR [tes vip]",Sepak Bola - Morocco Botola Pro LIVE - Moghreb Athletic Tetouan vs Union Touarga [Morocco Botola Pro] (07-12 01:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -39,27 +43,23 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4467692_gqzm.m3u8?auth_key=1796585038-0-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4671752.m3u8?edge_slice=true&sub_m3u8=true&txTime=6b15b1f6&txSecret=fa2abe9a7229f6f543ca6bd8a0837e1f&user_session_id=7d66fbf0a72039f13c05e950c51aff65
-#EXTINF:-1 tvg-id="" tvg-name="Gremio Porto Alegrense vs Palmeiras" tvg-logo="https://www.flashscore.com/res/image/data/QPdJscAr-4WCh0hzo.png" group-title="live bola SR [tes vip]",Sepak Bola - Brazil Cup LIVE - Gremio Porto Alegrense vs Palmeiras [Brazil Cup] (07-12 02:00 WIB)
+#EXTINF:-1 tvg-id="" tvg-name="PAOK Thessaloniki vs Volos New Football" tvg-logo="https://t.resfu.com/img_data/escudos/medium/1919.jpg?size=120x&ext=jpeg" group-title="live bola SR [tes vip]",Sepak Bola - Greece Super League LIVE - PAOK Thessaloniki vs Volos New Football [Greece Super League] (07-12 00:30 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4666849.m3u8?txSecret=0a0eb0328bfd2b69d9baa31dd9d926aa&txTime=6B170321
+https://pul-tenm.gkykp.com/live/sd-1-4590651.m3u8?txSecret=0c405e7402289c65e3bf7d4a50066497&txTime=6B16EE09
 #EXTINF:-1 tvg-id="" tvg-name="Tecnico U vs Orense" tvg-logo="https://www.flashscore.com/res/image/data/I1aNzCBr-lA5qXo80.png" group-title="live bola SR [tes vip]",Sepak Bola - Ecuador Serie A LIVE - Tecnico U vs Orense [Ecuador Serie A] (07-12 02:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=4671754&sport=football&provider=panda.1&expires=1796584663&signature=682bb1f3d16e7d605b18252810323c7ff6881c34d98f90aa4ec3aebac5bf2228&format=.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Entella vs Empoli" tvg-logo="https://static.flashscore.com/res/image/data/bwrsJUXg-EcAnNUJp.png" group-title="live bola SR [tes vip]",Sepak Bola - Italy Serie B LIVE - Entella vs Empoli [Italy Serie B] (07-12 01:30 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4594735.m3u8?txSecret=87be7623eaa8fc4fe775fdd4e01f515a&txTime=6B16FB29
 #EXTINF:-1 tvg-id="" tvg-name="Unicaja vs Valencia" tvg-logo="https://www.flashscore.co.id/res/image/data/pWLmh8kC-fguToQZ6.png" group-title="live bola SR [tes vip]",Basket - ACB LIVE - Unicaja vs Valencia [ACB] (07-12 01:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-2-3932746.m3u8?txSecret=83d1aef25315992bb32016656d3c3a89&txTime=6B16FBA1
-#EXTINF:-1 tvg-id="" tvg-name="Udine vs Trieste" tvg-logo="https://static.flashscore.com/res/image/data/byjZBM7k-2XPodLfo.png" group-title="live bola SR [tes vip]",Basket - Lega A LIVE - Udine vs Trieste [Lega A] (07-12 01:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-2-3936984.m3u8?txSecret=d1bba2ddbd0983fdc7a14d04c8874a97&txTime=6B16FBA1
 #EXTINF:-1 tvg-id="" tvg-name="Pau-Orthez vs Paris Basketball" tvg-logo="https://www.flashscore.com/res/image/data/rsxRocdM-WpN0JRwq.png" group-title="live bola SR [tes vip]",Basket - LNB LIVE - Pau-Orthez vs Paris Basketball [LNB] (07-12 01:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://player.on8on8.com/live/index.html?liveUrl=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941660.m3u8%3FtxSecret%3D9276c7c531e165dae640f4552d809366%26txTime%3D6B15C4C3
+#EXTINF:-1 tvg-id="" tvg-name="Udine vs Trieste" tvg-logo="https://static.flashscore.com/res/image/data/byjZBM7k-2XPodLfo.png" group-title="live bola SR [tes vip]",Basket - Lega A LIVE - Udine vs Trieste [Lega A] (07-12 01:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-2-3936984.m3u8?txSecret=d1bba2ddbd0983fdc7a14d04c8874a97&txTime=6B16FBA1
