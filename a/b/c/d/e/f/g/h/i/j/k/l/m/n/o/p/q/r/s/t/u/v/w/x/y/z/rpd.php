@@ -1,207 +1,192 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.31 WIB 06/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.32 WIB 06/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/jamaica-women-9314de.png" group-title="[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 1",[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-372746_lsd.m3u8?auth_key=1796523970-0-0-b552b28883185303d10652c703537732
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/jamaica-women-9314de.png" group-title="[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 2",[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796523970-0-0-62f006d1cf2addddc41715e1f6f95ffb
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/jamaica-women-9314de.png" group-title="[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 3",[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796523970-0-0-d98acb5ca75aca2a82177a72797a7312
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/jamaica-women-9314de.png" group-title="[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 4",[LIVE 06:30 WIB 06/12/26] Jamaica Women vs Canada Women | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796523970-0-0-2158f0c6f9d0ef2d1f7cb3a0c0e3019a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/jamaica-w-5e4864.png" group-title="[LIVE 06:36 WIB 06/12/26] Jamaica (W) vs Canada (W) | Server 1",[LIVE 06:36 WIB 06/12/26] Jamaica (W) vs Canada (W) | Server 1 (SVR-BHNS 1)
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 1",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/8e93164cb8f7ae4d.m3u8?wsSecret=C0C305D9E9E4E8B323139A57CF4F75ED&wsTime=1796520393
+https://play.lacrima2000.com/live/7fb205e02c0f8003.m3u8?wsSecret=157D2387B1868DA5183B8F9A7A53BC38&wsTime=1796520573
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 2",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1796524150-0-0-00e5721f82af3959cdfd4759cc16adc6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 3",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796524150-0-0-d06fa2d97fa33ac1045efc9ff84fb27d
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 4",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1796524150-0-0-6a92e10d2c7f587019217ec532ee4c84
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 5",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796524150-0-0-3cd14df92c71d2ca68fa3754e1ef5446
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 6",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-406865_lsd.m3u8?txSecret=c986f1b5223559f308bfe52bd1ce922e&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 7",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=19bbadd7571ea8ba8a1d2e8fefd7be9d&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 8",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-491873_lsd.m3u8?txSecret=7424b65f49d5fc336761e0c8aee1f12f&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 9",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 9 (SVR-BHNS 9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=b8549aca307faaa42c716cfe1341f5c9&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 10",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 10 (SVR-BHNS 10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796524150-0-0-74ad84f69df9b7fccbde69b59e34b784
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 11",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 11 (SVR-BHNS 11)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796524150-0-0-2042fd3441229a2f7572c404abcce94a
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/managua-fc-adee40.webp" group-title="[LIVE 07:00 WIB 06/12/26] Managua FC vs UNAN Managua | Server 1",[LIVE 07:00 WIB 06/12/26] Managua FC vs UNAN Managua | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/cb35a4971cf70e3c.m3u8?wsSecret=AC35CF943C07FA1345C43AB038BD67C6&wsTime=1796520573
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 1",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-485739_lsd.m3u8?auth_key=1796524150-0-0-e1ca046528ca42fdf75a74cef15d86c5
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 2",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796524150-0-0-a384de30a7f33d49e48194574ffc0873
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 3",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-534055_lsd.m3u8?txSecret=c949f53d033419091fffaee75608fd15&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 4",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=8bb2b8ef0ac46d1ff4a2b5b783d16dd9&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 5",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-632877_lsd.m3u8?auth_key=1796524150-0-0-a58a5a1ba0d0e4da78621b55f57da12b
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 6",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796524150-0-0-0689a64f5b2a80ba24f231f77ac29f82
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/nacional-montevideo-6847c7.png" group-title="[LIVE 07:00 WIB 06/12/26] Nacional Montevideo vs CA Juventud | Server 1",[LIVE 07:00 WIB 06/12/26] Nacional Montevideo vs CA Juventud | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/nacional-juventud-urucup/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/nacional-montevideo-6847c7.png" group-title="[LIVE 07:00 WIB 06/12/26] Nacional Montevideo vs CA Juventud | Server 2",[LIVE 07:00 WIB 06/12/26] Nacional Montevideo vs CA Juventud | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://flv.lauthaitv.cc/live/nacional-juventud-urucup.flv
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 1",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-632877_lsd.m3u8?auth_key=1796523970-0-0-e92fdd990dae2ea9b7cfc52889c40e80
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 2",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796523970-0-0-88920260627b099ea5c68f60ef0f108a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 3",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-485739_lsd.m3u8?auth_key=1796523970-0-0-9f3097b1ff2e5ab998194faf4b12611d
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 4",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796523970-0-0-0c7464c82d040209cf5a4e3b6e328c1d
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 5",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-534055_lsd.m3u8?txSecret=999ddb547015a0d8ce719e9a6db60697&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/deportivo-cali-6e82c1.png" group-title="[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 6",[LIVE 07:00 WIB 06/12/26] Deportivo Cali vs America de Cali | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=84b9bbca090249e7b55dcaec80e082a3&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 1",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/7fb205e02c0f8003.m3u8?wsSecret=66B8502ED2AC792B31B94FB4A311F59F&wsTime=1796520393
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 2",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-491873_lsd.m3u8?txSecret=f993f43ec93c81dc554502501d0800eb&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 3",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=0ad6585dc9904d0b4e32efcb0b010382&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 4",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1796523970-0-0-84d160b37ce16a136ed1ab695eb494b5
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 5",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796523970-0-0-f19d87fba8d29b0fd5f9128b45451477
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 6",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1796523970-0-0-bbc7e0b619d3b3d676416012ca1f324c
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 7",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796523970-0-0-28d60a45acac9c101770d41105f89870
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 8",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-406865_lsd.m3u8?txSecret=4ecb606f9bf76c7be58558ecb6c630a9&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 9",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=9db704b918c9a56588bbcc3c3af21738&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 10",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796523970-0-0-1ad4859819363cd781e69e748f3d67e5
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-bucaramanga-7e9fa1.webp" group-title="[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 11",[LIVE 07:00 WIB 06/12/26] Atletico Bucaramanga vs Millonarios | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796523970-0-0-425b08052d5914f2a32e4e122da88b8b
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/managua-fc-adee40.webp" group-title="[LIVE 07:00 WIB 06/12/26] Managua FC vs UNAN Managua | Server 1",[LIVE 07:00 WIB 06/12/26] Managua FC vs UNAN Managua | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/cb35a4971cf70e3c.m3u8?wsSecret=8604F54AF057EF4CE86D56139A3E6DFE&wsTime=1796520393
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/mount-pleasant-football-academy-c65a55.png" group-title="[LIVE 07:06 WIB 06/12/26] Mount Pleasant Football Academy vs Portmore United FC | Server 1",[LIVE 07:06 WIB 06/12/26] Mount Pleasant Football Academy vs Portmore United FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/fc1d30e9f1464a2f.m3u8?wsSecret=4CB73CAB036AB8427BB31A18764DB26B&wsTime=1796520393
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 1",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796523970-0-0-3a2d8db4a47b79ce08e56c16e594af85
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 2",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796523970-0-0-3b8ecd530e6aea155326aa5d6596ce29
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 3",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796523970-0-0-19455289419e4fa9b21a6f6ceeddf385
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 4",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796523970-0-0-193d5d27dd0f03fcc5edd7e73d925a2b
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 5",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796523970-0-0-1c239cd899929b1ab1f40c95621c106e
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 6",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796523970-0-0-4179eb4c63fc9b48b9d7f2a15bc54b9d
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 7",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796523970-0-0-b85e117d73413a3c6459f1edb513b122
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 8",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796523970-0-0-5298e83995b23da98544b3c9852190bb
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 9",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796523970-0-0-d3e228eff992d9bf814c1c009faf0262
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 10",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796523970-0-0-974a2f55b27f4b4c425a37cba7c9f932
+https://play.lacrima2000.com/live/fc1d30e9f1464a2f.m3u8?wsSecret=BE6A8A2566D571A87C14B52D921F2AE0&wsTime=1796520573
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 1",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/hd-en-6Mxjopo732z6Fw8L3n.m3u8?txSecret=698b8cd68b952f66736b8d234b00b455&txTime=6B1562A8
+https://live.cds78y11d.org/live/hd-en-6Mxjopo732z6Fw8L3n.m3u8?txSecret=cb6aca1186c76d8c8f6a1e303977d7f4&txTime=6B15635B
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 2",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjopo732z6Fw8L3n.m3u8?txSecret=e2bd620e44d26ca100950095bda21399&txTime=6B1562A8
+https://live.cds78y11d.org/live/sd-6Mxjopo732z6Fw8L3n.m3u8?txSecret=6e86930bc7dd00f3636417011694985a&txTime=6B15635B
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 3",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/58055c4af1522f3e.m3u8?wsSecret=1D85D8B95E82F5FD5509B48B705BCFF0&wsTime=1796520393
+https://play.lacrima2000.com/live/58055c4af1522f3e.m3u8?wsSecret=A35F4E6AB02C4575E895A5302BE85741&wsTime=1796520573
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 4",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912135_lsd.m3u8?auth_key=1796523970-0-0-2c716ed6b367d392395191afb9f368aa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796524150-0-0-a66135c1e8317f9dc713e22297a3edc6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 5",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796523970-0-0-31fd360da91a69715b287186ee61abdd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796524150-0-0-4a1721cefac3840f6bdb9688d14d85df
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 6",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796523970-0-0-3ee9b9a7a0f673159c77881b98043237
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912135_lsd.m3u8?auth_key=1796524150-0-0-33b5bd5ae39e40ca6423448fd428734a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 7",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796523970-0-0-7250a0abc616181aea6a6bf06daa58d8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796524150-0-0-dcd0627347116881300b093bf8231bfc
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 8",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1796523970-0-0-1df5cf002327f42a5043ec974650de76
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1796524150-0-0-73e98f79a2deb561fdce42dd012e1ff6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 9",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796523970-0-0-300c60e106cd470292d441a157160137
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796524150-0-0-1dd365f5373af8ad9964cca2cee39cc5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 10",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796523970-0-0-496d939f7d0520570e7ac972cc8063c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796524150-0-0-c012c1efddc125991fb4093bb713a0e1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 11",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796523970-0-0-207d526ff538d5489b058ef6bd1c9d7e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796524150-0-0-e5c26a645134c218305abc1c463041ee
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 12",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=e7c5852fd3f88e23ac446b214a8afea1&txTime=6b150e12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-9912127_lsd.m3u8?txSecret=ce47ccda4b40ecf9d88c1f6204c55710&txTime=6b150ec6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 13",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=c93ec86df199157ea352110079405a24&txTime=6b150e12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=a55126975e7f062febfdeeac897498b8&txTime=6b150ec6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 14",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912127_lsd.m3u8?txSecret=aad442090553b3d1713045bb51f4b949&txTime=6b150e12
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=eabaec574262553faa4e178b59af8e97&txTime=6b150ec6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/new-england-revolution-059e4b.png" group-title="[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 15",[LIVE 07:30 WIB 06/12/26] New England Revolution vs Columbus Crew | Server 15 (SVR-BHNS 15)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=eeda0a13db3fbe4d4bb9d174391c10d9&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 1",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796523970-0-0-bb90ec419a74294f8500a4e839c854eb
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 2",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796523970-0-0-0c6c0a8a3b7eef58e595251549a6e3ea
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 3",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912132_lsd.m3u8?txSecret=8e04c6ec27e239c7f072f70b620ac0fc&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 4",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=fd9fdfe6742683a17df447d2590bb544&txTime=6b150e12
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 1",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/a5b9e9a663bf9c50.m3u8?wsSecret=95DE3FA2F6C5D085CB16B0EFDB1231C0&wsTime=1796520393
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 2",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-536185_lsd.m3u8?auth_key=1796523970-0-0-2a13d1947cd29057f365d1a664670eb6
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 3",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1796523970-0-0-99205671d110e60bb01a65861c9a69d3
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 4",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-617313_lsd.m3u8?auth_key=1796523970-0-0-3cf935cd384f1542da1a07d5e5c4c07b
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 5",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1796523970-0-0-c1ec2ecea89a90f24faa0e6f0a92c575
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=49200d9021acf532c8510669f892a8bc&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 1",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796524150-0-0-896ddaa331849112ca1fbdd36fbd26de
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 2",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796524150-0-0-3fa26fbccbc472ec24bdfe72c82251ed
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 3",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796524150-0-0-777b647eba350baf750c0afe17ebffbb
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 4",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796524150-0-0-8d69506888f35b2eb88b1e92e372a977
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 5",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796524150-0-0-09deb8a9b3907604bca523020da6133b
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 6",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796524150-0-0-3fc2c0552eadc8658b4082f792a92652
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 7",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796524150-0-0-6c2712be8501d9a34fe68726e61e7111
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 8",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796524150-0-0-c103f4207e954cb56f3b2f273e2ed272
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 9",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 9 (SVR-BHNS 9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796524150-0-0-db4f255368c1df7165bf5291fa05fe70
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 10",[LIVE 07:30 WIB 06/12/26] Detroit Pistons vs Boston Celtics | Server 10 (SVR-BHNS 10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796524150-0-0-1dc16e6d34b47dbd1bab1fce4dc1e0ea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/wellington-olympic-afc-8ecbbb.png" group-title="[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 1",[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjZL6wmoYrHfK54Q.m3u8?txSecret=59160e1c29cac93d8f2d0440597378d3&txTime=6B1562A8
+https://live.cds78y11d.org/live/sd-6MxjZL6wmoYrHfK54Q.m3u8?txSecret=5d893eb38a24f01bda1b800ab4778a94&txTime=6B15635B
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/wellington-olympic-afc-8ecbbb.png" group-title="[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 2",[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/5f7dfce4abd1269d.m3u8?wsSecret=CBD49E619F08D055189A7E61A87D2D1C&wsTime=1796520393
+https://play.lacrima2000.com/live/5f7dfce4abd1269d.m3u8?wsSecret=DEC362C682803BF4BC523A066E5C0630&wsTime=1796520573
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/wellington-olympic-afc-8ecbbb.png" group-title="[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 3",[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621843_lsd.m3u8?auth_key=1796523970-0-0-a319b5f3bcbd1d4fe725ecfa7304c4d8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-621843_lsd.m3u8?auth_key=1796524150-0-0-1fe376aa954910c136828efcfa8af3ce
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/wellington-olympic-afc-8ecbbb.png" group-title="[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 4",[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796523970-0-0-230aff540f76abea08e459eef516eb5d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796524150-0-0-962872c3af2e4c2cefff637ad4cb9001
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/wellington-olympic-afc-8ecbbb.png" group-title="[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 5",[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-623653_lsd.m3u8?auth_key=1796523970-0-0-7edc9b27f265f3b0140ba84a1cbbcbcc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-623653_lsd.m3u8?auth_key=1796524150-0-0-ec469de801945fb129c6fdc47ec90ed0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/wellington-olympic-afc-8ecbbb.png" group-title="[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 6",[LIVE 08:00 WIB 06/12/26] Wellington Olympic AFC vs Napier City Rovers | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796523970-0-0-ca96ca8c1d267d070027fb13916a8006
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796524150-0-0-439614e2aa95d7215621aeccc16aa01e
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 1",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/a5b9e9a663bf9c50.m3u8?wsSecret=602F8BF6DED435EEA43DA2CF83C97592&wsTime=1796520573
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 2",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-536185_lsd.m3u8?auth_key=1796524150-0-0-e93c78d6ddda236b841ac33f1fc531db
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 3",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1796524150-0-0-91920419f08d89c2783af83e9ffff711
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 4",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-617313_lsd.m3u8?auth_key=1796524150-0-0-c010527413d210e1cc1a741ccd82686c
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/auckland-city-2905ef.webp" group-title="[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 5",[LIVE 08:00 WIB 06/12/26] Auckland City vs Ferrymead Bays | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1796524150-0-0-f716232fe0211ed3e3d973dba4aebe6c
 #EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/3c9c9ecaafb29bfa3af5a9946b2bd735.png" group-title="[LIVE 08:00 WIB 06/12/26] Auckland vs Vịnh Ferrymead | Server 1",[LIVE 08:00 WIB 06/12/26] Auckland vs Vịnh Ferrymead | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjZL6xcY6oYdjcKN.m3u8?txSecret=4dee670689d896aa44d6454aad24de20&txTime=6B1562A8
+https://live.cds78y11d.org/live/sd-6MxjZL6xcY6oYdjcKN.m3u8?txSecret=f0f170a5ddd5aba393933626f2540e0e&txTime=6B15635B
 #EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/400d98a7d41f425de763148e54299823.png" group-title="[LIVE 08:00 WIB 06/12/26] Eastern Suburbs vs Auckland FC Reserves | Server 1",[LIVE 08:00 WIB 06/12/26] Eastern Suburbs vs Auckland FC Reserves | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjZL6xc1L5MvAnAp.m3u8?txSecret=5897baf35274a2a43f7ce496076242df&txTime=6B1562A8
+https://live.cds78y11d.org/live/sd-6MxjZL6xc1L5MvAnAp.m3u8?txSecret=3ebe7ca0d4998921c59f30bb6317455c&txTime=6B15635B
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 1",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796524150-0-0-80398b332d6bbfd7505236d3ba102aa9
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 2",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796524150-0-0-cb8f8bc539a858e458a655f8249ee7b8
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 3",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-9912132_lsd.m3u8?txSecret=06f460ceb4f565fe90da63aeeb24904c&txTime=6b150ec6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 4",[LIVE 08:00 WIB 06/12/26] CD Motagua vs Lobos UPNFM | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 OPR/117.0.0.0
+https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=88464218b05b9d416d45fefa86fef94d&txTime=6b150ec6
