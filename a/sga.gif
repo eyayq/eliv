@@ -295,7 +295,23 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ivhsbwdt17/ivhsbwdt17/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning | 06-12-2026 07:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning [HD] | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning [HD] | 06-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ivhsbwdt17/ivhsbwdt17/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning [HD] | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning [HD] | 06-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ivhsbwdt17/ivhsbwdt17/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning [HD] | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning [HD] | 06-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -311,6 +327,22 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ivhsbwdt17/ivhsbwdt17/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ivhsbwdt17/ivhsbwdt17/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Ottawa Senators vs Tampa Bay Lightning | 06-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ivhsbwdt17/ivhsbwdt17/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Vegas Golden Knights vs Winnipeg Jets [HD] | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Vegas Golden Knights vs Winnipeg Jets [HD] | 06-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8c26b8371485fea59e5dc664af6cec09:981917f15d021b849b0b37e0b601c55e
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/mszily5msq/mszily5msq/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Vegas Golden Knights vs Winnipeg Jets [HD] | 06-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Vegas Golden Knights vs Winnipeg Jets [HD] | 06-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
