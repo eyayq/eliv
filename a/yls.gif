@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202cc4e43585c3de8c310a81aa18894740c.png" group-title="live yls [vip tes]",Football Alemannia Aachen vs Havelse [07 Dec 2026 01:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5729086_1.m3u8?auth_key=1796675035-0-0-b94157950ea3d9ca92792655113cd6f4
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202cc4e43585c3de8c310a81aa18894740c.png" group-title="live yls [vip tes]",Football Alemannia Aachen vs Havelse [svr2] [07 Dec 2026 01:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5729086_1.flv?auth_key=1796675035-0-0-610c9c6c560c61819d4819b8c7c04da4
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202410b43e71a5f12d366a2724de8991ccb.png" group-title="live yls [vip tes]",Football ACD Virtus Entella vs Empoli [07 Dec 2026 01:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5729266_1.m3u8?auth_key=1796675035-0-0-2f91742a6c8733b1030f04d6f924f0a4
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202410b43e71a5f12d366a2724de8991ccb.png" group-title="live yls [vip tes]",Football ACD Virtus Entella vs Empoli [svr2] [07 Dec 2026 01:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5729266_1.flv?auth_key=1796675035-0-0-569a7effc058aa4c004b3efda7692f5b
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d912e8bf5a7046864fd3d97a55b3423f.png" group-title="live yls [vip tes]",Football Beitar Jerusalem vs Hapoel Beer Sheva [07 Dec 2026 01:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -33,12 +13,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733135_1.flv?auth_key=179667
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2026125c900caa7f66ea5a6ac0988b847a4.png" group-title="live yls [vip tes]",Football Gremio (RS) vs Palmeiras [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6019175_1.m3u8?auth_key=1796675155-0-0-b7092323a148fee69692b151d14f2479
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6019175_1.m3u8?auth_key=1796675355-0-0-b41b094ac5c2530705df6fecf0d2a6c2
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2026125c900caa7f66ea5a6ac0988b847a4.png" group-title="live yls [vip tes]",Football Gremio (RS) vs Palmeiras [svr2] [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6019175_1.flv?auth_key=1796675155-0-0-1f623bef9227ce4e02c9326e7f958959
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6019175_1.flv?auth_key=1796675355-0-0-b929e0f9f246481cec5a3a84c61c7987
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202fb9f3ecd5a75af600b518b45159591c0.png" group-title="live yls [vip tes]",Football F.C. Nouadhibou vs Esperance Sportive de Tunis [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -53,42 +33,42 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6046983_1.flv?auth_key=179667
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football Tecnico Universitario vs Orense SC [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075462_1.m3u8?auth_key=1796675155-0-0-b7830c2af8cd77bdc99e4f871dc6a424
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075462_1.m3u8?auth_key=1796675355-0-0-bd754a13a5902de0d4d58a310cf5a14b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football Tecnico Universitario vs Orense SC [svr2] [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075462_1.flv?auth_key=1796675155-0-0-5611053410400b37582269bd065525f2
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075462_1.flv?auth_key=1796675355-0-0-c49daee2102daeb5a40237280d2d9df4
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football Deportivo Cuenca vs Delfin SC [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075463_1.m3u8?auth_key=1796675155-0-0-da7f3917a07834a1e8e4146e3ed28800
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075463_1.m3u8?auth_key=1796675355-0-0-546adcc6026577f7e1206f4c22049749
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football Deportivo Cuenca vs Delfin SC [svr2] [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075463_1.flv?auth_key=1796675155-0-0-66bb4c0c3055ffd46523185485e37416
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075463_1.flv?auth_key=1796675355-0-0-f7bf3dd1c7d3ed0f63cba8525b77f905
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201e56a7d20b4053db771c94cf0ec00ddc1.png" group-title="live yls [vip tes]",Basketball KK Bosna ASA BH TELECOM vs U Mobitelco Cluj Napoca [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5831579_1.m3u8?auth_key=1796675154-0-0-c3af19090436b78ca20752173744dfdd
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5831579_1.m3u8?auth_key=1796675374-0-0-beb1cef247a16190bc82f2472703fed0
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201e56a7d20b4053db771c94cf0ec00ddc1.png" group-title="live yls [vip tes]",Basketball KK Bosna ASA BH TELECOM vs U Mobitelco Cluj Napoca [svr2] [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5831579_1.flv?auth_key=1796675154-0-0-58d245d7419e7f9dc509305d3169a944
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5831579_1.flv?auth_key=1796675374-0-0-8bbef45a4db08e2383939d09fafe6df6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball High Point vs William Peace University [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963066_1.m3u8?auth_key=1796675154-0-0-ecdd3c46f7464a4b51b93ec795c6aad9
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963066_1.m3u8?auth_key=1796675374-0-0-7df1c94b42730084984d5ceaff1b1326
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball High Point vs William Peace University [svr2] [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963066_1.flv?auth_key=1796675154-0-0-9a3a3056a341b7d63889915e1638ad76
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963066_1.flv?auth_key=1796675374-0-0-ce5603d8b45fe358db21ddb09c9280e6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Saint Peter's Peacocks vs Sacred Heart [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -133,32 +113,32 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963082_1.flv?auth_key=179667
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Dartmouth vs Maine Maritime [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963098_1.m3u8?auth_key=1796675174-0-0-350395a1d90740c8f114c2608d192bbc
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963098_1.m3u8?auth_key=1796675374-0-0-b86a0498ae5d5ed3db73d20b667a5388
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Dartmouth vs Maine Maritime [svr2] [07 Dec 2026 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963098_1.flv?auth_key=1796675174-0-0-929c321d428d468dda03965a4fd2a3bb
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963098_1.flv?auth_key=1796675374-0-0-cfe03be4baa5d50c465cf7c9ed91fd67
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025ad0ecb7d6bdaa5c815de3c94ac86577.png" group-title="live yls [vip tes]",Football Marseille vs OGC Nice [07 Dec 2026 02:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_2.m3u8?auth_key=1796675155-0-0-3e53adf2f09b2ec86ebc2850a5eb5ea0
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_2.m3u8?auth_key=1796675355-0-0-c47a6ac15905224b7aeb4126cbbb106f
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025ad0ecb7d6bdaa5c815de3c94ac86577.png" group-title="live yls [vip tes]",Football Marseille vs OGC Nice [svr2] [07 Dec 2026 02:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_2.flv?auth_key=1796675155-0-0-b65c4b9a854864e0cd947a274e23ec00
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_2.flv?auth_key=1796675355-0-0-8661b45925fc633fa1f0bbba328984f8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025ad0ecb7d6bdaa5c815de3c94ac86577.png" group-title="live yls [vip tes]",Football Marseille vs OGC Nice [07 Dec 2026 02:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_1.m3u8?auth_key=1796675155-0-0-eb076f2628c72a944dfda5d6dcadd308
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_1.m3u8?auth_key=1796675355-0-0-354cc502348463c07e55b3ebd1ec4078
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025ad0ecb7d6bdaa5c815de3c94ac86577.png" group-title="live yls [vip tes]",Football Marseille vs OGC Nice [svr2] [07 Dec 2026 02:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_1.flv?auth_key=1796675155-0-0-2e490658feff86483e31bdea41b19556
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5732940_1.flv?auth_key=1796675355-0-0-16d8cb0190286aa3894b1dda9c41bb02
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202e1394e7dc066d1f467199078e41606fa.png" group-title="live yls [vip tes]",Football AC Milan vs Parma [07 Dec 2026 02:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -183,72 +163,72 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_5738097_2.flv?auth_key=179667
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020127104b1ed5e1e4aea4260980668ef7.png" group-title="live yls [vip tes]",Football Atletico Madrid vs Real Betis [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_2.m3u8?auth_key=1796675155-0-0-8a507fa5d03bb0da4afee905fddae314
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_2.m3u8?auth_key=1796675355-0-0-fd8e5e96e8d38d51a602e06df89b5fe0
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020127104b1ed5e1e4aea4260980668ef7.png" group-title="live yls [vip tes]",Football Atletico Madrid vs Real Betis [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_2.flv?auth_key=1796675155-0-0-7f005e52dcfe337e5e1259731a030fe6
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_2.flv?auth_key=1796675355-0-0-577360e1712375d5d28affa5a4c24c08
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020127104b1ed5e1e4aea4260980668ef7.png" group-title="live yls [vip tes]",Football Atletico Madrid vs Real Betis [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_1.m3u8?auth_key=1796675155-0-0-8c26d339c59dd175dbc6c1c2c9672ffa
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_1.m3u8?auth_key=1796675355-0-0-f2c7d88c4438a62f03427354782ac45b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020127104b1ed5e1e4aea4260980668ef7.png" group-title="live yls [vip tes]",Football Atletico Madrid vs Real Betis [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_1.flv?auth_key=1796675155-0-0-a4d837c330e1d5b022eb1fc3f166f22c
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5733155_1.flv?auth_key=1796675355-0-0-456553c5e3d00ab02c9b3ccf93c85213
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202961c3212829a99140e335b1898e11eda.png" group-title="live yls [vip tes]",Football Girona FC vs Real Valladolid [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5737869_1.m3u8?auth_key=1796675155-0-0-eca8a9604a67725af6af050344c99aac
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5737869_1.m3u8?auth_key=1796675355-0-0-5c20f64518ce73b62327e88bbeb456a3
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202961c3212829a99140e335b1898e11eda.png" group-title="live yls [vip tes]",Football Girona FC vs Real Valladolid [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5737869_1.flv?auth_key=1796675155-0-0-8e46093d27b9a287cdb48e64bf4102e0
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5737869_1.flv?auth_key=1796675355-0-0-da0f69ca31d3664d3cf2e26d536ecb0e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ff497a83083a225e5fde7366133bd52e.jpeg" group-title="live yls [vip tes]",Football FUS Rabat vs Ittihad Riadi Tanger [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5911923_1.m3u8?auth_key=1796675155-0-0-4e6107e6fd77522208a2a02868511973
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5911923_1.m3u8?auth_key=1796675355-0-0-2189e765de2046278adcff16c3681800
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ff497a83083a225e5fde7366133bd52e.jpeg" group-title="live yls [vip tes]",Football FUS Rabat vs Ittihad Riadi Tanger [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5911923_1.flv?auth_key=1796675155-0-0-4b2f18496a4758dd55f922ff59379db3
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5911923_1.flv?auth_key=1796675355-0-0-c6fdf37370add0ebedf39734c42ba623
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2021045eeb1e781f2e1664ee1ff42d9ad87.png" group-title="live yls [vip tes]",Football CD Mafra vs Atletico Clube Purtugal [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5952318_1.m3u8?auth_key=1796675155-0-0-6673383dac717470ae0886fe409be273
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5952318_1.m3u8?auth_key=1796675355-0-0-7d0a1b4d94f99dcc39b5265a803c9b57
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2021045eeb1e781f2e1664ee1ff42d9ad87.png" group-title="live yls [vip tes]",Football CD Mafra vs Atletico Clube Purtugal [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5952318_1.flv?auth_key=1796675155-0-0-b5a9f282839ec7f4ff5e299382c8055b
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5952318_1.flv?auth_key=1796675355-0-0-ca83af7bf9b572b594e1cc0f49423c63
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Tru-Juice FC vs Arnett Gardens [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099938_1.m3u8?auth_key=1796675155-0-0-0cf57a92389d1ffe779397ff64baf064
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099938_1.m3u8?auth_key=1796675355-0-0-71d8a38288a3749c72f922e1a969c386
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Tru-Juice FC vs Arnett Gardens [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099938_1.flv?auth_key=1796675155-0-0-729c7ec343519eecb8864ea76879a291
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099938_1.flv?auth_key=1796675355-0-0-44dfa00d946ef0b80239c58657f2d2a3
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Tivoli Gardens vs Waterhouse FC [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099939_1.m3u8?auth_key=1796675155-0-0-860c2a0791561c7b5fb622477b76be25
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099939_1.m3u8?auth_key=1796675355-0-0-91885876419dea603e085b08669599cd
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Tivoli Gardens vs Waterhouse FC [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099939_1.flv?auth_key=1796675155-0-0-c17a2d3d28f95580cbd50adfe24f0672
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099939_1.flv?auth_key=1796675355-0-0-02dfa7526c7d5ffd8d0280603fad342c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Montego Bay Utd vs Treasure Beach [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -273,22 +253,22 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132987_1.flv?auth_key=179667
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Always Ready vs Gualberto Villarroel Deportivo San José [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132988_1.m3u8?auth_key=1796675155-0-0-9b736667c1531a1397a6fe16fa50f680
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132988_1.m3u8?auth_key=1796675375-0-0-d8b219ce52f8b921d3d47491a34b1d4b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Always Ready vs Gualberto Villarroel Deportivo San José [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132988_1.flv?auth_key=1796675155-0-0-cdcfe2304f22e476b0d6ae452ea18975
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132988_1.flv?auth_key=1796675375-0-0-7a161813e11bb8c2065b8e70bbfc03db
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Bolivar vs Aurora [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132990_1.m3u8?auth_key=1796675155-0-0-f177b835848ce6ee2dc3a52db5eef833
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132990_1.m3u8?auth_key=1796675375-0-0-1d05eba192499b81e478e74ca30b3e3a
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Bolivar vs Aurora [svr2] [07 Dec 2026 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132990_1.flv?auth_key=1796675155-0-0-795a4bf2eac13b6429d3594e1f37306a
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6132990_1.flv?auth_key=1796675375-0-0-f7f751322ebe8490643da64eaed2b063
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Houston Rockets vs Phoenix Suns [07 Dec 2026 03:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
