@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 19:23:45 WIB 06-12-2026
-# 🔄 Total Channels: 959
+# ⏰ Latest Updated: 19:25:30 WIB 06-12-2026
+# 🔄 Total Channels: 953
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:23:45 WIB 06-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:25:30 WIB 06-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg" group-title="LIVE EVENT",23:30 WIB Bundesliga: ELV Vs VFB | GTV | Gvision TV
@@ -29,21 +29,6 @@ http://193.47.62.50/hls/JJJJAAAQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",00:00 WIB Juventus vs Udinese | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8eea72aed56b26653738a5c5ef8aa64c:4caf233d740c39c3480d45157ac9c94c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s64sc1tuq9/out/v1/cec8e535826d4647a3b619e3b6773a60/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",00:00 WIB Juventus vs Udinese | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4c4d1b813f5a6f4b6be5969d316b236:19dac62c5c1cdbc49dc4bbf41e565336
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gotnytslhu/out/v1/7a69b60193844c66b620a080cbd805be/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",00:00 WIB Juventus vs Udinese | Football | PEACOCK - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fd3893202e69ed22b250860d8a1d9063:dcea1cf58958884e4dc4ce843f4c12c9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f9qtkyew2u/out/v1/fb323cae3c064ce5a04bc3daf37f7420/cenc.mpd
 #EXTINF:-1 tvg-logo="https://shorter.me/2E6e8" group-title="LIVE EVENT",00:00 WIB Juventus vs Udinese
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -106,9 +91,9 @@ http://193.47.62.55/hls/QAQAQA.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.futbolperuano.com/sdi/2026/02/27/liga-peruana-de-voley-femenino-geminis-vs-soan-en-vivo-1325781.jpg" group-title="LIVE EVENT",02:15 WIB Deportivo Geminis vs Grupo Soan - Peruvian LeagueVollyBre | Gvision TV
 https://live-evg20.tv360.bitel.com.pe/-lC7yLYcLPW7c1YotctZZQ/1796670006/bitel/Latina-UDP_abr/bitel/Latina-udp_720p/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Hua Tuo 2-0Qiang Shi Jin Ji Jue Sai    2026 Syed Modi India Internasional Badminton | HUYA CN | Gvision TV
-http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=a310792745818cefd72d3abbe4e581ad&wsTime=6b1706ec&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=c90e6cef000245ace62af94eee7b42e1&wsTime=6b170798&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",FrenchMei Ke Er Zhan Huo Nan Dan Guan Jun     2026 Syed Modi India Internasional Badminton | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=8efaf39df8c360be8f0a93b52ca8d77a&wsTime=6b1706ee&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=2960aa2bfd5d5644aa53a9a0a19608ca&wsTime=6b17079a&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9TL2xlLXRhcmdldC1pbWFnZXMtcHJvZC9hbXpuMS5kdi5ndGkuZTU4ZmM5YjgtMTk1OC00N2VlLTlmYzAtYTEyYjdkODVmOTUwLzQvQk9YQVJULTE2WDkvZW4tVVMvMTkyMHgxMDgwLl9VUjE5MjAtMTA4MF9DTHMlN0MxOTIwLTEwODAlN0MvRy9idW5kbGUvQm90dG9tUmlnaHRDYXJkR3JhZGllbnQxNng5LnBuZy0vRy8wMS9kaWdpdGFsL3ZpZGVvL21lcmNoL3N1YnMvYmVuZWZpdC1pZC9hLWYvZnJlZXdpdGhhZHMvbG9nb3MvY2hhbm5lbHMtbG9nby13aGl0ZS5wbmclN0MwLTAtMTkyMC0xMDgwKzAtMC0xOTIwLTEwODArMTU3OC04NDctMjYzLTE1Nl9rdjA1MzQ5OGY2MmQyMTgwM2ZmY2JmMjhkYTIzNGNmZTlmX1NYNjI0X0ZNcG5nXy5wbmc" group-title="LIVE EVENT",Juventus vs. Udinese  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -162,21 +147,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",00:00 WIB Juventus vs Udinese | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8eea72aed56b26653738a5c5ef8aa64c:4caf233d740c39c3480d45157ac9c94c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s64sc1tuq9/out/v1/cec8e535826d4647a3b619e3b6773a60/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",00:00 WIB Juventus vs Udinese | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4c4d1b813f5a6f4b6be5969d316b236:19dac62c5c1cdbc49dc4bbf41e565336
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gotnytslhu/out/v1/7a69b60193844c66b620a080cbd805be/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",00:00 WIB Juventus vs Udinese | Football | PEACOCK - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fd3893202e69ed22b250860d8a1d9063:dcea1cf58958884e4dc4ce843f4c12c9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f9qtkyew2u/out/v1/fb323cae3c064ce5a04bc3daf37f7420/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2859/image" group-title="Live Event: CFY",00:30 WIB Getafe vs Valencia | Football | DAZN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
