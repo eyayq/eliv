@@ -229,15 +229,25 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558611_gqzm.m3u8?auth_key=1796568882
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://live01-cn-ali.kdptepw.cn/live/03881356_tsc.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lazio vs Atalanta",Lazio vs Atalanta - 01/12/2026 21:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lazio vs Atalanta --- CH 1",Lazio vs Atalanta --- CH 1 - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/JTTTQQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Troyes vs Lyon",Troyes vs Lyon - 01/12/2026 21:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lazio vs Atalanta --- CH 2",Lazio vs Atalanta --- CH 2 - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549225_gqzm.m3u8?auth_key=1796569127-0-0-be5f6e8a82887be2a58f9796f5ef7cb3&token=77bb47cc6d024727&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Troyes vs Lyon --- CH 1",Troyes vs Lyon --- CH 1 - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/diiiAAAQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Troyes vs Lyon --- CH 2",Troyes vs Lyon --- CH 2 - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550958_gqzm.m3u8?auth_key=1796569127-0-0-c934c2989ee2af4c24db2b2cb7822f71&token=7f8c28b1850226b6&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Pafos vs Krasava",Pafos vs Krasava - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
