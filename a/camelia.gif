@@ -1,30 +1,36 @@
 #EXTM3U
+#EXTINF:0,tvg-name="Sol de America vs Deportivo Recoleta - Paraguayan Cup [FT] (3-0) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9944d3cdb5e4543aff351771d23db374.png" group-title="live camelia vip [tes]",Sol de America vs Deportivo Recoleta - Paraguayan Cup [FT] (3-0) 05:00 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjof55FRvHmE2XA7.m3u8?txSecret=66e137e93a46f0bafd7af99a10503042&txTime=6B15F290&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
 #EXTINF:0,tvg-name="River Plate vs CA Independiente - Argentina Division 1 [FT] (5-1) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/c7aa5e458bdcad0051f6786ff93c48ed.png" group-title="live camelia vip [tes]",River Plate vs CA Independiente - Argentina Division 1 [FT] (5-1) 05:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVJ4AgcuC2tWN3.m3u8?txSecret=1645297a112a4228ab1f2a9e9817d409&txTime=6B15F22B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="CA Penarol vs Liverpool URU - Uruguay Primera Division [FT] (1-0) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/d95f60f58aac7368fb6659aa0f27cfbf.png" group-title="live camelia vip [tes]",CA Penarol vs Liverpool URU - Uruguay Primera Division [FT] (1-0) 05:00 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot18gGdbt9H2SK.m3u8?txSecret=f7a87b629d1237d78b37d348c467265a&txTime=6B15F22B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVJ4AgcuC2tWN3.m3u8?txSecret=cf40da5031ac6a27944607ee838449ca&txTime=6B15F290&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Barquisimeto vs Deportivo Lara - Venezuela Segunda Division [FT] (1-0) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/2b1fab49dde5fefe974c64dc69589cc7.png" group-title="live camelia vip [tes]",Barquisimeto vs Deportivo Lara - Venezuela Segunda Division [FT] (1-0) 05:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoYTB2nbAGpyFNw.m3u8?txSecret=1a249017180610d16fb79afab6ce299e&txTime=6B15F22C&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoYTB2nbAGpyFNw.m3u8?txSecret=8f8fbf8a0a679a95a3bc30df3fee5f1b&txTime=6B15F290&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Atletico Atlanta vs Deportivo Madryn - ARG Primera Nacional [FT] (1-1) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/1173dcf4726c8da0e9c133b306bab95d.png" group-title="live camelia vip [tes]",Atletico Atlanta vs Deportivo Madryn - ARG Primera Nacional [FT] (1-1) 05:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVJnys391LivUP.m3u8?txSecret=a5cd6d1d48f1a8bc20b805e706eaa533&txTime=6B15F22C&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVJnys391LivUP.m3u8?txSecret=0bc840c3cbe7892f950dad861bcdb105&txTime=6B15F290&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Sol de America vs Deportivo Recoleta - Paraguayan Cup [FT] (3-0) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9944d3cdb5e4543aff351771d23db374.png" group-title="live camelia vip [tes]",Sol de America vs Deportivo Recoleta - Paraguayan Cup [FT] (3-0) 05:00 WIB 07-12-2026
+#EXTINF:0,tvg-name="CA Penarol vs Liverpool URU - Uruguay Primera Division [FT] (1-0) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/d95f60f58aac7368fb6659aa0f27cfbf.png" group-title="live camelia vip [tes]",CA Penarol vs Liverpool URU - Uruguay Primera Division [FT] (1-0) 05:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjof55FRvHmE2XA7.m3u8?txSecret=eac82f9b49a797b48ca2b15f955d06b5&txTime=6B15F22C&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot18gGdbt9H2SK.m3u8?txSecret=2c64635e702a5627ae57e39bfc793257&txTime=6B15F291&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [LIVE] (0-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="live camelia vip [tes]",Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [LIVE] (0-0) 06:30 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot7msiyvjEeZRy.m3u8?txSecret=c37d0ab62a0cd902624524bf737ace83&txTime=6B15F291&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
