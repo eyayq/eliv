@@ -327,7 +327,7 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mp
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -335,7 +335,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/zbc6muqib6/out/v1/f5774813052f4d5499e7611d0db33b2f/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -343,7 +351,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -351,7 +367,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -359,7 +383,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -367,7 +399,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -375,7 +415,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -383,7 +431,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -391,7 +447,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -399,7 +463,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -407,7 +479,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -415,7 +495,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -423,7 +511,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -431,7 +527,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] [HD] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -439,7 +543,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -447,7 +559,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -455,7 +575,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -463,7 +591,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -471,7 +607,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Español] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -479,7 +623,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Deutsch] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -487,7 +639,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Français] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -495,7 +655,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
-#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] | 06-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Italiano] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] | Video 1 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] | Video 1 | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -503,6 +671,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83281eb8b2df7eb0047521333eada841:6b2d305ab3ffc7448c55df9750e4fb40
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/osvaegs5fr/out/v1/cf8a9af3fd894107a5f7ccea0b538407/cenc.mpd
+#EXTINF:-1 tvg-id="motorsports" tvg-name="Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] | Video 2 | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/motorsports.webp" group-title="Motorsports [vip tes]",Dash | LIVE | FIA Formula 1 2026: Abu Dhabi F1GP Race [Português] | Video 2 | 06-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd
 #EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker UK Championship [HD] | 06-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
