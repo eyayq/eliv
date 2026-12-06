@@ -7,6 +7,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295073-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295054-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="CB Algeciras vs C.B. Starlabs Morón vs CB Algeciras",Basketball - CB Algeciras vs C.B. Starlabs Morón vs CB Algeciras [18:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295055-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Jaén Paraíso Interior vs Movistar Estudiantes vs Jaén Paraíso Interior",Basketball - Jaén Paraíso Interior vs Movistar Estudiantes vs Jaén Paraíso Interior [18:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -19,10 +23,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295057-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295059-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/18bfa878a154f1cb0451ef0a8dbd2c64.png!w80",tvg-name="KS Iliria Fushe vs KS Korabi Peshkopi vs KS Iliria Fushe",Football - KS Iliria Fushe vs KS Korabi Peshkopi vs KS Iliria Fushe [19:30 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4493666-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/450356f45727cb28e5265c9c53bc2991.jpg",tvg-name="Osasuna vs Elche",Football - Osasuna vs Elche [20:00 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -139,18 +139,10 @@ https://exsample.d-n-s.name/proxy.php?id=soco-9912130&ch=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912130&ch=5
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/205870.png",tvg-name="Ruch Chorzow vs Puszcza Niepolomice vs Ruch Chorzow",Football - Ruch Chorzow vs Puszcza Niepolomice vs Ruch Chorzow [20:30 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4415780-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/9982.png",tvg-name="Wolfsberger AC vs SC Austria Lustenau vs Wolfsberger AC",Football - Wolfsberger AC vs SC Austria Lustenau vs Wolfsberger AC [20:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4424582-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8666.png",tvg-name="FC Bukovyna Chernivtsi vs Chornomorets Odesa vs FC Bukovyna chernivtsi",Football - FC Bukovyna Chernivtsi vs Chornomorets Odesa vs FC Bukovyna chernivtsi [20:30 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4424822-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/eebfebbbd9cbdf943db81b4537082a5b.png!w80",tvg-name="Union Brescia  vs Juventus U23 vs Union Brescia",Football - Union Brescia  vs Juventus U23 vs Union Brescia [20:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -187,6 +179,22 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292939-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4415760-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/205870.png",tvg-name="Ruch Chorzow vs Puszcza Niepolomice vs Ruch Chorzow",Football - Ruch Chorzow vs Puszcza Niepolomice vs Ruch Chorzow [20:45 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4415780-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/50a44d30a4b17bbd36061c0ffc580d1c.png!w80",tvg-name="EWE Baskets Oldenburg vs TBB Trier vs EWE Baskets Oldenburg",Basketball - EWE Baskets Oldenburg vs TBB Trier vs EWE Baskets Oldenburg [21:00 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292342-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/3d202c11fdcb85af054c6169cdc262cc.jpg!w80",tvg-name="Phoenix Hagen vs Jena vs Phoenix Hagen",Basketball - Phoenix Hagen vs Jena vs Phoenix Hagen [21:00 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292343-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58818.png",tvg-name="Mitteldeutscher BC vs Alba Berlin vs Mitteldeutscher BC",Basketball - Mitteldeutscher BC vs Alba Berlin vs Mitteldeutscher BC [21:00 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292344-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/03/13/720bfed17787c60885d68d44bfbacc9d.jpg",tvg-name="Newcastle United vs Sunderland",Football - Newcastle United vs Sunderland [21:00 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -267,10 +275,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4418211-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4430081-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/6004.png",tvg-name="Vizela vs SC Farense vs Vizela",Football - Vizela vs SC Farense vs Vizela [21:00 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4430081-1&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/079bdbf302d4831bbbd8d623d25f27ff.png!w80",tvg-name="Shirak vs FK Van Charentsavan vs Shirak",Football - Shirak vs FK Van Charentsavan vs Shirak [21:00 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -311,34 +315,42 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292946-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2294021-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/50a44d30a4b17bbd36061c0ffc580d1c.png!w80",tvg-name="EWE Baskets Oldenburg vs TBB Trier vs EWE Baskets Oldenburg",Basketball - EWE Baskets Oldenburg vs TBB Trier vs EWE Baskets Oldenburg [21:00 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292342-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/3d202c11fdcb85af054c6169cdc262cc.jpg!w80",tvg-name="Phoenix Hagen vs Jena vs Phoenix Hagen",Basketball - Phoenix Hagen vs Jena vs Phoenix Hagen [21:00 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292343-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58818.png",tvg-name="Mitteldeutscher BC vs Alba Berlin vs Mitteldeutscher BC",Basketball - Mitteldeutscher BC vs Alba Berlin vs Mitteldeutscher BC [21:00 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2292344-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/countries/500/fij.png",tvg-name="France 7s vs Fiji 7s vs France 7s",Rugby - France 7s vs Fiji 7s vs France 7s [21:12 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296016-8&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/08/04/d6355b71ac5aa6fb4a10fd8bbdbb22fe.jpg",tvg-name="Schalke 04 vs Borussia Dortmund",Football - Schalke 04 vs Borussia Dortmund [21:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=7358413967716664768&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=7358413967716664768&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/08/04/d6355b71ac5aa6fb4a10fd8bbdbb22fe.jpg",tvg-name="Schalke 04 vs Borussia Dortmund",Football - Schalke 04 vs Borussia Dortmund [21:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=7358413967716664768&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=7358413967716664768&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/08/04/d6355b71ac5aa6fb4a10fd8bbdbb22fe.jpg",tvg-name="Schalke 04 vs Borussia Dortmund",Football - Schalke 04 vs Borussia Dortmund [21:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=7358413967716664768&ch=8
+https://exsample.d-n-s.name/proxy.m3u8?id=7358413967716664768&ch=10
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/08/04/d6355b71ac5aa6fb4a10fd8bbdbb22fe.jpg",tvg-name="Schalke 04 vs Borussia Dortmund",Football - Schalke 04 vs Borussia Dortmund [21:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=7358413967716664768&ch=11
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/08/04/d6355b71ac5aa6fb4a10fd8bbdbb22fe.jpg",tvg-name="Schalke 04 vs Borussia Dortmund",Football - Schalke 04 vs Borussia Dortmund [21:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=7358413967716664768&ch=12
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/09/02/3593c0cbc44f40cddfc7466354604508.jpg",tvg-name="AFC Fylde vs Luton Town",Football - AFC Fylde vs Luton Town [21:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=785027754537509184&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/09/02/3593c0cbc44f40cddfc7466354604508.jpg",tvg-name="AFC Fylde vs Luton Town",Football - AFC Fylde vs Luton Town [21:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=785027754537509184&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/09/02/3593c0cbc44f40cddfc7466354604508.jpg",tvg-name="AFC Fylde vs Luton Town",Football - AFC Fylde vs Luton Town [21:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=785027754537509184&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/4800c6477b99732f2708e3fe5d4dde9b.png!w80",tvg-name="Sweden Women vs Slovakia Women vs Sweden Women",Sweden Women vs Slovakia Women vs Sweden Women [21:30 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2293129-16&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/ef4ec9bcbb6c7b7062598d0c0081c9d0.png!w80",tvg-name="Dubai Capitals vs Desert Vipers vs Dubai Capitals",Dubai Capitals vs Desert Vipers vs Dubai Capitals [21:30 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -350,19 +362,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=3310000557833742096&ch=4
+https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=5
+https://exsample.d-n-s.name/proxy.php?id=3310000557833742096&ch=5
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -370,7 +378,11 @@ https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=3310000557833742096&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=3310000557833742096&ch=7
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/6529247040a081ff16a32fb2ddb80e52.jpg",tvg-name="Athletic Club vs Real Madrid",Football - Athletic Club vs Real Madrid [22:15 06/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=3310000557833742096&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261202/ac82bf6c37c2be2ff5a8fecb38315e06.png",tvg-name="TUR D1: Trabzonspor vs Corum FK",Football - TUR D1: Trabzonspor vs Corum FK [23:00 06/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
