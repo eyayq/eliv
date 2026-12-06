@@ -1,9 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2080261758418137088/tanKQZY6.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Rugby SVNS Cape Town",Rugby SVNS Cape Town - 01/12/2026 15:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/VNNNAAAAQ.m3u8
-
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2061372235508494338/LKV69QHd_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FIA Formula 2 Abu Dhabi",FIA Formula 2 Abu Dhabi - 01/12/2026 16:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
