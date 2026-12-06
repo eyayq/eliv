@@ -1,20 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Barcelona SC vs Macara" tvg-logo="https://static.flashscore.com/res/image/data/nit9vJwS-WErjuywa.png" group-title="live bola SR [tes vip]",Sepak Bola - Ecuador Serie A LIVE - Barcelona SC vs Macara [Ecuador Serie A] (07-12 04:30 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4646979.m3u8?txTime=6b15d5d2&sub_m3u8=true&user_session_id=0f2cbb45fa9b8ce2ecdd234114485ea6&edge_slice=true&txSecret=cdb9b37901ff84d1bdf1a494d6561b4b
 #EXTINF:-1 tvg-id="" tvg-name="Penarol vs Liverpool Montevideo" tvg-logo="https://www.flashscore.co.id/res/image/data/QysI8jT0-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Uruguay Torneo Intermedio LIVE - Penarol vs Liverpool Montevideo [Uruguay Torneo Intermedio] (07-12 05:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4674047.m3u8?sub_m3u8=true&edge_slice=true&txSecret=14e0d7fe13f8c560ebaef616f8e198f1&txTime=6b15dcda&user_session_id=c42b20c9bf59748b8db51d92ba4c92fd
+#EXTINF:-1 tvg-id="" tvg-name="Barcelona SC vs Macara" tvg-logo="https://static.flashscore.com/res/image/data/nit9vJwS-WErjuywa.png" group-title="live bola SR [tes vip]",Sepak Bola - Ecuador Serie A LIVE - Barcelona SC vs Macara [Ecuador Serie A] (07-12 04:30 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4646979.m3u8?txTime=6b15d5d2&sub_m3u8=true&user_session_id=0f2cbb45fa9b8ce2ecdd234114485ea6&edge_slice=true&txSecret=cdb9b37901ff84d1bdf1a494d6561b4b
 #EXTINF:-1 tvg-id="" tvg-name="CA River Plate vs CA Independiente" tvg-logo="https://www.flashscore.com/res/image/data/Ic4xH0Yg-48MRYCtA.png" group-title="live bola SR [tes vip]",Sepak Bola - Argentina Liga Porfesional LIVE - CA River Plate vs CA Independiente [Argentina Liga Porfesional] (07-12 05:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4673890.m3u8?sub_m3u8=true&edge_slice=true&txSecret=558661dcbae5c66e3d7845a2cfbdc1ea&txTime=6b15dcda&user_session_id=51b2769b200f8d48c060f032720c444c
-#EXTINF:-1 tvg-id="" tvg-name="Cleveland Cavaliers vs Orlando Magic" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/NAlGkmv45l1L-3NhwVhDPg_48x48.png" group-title="live bola SR [tes vip]",Basket - NBA LIVE - Cleveland Cavaliers vs Orlando Magic [NBA] (07-12 06:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=3962038&sport=basketball&provider=panda.1&expires=1796599304&signature=885fbc236ec2eec7c980f452823e1f2d81143704a85025d202ec83eea7866d59&format=.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Utah Jazz vs Milwaukee Bucks" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/SP_dsmXEKFVZH5N1DQpZ4A_48x48.png" group-title="live bola SR [tes vip]",Basket - NBA LIVE - Utah Jazz vs Milwaukee Bucks [NBA] (07-12 05:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -23,3 +19,7 @@ https://play.ilauubu.com/live/S0001_351936.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=3962040&sport=basketball&provider=panda.1&expires=1796599303&signature=ec53a102203dc3254e1fc7bb79ffe5c45a056b9596cb991308675dd58bcf5041&format=.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cleveland Cavaliers vs Orlando Magic" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/NAlGkmv45l1L-3NhwVhDPg_48x48.png" group-title="live bola SR [tes vip]",Basket - NBA LIVE - Cleveland Cavaliers vs Orlando Magic [NBA] (07-12 06:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=3962038&sport=basketball&provider=panda.1&expires=1796599304&signature=885fbc236ec2eec7c980f452823e1f2d81143704a85025d202ec83eea7866d59&format=.m3u8
