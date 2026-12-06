@@ -47,6 +47,22 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -55,7 +71,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -63,7 +79,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -71,7 +95,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -79,7 +111,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -87,7 +127,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -95,7 +143,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -103,7 +159,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -111,7 +175,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,7 +191,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -127,7 +207,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Italiano] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Italiano] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,7 +223,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Italiano] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Italiano] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Italiano] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Italiano] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,7 +239,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] [HD] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,7 +255,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +271,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,7 +287,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Español] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Español] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,7 +303,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Deutsch] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Italiano] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Italiano] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,7 +319,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Italiano] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Italiano] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Italiano] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Italiano] | Video 2 | 06-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] | Video 1 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] | Video 1 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -191,14 +335,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] | 06-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Athletic Club vs Real Madrid [Português] | Video 2 | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Athletic Club vs Real Madrid [Português] | Video 2 | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c2b8da31b17c92820f44161967b6e1aa:81a87f2c1734cdba33572be1ff166757
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/b1udqsthgq/out/v1/9d6a830a560742e8bace3cf5ec553b14/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Castellon vs Almeria [Español] [HD] | 06-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Castellon vs Almeria [Español] [HD] | 06-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://cache07.zapitv.com
@@ -391,7 +535,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -399,15 +543,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | Video 2 | 06-12-2026 23:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=918937425cfa5268986eaca7bc72165c:6643a5afa2a3dbac7e7e4b0b415f179a
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/vcezchzupz/out/v1/76051b6012e34c58bb106cfea83ce205/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 1 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 1 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Español] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -415,14 +551,14 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/vcezchzupz/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 2 | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | Video 2 | 06-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Deutsch] [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [HD] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -479,6 +615,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] [HD] | 06-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -520,6 +664,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Português] | 06-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | 06-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Tottenham Hotspur vs Arsenal [Polski] | 06-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
