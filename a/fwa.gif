@@ -149,6 +149,16 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1d8ee2
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/BOBOBOqQQQQ.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Houston Rockets vs Phoenix Suns --- CH 1",Houston Rockets vs Phoenix Suns --- CH 1 - 02/12/2026 03:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.55/hls/BOBOBOqQQQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Houston Rockets vs Phoenix Suns --- CH 2",Houston Rockets vs Phoenix Suns --- CH 2 - 02/12/2026 03:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live01-cn-ali.kdptepw.cn/live/11524668_tsc.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1905305167571906561/uf8ZOlCD_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Dallas vs St Louis City",FC Dallas vs St Louis City - 02/12/2026 03:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -158,8 +168,3 @@ http://193.47.62.55/hls/BOBOBOqQQQQQAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/BOBOBOqQQQQQA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Houston Rockets vs Phoenix Suns",Houston Rockets vs Phoenix Suns - 02/12/2026 03:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/BOBOBOqQQQQQ.m3u8
