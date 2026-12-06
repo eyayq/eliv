@@ -179,10 +179,15 @@ http://193.47.62.41/hls/G5555.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://live01-cn-ali.kdptepw.cn/live/93663044_tsc.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Marseille vs Nice",Marseille vs Nice - 02/12/2026 02:45
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Marseille vs Nice --- CH 1",Marseille vs Nice --- CH 1 - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.59/hls/G5555A.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Marseille vs Nice --- CH 2",Marseille vs Nice --- CH 2 - 02/12/2026 02:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550952_gqzm.m3u8?auth_key=1796589618-0-0-b4298dba1245d7514e57a9263a6db684&token=f92748d30d1fdf51&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Atletico Madrid vs Betis",Atletico Madrid vs Betis - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
