@@ -1,42 +1,42 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Atletico Atlanta vs Deportivo Madryn - ARG Primera Nacional [FT] (1-1) 05:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/1173dcf4726c8da0e9c133b306bab95d.png" group-title="live camelia vip [tes]",Atletico Atlanta vs Deportivo Madryn - ARG Primera Nacional [FT] (1-1) 05:00 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVJnys391LivUP.m3u8?txSecret=d8bf581de5df24cd041556a54bfeebb6&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [LIVE] (1-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="live camelia vip [tes]",Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [LIVE] (1-0) 06:30 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot7msiyvjEeZRy.m3u8?txSecret=cc4cc10fc2dce7a6ef7c2e889ed5672c&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="CSD Antofagasta vs San Marcos de Arica - CHI Liga de Ascenso [LIVE] (0-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/d5fcb1f5fa4781a872eb40a81563c526.png" group-title="live camelia vip [tes]",CSD Antofagasta vs San Marcos de Arica - CHI Liga de Ascenso [LIVE] (0-0) 06:30 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot4qS9YkAq2wou.m3u8?txSecret=30ae160d5315172bb25cb70b81b61890&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot4qS9YkAq2wou.m3u8?txSecret=4a120409f647abdfb841d0f79509695b&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="San Luis Quillota vs Deportes Recoleta - CHI Liga de Ascenso [LIVE] (0-1) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/c1b2c6e34ea2ffcd3d895f89a2ee2d8b.png" group-title="live camelia vip [tes]",San Luis Quillota vs Deportes Recoleta - CHI Liga de Ascenso [LIVE] (0-1) 06:30 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot4qSBkE3Jrrxo.m3u8?txSecret=b0eb8d66a624aa35c28b38126bf9c4bf&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot4qSBkE3Jrrxo.m3u8?txSecret=b942842d47a7d5f40bfb89edef970b6c&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [LIVE] (1-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="live camelia vip [tes]",Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [LIVE] (1-0) 06:30 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot7msiyvjEeZRy.m3u8?txSecret=a07596d1773803d385fccbfb833a2498&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Vancouver Whitecaps vs San Jose Earthquakes - United States Major League Soccer [LIVE] (1-1) 06:40 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/527dcdb6260004a2c8f61fae9345f133.png" group-title="live camelia vip [tes]",Vancouver Whitecaps vs San Jose Earthquakes - United States Major League Soccer [LIVE] (1-1) 06:40 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjopo6CqCsBgGJ4f.m3u8?txSecret=0fdafb5f1d94233e4d1a8454f4e8d162&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjopo6CqCsBgGJ4f.m3u8?txSecret=654562be3fb663b769958f2b256f05e6&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Tristan Suarez vs Colon de Santa Fe - ARG Primera Nacional [LIVE] (0-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/a4967ba8c3ca4f7889eac544f7b4798e.png" group-title="live camelia vip [tes]",Tristan Suarez vs Colon de Santa Fe - ARG Primera Nacional [LIVE] (0-0) 07:00 WIB 07-12-2026
+#EXTINF:0,tvg-name="LD Alajuelense vs CS Cartagines - CONCACAF Central American Cup [LIVE] (0-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="live camelia vip [tes]",LD Alajuelense vs CS Cartagines - CONCACAF Central American Cup [LIVE] (0-0) 07:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVJnyuEcspYqdH.m3u8?txSecret=5a160e84e908428ee0a2bd8a2e316fe6&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot18WXm7CqxW1u.m3u8?txSecret=c9529b8e2d83737d5f9c88ae2986d4cf&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Diriangen vs Real Esteli - Nicaragua Liga Primera [LIVE] (0-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/d5a21d689cd054086e3506555035ee3e.png" group-title="live camelia vip [tes]",Diriangen vs Real Esteli - Nicaragua Liga Primera [LIVE] (0-0) 07:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot7nsyDVSdS8By.m3u8?txSecret=203788ee09e30ef13e80c15a90fc11c4&txTime=6B15FA05&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot7nsyDVSdS8By.m3u8?txSecret=20e5067ce3de09a0305a509fcbed9fe9&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Tristan Suarez vs Colon de Santa Fe - ARG Primera Nacional [LIVE] (0-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/a4967ba8c3ca4f7889eac544f7b4798e.png" group-title="live camelia vip [tes]",Tristan Suarez vs Colon de Santa Fe - ARG Primera Nacional [LIVE] (0-0) 07:00 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjoVJnyuEcspYqdH.m3u8?txSecret=e4a19041588a22f5d17a25fd0ad35882&txTime=6B15FA72&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
