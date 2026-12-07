@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="ACS Sepsi OSK vs Corvinul Hunedoara" tvg-logo="https://www.flashscore.co.id/res/image/data/v7csDwBN-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Romania Super Liga LIVE - ACS Sepsi OSK vs Corvinul Hunedoara [Romania Super Liga] (07-12 22:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4567882.m3u8?sub_m3u8=true&txTime=6b16d23e&txSecret=40d9af04e21d632530a1c7c11a7071fa&user_session_id=cc5406ff3b0cbdd8bcfa316d950043cd&edge_slice=true
 #EXTINF:-1 tvg-id="" tvg-name="Pakhtakor vs Tractor" tvg-logo="https://www.flashscore.co.id/res/image/data/2gkqKCUH-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - AFC Champions League LIVE - Pakhtakor vs Tractor [AFC Champions League] (07-12 20:45 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -11,3 +7,7 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4621441_gqzm.m3u8?auth_key=1796653020
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4567390_gqzm.m3u8?auth_key=1796660107-0-0-b70ca3fb66235af67cf37a207936b2c9&token=eaf13f77c1f81501&device=4&platform=rrty
+#EXTINF:-1 tvg-id="" tvg-name="ACS Sepsi OSK vs Corvinul Hunedoara" tvg-logo="https://www.flashscore.co.id/res/image/data/v7csDwBN-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Romania Super Liga LIVE - ACS Sepsi OSK vs Corvinul Hunedoara [Romania Super Liga] (07-12 22:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4567882.m3u8?sub_m3u8=true&txTime=6b16d23e&txSecret=40d9af04e21d632530a1c7c11a7071fa&user_session_id=cc5406ff3b0cbdd8bcfa316d950043cd&edge_slice=true
