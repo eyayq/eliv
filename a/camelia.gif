@@ -1,54 +1,60 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [FT] (1-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="live camelia vip [tes]",Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [FT] (1-0) 06:30 WIB 07-12-2026
+#EXTINF:0,tvg-name="Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [FT] (2-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/9a1ee5be318243119bc7dede91e375ea.png" group-title="live camelia vip [tes]",Dep.Independiente Medellin vs Atletico Nacional Medellin - Categoría Primera A [FT] (2-0) 06:30 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot7msiyvjEeZRy.m3u8?txSecret=393eebbceea47fe66c1422c84183c3e9&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="San Luis Quillota vs Deportes Recoleta - CHI Liga de Ascenso [FT] (1-1) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/c1b2c6e34ea2ffcd3d895f89a2ee2d8b.png" group-title="live camelia vip [tes]",San Luis Quillota vs Deportes Recoleta - CHI Liga de Ascenso [FT] (1-1) 06:30 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot4qSBkE3Jrrxo.m3u8?txSecret=1e82de548217a06bcf7317130c68d769&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot7msiyvjEeZRy.m3u8?txSecret=c264b853c474581459fb3c3f64b9dc8e&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="CSD Antofagasta vs San Marcos de Arica - CHI Liga de Ascenso [FT] (0-0) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/d5fcb1f5fa4781a872eb40a81563c526.png" group-title="live camelia vip [tes]",CSD Antofagasta vs San Marcos de Arica - CHI Liga de Ascenso [FT] (0-0) 06:30 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot4qS9YkAq2wou.m3u8?txSecret=53dfe9d30791164aae21988f8d2e07cc&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot4qS9YkAq2wou.m3u8?txSecret=e3151aa795f7b80801ff1c747ece4853&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="San Luis Quillota vs Deportes Recoleta - CHI Liga de Ascenso [FT] (1-1) 06:30 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/c1b2c6e34ea2ffcd3d895f89a2ee2d8b.png" group-title="live camelia vip [tes]",San Luis Quillota vs Deportes Recoleta - CHI Liga de Ascenso [FT] (1-1) 06:30 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot4qSBkE3Jrrxo.m3u8?txSecret=0a6aa3f95e106443a111a59c6be432d9&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Vancouver Whitecaps vs San Jose Earthquakes - United States Major League Soccer [FT] (3-2) 06:40 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/527dcdb6260004a2c8f61fae9345f133.png" group-title="live camelia vip [tes]",Vancouver Whitecaps vs San Jose Earthquakes - United States Major League Soccer [FT] (3-2) 06:40 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjopo6CqCsBgGJ4f.m3u8?txSecret=c15ffecd908d7e6199034c4a6017e2e7&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="SV Caiquetio vs SV River Plate - Aruba Division Di Honor [UPC] (1-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/21b2d8d0b48a90628ad003b218b5888e.png" group-title="live camelia vip [tes]",SV Caiquetio vs SV River Plate - Aruba Division Di Honor [UPC] (1-0) 07:00 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk3yu3hee1Kj5HTV.m3u8?txSecret=bcad684b1a9e0b1c44985481ee03daaf&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Deportiva Once Caldas vs Independiente Santa Fe - Categoría Primera A [UPC] (0-1) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/b060f70150fe2b52fba8aa026a930c4e.png" group-title="live camelia vip [tes]",Deportiva Once Caldas vs Independiente Santa Fe - Categoría Primera A [UPC] (0-1) 07:00 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot7msmBQbiUUas.m3u8?txSecret=14e1a17d38042ebc2732239a0c807c85&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjopo6CqCsBgGJ4f.m3u8?txSecret=22ea520d657410d9714a5cb65c63f05a&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Diriangen vs Real Esteli - Nicaragua Liga Primera [UPC] (0-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/d5a21d689cd054086e3506555035ee3e.png" group-title="live camelia vip [tes]",Diriangen vs Real Esteli - Nicaragua Liga Primera [UPC] (0-0) 07:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot7nsyDVSdS8By.m3u8?txSecret=6bb4e69cee4f777f800ed6d998ee4c3f&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="LD Alajuelense vs CS Cartagines - CONCACAF Central American Cup [UPC] (0-1) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="live camelia vip [tes]",LD Alajuelense vs CS Cartagines - CONCACAF Central American Cup [UPC] (0-1) 07:00 WIB 07-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot18WXm7CqxW1u.m3u8?txSecret=9c26bab05675488140922c60c18a79db&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot7nsyDVSdS8By.m3u8?txSecret=b37ffabf61ef65626637f83e12636bc2&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Tristan Suarez vs Colon de Santa Fe - ARG Primera Nacional [UPC] (1-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/a4967ba8c3ca4f7889eac544f7b4798e.png" group-title="live camelia vip [tes]",Tristan Suarez vs Colon de Santa Fe - ARG Primera Nacional [UPC] (1-0) 07:00 WIB 07-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVJnyuEcspYqdH.m3u8?txSecret=3aabb89b76b15ab5779402c68989e492&txTime=6B160666&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVJnyuEcspYqdH.m3u8?txSecret=ec38816236de55d757108affbee1ea00&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="LD Alajuelense vs CS Cartagines - CONCACAF Central American Cup [UPC] (0-1) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="live camelia vip [tes]",LD Alajuelense vs CS Cartagines - CONCACAF Central American Cup [UPC] (0-1) 07:00 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot18WXm7CqxW1u.m3u8?txSecret=7d9b8355ad86ce46b5016f2ae4ae24bb&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="SV Caiquetio vs SV River Plate - Aruba Division Di Honor [UPC] (1-0) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/21b2d8d0b48a90628ad003b218b5888e.png" group-title="live camelia vip [tes]",SV Caiquetio vs SV River Plate - Aruba Division Di Honor [UPC] (1-0) 07:00 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxk3yu3hee1Kj5HTV.m3u8?txSecret=37beb30b248c514f848e7f38915f31d5&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Deportiva Once Caldas vs Independiente Santa Fe - Categoría Primera A [UPC] (0-1) 07:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/b060f70150fe2b52fba8aa026a930c4e.png" group-title="live camelia vip [tes]",Deportiva Once Caldas vs Independiente Santa Fe - Categoría Primera A [UPC] (0-1) 07:00 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot7msmBQbiUUas.m3u8?txSecret=6b65420fb88807bd92160e8573586ef4&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="CA Rosario Central vs Boca Juniors - Argentina Division 1 [LIVE] (0-0) 08:00 WIB 07-12-2026" tvg-logo="https://img.thesports.com/football/team/925e9365900b159acf4493eb401fdc18.png" group-title="live camelia vip [tes]",CA Rosario Central vs Boca Juniors - Argentina Division 1 [LIVE] (0-0) 08:00 WIB 07-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjot2cpJTKzQpRm1.m3u8?txSecret=c7d00edd1c0dd70a7ce7eba692e5400f&txTime=6B1606C3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
