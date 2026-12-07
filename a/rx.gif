@@ -74,6 +74,16 @@ https://admin2.formaturamaxi.com.br/nba4.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/wwe.m3u8
 
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/UFC_Logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="WWE RAW",WWE RAW - 08/12/2026 00:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://tedesco.formaturamaxi.com.br/wwe.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Dallas Cowboys vs Seattle Seahawks",Dallas Cowboys vs Seattle Seahawks - 08/12/2026 00:15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8
+
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Dallas Cowboys vs Seattle Seahawks",Dallas Cowboys vs Seattle Seahawks - 08/12/2026 00:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
@@ -82,12 +92,17 @@ https://tedesco.formaturamaxi.com.br/nfl.m3u8
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Dallas Cowboys vs Seattle Seahawks",Dallas Cowboys vs Seattle Seahawks - 08/12/2026 00:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/nfl.m3u8
+https://admin2.formaturamaxi.com.br/nflalt.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/UFC_Logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="WWE NXT",WWE NXT - 09/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/wwe.m3u8
+
+#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/UFC_Logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="WWE NXT",WWE NXT - 09/12/2026 00:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://tedesco.formaturamaxi.com.br/wwe.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/UFC_Logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="AEW",AEW - 10/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
