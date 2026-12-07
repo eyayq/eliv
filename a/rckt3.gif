@@ -95,14 +95,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-372746&ch=5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4536579-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/43b8a4956906a41d9a1f932601a67965.png!w80",tvg-name="Montreal Canadiens vs Ottawa Senators vs Montreal Canadiens",Hockey - Montreal Canadiens vs Ottawa Senators vs Montreal Canadiens [07:00 07/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2293992-11&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/11a33ac34f03777b3101a28ad5881095.png!w80",tvg-name="Chicago Blackhawks vs Edmonton Oilers vs Chicago Blackhawks",Hockey - Chicago Blackhawks vs Edmonton Oilers vs Chicago Blackhawks [07:00 07/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2293993-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261205/85dafc1486a3e842ff0a4b114d40ccaa.png",tvg-name="USA MLS: Vancouver Whitecaps vs San Jose Earthquakes",Football - USA MLS: Vancouver Whitecaps vs San Jose Earthquakes [07:00 07/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -122,15 +114,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-235232&ch=9
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261203/f63b3222cb00062d34a4b9932390b940.png",tvg-name="CNCF CACup: LD Alajuelense vs CS Cartagines",Football - CNCF CACup: LD Alajuelense vs CS Cartagines [07:00 07/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-621887&ch=2
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-626841&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261203/f63b3222cb00062d34a4b9932390b940.png",tvg-name="CNCF CACup: LD Alajuelense vs CS Cartagines",Football - CNCF CACup: LD Alajuelense vs CS Cartagines [07:00 07/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-621887&ch=3
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-626841&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261203/f63b3222cb00062d34a4b9932390b940.png",tvg-name="CNCF CACup: LD Alajuelense vs CS Cartagines",Football - CNCF CACup: LD Alajuelense vs CS Cartagines [07:00 07/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-621887&ch=4
+https://exsample.d-n-s.name/proxy.php?id=soco-626841&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/21b2d8d0b48a90628ad003b218b5888e.png!w80",tvg-name="SV Caiquetio vs SV River Plate vs SV Caiquetio",Football - SV Caiquetio vs SV River Plate vs SV Caiquetio [07:00 07/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -171,3 +163,11 @@ https://exsample.d-n-s.name/proxy.php?id=3369615412571822728&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2293818-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/43b8a4956906a41d9a1f932601a67965.png!w80",tvg-name="Montreal Canadiens vs Ottawa Senators vs Montreal Canadiens",Hockey - Montreal Canadiens vs Ottawa Senators vs Montreal Canadiens [07:00 07/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2293992-11&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/11a33ac34f03777b3101a28ad5881095.png!w80",tvg-name="Chicago Blackhawks vs Edmonton Oilers vs Chicago Blackhawks",Hockey - Chicago Blackhawks vs Edmonton Oilers vs Chicago Blackhawks [07:00 07/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2293993-11&ch=0
