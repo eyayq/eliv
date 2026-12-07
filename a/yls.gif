@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2026a612d7087f63b33722b5706c43ee49f.png" group-title="live yls [vip tes]",Football Tim Prefektur Aba vs Guangyuan Team [07 Dec 2026 13:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6063725_1.m3u8?auth_key=1796718774-0-0-174cf124711cc0f686adaa8e2e367a31
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2026a612d7087f63b33722b5706c43ee49f.png" group-title="live yls [vip tes]",Football Tim Prefektur Aba vs Guangyuan Team [svr2] [07 Dec 2026 13:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6063725_1.flv?auth_key=1796718774-0-0-1848e004aa10fe9c6018ee6cc8ed8a0a
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013bd669b77027bc152b7e6fc7811f87b2.png" group-title="live yls [vip tes]",Basketball Tokyo United vs Tokyo Hachioji Trains [07 Dec 2026 14:05] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -23,12 +13,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5738150_1.flv?auth_key=179671
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Dragoons vs Ronins [07 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6145673_1.m3u8?auth_key=1796718914-0-0-fb1dc075a92099fb04831e449b3bd898
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6145673_1.m3u8?auth_key=1796719134-0-0-633666fb6a7fb611fb9f38473327613e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Dragoons vs Ronins [svr2] [07 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6145673_1.flv?auth_key=1796718914-0-0-f50138d16c273570ac7f9717df79f3cb
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6145673_1.flv?auth_key=1796719134-0-0-cd4f78baaa03c67df13c9dbe71cf45db
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f796ed10cad6c2ea262cc4e7a9647cc9.png" group-title="live yls [vip tes]",Football Stride vs Parikrma FC [07 Dec 2026 14:55] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -39,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6110187_1.m3u8?auth_key=17967
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_6110187_1.flv?auth_key=1796719014-0-0-174509fcd43e7ec5aa8ed266e03fe0af
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202376af71d98a934cd15aa9acbcd80bb0e.png" group-title="live yls [vip tes]",Football Persiku Kudus vs Sumsel United [07 Dec 2026 15:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5776181_1.m3u8?auth_key=1796719234-0-0-d0fb094a1d176aa830df227c47f22fba
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202376af71d98a934cd15aa9acbcd80bb0e.png" group-title="live yls [vip tes]",Football Persiku Kudus vs Sumsel United [svr2] [07 Dec 2026 15:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5776181_1.flv?auth_key=1796719234-0-0-4105645cafb105969513f843123ee148
