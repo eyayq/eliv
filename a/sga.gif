@@ -151,6 +151,14 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/2olyiuvxu5/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=051e3131b30812d4d5605a9031367eda:174f4b30909aa1a8c9005ba2e45cf048
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/shiugqcvou/out/v1/1d92267fc4644b75934bb9be30f77d94/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | 10 Kansas vs Missouri [HD] | 07-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | 10 Kansas vs Missouri [HD] | 07-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=051e3131b30812d4d5605a9031367eda:174f4b30909aa1a8c9005ba2e45cf048
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/shiugqcvou/out/v1/1d92267fc4644b75934bb9be30f77d94/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | 10 Kansas vs Missouri | 07-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | 10 Kansas vs Missouri | 07-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -351,3 +359,27 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NC State vs 11 Tennessee [HD] | 07-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NC State vs 11 Tennessee [HD] | 07-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba094012ee044284a51f2e54647ffbb3:2834a7579b7166f7cca852e51026e5be
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qbowmfcs1/out/v1/4f52197b455644b78f9aa2801b418106/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NC State vs 11 Tennessee [HD] | 07-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NC State vs 11 Tennessee [HD] | 07-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba094012ee044284a51f2e54647ffbb3:2834a7579b7166f7cca852e51026e5be
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qbowmfcs1/out/v1/4f52197b455644b78f9aa2801b418106/cenc.mpd
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | NC State vs 11 Tennessee | 07-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | NC State vs 11 Tennessee | 07-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba094012ee044284a51f2e54647ffbb3:2834a7579b7166f7cca852e51026e5be
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qbowmfcs1/out/v1/4f52197b455644b78f9aa2801b418106/cenc.mpd
