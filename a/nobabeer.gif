@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="Kasimpasa vs Goztepe" tvg-logo="https://www.flashscore.co.id/res/image/data/QFcwe9oe-fguToQZ6.png" group-title="live nobabeer [vip tes]",LIVE Kasimpasa vs Goztepe | Turkish Super League
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=4581392&sport=football&provider=panda.1&expires=1796663720&signature=77e360be1514166041028ca6622556f3b2837af26d5740db7409cf5dfc7af728&format=.m3u8
-#EXTINF:-1 tvg-id="28" tvg-name="Panetolikos vs Atromitos" tvg-logo="https://www.flashscore.com/res/image/data/lOQuKkxS-MkSdkXta.png" group-title="live nobabeer [vip tes]",LIVE Panetolikos vs Atromitos | Greece Super League
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4590650.m3u8?sub_m3u8=true&edge_slice=true&txSecret=c3555c0016904af5c81babe06c3221f9&txTime=6b16e882&user_session_id=0d777008ad7b03c2aad3eca8fef281b1
-#EXTINF:-1 tvg-id="28" tvg-name="HNK Rijeka vs Lokomotiv Zagreb" tvg-logo="https://www.flashscore.co.id/res/image/data/tnwEgSTH-WU0uuGKO.png" group-title="live nobabeer [vip tes]",LIVE HNK Rijeka vs Lokomotiv Zagreb | Croatia Prva HNL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4552986.m3u8?sub_m3u8=true&edge_slice=true&txSecret=5910f714a036c460f4025b483717c2da&txTime=6b16e8be&user_session_id=f88007d2bd98e3c5431c99ca6fcea710
 #EXTINF:-1 tvg-id="28" tvg-name="Venezia vs Sassuolo" tvg-logo="https://www.flashscore.com/res/image/data/WxiS2Wkl-WhLA8TBf.png" group-title="live nobabeer [vip tes]",LIVE Venezia vs Sassuolo [Server 1] | Italy Serie A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
@@ -47,7 +35,19 @@ https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=4621419&sport=football&provider=panda.1&expires=1796668226&signature=315af2f8028c886b5571a3057f0dda1741d991dc93d5d0ffa08eb72ac80fd678&format=.m3u8
+#EXTINF:-1 tvg-id="28" tvg-name="Dordrecht vs Vitesse" tvg-logo="https://www.flashscore.com/res/image/data/j1GNXkhl-dldTmxQm.png" group-title="live nobabeer [vip tes]",LIVE Dordrecht vs Vitesse | Netherlands Eerste Eredivisie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=4551927&sport=football&provider=panda.1&expires=1796670916&signature=248f79c13395fede5269cc7ec38572290f42b8c0f1113681c7dcd30358d436a0&format=.m3u8
+#EXTINF:-1 tvg-id="28" tvg-name="Jong AZ Alkmaar vs TOP Oss" tvg-logo="https://www.flashscore.com/res/image/data/O82j41Da-lvN8IQPO.png" group-title="live nobabeer [vip tes]",LIVE Jong AZ Alkmaar vs TOP Oss | Netherlands Eerste Eredivisie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pull.rmacdr.cn/sport/202_5703135_1.m3u8?txSecret=e1fb7d41780d6486b647c272c6187f57&txTime=6B17AABA
 #EXTINF:-1 tvg-id="28" tvg-name="Jong PSV Eindhoven vs De Graafschap" tvg-logo="https://www.flashscore.com/res/image/data/OQ093Ril-OYSfjih7.png" group-title="live nobabeer [vip tes]",LIVE Jong PSV Eindhoven vs De Graafschap | Netherlands Eerste Eredivisie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://pull.rmacdr.cn/sport/202_5742786_1.m3u8?txSecret=e1535d387672ee4cd81ed70cd298e430&txTime=6B17AABA
+#EXTINF:-1 tvg-id="28" tvg-name="Jong Utrecht vs Almere City" tvg-logo="https://www.flashscore.com/res/image/data/nsQZNuCa-hGLSm9IQ.png" group-title="live nobabeer [vip tes]",LIVE Jong Utrecht vs Almere City | Netherlands Eerste Eredivisie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pull.rmacdr.cn/sport/202_5703134_1.m3u8?txSecret=7688e35c48718ecc65705af7f5c6707a&txTime=6B17AABA
