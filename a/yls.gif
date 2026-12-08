@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Molynes United vs Humble Lions [08 Dec 2026 05:05] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099941_1.m3u8?auth_key=1796774374-0-0-5971410db45b3a7f7847008c983779a2
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c276f368a1630a6bfdd4d5d20d835bd8.png" group-title="live yls [vip tes]",Football Molynes United vs Humble Lions [svr2] [08 Dec 2026 05:05] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099941_1.flv?auth_key=1796774374-0-0-fda10cce6d1033bf6457c4e1b0b05b9b
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013527833765486b6f3eddb5f29a82d1a6.png" group-title="live yls [vip tes]",Basketball Defensor Sporting vs Atletico Aguada [08 Dec 2026 05:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -43,12 +33,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6133002_1.flv?auth_key=179677
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Independiente Petrolero vs The Strongest [08 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6133003_1.m3u8?auth_key=1796774374-0-0-0457256d71c4a677f4cbd34728fadd67
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6133003_1.m3u8?auth_key=1796774594-0-0-cf3e5305dba45ed7f15d6225e94c4b67
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Independiente Petrolero vs The Strongest [svr2] [08 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6133003_1.flv?auth_key=1796774374-0-0-5b945f746f7badde9fedf9c55c2c03c5
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6133003_1.flv?auth_key=1796774594-0-0-c1abff493dfae95d459b3705f749200a
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Independiente Petrolero vs The Strongest [08 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
