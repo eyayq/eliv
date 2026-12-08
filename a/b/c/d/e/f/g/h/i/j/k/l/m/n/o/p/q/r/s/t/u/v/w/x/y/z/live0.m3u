@@ -1,19 +1,14 @@
 #EXTM3U
-# ⏰ Latest Updated: 20:49:36 WIB 08-12-2026
-# 🔄 Total Channels: 973
+# ⏰ Latest Updated: 20:51:33 WIB 08-12-2026
+# 🔄 Total Channels: 975
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:49:36 WIB 08-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:51:33 WIB 08-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://shorter.me/K2yDg" group-title="LIVE EVENT",00:45 WIB Villarreal vs Sabah
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-logo="https://www.jfa.jp/match/acl_elite_2026/img/acl_elite_2026_1200-630.png" group-title="LIVE EVENT",01:15 WIB Al Ahli SC vs Shabab Al Ahli Dubai | AFC Champions League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -181,10 +176,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 #EXTINF:-1 tvg-logo="https://shorter.me/K2yDg" group-title="LIVE EVENT",03:00 WIB FC Barcelona vs Manchester City
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628392_gqzm.m3u8?auth_key=1796764423-0-0-52482b2b7d8309238f12d095323f58d5&token=c64c2fc1281e6421&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://shorter.me/K2yDg" group-title="LIVE EVENT",03:00 WIB AS Roma vs Sporting Lisbon
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628380_gqzm.m3u8?auth_key=1796764563-0-0-30cb452d492a664b3c68c00f8f4c67b3&token=75f72947f8d0d387&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://shorter.me/K2yDg" group-title="LIVE EVENT",03:00 WIB Napoli vs Club Brugge
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628465_gqzm.m3u8?auth_key=1796764533-0-0-12e9c7d3dc2d5c5189478ab20bcbf745&token=0c0764203edf1c7d&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Hua Tuo 2-0Qiang Shi Jin Ji Jue Sai    2026 Syed Modi India Internasional Badminton | HUYA CN | Gvision TV
-http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=0aadbd11ce532d5df9881356c7cf5753&wsTime=6b19bd9c&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://aldirect.flv.huya.com/huyalive/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=430139f793afd55fbb50300c206960d2&wsTime=6b19bec8&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",FrenchMei Ke Er Zhan Huo Nan Dan Guan Jun     2026 Syed Modi India Internasional Badminton | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=bda1e3458ee287704c787ebd1b1952ba&wsTime=6b19bd9d&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=1e16e470c22bad7541dcb33c44c005a0&wsTime=6b19beca&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=A9A9A9" group-title="LIVE EVENT",BWF World Tour | Court 1 | Gvision TV
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_6.m3u8
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9TL2xlLXRhcmdldC1pbWFnZXMtcHJvZC9hbXpuMS5kdi5ndGkuOGVjMzk0NDEtZmExMy00NzkxLWFlYjEtOGI0OGZhNGUwMzgyLzMvQk9YQVJULTE2WDkvZW4tVVMuX1VSMTkyMC0xMDgwX0NMcyU3QzE5MjAtMTA4MCU3Qy9HL2J1bmRsZS9Cb3R0b21SaWdodENhcmRHcmFkaWVudDE2eDkucG5nLS9HLzAxL2RpZ2l0YWwvdmlkZW8vbWVyY2gvc3Vicy9iZW5lZml0LWlkL2EtZi9mcmVld2l0aGFkcy9sb2dvcy9jaGFubmVscy1sb2dvLXdoaXRlLnBuZyU3QzAtMC0xOTIwLTEwODArMC0wLTE5MjAtMTA4MCsxNTc4LTg0Ny0yNjMtMTU2X2t2MDUzNDk4ZjYyZDIxODAzZmZjYmYyOGRhMjM0Y2ZlOWZfU1g2MjRfRk1wbmdfLnBuZw" group-title="LIVE EVENT",Polish Billiards Championships  | Prime Sports | Gvision TV
@@ -349,6 +348,10 @@ http://193.47.62.41/hls/XXGUUUUA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/XXGUUUU.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png" group-title="Live Event: Fawa",02:45 WIB Hartlepool vs Forest Green | English National League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/C666AAQQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg" group-title="Live Event: Fawa",02:30 WIB Serbia W vs Sweden W | Handball EHF Euro Women | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
