@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Neroca FC vs Kickstart Karnataka FC [08 Dec 2026 10:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6148064_1.m3u8?auth_key=1796793894-0-0-4f54b18a9e18112ce4b3f2e192917b34
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Neroca FC vs Kickstart Karnataka FC [svr2] [08 Dec 2026 10:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6148064_1.flv?auth_key=1796793894-0-0-931d13ce01240e4489695dfd126d4e38
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Busan Aegis reserve vs Sangmu 2 [08 Dec 2026 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
