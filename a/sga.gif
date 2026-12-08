@@ -207,7 +207,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lew6xyqu10/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | 09-12-2026 00:45 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 1 | 09-12-2026 00:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -215,6 +215,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc323c998ae48830c3542730dcac1024:8555d2e3c94e00c562f4a260c05af670
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ceasiljaar/out/v1/8ffacf7cfb654eb29aeb7c7b795a08a4/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 2 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [Português] [HD] | Video 2 | 09-12-2026 00:45 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e78db8c1a10a6974a909cd687ed6e0b:518d391392d795d9b2b06de8931e6de3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lew6xyqu10/out/v1/4c79c93628e04658af9ae08d5db2db24/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 1 | 09-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Villarreal vs Sabah FK [HD] | Video 1 | 09-12-2026 00:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
