@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [04.44 WIB 09/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [04.46 WIB 09/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1635608" tvg-logo="https://media.chuoichientv.net/media/20251115_113520_c6f9da8e.png" group-title="[LIVE 03:00 WIB 09/12/26] AEK Athens FC vs Galatasaray",[LIVE 03:00 WIB 09/12/26] AEK Athens FC vs Galatasaray (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -71,63 +71,13 @@ https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1622865" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 10j 45m 15:30 WIB 09/12/26] Arema FC vs Malut United",[UPCOMING 10j 45m 15:30 WIB 09/12/26] Arema FC vs Malut United (HD1)
+#EXTINF:-1 tvg-id="1622865" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 10j 43m 15:30 WIB 09/12/26] Arema FC vs Malut United",[UPCOMING 10j 43m 15:30 WIB 09/12/26] Arema FC vs Malut United (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1622865" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 10j 45m 15:30 WIB 09/12/26] Arema FC vs Malut United",[UPCOMING 10j 45m 15:30 WIB 09/12/26] Arema FC vs Malut United (HD2)
+#EXTINF:-1 tvg-id="1622865" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 10j 43m 15:30 WIB 09/12/26] Arema FC vs Malut United",[UPCOMING 10j 43m 15:30 WIB 09/12/26] Arema FC vs Malut United (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1635687" tvg-logo="https://media.chuoichientv.net/media/20251115_113520_c6f9da8e.png" group-title="[UPCOMING 22j 15m 03:00 WIB 10/12/26] Liverpool vs FC Porto",[UPCOMING 22j 15m 03:00 WIB 10/12/26] Liverpool vs FC Porto (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1635706" tvg-logo="https://media.chuoichientv.net/media/20251115_113520_c6f9da8e.png" group-title="[UPCOMING 22j 15m 03:00 WIB 10/12/26] PSV Eindhoven vs Atletico Madrid",[UPCOMING 22j 15m 03:00 WIB 10/12/26] PSV Eindhoven vs Atletico Madrid (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1651624" tvg-logo="https://media.api-sports.io/football/leagues/10.png" group-title="[UPCOMING 1j 15m 06:00 WIB 10/12/26] Peru vs Panama",[UPCOMING 1j 15m 06:00 WIB 10/12/26] Peru vs Panama (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1653979" tvg-logo="https://media.chuoichientv.net/media/20251115_112742_6ed73c4f.png" group-title="[UPCOMING 2j 45m 07:30 WIB 10/12/26] Atletico Nacional vs Once Caldas",[UPCOMING 2j 45m 07:30 WIB 10/12/26] Atletico Nacional vs Once Caldas (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="999104" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 4j 20m 09:05 WIB 10/12/26] Guadalajara Chivas vs Monterrey",[UPCOMING 4j 20m 09:05 WIB 10/12/26] Guadalajara Chivas vs Monterrey (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1635687" tvg-logo="https://media.chuoichientv.net/media/20251115_113520_c6f9da8e.png" group-title="[UPCOMING 22j 15m 03:00 WIB 10/12/26] Liverpool vs FC Porto",[UPCOMING 22j 15m 03:00 WIB 10/12/26] Liverpool vs FC Porto (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1635706" tvg-logo="https://media.chuoichientv.net/media/20251115_113520_c6f9da8e.png" group-title="[UPCOMING 22j 15m 03:00 WIB 10/12/26] PSV Eindhoven vs Atletico Madrid",[UPCOMING 22j 15m 03:00 WIB 10/12/26] PSV Eindhoven vs Atletico Madrid (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1651624" tvg-logo="https://media.api-sports.io/football/leagues/10.png" group-title="[UPCOMING 1j 15m 06:00 WIB 10/12/26] Peru vs Panama",[UPCOMING 1j 15m 06:00 WIB 10/12/26] Peru vs Panama (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1653979" tvg-logo="https://media.chuoichientv.net/media/20251115_112742_6ed73c4f.png" group-title="[UPCOMING 2j 45m 07:30 WIB 10/12/26] Atletico Nacional vs Once Caldas",[UPCOMING 2j 45m 07:30 WIB 10/12/26] Atletico Nacional vs Once Caldas (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="999104" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 4j 20m 09:05 WIB 10/12/26] Guadalajara Chivas vs Monterrey",[UPCOMING 4j 20m 09:05 WIB 10/12/26] Guadalajara Chivas vs Monterrey (SVR-BHNS0)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
