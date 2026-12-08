@@ -1,24 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025e006fe89e809e8c120080666d449a5c.png" group-title="live yls [vip tes]",Football Suqian Chuwang vs Huaian Qingnian [08 Dec 2026 13:10] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6124192_1.m3u8?auth_key=1796803174-0-0-488a50346c99ca0d9f93ada81a61fb00
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025e006fe89e809e8c120080666d449a5c.png" group-title="live yls [vip tes]",Football Suqian Chuwang vs Huaian Qingnian [svr2] [08 Dec 2026 13:10] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6124192_1.flv?auth_key=1796803174-0-0-509cc586fd1c4e2941f595a879c3415d
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2016815caa32d131ee1b03b704c94bea002.jpeg" group-title="live yls [vip tes]",Basketball Sri Lanka Women vs Nepal Women [08 Dec 2026 13:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6148092_1.m3u8?auth_key=1796803174-0-0-ddbc38d917fba711b7f10c5a7181acd7
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6148092_1.m3u8?auth_key=1796803374-0-0-745a33fc08f76f46e892925841b464cb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2016815caa32d131ee1b03b704c94bea002.jpeg" group-title="live yls [vip tes]",Basketball Sri Lanka Women vs Nepal Women [svr2] [08 Dec 2026 13:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6148092_1.flv?auth_key=1796803174-0-0-3f59e201ade065040fcbdb513527d7d0
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6148092_1.flv?auth_key=1796803374-0-0-eeaa50d3e7cca4abd3e35bb934588e7c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball I-Shou University vs Kaohsiung Normal University [08 Dec 2026 14:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -39,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6148490_1.m3u8?auth_key=17968
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_6148490_1.flv?auth_key=1796803274-0-0-2b5de24af55fa82aef8c67bae6cfdb7a
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Liaoning Football All-Star FC vs Guangzhou Heritage All-Star FC [08 Dec 2026 15:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096485_1.m3u8?auth_key=1796803494-0-0-d437206890a945bd03308146a9194577
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Liaoning Football All-Star FC vs Guangzhou Heritage All-Star FC [svr2] [08 Dec 2026 15:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096485_1.flv?auth_key=1796803494-0-0-0f30edff15e2f1eba40f26758e6de53c
