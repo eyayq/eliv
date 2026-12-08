@@ -47,7 +47,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -55,7 +55,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -63,7 +71,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -71,7 +87,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -79,7 +103,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Español] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Español] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -87,7 +119,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -95,7 +135,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Italiano] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Italiano] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -103,7 +151,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -111,7 +167,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,7 +183,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -127,7 +199,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,7 +215,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Español] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Español] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Español] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Español] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,7 +231,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Español] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Español] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,7 +247,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Italiano] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Italiano] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Deutsch] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Italiano] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +263,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Italiano] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Italiano] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,7 +279,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [Português] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [Português] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,6 +295,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=13fe983709703dfa5ea31279dc5aca1e:02b66bdfdf7a8e88b6cec7811a545d8a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yzfydrkgn1/out/v1/a6ad766aa50246d685f52a0d0f70509d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AEK Athens vs Galatasaray [ελληνικά] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bpi5dzibmr/out/v1/4ee96f7b64494c1aa1dc327b3f9b07ed/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -215,6 +343,78 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=35d10c76d22f835da89223b775a03a2f:617c49ede6487ff87236842d0b9eecb6
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tq0igeq4wp/out/v1/87e78907245444128dcd3ae9e9725616/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Português] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Português] [HD] | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=35d10c76d22f835da89223b775a03a2f:617c49ede6487ff87236842d0b9eecb6
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tq0igeq4wp/out/v1/87e78907245444128dcd3ae9e9725616/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=35d10c76d22f835da89223b775a03a2f:617c49ede6487ff87236842d0b9eecb6
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tq0igeq4wp/out/v1/87e78907245444128dcd3ae9e9725616/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=35d10c76d22f835da89223b775a03a2f:617c49ede6487ff87236842d0b9eecb6
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tq0igeq4wp/out/v1/87e78907245444128dcd3ae9e9725616/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -229,9 +429,9 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=72826139416d3be628f62e8735b66bd9:40f4afcb807b08003fcdf5ead30d59be
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugixhnjinj/out/v1/b14a4dc5c36f48f5a0bc8953aab17ac8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB
+#KODIPROP:inputstream.adaptive.license_key=35d10c76d22f835da89223b775a03a2f:617c49ede6487ff87236842d0b9eecb6
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tq0igeq4wp/out/v1/87e78907245444128dcd3ae9e9725616/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -239,7 +439,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugixhnjinj/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rnmkkhrqsl/out/v1/aef31af53940433bb1b5a1d1eaa6ed5d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -247,7 +455,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Español] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Español] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rnmkkhrqsl/out/v1/aef31af53940433bb1b5a1d1eaa6ed5d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Español] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Español] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -255,7 +471,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Deutsch] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Deutsch] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Español] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Español] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rnmkkhrqsl/out/v1/aef31af53940433bb1b5a1d1eaa6ed5d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -263,7 +487,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Italiano] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Italiano] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Deutsch] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Deutsch] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rnmkkhrqsl/out/v1/aef31af53940433bb1b5a1d1eaa6ed5d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Italiano] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -271,7 +503,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Português] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Português] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Italiano] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Italiano] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rnmkkhrqsl/out/v1/aef31af53940433bb1b5a1d1eaa6ed5d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Português] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -279,54 +519,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Português] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Português] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Español] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Español] | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Deutsch] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Deutsch] | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Italiano] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Italiano] | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Roma vs Sporting CP [Português] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Roma vs Sporting CP [Português] | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=34e3dfa41138a71109bd10043b7b46db:ab864fd2a84229310ffb928c2ca9e97e
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8kj5t7oupv/out/v1/92e7eb3d0a9148ec832e5ced29aff4a0/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2c12692fbcd88811377531f5079df682:1aee827067b2870e8dc3c2cf82c0ed26
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rnmkkhrqsl/out/v1/aef31af53940433bb1b5a1d1eaa6ed5d/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -407,7 +607,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -415,14 +615,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b9kxhxffto/out/v1/01451cdd6e304003956405e8df620705/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -431,7 +623,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b9kxhxffto/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -439,7 +631,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b9kxhxffto/out/v1/01451cdd6e304003956405e8df620705/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -447,15 +647,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -463,15 +655,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -479,15 +663,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -495,15 +671,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -511,15 +679,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Español] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -527,15 +687,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Deutsch] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -543,15 +695,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Français] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -559,15 +703,7 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Italiano] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] | Video 1 | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -575,14 +711,6 @@ https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa vs Paris Saint-Germain [Português] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f8c882c6744246cc84282b0e0effab5:dd9ab472acead0eb65f951b02754e14b
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/fpdxqdql9c/out/v1/c924679be15341649642c8349ecb353f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -671,7 +799,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Español] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Español] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -679,7 +807,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Deutsch] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Deutsch] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -687,7 +823,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Français] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Français] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Français] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Français] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -695,7 +839,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Italiano] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Italiano] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Français] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Français] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -703,7 +855,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Português] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Português] [HD] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -711,7 +871,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -719,7 +887,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Español] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Español] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Español] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Español] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -727,7 +903,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Deutsch] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Deutsch] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Español] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Español] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -735,7 +919,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Français] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Français] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Deutsch] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Deutsch] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Français] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Français] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -743,7 +935,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Italiano] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Italiano] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Français] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Français] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Italiano] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -751,7 +951,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Português] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Português] | 09-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Italiano] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Italiano] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Português] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -759,6 +967,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85a53272cf9f2d41f23cc67872ca5a24:36dac85674ff77231b4bf2d67e4c5130
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gzinegnt3r/out/v1/30f5efaa19734e3cbc1854f6ebfbed19/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Barcelona vs Manchester City [Português] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Barcelona vs Manchester City [Português] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2c5b79c9c6bda8e33e273803aae7079c:9c387fc85b3406634b101c3243b5da8b
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ubmck7bocu/out/v1/915c2a1a8e9a4e48886791445bda01bd/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -847,14 +1063,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=805b6b33d804f6a3fb365b594178a959:6bf141292d4c7b8003f668a48c4b0b5a
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xibzjayleb/out/v1/e1248240eebd4fc286bb86c667d40a9c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -869,8 +1077,24 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=26215d5b2620191124b261cae571f131:9d6f2f355542506bf3036dac41efd884
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ghqjejirs6/out/v1/5edd423d949e412c98bf34042cb95d4e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=805b6b33d804f6a3fb365b594178a959:6bf141292d4c7b8003f668a48c4b0b5a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xibzjayleb/out/v1/e1248240eebd4fc286bb86c667d40a9c/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
+#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
+https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -897,12 +1121,12 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -913,12 +1137,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -929,12 +1153,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -945,12 +1169,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -961,12 +1185,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -977,12 +1201,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Español] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Español] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -993,12 +1217,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Español] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Español] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1009,12 +1233,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1025,12 +1249,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Deutsch] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1041,12 +1265,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Italiano] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Português] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1057,12 +1281,12 @@ https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Bayern Munich vs Slavia Prague [Português] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Bayern Munich vs Slavia Prague [Português] | Video 2 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com
-#EXTVLCOPT:http-referrer=https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1118259c529a353775896df6aa44f17f:bd3b3011d3360586154982f40615f955
-https://g006-lin-it-cmaf-prd-sn.pcdn07.cssott02.com/v~1-0-0_e~1796841541_f~0_g~1_s~918568d9-df39-4ba3-aff0-814f977ccc95_u~523a1c4f3da808d8ae0690781843004e7a6a42395afe1dd22b8ad49e1feb5a5a87941d13c6326819fe9406dc212e3d60_k~A_l~70_x~d568302af2c60ffcdffbd8ebea245b33/nowitlin2/Content/CMAF_CTR_H1/Live/channel(hKhc7TT4zpjNSv6M_8_dnZwF)/master_2hr-all.mpd
+#KODIPROP:inputstream.adaptive.license_key=03fbc869649c53faa6333c7cc2753e10:ce07d07fe4e1ea373c336f2923fa1b9e
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mhzzltevj8/out/v1/c179bba0d1fe4540b2f0bfcb71c1a2c4/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1111,110 +1335,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1229,8 +1349,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1245,8 +1365,120 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Español] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Italiano] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Português] [HD] | Video 2 | 09-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1261,8 +1493,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1277,8 +1509,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1293,8 +1525,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Italiano] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1309,8 +1541,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Manchester United vs RB Leipzig [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Manchester United vs RB Leipzig [Português] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1325,8 +1557,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=137485b50fb25ac7171294db9abec394:060db05801c5bb303c10b06733fc8eea
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mnoetyulct/out/v1/9fb84a462a7647bcb21607a7d2ddb1a7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cd00a46fe2d7fe5651c8343a01b1771a:7bfba06b5ae6634ed7870e5caf29e9a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wgkwg99jnd/out/v1/3b4279c2a55649318eaa60b1436522bf/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [HD] | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [HD] | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1405,8 +1637,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1437,8 +1669,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Deutsch] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1453,8 +1685,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Italiano] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1469,8 +1701,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Português] [HD] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1485,8 +1717,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1501,8 +1733,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1517,8 +1749,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Español] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Español] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1533,8 +1765,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Deutsch] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Deutsch] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1549,8 +1781,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Italiano] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Italiano] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1565,8 +1797,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Napoli vs Club Brugge [Português] | Video 1 | 09-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Napoli vs Club Brugge [Português] | Video 1 | 09-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -1581,5 +1813,5 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mv6zcwh2hx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=496dec800fb91e0f531f7f601fc857ae:a075bd0db99f64ffeda21a9d8191fe33
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/qo3vgtirjv/out/v1/a3efee7ac033437195aff2c70e6458f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=74717537949bfcacaeb260c02acccec7:f8b734767dbfb1169763f0cf9998906f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ockz7wmpas/out/v1/d7683dec68ba4f86bfa5ddf4bd842020/cenc.mpd
