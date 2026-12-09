@@ -113,12 +113,22 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6151772_1.flv?auth_key=179691
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029931d17f7b9062d435b8af668279a5bd.png" group-title="live yls [vip tes]",Football Shab Hadramawt vs NEOM Sports Club [09 Dec 2026 22:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5904998_1.m3u8?auth_key=1796918595-0-0-e6f608b696ca6fedc4e95a0ae037afb9
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5904998_1.m3u8?auth_key=1796918835-0-0-1251e6dd1726a0793e88c229445904c0
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029931d17f7b9062d435b8af668279a5bd.png" group-title="live yls [vip tes]",Football Shab Hadramawt vs NEOM Sports Club [svr2] [09 Dec 2026 22:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5904998_1.flv?auth_key=1796918595-0-0-2efac13bbda58983b9ad65757273d7ef
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5904998_1.flv?auth_key=1796918835-0-0-9d425deece1fd53589390b1887f5439a
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202default.png" group-title="live yls [vip tes]",Football PAOK Saloniki U19 vs Hoffenheim U19 [09 Dec 2026 22:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6063708_1.m3u8?auth_key=1796918915-0-0-61f8bef79b68e6cdbfd3252bd4e97aaa
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202default.png" group-title="live yls [vip tes]",Football PAOK Saloniki U19 vs Hoffenheim U19 [svr2] [09 Dec 2026 22:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6063708_1.flv?auth_key=1796918915-0-0-818100704f365ffb0970873b0cfa18c4
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2023ee9ab0e209e86f6025a9c0cc8398dd3.png" group-title="live yls [vip tes]",Football Al Nahda SC vs Al-Faisaly Amman [09 Dec 2026 23:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
