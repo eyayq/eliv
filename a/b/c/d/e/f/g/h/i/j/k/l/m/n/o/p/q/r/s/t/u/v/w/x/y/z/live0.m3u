@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 22:25:09 WIB 09-12-2026
-# 🔄 Total Channels: 954
+# ⏰ Latest Updated: 22:26:56 WIB 09-12-2026
+# 🔄 Total Channels: 932
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:25:09 WIB 09-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:26:56 WIB 09-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="LIVE EVENT",02:00 WIB Rayo Vallecano vs Athletic Bilbao | Spanish La Liga | FAWA | Gvision TV
@@ -117,114 +117,6 @@ http://193.47.62.41/hls/JCCCQQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/JCCCQQ.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/42/image" group-title="LIVE EVENT",03:00 WIB Arsenal vs Real Madrid | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e2fdb6c4949c2c229f25c78686cd9175:48bd277cb068e04d9d5786928932aabb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/42/image" group-title="LIVE EVENT",03:00 WIB Arsenal vs Real Madrid | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/42/image" group-title="LIVE EVENT",03:00 WIB Arsenal vs Real Madrid | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=38b7fe03363e663d4f73685a1372df36:39b7adac98f7036e080361feb3828826
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2xoc1psrlx/out/v1/60dff04957f24a85a6f9c9191300204a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2673/image" group-title="LIVE EVENT",03:00 WIB Borussia Dortmund vs Inter | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2673/image" group-title="LIVE EVENT",03:00 WIB Borussia Dortmund vs Inter | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=02cd79ade42f40f626e5fd218e9cd3da:c32452fd81ee908b706fd70d60eb57c3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2058/image" group-title="LIVE EVENT",03:00 WIB LASK vs Fenerbahce | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2058/image" group-title="LIVE EVENT",03:00 WIB LASK vs Fenerbahce | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=35272eb752d570f37fb2787d2e738fae:f9438ecb469228829b676c0c385eb8b6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/da2zctrxqh/out/v1/a61913634c80436e84952fa78ad4ee68/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1648/image" group-title="LIVE EVENT",03:00 WIB RC Lens vs BodGlimt | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1648/image" group-title="LIVE EVENT",03:00 WIB RC Lens vs BodGlimt | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a506f4686b886e8ed5521f38fd227123:8ae24e1c5a5b8cbb8c937f4d3052c6d0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zsldplyvpi/out/v1/db87f093b8834fad98b78a7ff7ec4754/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/44/image" group-title="LIVE EVENT",03:00 WIB Liverpool FC vs FC Porto | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9247542da5df4dd8215ad793d7c07388:512d60c902580d25086b92370c2c249e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/44/image" group-title="LIVE EVENT",03:00 WIB Liverpool FC vs FC Porto | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/44/image" group-title="LIVE EVENT",03:00 WIB Liverpool FC vs FC Porto | Football | SonyLiv Prime - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/44/image" group-title="LIVE EVENT",03:00 WIB Liverpool FC vs FC Porto | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=881118c7a8020e00416e3473fa1f4eab:2181ef5890773f578a42f09edbde7419
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2952/image" group-title="LIVE EVENT",03:00 WIB PSV Eindhoven vs Atletico Madrid | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=112ad0bbb5536d48df76aed16c347108:3c76ea8c682252ed1789d1cdb4345501
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xwbdfg2tmf/out/v1/6a821c8e363545cab3cdaa2623119756/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2952/image" group-title="LIVE EVENT",03:00 WIB PSV Eindhoven vs Atletico Madrid | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2952/image" group-title="LIVE EVENT",03:00 WIB PSV Eindhoven vs Atletico Madrid | Football | SonyLiv Prime - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2952/image" group-title="LIVE EVENT",03:00 WIB PSV Eindhoven vs Atletico Madrid | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0fb5041076544a77ad0f1d701a7ab5d7:3ef3289db3fdd6871ee36a6f2d09b33b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2677/image" group-title="LIVE EVENT",03:00 WIB VfB Stuttgart vs LOSC Lille | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2677/image" group-title="LIVE EVENT",03:00 WIB VfB Stuttgart vs LOSC Lille | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/45/image" group-title="LIVE EVENT",03:00 WIB Southampton vs Burnley | Football | beIN ENGLISH - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/45/image" group-title="LIVE EVENT",03:00 WIB Southampton vs Burnley | Football | HD SERVER | Gvision TV
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/5067/image" group-title="LIVE EVENT",03:00 WIB CD Castellon vs Eibar | Football | LaLiga Hypermotion | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f
-https://cache4.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd
 #EXTINF:-1 tvg-logo="https://shorter.me/UX54O" group-title="LIVE EVENT",03:00 WIB Arsenal vs Real Madrid
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -240,9 +132,9 @@ https://v4-0becfe80440645ce37f5092fac928d7c.livehwc4.com/hdl4.hzzdkj.cn/live/616
 #EXTINF:-1 tvg-logo="https://shorter.me/UX54O" group-title="LIVE EVENT",03:00 WIB Borussia Dortmund vs Inter Milan
 https://v4-51aa161c5d4755d1da25ba8c966e4be7.livehwc4.com/hdl4.hzzdkj.cn/live/73222189.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=f3b19b1b8d778c31b057cd5082b72651
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Liang Wang He Sheng Tan Zhan Huo Sheng Li   Jiang Wei Zao Yu Shi Li   2026Nian BWFShi Jie Xun Hui Sai Zong Jue Sai  | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=19407bd9121a2d31e9da727cf62801c6&wsTime=6b1b2614&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/35184701760921-35184701760921-1415930840659001344-2479087855028-10057-A-0-1.flv?wsSecret=f7331a789a2bf50232008fb3f6636031&wsTime=6b1b268a&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=8eacc8" group-title="LIVE EVENT",Chen Yu Fei Na Xia Shou Sheng  Zhi Yi Yi Han Luo Bai    2026Nian BWFShi Jie Xun Hui Sai Zong Jue Sai  | HUYA CN | Gvision TV
-http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=c5b5ecf5c827382a030742efe1b5c6bb&wsTime=6b1b2616&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
+http://al.flv.huya.com/src/1616275478-1616275478-6941850319336767488-2895636156-10057-A-0-1.flv?wsSecret=9e48e1da37099021f2103a377d26b84d&wsTime=6b1b268c&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9XL0JXX01FRElBWF9BVklGX01FQVNVUkVNRU5UXzEzMDY2OTYtVDQvaW1hZ2VzL1MvbGUtdGFyZ2V0LWltYWdlcy1wcm9kL2Ftem4xLmR2Lmd0aS40MGNiM2IwNi01NTkwLTQyMzgtOTg4OS04MTVmMzhiZTU2MTAvMy9CT1hBUlQtMTZYOS9lbi1VUy5fVVIxOTIwLTEwODBfQ0xzJTdDMTkyMC0xMDgwJTdDL0cvYnVuZGxlL0JvdHRvbVJpZ2h0Q2FyZEdyYWRpZW50MTZ4OS5wbmctL0cvMDEvZGlnaXRhbC92aWRlby9tZXJjaC9zdWJzL2JlbmVmaXQtaWQvYS1mL2ZyZWV3aXRoYWRzL2xvZ29zL2NoYW5uZWxzLWxvZ28td2hpdGUucG5nJTdDMC0wLTE5MjAtMTA4MCswLTAtMTkyMC0xMDgwKzE1NzgtODQ3LTI2My0xNTZfa3YwNTM0OThmNjJkMjE4MDNmZmNiZjI4ZGEyMzRjZmU5Zl9TWDYyNF9GTWpwZ18uanBlZw" group-title="Live Event: Prime Sports",DBU vs St. Mary's (TX) - Men's Basketball  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
