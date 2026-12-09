@@ -164,6 +164,11 @@ http://193.47.62.41/hls/kikikia.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4628442_gqzm.m3u8?auth_key=1796850346-0-0-07b4fbd7be4312508184436aa81ace82&token=3dd27f6cd4267fcd&device=4&platform=rrty
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Southampton vs Burnley --- CH 1",Southampton vs Burnley --- CH 1 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/XJCCCQQQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Southampton vs Burnley --- CH 2",Southampton vs Burnley --- CH 2 - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
