@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025e006fe89e809e8c120080666d449a5c.png" group-title="live yls [vip tes]",Football Suqian Chuwang vs Yangjiang Zhaixing [09 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6124198_1.m3u8?auth_key=1796889834-0-0-ff91e0a5a7c32f253db6a368af4b7479
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025e006fe89e809e8c120080666d449a5c.png" group-title="live yls [vip tes]",Football Suqian Chuwang vs Yangjiang Zhaixing [svr2] [09 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6124198_1.flv?auth_key=1796889834-0-0-b6fff3ba73f99eca82c74a2eb1d425a5
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20298b11124638c34b302738e576ce0ab02.png" group-title="live yls [vip tes]",Football Hang Yuan Football Club vs Taiwan Power Company FC [09 Dec 2026 14:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -43,9 +33,9 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6152134_1.flv?auth_key=179688
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Shanghai Old Boys All-Star FC vs Shenzhen Heritage All-Star FC [09 Dec 2026 15:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096518_1.m3u8?auth_key=1796889834-0-0-68284cb39592f3c409e6d4ec87a45e36
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096518_1.m3u8?auth_key=1796890034-0-0-d7796e1f26d37b0f9b992de87f53e4b7
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Shanghai Old Boys All-Star FC vs Shenzhen Heritage All-Star FC [svr2] [09 Dec 2026 15:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096518_1.flv?auth_key=1796889834-0-0-92670fbabf715207cbb11f2b19c55b18
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096518_1.flv?auth_key=1796890034-0-0-4355d8c018b2fb44246429c118c93068
