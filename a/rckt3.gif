@@ -43,6 +43,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295354-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295355-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1278181.png",tvg-name="San Jose Sharks vs Seattle Kraken vs San Jose Sharks",Hockey - San Jose Sharks vs Seattle Kraken vs San Jose Sharks [10:00 09/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295530-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261206/a974bebc82e016932116ded5a3b8756b.png",tvg-name="JPN WE: INAC Kobe Leonessa vs Albirex Niigata Ladies Women",Football - JPN WE: INAC Kobe Leonessa vs Albirex Niigata Ladies Women [10:00 09/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -59,7 +63,3 @@ https://exsample.d-n-s.name/proxy.php?id=soco-9912128&ch=8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912128&ch=9
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1278181.png",tvg-name="San Jose Sharks vs Seattle Kraken vs San Jose Sharks",Hockey - San Jose Sharks vs Seattle Kraken vs San Jose Sharks [10:00 09/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295530-11&ch=0
