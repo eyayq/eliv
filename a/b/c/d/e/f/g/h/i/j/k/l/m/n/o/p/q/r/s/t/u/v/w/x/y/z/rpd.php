@@ -1,45 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.27 WIB 09/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.28 WIB 09/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 1",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/4f33ece0acbfb4d0.m3u8?wsSecret=844C9F7667AD230A658BAE238F6E68BA&wsTime=1796782820
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 2",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796786410-0-0-f81aaedf7e24cc4406ec32b7deb27e60
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 3",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796786410-0-0-dd3323e641b81d60a7a5714498c54b57
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 4",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912127_lsd.m3u8?txSecret=2345543c10d7236a32e13eaacc56c7cc&txTime=6b190f3a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 5",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=ec5b3300128eadf5c639f1c045d5f93a&txTime=6b190f3a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 6",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796786410-0-0-886e18b017c266ea894cdb0fbf48ce59
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 7",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796786410-0-0-a380797232b9dd3259c0f6e1de7393cd
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 8",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912009_lsd.m3u8?auth_key=1796786410-0-0-efd33eb0a6e502314c4cefa0ea98c6d5
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 9",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796786410-0-0-0e2c78c7f8d9a2d70f9af0539fe039d4
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 10",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796786410-0-0-c51ce45b68ef226eb5b7502b26ae90fc
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 11",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796786410-0-0-fee5899790dbeeafda3f67469a45e6db
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 12",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1796786410-0-0-ad73664579d5270e8721c5dc66d63175
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 13",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796786410-0-0-f5a0149974c597cf8de9e280949fc821
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 1",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/millon-dcali-cate/index.m3u8
@@ -48,76 +9,115 @@ https://hls.lauthaitv.cc/live/millon-dcali-cate/index.m3u8
 https://flv.lauthaitv.cc/live/millon-dcali-cate.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 3",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b1306bb6ca3c152bc74541f.m3u8?auth_key=1796804462-0-0-65d17e32520b9244d9874f0ca2234880
+https://pull.fmp.live/sla/1-6b1306bb6ca3c152bc74541f.m3u8?auth_key=1796804821-0-0-aaa4995b16a3ca800e2282ab80e475e7
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 4",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/00848d0d9e9cf4dc.m3u8?wsSecret=9CDB390487DD4BBE76583BC0F405BBE0&wsTime=1796782820
+https://play.lacrima2000.com/live/00848d0d9e9cf4dc.m3u8?wsSecret=F794200CE0191764CEFE756B7DB2C908&wsTime=1796783180
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 5",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796786410-0-0-b8b96d99bcb814cc8de04000a542d7c7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-626841_lsd.m3u8?auth_key=1796786770-0-0-7b58ba00c6cd42a71cbba4a9110a5d5d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 6",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796786410-0-0-04992b6ead74a37934a52af1611995fc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796786770-0-0-e9831f7ccec69307a78c77f65040a163
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 7",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796786410-0-0-874085d332733d605c99733ec470a9f5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796786770-0-0-a93e8b5c7c034ec928295593aff5ac1f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 8",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796786410-0-0-265131a0091c6e573186a2bff3222b42
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796786770-0-0-0c38a4dcbdae19c06e9a22dd3a6bfed3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 9",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-626841_lsd.m3u8?auth_key=1796786410-0-0-4944e9ee3eddcb2d64175055eaeac45f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796786770-0-0-7ac9fcf54f467d9b41c0028c58f1f9cf
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 10",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796786410-0-0-54ebff45ed90953a9d7c1d98ae7590fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796786770-0-0-d2ae03dfa9087258c871d2339812c3ea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 11",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796786410-0-0-a89a54c7deb94fba64b8809e3f7c193c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796786770-0-0-59287d6794b8b74b824a1f844251e2c6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 12",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796786410-0-0-4d5dd18ab4bb6a7437d7f13f4769e5c3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796786770-0-0-d1821eebebe17704f5cc535ecbfd510c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 13",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796786410-0-0-f63d5d309dd024dee7eb1a07a6a75132
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796786770-0-0-7e49b4ff7359bc37eae6044216fe7d64
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/millonarios-f4c393.webp" group-title="[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 14",[LIVE 08:15 WIB 09/12/26] Millonarios vs Deportivo Cali | Server 14 (SVR-BHNS 14)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796786410-0-0-afdaa8f6ceffd5fed7fb142f88455d47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796786770-0-0-7257f8c85125db62951436450f809e7e
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 1",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/4f33ece0acbfb4d0.m3u8?wsSecret=839561D23DD0DA2E0D702E7DCB3367A3&wsTime=1796783180
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 2",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796786770-0-0-66c4810dbef9cb1d5f5310eeb1dc0edd
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 3",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796786770-0-0-f5dc854f51cef1ecec6e4e29f6d84df3
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 4",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912009_lsd.m3u8?auth_key=1796786770-0-0-21624d25137b6e1d2a940f2227627e4f
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 5",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796786770-0-0-71483c77ccd2c7eb7d11dfbdc3402c8d
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 6",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912127_lsd.m3u8?txSecret=dabbe00817cf1bd56f0456be84951e3c&txTime=6b1910a2
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 7",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=1b0ed13776e6182561e2000624e5f77a&txTime=6b1910a2
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 8",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796786770-0-0-6825b5cf09e0c52cf953a77390ca629a
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 9",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 9 (SVR-BHNS 9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796786770-0-0-c6d07bcf71e56c138bdf1080e673f9e4
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 10",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 10 (SVR-BHNS 10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1796786770-0-0-3123044ed9a059095aa995714b0d08cf
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 11",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 11 (SVR-BHNS 11)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796786770-0-0-5c4fb72ffed286f1929f607edd944623
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 12",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 12 (SVR-BHNS 12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796786770-0-0-12fe926f36bdbafd9f12e8680bc51c0f
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/america-de-cali-7ba663.webp" group-title="[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 13",[LIVE 08:15 WIB 09/12/26] America de Cali vs Atletico Bucaramanga | Server 13 (SVR-BHNS 13)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796786770-0-0-014ebc69cc1eecec704bed25d6139d19
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/shaanxi-jiaxin-weiye-football-fc-485e1e.png" group-title="[LIVE 09:00 WIB 09/12/26] Shaanxi Jiaxin Weiye Football FC vs Guangxi Heritage Football All-Star FC | Server 1",[LIVE 09:00 WIB 09/12/26] Shaanxi Jiaxin Weiye Football FC vs Guangxi Heritage Football All-Star FC | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjoVDdRT5wTVu3LG.m3u8?txSecret=210cab4657a9cb71eaee8391da25c2c5&txTime=6B196483
+https://live.cds78y11d.org/live/sd-6MxjoVDdRT5wTVu3LG.m3u8?txSecret=c686e2c690213cb910c491aa66853980&txTime=6B196538
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 1",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796786410-0-0-c584f7927219d2d755c5c3e6a2e9b405
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796786770-0-0-92428ab695704f690138632204c8435a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 2",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796786410-0-0-9d21cfde75ba943672a42e8f9d1e53d9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796786770-0-0-2fa4ad4f481325e7a1dc54800e56036d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 3",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796786410-0-0-68e7ce86fd7ee40f2ed340e6592e4d0b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796786770-0-0-cb8110ef1ca8fa49278c69c14726f952
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 4",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796786410-0-0-04e476c2a6f13b887e3e5924e25e41df
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796786770-0-0-f4ea072f068688bff78fe13de59305aa
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 5",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796786410-0-0-2406da50f75d39b320127845f1a8a3f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1796786770-0-0-b7d864c5f9da42f5ae00ecfc58d73dee
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 6",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796786410-0-0-be95818fc58740081774211112572ebb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796786770-0-0-c12d42b8a1c58de63ae972bc1e20eff6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 7",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1796786410-0-0-eb2770f3950e650adc3a72b5cf92a46e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796786770-0-0-b6a7a1f67b25a2c241dae4ce555d53d5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 8",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1796786410-0-0-38c35e22840e0df40081e761b4a38285
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796786770-0-0-47b9f1b39af7149ed27df34279ad0226
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 9",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796786410-0-0-32d0e80d6342e3e6ad4b05c8d707852e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796786770-0-0-e3a24882c65cd2af82b97cd22011a756
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 10",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796786410-0-0-84921ca5992e8df7d4175059c026ecd2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796786770-0-0-b04008c889e8e7d2a615d0c841f484e1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 11",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796786410-0-0-6ad19862194f6aa647fb2a68f5e6a20b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796786770-0-0-022647d621ce610dc60c16685c256ee4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/memphis-grizzlies-5a51bf.webp" group-title="[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 12",[LIVE 09:30 WIB 09/12/26] Memphis Grizzlies vs San Antonio Spurs | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796786410-0-0-8dd91dcbc13a194d66f1bfa8741e72d1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796786770-0-0-a116f9d79f85138b388450ff21fc2c62
