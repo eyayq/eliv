@@ -87,7 +87,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -95,7 +95,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -103,7 +111,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -111,7 +127,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,7 +143,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -127,7 +159,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,7 +175,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,7 +191,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,7 +207,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Italiano] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Italiano] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Italiano] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +223,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Italiano] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Italiano] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,7 +239,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,7 +255,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,7 +271,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -191,7 +287,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -199,7 +303,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Español] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Español] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -207,7 +319,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Deutsch] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Deutsch] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -215,7 +335,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 2 | 10-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 1 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -223,243 +351,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Real Madrid [Português] | Video 2 | 10-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Español] [HD] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Español] [HD] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=5e87ac4b361089bb7cb538d6a458d080:f4145b48b3242d3d30c938ea6008129c
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/nng4fzvwnk/out/v1/2bff2b662226406e9be765a4062b899f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Português] [HD] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Português] [HD] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=72826139416d3be628f62e8735b66bd9:40f4afcb807b08003fcdf5ead30d59be
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ugixhnjinj/out/v1/b14a4dc5c36f48f5a0bc8953aab17ac8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [HD] | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Español] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Español] [HD] | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] [HD] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=5e87ac4b361089bb7cb538d6a458d080:f4145b48b3242d3d30c938ea6008129c
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/nng4fzvwnk/out/v1/2bff2b662226406e9be765a4062b899f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Italiano] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Italiano] [HD] | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Português] [HD] | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Português] [HD] | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] [HD] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] [HD] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] [HD] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] [HD] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Español] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Español] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Español] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Español] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Deutsch] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Italiano] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Italiano] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Italiano] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Italiano] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Português] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Português] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Português] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Português] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] | Video 1 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] | Video 1 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=56a7ea1a94cb897b334a076d4e2ae756:7aaf7b3aee564ad6c90e1b509a57792b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vrut3kxmze/out/v1/2a1afe69114045e19948c41033fede56/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] | Video 2 | 10-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | LASK Linz vs Fenerbahce [Türkçe] | Video 2 | 10-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ff3395527d35c46b0cfc8feaeee2dd9d:6876bbb1656a6bb78d84441f96897111
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/afugqxeyhh/out/v1/bdde615927cf4760bf1a4305760baed2/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=fe8675b73cd6d3aacb045a8aaf5d47e8:95e54106f6e0488d2308a92af6c4008f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qv3c5zjcmo/out/v1/93cc0f880ad541d589166fe170b2c4d9/cenc.mpd
