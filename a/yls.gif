@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Guangdong Jiahan Technology Stars vs Yunnan Kunming Phoenix Rubber Heritage All-Star FC [09 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096506_1.m3u8?auth_key=1796888574-0-0-3221a72f8a51fb45f25580bcdcc551e9
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Guangdong Jiahan Technology Stars vs Yunnan Kunming Phoenix Rubber Heritage All-Star FC [svr2] [09 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096506_1.flv?auth_key=1796888574-0-0-2165bd293b9cbead86214af894002346
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Foshan Heritage FC vs Qingdao Hailang Star United FC [09 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096508_1.m3u8?auth_key=1796888634-0-0-e1d6055b0e239f09200038fbde5eeee4
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2020b9205e683c8cf6679b8f1946c34e2b1.png" group-title="live yls [vip tes]",Football Foshan Heritage FC vs Qingdao Hailang Star United FC [svr2] [09 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096508_1.flv?auth_key=1796888634-0-0-9c6d78c3e8b366ffadfe94b020e2637e
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025e006fe89e809e8c120080666d449a5c.png" group-title="live yls [vip tes]",Football Suqian Chuwang vs Yangjiang Zhaixing [09 Dec 2026 13:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
