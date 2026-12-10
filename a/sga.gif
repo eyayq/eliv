@@ -623,22 +623,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxr4iia6lp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c27fc4ebd1bf24689b3423dd9979c0b2:50b8170f37f9491f1d8e70e0e927f000
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndmzy2bozt/out/v1/80c02971169a446fb6dfd8c796f60e7a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | KuPS Kuopio vs CSKA Sofia [HD] | 11-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | KuPS Kuopio vs CSKA Sofia [HD] | 11-12-2026 00:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c27fc4ebd1bf24689b3423dd9979c0b2:50b8170f37f9491f1d8e70e0e927f000
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndmzy2bozt/out/v1/80c02971169a446fb6dfd8c796f60e7a/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | KuPS Kuopio vs CSKA Sofia | 11-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | KuPS Kuopio vs CSKA Sofia | 11-12-2026 00:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c27fc4ebd1bf24689b3423dd9979c0b2:50b8170f37f9491f1d8e70e0e927f000
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndmzy2bozt/out/v1/80c02971169a446fb6dfd8c796f60e7a/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lincoln Red Imps vs FC Midtjylland [HD] | 11-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lincoln Red Imps vs FC Midtjylland [HD] | 11-12-2026 00:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
