@@ -1,6 +1,33 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.11 WIB 10/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.12 WIB 10/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 1",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pull.fmp.live/sla/1-6b1314d0313ce866a2f90328.m3u8?auth_key=1796890142-0-0-e85ec8d9419b98b398bb4c8c281b0f0e
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 2",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-582342_lsd.m3u8?auth_key=1796872090-0-0-7020d1963077a6ff287790a90fe00da6
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 3",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796872090-0-0-573a9454fd0dcc020eae254645baf368
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 4",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-283501_lsd.m3u8?txSecret=63f85bf856ea15f9b72ffcc5a5ec86f0&txTime=6b1a5dea
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 5",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=23ed26e31b6e3041eed0ff5328c3eb9f&txTime=6b1a5dea
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 6",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-485739_lsd.m3u8?auth_key=1796872090-0-0-e838712a9e30fdee8cba609ea1918499
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 7",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796872090-0-0-9753cfaac954184a54c2121fc201b3fe
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 8",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-633416_lsd.m3u8?auth_key=1796872090-0-0-5075d1f2e3c6b63fc75281b38319344c
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 9",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 9 (SVR-BHNS 9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796872090-0-0-de3fd219ce5076c8d3b883b2fc846768
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 1",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/medel-caldas-cate/index.m3u8
@@ -9,172 +36,151 @@ https://hls.lauthaitv.cc/live/medel-caldas-cate/index.m3u8
 https://flv.lauthaitv.cc/live/medel-caldas-cate.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 3",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b1314d0313ce866a2f90329.m3u8?auth_key=1796889962-0-0-83b85729483313f07938e9539b3366ae
+https://pull.fmp.live/sla/1-6b1314d0313ce866a2f90329.m3u8?auth_key=1796890142-0-0-d7657fa7aa23298945be39953eacb996
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 4",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/457b0a5d71a71e0a.m3u8?wsSecret=9479AD2830E20F700671CB209E780915&wsTime=1796868346
+https://play.lacrima2000.com/live/457b0a5d71a71e0a.m3u8?wsSecret=D3AD419644F706F49A2C7B300A378F95&wsTime=1796868526
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 5",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-623653_lsd.m3u8?auth_key=1796871910-0-0-ea9a348c0b57072eb277e74c7855778c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-491873_lsd.m3u8?txSecret=52f1b5731541aa476195c38d33a49893&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 6",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796871910-0-0-96945adfd2456997a9e4a8cc25b0b859
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=280a05c251f585f02b05f2b27c4877a4&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 7",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-491873_lsd.m3u8?txSecret=1d640e18fc91739b553b8755455229de&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912141_lsd.m3u8?auth_key=1796872090-0-0-bad18040cdc9d8132d5dd2a79db8fff1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 8",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=fa9c68822ac990bfb882fdc55afbcf02&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796872090-0-0-d28fa57494b239d2bc4cdb58ece7c91f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 9",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912141_lsd.m3u8?auth_key=1796871910-0-0-1e414355a708eb71f8b3ee4938544d53
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1796872090-0-0-6ece4dada03c328363d2fe88fb23b11f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 10",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796871910-0-0-44fc08c2ed083d58430ebfb6d9e1c737
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796872090-0-0-485d63cdb708300b6ff2037e65fd35e8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 11",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1796871910-0-0-5a3d37bb3cedc8deabb8ded1b87904f7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-623653_lsd.m3u8?auth_key=1796872090-0-0-690bae5daf8d12399d4b3f31df153456
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/atletico-nacional-medellin-0ad5d7.png" group-title="[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 12",[LIVE 07:30 WIB 10/12/26] Atletico Nacional Medellin vs Deportiva Once Caldas | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796871910-0-0-36e2150882ee31064279e6b8ff8b1478
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796872090-0-0-3c36fb308c36214a6fcaae87a880441d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Independiente Medellin | Server 1",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Independiente Medellin | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/4007ec5d9fc75abb.m3u8?wsSecret=4EB3A0FEADE019537BD82ACB2584AB2E&wsTime=1796868346
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 1",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b1314d0313ce866a2f90328.m3u8?auth_key=1796889902-0-0-fc147d07cdea782325a9fe4e718ff9b6
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 2",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-485739_lsd.m3u8?auth_key=1796871910-0-0-3c6b81197a18ceb48ab67c3b8347dc3a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 3",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796871910-0-0-1ad0fccb5de5072b1d234cfc1b1941d2
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 4",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-582342_lsd.m3u8?auth_key=1796871910-0-0-d3a5cb8eeb402e1992faf50ac85d8c74
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 5",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796871910-0-0-4d67ea86af925e4c68dbd75bd1de2e45
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 6",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-633416_lsd.m3u8?auth_key=1796871910-0-0-d1c063eba95cad82d6e35667d39a80f0
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 7",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1796871910-0-0-9aa7f8ec818c6e5ba5bd3a933d508874
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 8",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-283501_lsd.m3u8?txSecret=a23063951c2acd30d4f13c9e0e83f4d4&txTime=6b1a5d36
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/independiente-santa-fe-786319.webp" group-title="[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 9",[LIVE 07:30 WIB 10/12/26] Independiente Santa Fe vs Dep.Independiente Medellin | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=1b0e03180c7719d4d6480111593e92f7&txTime=6b1a5d36
+https://play.lacrima2000.com/live/4007ec5d9fc75abb.m3u8?wsSecret=41D59F069E4639CDE0D058654DB639E2&wsTime=1796868526
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/regatas-4c7a85.webp" group-title="[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 1",[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796871910-0-0-a2b132152107bca494d1ef84aff219a8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796872090-0-0-8d4e8cc061d8ef922efe63525ac7c3db
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/regatas-4c7a85.webp" group-title="[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 2",[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796871910-0-0-a8fe0535711d029c9ae4fd4dfe0a5835
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796872090-0-0-5eedd9fa99cdc6293e69acdd1e12ccf9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/regatas-4c7a85.webp" group-title="[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 3",[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1796871910-0-0-7f99becfb7331e6b258c2b0ac5cc1215
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1796872090-0-0-0eb551c469af65b285410afdf7efb3a9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/regatas-4c7a85.webp" group-title="[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 4",[LIVE 08:05 WIB 10/12/26] Regatas vs Atenas | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1796871910-0-0-404c14074c8dc670a0f8e2104d25658e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1796872090-0-0-21050cf8def121bbcbcc0ec8526ef765
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 1",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-602019_lsd.m3u8?txSecret=0f7ae8338e1579d69344319f0da3366f&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-602019_lsd.m3u8?txSecret=7104bf3fd4eb9e9a42b4747315d7d85c&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 2",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=530ffdfb0801c7aa84ab889041a3d3ae&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=53aaeb97dc1cdd11cd1c20dcdfad6d88&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 3",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-9912110_lsd.m3u8?txSecret=541dc13f26af9b9d61a5d145fd9d02bd&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-9912129_lsd.m3u8?txSecret=098a73198449ec9b88a38d4428cf4731&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 4",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=5719997eb9039e1e1020593ef24f909a&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-9912129_lhd.m3u8?txSecret=69dc46ef695494a175df3249e74a84f8&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 5",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796871910-0-0-d002901dd2531eb83f245c7fd2a17c29
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-9912110_lsd.m3u8?txSecret=e34b373876a66bd5e2fa5d1191ee450f&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 6",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796871910-0-0-cafe98b08b1cd2aa86517582d3fe9fd6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=116b023fe376d0bbd09ceea2adb7cd80&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 7",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-9912129_lsd.m3u8?txSecret=3b2765eab411c6677dd09843b795f4a8&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-619561_lsd.m3u8?auth_key=1796872090-0-0-c76b01f840f9978dd31ab2aeaba065f4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/real-espana-6c0c97.png" group-title="[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 8",[LIVE 08:30 WIB 10/12/26] Real Espana vs CD Olimpia | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-9912129_lhd.m3u8?txSecret=c557791dc53309d819dde3059071ff5e&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-619561_lhd.m3u8?auth_key=1796872090-0-0-682b24967143e9d9371f7158bc7a3fe8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 1",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjot45nYAQ4PPeYU.m3u8?txSecret=161482ca4c6c50e83b724a492d2d8bfa&txTime=6B1AB1CC
+https://live.cds78y11d.org/live/sd-6Mxjot45nYAQ4PPeYU.m3u8?txSecret=513e37e0f0841a84d4d132dacb2e0c7c&txTime=6B1AB333
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 2",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b0e07046c5a23a8c2562e9a.m3u8?auth_key=1796889962-0-0-5d3e287a982df07061f2137f41f71b03
+https://pull.fmp.live/sla/1-6b0e07046c5a23a8c2562e9a.m3u8?auth_key=1796890081-0-0-2ef56c11622f4ad0c48b88d8c1f9cfd0
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 3",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=a5c61e234003e70cd0debf6c4e72ba39&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796872090-0-0-57f3ccf95307d5e9605fb84c9f58b970
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 4",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=3a181578c876ec8a0c358934f4acc98e&txTime=6b1a5d36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796872090-0-0-8e41253521e0ec41d06a387a566f1e69
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 5",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-626841_lsd.m3u8?auth_key=1796871910-0-0-ff42067834f08f8d878d82f7259c8717
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796872090-0-0-c463a1e6ec405b5475d4eaab3d30deb3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 6",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796871910-0-0-318644791d54b6ce939abb186f17daf1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796872090-0-0-83273a1a4594c58ccbd9f8936209e27c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 7",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796871910-0-0-f6d3bbf73e508aab85e3713d48ec7b8f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-626841_lsd.m3u8?auth_key=1796872090-0-0-da4b88783b34ecabcfaaf18ffe7f23ca
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 8",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796871910-0-0-6d2d8fe9647ff44cc16a4bdb0f95c616
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796872090-0-0-5136095b6422ed4c75753f52710392fe
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 9",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796871910-0-0-3ee4cda1fc9f51db5903ba4ab4882adc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=13dd08ca47b961d2d628fc5f53b43a05&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 10",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796871910-0-0-ce3c6e1131263b7ab235d1853e180c75
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=74c24df1376b1bdd73af99e9e22afbfe&txTime=6b1a5dea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 11",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796871910-0-0-0f72a031b09ef9cf8e95d159bbfd6557
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912091_lsd.m3u8?auth_key=1796872090-0-0-901a75fcd16d494ae84c3f35899633c4
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/ld-alajuelense-fa59b8.webp" group-title="[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 12",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796871910-0-0-4ef6255ea868b6542e1180186b72040c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796872090-0-0-6f3a9ef4cfdd9d2b1c525a2e18b49075
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-guadalajara-chivas-w-1e2f59.png" group-title="[LIVE 09:07 WIB 10/12/26] CD Guadalajara Chivas (W) vs Monterrey Rayados (W) | Server 1",[LIVE 09:07 WIB 10/12/26] CD Guadalajara Chivas (W) vs Monterrey Rayados (W) | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/b08f4cdb22e24d53.m3u8?wsSecret=ED0FC9CD7556552D72660726AE2D1695&wsTime=1796868346
+https://play.lacrima2000.com/live/b08f4cdb22e24d53.m3u8?wsSecret=3FCA1566A9E6C1B4114B78D6E81BB727&wsTime=1796868526
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 1",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796871910-0-0-ca96d4c00b5870990e9ad3d1c7e00b27
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pull.fmp.live/sla/1-6afeddc6fbc4c8ef091765f1.m3u8?auth_key=1796890081-0-0-1afbefe334685030f419668bb12e39b8
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 2",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796871910-0-0-ffa87b97406a1b0551ec46f7d9afb7c5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796872090-0-0-b36ecce85c9dea95531bef3bda7f95a1
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 3",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796871910-0-0-b245b901bb97d99aec19326f7b3c88d6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796872090-0-0-4b82784f8fe0a06d5c827ba12815a942
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 4",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796871910-0-0-542da14275514cb82ca309353c0612a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-623743_lsd.m3u8?auth_key=1796872090-0-0-6602d93c26c22edc6dc18cc83c7503ea
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 5",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912135_lsd.m3u8?auth_key=1796871910-0-0-19bc4865c730105ba4a3f3231472d7d3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1796872090-0-0-1f3c326434bbaee093ce90ad38aa0f77
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 6",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796871910-0-0-8fdc4e10679d32526b8d06728e42b1f6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912135_lsd.m3u8?auth_key=1796872090-0-0-b5bb6b2a8306a8b37a2476da086e30e7
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 7",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-623743_lsd.m3u8?auth_key=1796871910-0-0-5686d07ac29799e9dea3f9a85b1bcb15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796872090-0-0-40d81f814a18a24d87d3c7074700bb09
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 8",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1796871910-0-0-d19c1374ec038313152538cba28d8978
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796872090-0-0-9e84f70a744a91f91d61385f1030fc3f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 9",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-372746_lsd.m3u8?auth_key=1796871910-0-0-6efe402333c91b115d94855be128114f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796872090-0-0-d49c615fe66ce907e90b5acd6ccab725
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 10",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796871910-0-0-17fa4ffe40056381740a493b2c7b44c2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-372746_lsd.m3u8?auth_key=1796872090-0-0-d5eb8180c00661fb1d48dee13e702c21
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 11",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796871910-0-0-1c295499cc57f0ddc491aa1b5215ad2d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796872090-0-0-1501c879fb136df97a91d96b807c16c3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 12",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796871910-0-0-1164b6dadfd99ced1f9224de3c03f3d5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796872090-0-0-caaff74a7deaf5f93d5efafc8685dc5a
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chivas-guadalajara-women-972b62.webp" group-title="[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 13",[LIVE 09:07 WIB 10/12/26] Chivas Guadalajara Women vs Monterrey Women | Server 13 (SVR-BHNS 13)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796872090-0-0-2a953e222fd481832ea046a0887affa7
+#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/cda795b064373aa4c921f70322254750.png" group-title="[LIVE 09:07 WIB 10/12/26] Phụ nữ Chivas Guadalajara vs Monterrey Nữ | Server 1",[LIVE 09:07 WIB 10/12/26] Phụ nữ Chivas Guadalajara vs Monterrey Nữ | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6Mxjof3bcPXATyVX3z.m3u8?txSecret=77468a12dd7aa17e716ccc85df855d32&txTime=6B1AB333
