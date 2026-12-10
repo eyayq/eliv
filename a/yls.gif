@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Neroca FC vs Salgaocar Sports Club [10 Dec 2026 10:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6151826_1.m3u8?auth_key=1796966634-0-0-69be5df6291fb6ffe9b0139c7593790f
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Neroca FC vs Salgaocar Sports Club [svr2] [10 Dec 2026 10:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6151826_1.flv?auth_key=1796966634-0-0-cf612851b5214a7973d2e4c476af20e9
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Stormriders vs Vanguards [10 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
