@@ -29,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6155138_1.m3u8?auth_key=17969
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_6155138_1.flv?auth_key=1796970714-0-0-1093b5c2ed22a7fea75b614d2c81a50c
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117d79516fb40f41b81f8eae5fd938f29.png" group-title="live yls [vip tes]",Basketball Sri Lanka Women vs Maldives Women [10 Dec 2026 13:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6154804_1.m3u8?auth_key=1796970934-0-0-b307afb9d1d840ce3e2751f190132f0b
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117d79516fb40f41b81f8eae5fd938f29.png" group-title="live yls [vip tes]",Basketball Sri Lanka Women vs Maldives Women [svr2] [10 Dec 2026 13:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6154804_1.flv?auth_key=1796970934-0-0-5b9ba8348098213d42d079579c15855a
