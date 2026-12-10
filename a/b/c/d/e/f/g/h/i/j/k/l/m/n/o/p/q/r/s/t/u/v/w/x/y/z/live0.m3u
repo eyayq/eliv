@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 20:11:42 WIB 10-12-2026
-# 🔄 Total Channels: 978
+# ⏰ Latest Updated: 20:13:22 WIB 10-12-2026
+# 🔄 Total Channels: 986
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:11:42 WIB 10-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:13:22 WIB 10-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://shorter.me/--BIi" group-title="LIVE EVENT",00:45 WIB Omonia Nicosia vs Celtic
@@ -243,16 +243,36 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcm
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=db4b12b628e0d7ce8595e6d89ac96965:e8a6df5663918018f151e2577a61c3b2
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9zr3ei7qw3/out/v1/68161eaa591547ca88f6053b3bae4c6a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2681/image" group-title="Live Event: CFY",03:00 WIB Bayer 04 Leverkusen vs Besiktas JK | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=17ec04dc55abc11b1134dad1d9c77209:f04193e7a7e491e7bd621582d2a811d1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgtktd2lig/out/v1/8b174a6ffb584740a4cb1457c68c38cf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/60/image" group-title="Live Event: CFY",03:00 WIB Bournemouth vs FC Viktoria Plzen | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a7b7e3dcd648f065777d172768fa4aa:2436f6d63f36d70686a6ae66770d525e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6yqh4wlf9i/out/v1/d5ad7c77ae884b8ba477f3752040fca2/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/60/image" group-title="Live Event: CFY",03:00 WIB Bournemouth vs FC Viktoria Plzen | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d5ec97da87bea00a1f475f479745a300:e01d18999cfb21e8249800252e04f627
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zrkvcfwyxu/out/v1/7d5c01e1f6cd4b2bb9cc4d284a25d92e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2692/image" group-title="Live Event: CFY",03:00 WIB AC Milan vs Sunderland | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9fd6d1a964f652ecc75ee914fc7df5c6:f49e2f60b461a92c929b5e1c311cc59f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3bwqjhfumd/out/v1/83a6954ecdeb40cd92e7473ce78d2a57/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2692/image" group-title="Live Event: CFY",03:00 WIB AC Milan vs Sunderland | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=44b58daba0ee1c442efb8a772b8a9a49:fcd8b0f097c078b89c97b09d00cbcda5
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avkgwcdvjt/out/v1/eef299ab6eda4bc991b60aa694b06091/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/3006/image" group-title="Live Event: CFY",03:00 WIB Benfica vs OFI Crete | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c8050f4091d6d30e6d4514cfef6cacb7:c15ac2a3964af6466635a944aa7ccdd7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ogv0zrnbea/out/v1/10ada28734ec4d22893758f3d16b012b/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/3006/image" group-title="Live Event: CFY",03:00 WIB Benfica vs OFI Crete | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -283,6 +303,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/euq4rznonc/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=13a9dcbfd66ea035f8d1c1294a106f46:06b83997ae061796b5b911e55c60d902
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lfqiwbws9c/out/v1/de08307921b14a3eb5e15c49fd95be2d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1291/image" group-title="Live Event: CFY",03:00 WIB AGF vs FC Twente | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abcd73332acf6c95019683dc89f2fd23:bc27d2e304b03c960f7f8dc59ddb3751
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hakyal1fzp/out/v1/899af79b7cb145bb88fb8f1f64615e29/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/30/image" group-title="Live Event: CFY",03:00 WIB Brighton Hove Albion vs AS Monaco | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f78d06b936be98669ebe91c79ba9983d:b3850f4270418c8dcc1b93725cd714fc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hkz9nhtgs4/out/v1/11ed9a8d3f8b4224af6dacd18b28dd47/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/30/image" group-title="Live Event: CFY",03:00 WIB Brighton Hove Albion vs AS Monaco | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -313,11 +343,21 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qsnc3q1gd/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cdf4e261c6fec1ee7a8f488000e6d924:8a831257dbe8ad1c0072e8022dc97c5c
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/johscxcon1/out/v1/661fa424f44d4f41a51df9430ca82b0d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2895/image" group-title="Live Event: CFY",03:00 WIB Sint-Truidense VV vs AFC Ajax | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=72fae6f8c27f35168297f1c134212d02:18854939aabb58ad687bfc13b3017649
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hs8qynbrqm/out/v1/ac60c59dfae84baebfff0ff3c50df598/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2454/image" group-title="Live Event: CFY",03:00 WIB FC Thun vs KAA Gent | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f5abeaedf4bf6d5c0255b4ebe570bed:2a3c78b87c0b8693cc4caa56832b373b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zvxv5npdkc/out/v1/396df291459b46999b8a821988510e93/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/31/image" group-title="Live Event: CFY",03:00 WIB Leicester City vs Sheffield Wednesday | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2695172c2e202e0d71c7567d2798ef20:4942335ffa3c8c0d09769f6a1cb1b5e9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vygezgzmkz/out/v1/d8dc7a7ccf0947f287c2cb1cbda38b27/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/31/image" group-title="Live Event: CFY",03:00 WIB Leicester City vs Sheffield Wednesday | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
