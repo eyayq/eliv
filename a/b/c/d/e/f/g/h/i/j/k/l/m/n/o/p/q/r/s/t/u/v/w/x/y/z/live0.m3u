@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:06:11 WIB 10-12-2026
+# ⏰ Latest Updated: 12:07:56 WIB 10-12-2026
 # 🔄 Total Channels: 908
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:06:11 WIB 10-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:07:56 WIB 10-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4LrquJDxmTTNjZWKL4kLUgd3bO8dK53NyheomofFlrQ&s=10" group-title="LIVE EVENT",16:30 WIB MNCTV Sport Asean U19 Girl'S Futsal Championship 2026 | MNCTV | Gvision TV
@@ -25,15 +25,9 @@ https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png!w80" group-title="LIVE EVENT",19:00 WIB Persijap Jepara vs Persita | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="LIVE EVENT",BWF World Tour Finals 2026 | Court 1 | HUYA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://m.huya.com/
-#EXTVLCOPT:http-origin=http://m.huya.com
-http://gvisiontv2.channell.my.id/chx/tch/huya.php/.flv?id=30805928
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=c03a2e3c6f8de1260a87c0c73fc8cacd&wsTime=6b1be6e6&ctype=tars_mobile&fs=bgct&t=103&ver=1&ratio=500&dMod=mseh-0&sdkPcdn=1_1&uid=3919952932909&uuid=1946110662&sv=202612101905&sdk_sid=1796904309352&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="LIVE EVENT",BWF World Tour Finals 2026 | Court 2 | HUYA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=http://m.huya.com/
-#EXTVLCOPT:http-origin=http://m.huya.com
-http://gvisiontv2.channell.my.id/chx/tch/huya.php/.flv?id=30805929
+http://al.flv.huya.com/src/2356-0-0-2479087855022-10057-A-0-1-imgplus.flv?wsSecret=357baa638c6927eb050dadac222ee1a3&wsTime=6b1be6f2&ctype=tars_mobile&fs=bgct&t=103&ver=1&ratio=500&dMod=mseh-0&sdkPcdn=1_1&uid=1447615459939&uuid=1310048713&sv=202612101905&sdk_sid=1796904310726&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="LIVE EVENT",Nian BWFShi Jie Xun Hui Sai Zong Jue Sai  2026 | Court 1 | HUYA SERVER 2 | Gvision TV
 http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=35937f54c5b1b381ed25567eb5bdc0c5&wsTime=6b1be63e&ctype=tars_mobile&fs=bgct&t=103&ver=1&ratio=500&dMod=mseh-0&sdkPcdn=1_1&uid=2669641582138&uuid=1859259803&sv=202612101902&sdk_sid=1796904150547&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="LIVE EVENT",Nian BWFShi Jie Xun Hui Sai Zong Jue Sai  2026 | Court 2 | HUYA SERVER 2 | Gvision TV
@@ -47,7 +41,7 @@ https://0713546501eefc1afcb0b54d64dcb5b8.v.smtcdns.net/play.cbalive.weibisai.com
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",[ Belum Mulai ] 19:30 WIB Abha vs Al Riyadh | Saudi Premier League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
