@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Ghazl El Mahallah vs Al Ahly FC - Egyptian Premier League [FT] (1-2) 01:00 WIB 11-12-2026" tvg-logo="https://img.thesports.com/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png" group-title="live camelia vip [tes]",Ghazl El Mahallah vs Al Ahly FC - Egyptian Premier League [FT] (1-2) 01:00 WIB 11-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiKay1hyDobjAgXq.m3u8?txSecret=3306de43c831693ec43d7350a5f62090&txTime=6B1B02AC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Abou Qir Fertilizers SC vs Smouha SC - Egyptian Premier League [FT] (1-0) 01:00 WIB 11-12-2026" tvg-logo="https://img.thesports.com/football/team/1250ea0fb6814e71bb08eb9996a01c99.png" group-title="live camelia vip [tes]",Abou Qir Fertilizers SC vs Smouha SC - Egyptian Premier League [FT] (1-0) 01:00 WIB 11-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiKay1i1RHUCzbgj.m3u8?txSecret=67ca29965861798a8b9d9aa573d4f6ff&txTime=6B1B02AC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiKay1i1RHUCzbgj.m3u8?txSecret=681f61014d503ddbf9478921643e0251&txTime=6B1B031B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ghazl El Mahallah vs Al Ahly FC - Egyptian Premier League [FT] (1-2) 01:00 WIB 11-12-2026" tvg-logo="https://img.thesports.com/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png" group-title="live camelia vip [tes]",Ghazl El Mahallah vs Al Ahly FC - Egyptian Premier League [FT] (1-2) 01:00 WIB 11-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxiKay1hyDobjAgXq.m3u8?txSecret=2c727cd143d0acbfc5899be1a561a131&txTime=6B1B031B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
