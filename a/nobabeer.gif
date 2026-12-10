@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="28" tvg-name="AC Milan vs Sunderland" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live nobabeer [vip tes]",LIVE AC Milan vs Sunderland [Server 1] | Europa League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630497.m3u8?txSecret=5083a85e6e49104d06573c20b2310569&txTime=6B1C55C9
+#EXTINF:-1 tvg-id="28" tvg-name="AC Milan vs Sunderland" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live nobabeer [vip tes]",LIVE AC Milan vs Sunderland [Server 2] | Europa League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://play.ilauubu.com/live/S0001_73094247.m3u8
+#EXTINF:-1 tvg-id="28" tvg-name="AC Milan vs Sunderland" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live nobabeer [vip tes]",LIVE AC Milan vs Sunderland [Server 3] | Europa League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/hd-en-1-4630497.m3u8?user_session_id=f40bc53c14bafd39e3ae4b6161c6b0a7&sub_m3u8=true&edge_slice=true&txTime=6b1b07aa&txSecret=b559b2c3284fa8dd79ec8650499df95a
 #EXTINF:-1 tvg-id="28" tvg-name="Bayer Leverkusen vs Besiktas" tvg-logo="https://www.flashscore.co.id/res/image/data/dWZYQIPq-fguToQZ6.png" group-title="live nobabeer [vip tes]",LIVE Bayer Leverkusen vs Besiktas | Europa League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
