@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201df2b123157babadbffac511d6a62055c.png" group-title="live yls [vip tes]",Basketball Hawks vs JackJumpers [10 Dec 2026 15:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5751669_1.m3u8?auth_key=1796984514-0-0-3b93d8096b847b891b69f0751fe688e5
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201df2b123157babadbffac511d6a62055c.png" group-title="live yls [vip tes]",Basketball Hawks vs JackJumpers [svr2] [10 Dec 2026 15:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5751669_1.flv?auth_key=1796984514-0-0-00d32a51082066f9d78e49b1d8d3db78
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2024b2a65181a8cfd3923605db2e1891095.png" group-title="live yls [vip tes]",Football Elite Kings FC vs Royal Dagon FC [10 Dec 2026 16:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -73,9 +63,9 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136895_1.flv?auth_key=179698
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Ronins vs Marauders [10 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6155660_1.m3u8?auth_key=1796984514-0-0-937060648a3001b688d2d1d4b7aff238
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6155660_1.m3u8?auth_key=1796984734-0-0-d29965b004c6692050b3c529efeb6ee6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Ronins vs Marauders [svr2] [10 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6155660_1.flv?auth_key=1796984514-0-0-128e28b7dfeab2ce1770ef3370ee3558
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6155660_1.flv?auth_key=1796984734-0-0-198cdc6624ad82da0e0293c171df4334
