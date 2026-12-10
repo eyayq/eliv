@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE sikandarchoudhry007
-https://pull-hls-f16-tt04.tiktokcdn.com/stage/stream-1273508217992774977_hd/index.m3u8?expire=1798100615&sign=68c3d470d50d9f21a0303be7862f37c3
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE nezlomna111
-https://pull-hls-f16-tt04.tiktokcdn.com/stage/stream-1273508704802571585_hd/index.m3u8?expire=1798100619&sign=751fc8a673d2f2ed4d681ce1a4e09fc5
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE sajferlivee
-https://pull-hls-q5-sg01.tiktokcdn.com/game/stream-1561736187891941480_hd/index.m3u8?expire=1798100622&sign=e1cbca52cbbf9b77f8fba149de3f99e9
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE w_w_w_106
+https://pull-hls-q5-sg01.tiktokcdn.com/stage/stream-1561738295111319595_hd/index.m3u8?expire=1798100722&sign=2a29236c5006f5c0ababb3c9e4d8f5d3
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE ilmarinas
+https://pull-hls-f16-tt04.tiktokcdn.com/stage/stream-1273508559913485633_hd/index.m3u8?expire=1798100725&sign=623769891611f45b455e643d9fa0bba5
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE eltomboff
+https://pull-hls-q5-sg01.tiktokcdn.com/game/stream-1849968042463199324_hd/index.m3u8?expire=1798100729&sign=4a65f6d396522233ce30b5cce5bfaa8c
