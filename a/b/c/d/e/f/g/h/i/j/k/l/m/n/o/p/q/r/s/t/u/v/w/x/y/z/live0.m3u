@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 20:25:33 WIB 10-12-2026
-# 🔄 Total Channels: 999
+# ⏰ Latest Updated: 20:27:13 WIB 10-12-2026
+# 🔄 Total Channels: 1004
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:25:33 WIB 10-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:27:13 WIB 10-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://shorter.me/--BIi" group-title="LIVE EVENT",00:45 WIB Omonia Nicosia vs Celtic
@@ -151,11 +151,21 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ogv0zrnbea/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=86fdc86e98621a24140bd5d00531d4f2:cca18939bd606b69bb369d07b2d797c3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbfuivympd/out/v1/b1378566c2ae43edbc21849a9109d30e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/3121/image" group-title="LIVE EVENT",03:00 WIB Lech Poznan vs Ferencvaros TC | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=77f2efc85ea38a23ad471ec737f9a834:e4d28f1fda76dba4f90b95bfa37c9702
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4phxyt6c2a/out/v1/752a3682e1c64dada9f02fe4a60b8864/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/3121/image" group-title="LIVE EVENT",03:00 WIB Lech Poznan vs Ferencvaros TC | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f069600413a60e05b3f061e7ee28990b:d05318d38fdc9b3ac4d5bd569440789e
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bn2pwxnzc7/out/v1/fcd418b439b94beb83852338f4fa805d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/3273/image" group-title="LIVE EVENT",03:00 WIB Levski Sofia vs Lillestrm SK | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff094c560eb8411d8fd2351041db7777:7d41843c1f091b823878bea6b028968b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xf789wnran/out/v1/0e4d8238b1784304b9373fd421417f53/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/3273/image" group-title="LIVE EVENT",03:00 WIB Levski Sofia vs Lillestrm SK | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -166,16 +176,31 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/krkitjlpnv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f5f41380269e0aa98ccb8f739015513a:b1fd90711a561b27ecb9e272c82100ae
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/69n4a1jnn3/out/v1/9cb32779b0634c4a834e0a39bf52ef6b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1649/image" group-title="LIVE EVENT",03:00 WIB Olympique Lyonnais vs Royale Union Saint-Gilloise | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=04d27381d2bfda9dc2a17c79a0880438:e42d9bfa652f5f59335d4957441a5d49
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ogyv6cu0d/out/v1/c0bb71943a764b388b5d61024a5bde55/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2824/image" group-title="LIVE EVENT",03:00 WIB Real Sociedad vs Torreense | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f0fa3f382a1a22cbab486b87fa9e950e:2d3fec3e43749d63cf59033c8da76c56
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/euq4rznonc/out/v1/61af3e33bfe040a8a7b88df070a3f70e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2824/image" group-title="LIVE EVENT",03:00 WIB Real Sociedad vs Torreense | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bffe2bf9735f24b4d832c512b72a631b:c89294b98e2ab4626fd6c2cbf6006d79
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/91gtdaoilw/out/v1/2491f6790a224b3fb4da5efa929e6c01/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2046/image" group-title="LIVE EVENT",03:00 WIB Red Bull Salzburg vs AC Sparta Praha | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=13a9dcbfd66ea035f8d1c1294a106f46:06b83997ae061796b5b911e55c60d902
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lfqiwbws9c/out/v1/de08307921b14a3eb5e15c49fd95be2d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2046/image" group-title="LIVE EVENT",03:00 WIB Red Bull Salzburg vs AC Sparta Praha | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ece30c1ae2f515ab69b402917b983391:a06427cf800c2746cee89fcf21d7ce73
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wdnvx9wahn/out/v1/2a151fa7fd0f48eb9325449b22bca2a2/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1291/image" group-title="LIVE EVENT",03:00 WIB AGF vs FC Twente | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -578,8 +603,14 @@ https://live05.wecile.app/live/33982309.m3u8
 https://live05.wecile.app/live/02456966.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9b43a690d5a09f1e319f036821e8e1d3.png!w80" group-title="Live Event: ColaTV",03:00 WIB Brighton & Hove Albion FC vs AS Monaco | ColaTV | Gvision TV
 https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d3205f3ddca07dc01c822ea0de24a0e7.png!w80" group-title="Live Event: ColaTV",03:00 WIB Bayer 04 Leverkusen vs Besiktas JK | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d3205f3ddca07dc01c822ea0de24a0e7.png!w80" group-title="Live Event: ColaTV",03:15 WIB Bayer 04 Leverkusen vs Besiktas JK | ColaTV | Gvision TV
 https://live05.wecile.app/live/87547578.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80" group-title="Live Event: ColaTV",03:00 WIB Real Sociedad vs Torreense | ColaTV | Gvision TV
+https://live05.wecile.app/live/88508431.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4e07d3ac5c7d1f02fba7fa4c14c8ee76.png!w80" group-title="Live Event: ColaTV",03:00 WIB FC Red Bull Salzburg vs Sparta | ColaTV | Gvision TV
+https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/78360445c12fa3fdc8b489486fff4eb6.png!w80" group-title="Live Event: ColaTV",03:00 WIB Benfica vs OFI Crete | ColaTV | Gvision TV
+https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80" group-title="Live Event: ColaTV",03:00 WIB Olympique Lyonnais vs Union Saint-Gilloise | ColaTV | Gvision TV
 https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzoZ0PLjSfIz7dJaMEyCKgHyUTQDLZTv7oJd5HKyIzw&s" group-title="Live Event: ColaTV",03:00 WIB Levski Sofia vs Lillestrom | ColaTV | Gvision TV
@@ -588,12 +619,6 @@ https://live05.wecile.app/live/16226575.m3u8
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d49ab93fbac0f4602293bac98b94d9c0.png!w80" group-title="Live Event: ColaTV",03:00 WIB Lech Poznan vs Ferencvarosi TC | ColaTV | Gvision TV
 https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80" group-title="Live Event: ColaTV",03:00 WIB Real Sociedad vs Torreense | ColaTV | Gvision TV
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4e07d3ac5c7d1f02fba7fa4c14c8ee76.png!w80" group-title="Live Event: ColaTV",03:00 WIB FC Red Bull Salzburg vs Sparta | ColaTV | Gvision TV
-https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/78360445c12fa3fdc8b489486fff4eb6.png!w80" group-title="Live Event: ColaTV",03:00 WIB Benfica vs OFI Crete | ColaTV | Gvision TV
-https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
