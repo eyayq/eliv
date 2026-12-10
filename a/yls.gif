@@ -10,6 +10,16 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963179_1.m3u8?auth_key=17969
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963179_1.flv?auth_key=1796963674-0-0-624fb25e5f400f017470798e3b6c8d16
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Neroca FC vs Salgaocar Sports Club [10 Dec 2026 10:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6151826_1.m3u8?auth_key=1796963874-0-0-167b7859950127b7005f5204265f1145
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Neroca FC vs Salgaocar Sports Club [svr2] [10 Dec 2026 10:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6151826_1.flv?auth_key=1796963874-0-0-b7097822f308d7296abf6332697906f3
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Cyclones vs Conquerors [10 Dec 2026 10:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
