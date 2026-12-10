@@ -823,14 +823,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d0cd53112642cc42cca26cf556e257ff:28dbe5ee489416a81d11b115efab1a75
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1/6786ede03255463fa189e437a8551dae/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hajduk Split vs FC Nordsjaelland | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hajduk Split vs FC Nordsjaelland | 11-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d0cd53112642cc42cca26cf556e257ff:28dbe5ee489416a81d11b115efab1a75
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1/6786ede03255463fa189e437a8551dae/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Heart of Midlothian vs Borac Banja Luka [HD] | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Heart of Midlothian vs Borac Banja Luka [HD] | 11-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
