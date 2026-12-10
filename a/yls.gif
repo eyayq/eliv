@@ -1,34 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20233e318d0897682f122a9b4013e74d51d.png" group-title="live yls [vip tes]",Football Colo Colo vs O.Higgins [11 Dec 2026 04:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099975_1.m3u8?auth_key=1797029694-0-0-fd4cd2cca06138de58bb233728a3efd1
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20233e318d0897682f122a9b4013e74d51d.png" group-title="live yls [vip tes]",Football Colo Colo vs O.Higgins [svr2] [11 Dec 2026 04:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099975_1.flv?auth_key=1797029694-0-0-4ae45dec235c771e582b3a7ae4073670
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20233e318d0897682f122a9b4013e74d51d.png" group-title="live yls [vip tes]",Football Universidad de Chile vs Coquimbo Unido [11 Dec 2026 04:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099976_1.m3u8?auth_key=1797029694-0-0-9705d7b99712dd85d70610737b5e7014
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20233e318d0897682f122a9b4013e74d51d.png" group-title="live yls [vip tes]",Football Universidad de Chile vs Coquimbo Unido [svr2] [11 Dec 2026 04:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6099976_1.flv?auth_key=1797029694-0-0-277a74fce876ef164bea6eb607dd2a69
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029a6f854200bac6b101386ce6738ee741.png" group-title="live yls [vip tes]",Football Sao Paulo/SP Women vs Palmeiras SP Women [11 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6087408_1.m3u8?auth_key=1797029974-0-0-f855635580838d452e5fc943d8afdbf6
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6087408_1.m3u8?auth_key=1797030174-0-0-cf30d51dfa926de95954f3df193901d6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029a6f854200bac6b101386ce6738ee741.png" group-title="live yls [vip tes]",Football Sao Paulo/SP Women vs Palmeiras SP Women [svr2] [11 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6087408_1.flv?auth_key=1797029974-0-0-d1467cfc6d4c6bee6df10fb2caa74403
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6087408_1.flv?auth_key=1797030174-0-0-33a73ab87b44885641136f3bc2499e8e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013527833765486b6f3eddb5f29a82d1a6.png" group-title="live yls [vip tes]",Basketball Attenas ASC vs Defensor Sporting [11 Dec 2026 05:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -49,3 +29,23 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783890_1.m3u8?auth_key=17970
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783890_1.flv?auth_key=1797030074-0-0-16ba90bed72b251acd619ea9405668a8
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Osasco Basket vs Caxias do Sul [11 Dec 2026 06:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783891_2.m3u8?auth_key=1797030294-0-0-558c8204333167d0a53af4a005e8d1b0
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Osasco Basket vs Caxias do Sul [svr2] [11 Dec 2026 06:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783891_2.flv?auth_key=1797030294-0-0-95f169082690be862b386f8f6292cee4
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Osasco Basket vs Caxias do Sul [11 Dec 2026 06:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783891_1.m3u8?auth_key=1797030294-0-0-b40ab1b8ba10b1cd46a164bf3836bb16
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Osasco Basket vs Caxias do Sul [svr2] [11 Dec 2026 06:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783891_1.flv?auth_key=1797030294-0-0-b9b7c6d9b3c784bbd7a8cb614d0c6dd2
