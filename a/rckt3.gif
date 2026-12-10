@@ -15,10 +15,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297118-3&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297118-3&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/59017.png",tvg-name="Boston Terriers Women vs Brown Bears vs Boston Terriers Women",Hockey - Boston Terriers Women vs Brown Bears vs Boston Terriers Women [06:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296354-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",tvg-name="Wofford vs Georgia Southern vs Wofford",Basketball - Wofford vs Georgia Southern vs Wofford [06:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -55,6 +51,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-626841&ch=8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538934-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/59017.png",tvg-name="Boston Terriers Women vs Brown Bears vs Boston Terriers Women",Hockey - Boston Terriers Women vs Brown Bears vs Boston Terriers Women [06:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296354-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/33e25757cc6114129a5cb0bcf6c905e9.png!w80",tvg-name="Osasco Women vs Eczacibasi Women vs Osasco Women",Volleyball - Osasco Women vs Eczacibasi Women vs Osasco Women [06:30 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -75,22 +75,34 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296154-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296155-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",tvg-name="Massachusetts vs Western Michigan vs Massachusetts",Basketball - Massachusetts vs Western Michigan vs Massachusetts [07:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295358-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",tvg-name="SIU Edwardsville vs North Dakota vs SIU Edwardsville",Basketball - SIU Edwardsville vs North Dakota vs SIU Edwardsville [07:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2295361-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/a4971dc4b7ade405be73c6dea97411f0.png!w80",tvg-name="Yale vs rhode island college vs Yale",Basketball - Yale vs rhode island college vs Yale [07:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296157-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",tvg-name="Central Michigan vs Kent State vs Central Michigan",Basketball - Central Michigan vs Kent State vs Central Michigan [07:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296158-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/28172fc6a411a80b3c9fb5676855feb4.png",tvg-name="COL D1: Independiente Santa Fe vs Dep.Independiente Medellin",Football - COL D1: Independiente Santa Fe vs Dep.Independiente Medellin [07:30 10/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",tvg-name="Georgia State vs Kennesaw State vs Georgia State",Basketball - Georgia State vs Kennesaw State vs Georgia State [07:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-582342&ch=4
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/28172fc6a411a80b3c9fb5676855feb4.png",tvg-name="COL D1: Independiente Santa Fe vs Dep.Independiente Medellin",Football - COL D1: Independiente Santa Fe vs Dep.Independiente Medellin [07:30 10/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296161-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/4b128c6fa8509e4c655aa8e79041da5a.png!w80",tvg-name="Xavier University vs Purdue University Fort Wayne vs Xavier University",Basketball - Xavier University vs Purdue University Fort Wayne vs Xavier University [07:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-582342&ch=5
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/28172fc6a411a80b3c9fb5676855feb4.png",tvg-name="COL D1: Independiente Santa Fe vs Dep.Independiente Medellin",Football - COL D1: Independiente Santa Fe vs Dep.Independiente Medellin [07:30 10/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296163-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/73cb5fe40f3ab87d629a0cc5c2e40eb2.png!w80",tvg-name="Cornell vs Bryant & Stratton (Syracuse) vs Cornell",Basketball - Cornell vs Bryant & Stratton (Syracuse) vs Cornell [07:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-582342&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296169-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/27503b06282ddc87de5269e4fa56ed01.png",tvg-name="COL D1: Atletico Nacional Medellin vs Deportiva Once Caldas",Football - COL D1: Atletico Nacional Medellin vs Deportiva Once Caldas [07:30 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -103,3 +115,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912141&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=soco-9912141&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/28172fc6a411a80b3c9fb5676855feb4.png",tvg-name="COL D1: Independiente Santa Fe vs Dep.Independiente Medellin",Football - COL D1: Independiente Santa Fe vs Dep.Independiente Medellin [07:30 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-582342&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/28172fc6a411a80b3c9fb5676855feb4.png",tvg-name="COL D1: Independiente Santa Fe vs Dep.Independiente Medellin",Football - COL D1: Independiente Santa Fe vs Dep.Independiente Medellin [07:30 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-582342&ch=5
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/28172fc6a411a80b3c9fb5676855feb4.png",tvg-name="COL D1: Independiente Santa Fe vs Dep.Independiente Medellin",Football - COL D1: Independiente Santa Fe vs Dep.Independiente Medellin [07:30 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-582342&ch=6
