@@ -1,166 +1,166 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V1: [10.20 WIB 10/12/26]",Donasi server playlist iptv v1 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V1: [10.21 WIB 10/12/26]",Donasi server playlist iptv v1 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 
 #EXTINF:-1 tvg-id="6ypq3nhk5zg9md7" tvg-name="LD Alajuelense vs Deportivo Saprissa" tvg-logo="https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="live",[LIVE 09:00 WIB 10/12/26] LD Alajuelense vs Deportivo Saprissa
 https://live2.zktsva.app/live/307240.m3u8
 
-#EXTINF:-1 tvg-id="1l4rjnhn1160m7v" tvg-name="Udon Banjan United vs Rayong FC" tvg-logo="https://img.cltvap.cc/football/team/33da8849c2f088cfd0f49830c674c9a2.png" group-title="upcoming",[UPCOMING 4h 39m 15:00 WIB 10/12/26] Udon Banjan United vs Rayong FC
+#EXTINF:-1 tvg-id="1l4rjnhn1160m7v" tvg-name="Udon Banjan United vs Rayong FC" tvg-logo="https://img.cltvap.cc/football/team/33da8849c2f088cfd0f49830c674c9a2.png" group-title="upcoming",[UPCOMING 4h 38m 15:00 WIB 10/12/26] Udon Banjan United vs Rayong FC
 https://live2.zktsva.app/live/303098.m3u8
 
-#EXTINF:-1 tvg-id="dj2ryohl8zg5q1z" tvg-name="Al Shimali vs FK MOIK Baku" tvg-logo="https://img.cltvap.cc/football/team/d38ebf2235f13b48c27432c4739e6b7a.png" group-title="upcoming",[UPCOMING 6h 39m 17:00 WIB 10/12/26] Al Shimali vs FK MOIK Baku
+#EXTINF:-1 tvg-id="dj2ryohl8zg5q1z" tvg-name="Al Shimali vs FK MOIK Baku" tvg-logo="https://img.cltvap.cc/football/team/d38ebf2235f13b48c27432c4739e6b7a.png" group-title="upcoming",[UPCOMING 6h 38m 17:00 WIB 10/12/26] Al Shimali vs FK MOIK Baku
 https://live2.zktsva.app/live/289650.m3u8
 
-#EXTINF:-1 tvg-id="6ypq3nhvdx2omd7" tvg-name="Lion City Sailors vs Persib Bandung" tvg-logo="https://img.cltvap.cc/football/team/a17724405028a3e21a2a2372736aa757.png" group-title="upcoming",[UPCOMING 8h 9m 18:30 WIB 10/12/26] Lion City Sailors vs Persib Bandung
+#EXTINF:-1 tvg-id="6ypq3nhvdx2omd7" tvg-name="Lion City Sailors vs Persib Bandung" tvg-logo="https://img.cltvap.cc/football/team/a17724405028a3e21a2a2372736aa757.png" group-title="upcoming",[UPCOMING 8h 8m 18:30 WIB 10/12/26] Lion City Sailors vs Persib Bandung
 https://live2.zktsva.app/live/304565.m3u8
 
-#EXTINF:-1 tvg-id="jw2r09h54yxprz8" tvg-name="Kerala Blasters FC vs SC Delhi" tvg-logo="https://img.cltvap.cc/football/team/b3aa22f8a2dec46b030d43c4df1b255a.png" group-title="upcoming",[UPCOMING 8h 9m 18:30 WIB 10/12/26] Kerala Blasters FC vs SC Delhi
+#EXTINF:-1 tvg-id="jw2r09h54yxprz8" tvg-name="Kerala Blasters FC vs SC Delhi" tvg-logo="https://img.cltvap.cc/football/team/b3aa22f8a2dec46b030d43c4df1b255a.png" group-title="upcoming",[UPCOMING 8h 8m 18:30 WIB 10/12/26] Kerala Blasters FC vs SC Delhi
 https://live2.zktsva.app/live/741294.m3u8
 
-#EXTINF:-1 tvg-id="4wyrn4h6kp4pq86" tvg-name="Persatuan Sepakbola Indonesia Jepara vs Persita Tangerang" tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="upcoming",[UPCOMING 8h 39m 19:00 WIB 10/12/26] Persatuan Sepakbola Indonesia Jepara vs Persita Tangerang
+#EXTINF:-1 tvg-id="4wyrn4h6kp4pq86" tvg-name="Persatuan Sepakbola Indonesia Jepara vs Persita Tangerang" tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="upcoming",[UPCOMING 8h 38m 19:00 WIB 10/12/26] Persatuan Sepakbola Indonesia Jepara vs Persita Tangerang
 https://live2.zktsva.app/live/301263.m3u8
 
-#EXTINF:-1 tvg-id="y39mp1hdvj35moj" tvg-name="Johor Darul Ta'zim FC vs Shan United" tvg-logo="https://img.cltvap.cc/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png" group-title="upcoming",[UPCOMING 8h 39m 19:00 WIB 10/12/26] Johor Darul Ta'zim FC vs Shan United
+#EXTINF:-1 tvg-id="y39mp1hdvj35moj" tvg-name="Johor Darul Ta'zim FC vs Shan United" tvg-logo="https://img.cltvap.cc/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png" group-title="upcoming",[UPCOMING 8h 38m 19:00 WIB 10/12/26] Johor Darul Ta'zim FC vs Shan United
 https://live2.zktsva.app/live/301238.m3u8
 
-#EXTINF:-1 tvg-id="8yomo4h1jnwjq0j" tvg-name="Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC" tvg-logo="https://img.cltvap.cc/football/team/9882bbda1cd86a2af4e724f399d1a1c8.png" group-title="upcoming",[UPCOMING 9h 9m 19:30 WIB 10/12/26] Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC
+#EXTINF:-1 tvg-id="8yomo4h1jnwjq0j" tvg-name="Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC" tvg-logo="https://img.cltvap.cc/football/team/9882bbda1cd86a2af4e724f399d1a1c8.png" group-title="upcoming",[UPCOMING 9h 8m 19:30 WIB 10/12/26] Cong An Ha Noi FC vs Preah Khan Reach Svay Rieng FC
 https://live2.zktsva.app/live/294335.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hn8e75qdy" tvg-name="Abha vs Al Riyadh" tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png" group-title="upcoming",[UPCOMING 9h 9m 19:30 WIB 10/12/26] Abha vs Al Riyadh
+#EXTINF:-1 tvg-id="3glrw7hn8e75qdy" tvg-name="Abha vs Al Riyadh" tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png" group-title="upcoming",[UPCOMING 9h 8m 19:30 WIB 10/12/26] Abha vs Al Riyadh
 https://live2.zktsva.app/live/307240.m3u8
 
-#EXTINF:-1 tvg-id="4wyrn4hye7o6q86" tvg-name="Spain U17 vs Senegal U17" tvg-logo="https://img.cltvap.cc/football/team/e5858bd2ddb51631a85b1af22f5a1a6a.png" group-title="upcoming",[UPCOMING 9h 39m 20:00 WIB 10/12/26] Spain U17 vs Senegal U17
+#EXTINF:-1 tvg-id="4wyrn4hye7o6q86" tvg-name="Spain U17 vs Senegal U17" tvg-logo="https://img.cltvap.cc/football/team/e5858bd2ddb51631a85b1af22f5a1a6a.png" group-title="upcoming",[UPCOMING 9h 38m 20:00 WIB 10/12/26] Spain U17 vs Senegal U17
 https://live2.zktsva.app/live/304565.m3u8
 
-#EXTINF:-1 tvg-id="l7oqdehjyw4dr51" tvg-name="Chennaiyin FC vs Churchill Brothers" tvg-logo="https://img.cltvap.cc/football/team/df0b08035001e18bf074031afaf69d29.png" group-title="upcoming",[UPCOMING 10h 39m 21:00 WIB 10/12/26] Chennaiyin FC vs Churchill Brothers
+#EXTINF:-1 tvg-id="l7oqdehjyw4dr51" tvg-name="Chennaiyin FC vs Churchill Brothers" tvg-logo="https://img.cltvap.cc/football/team/df0b08035001e18bf074031afaf69d29.png" group-title="upcoming",[UPCOMING 10h 38m 21:00 WIB 10/12/26] Chennaiyin FC vs Churchill Brothers
 https://live2.zktsva.app/live/796315.m3u8
 
-#EXTINF:-1 tvg-id="6ypq3nhvxjw7md7" tvg-name="Qarabag Khankendi vs Cebrayil" tvg-logo="https://img.cltvap.cc/football/team/50b4f0f8fd9dcf8f5251c5394e276626.png" group-title="upcoming",[UPCOMING 11h 9m 21:30 WIB 10/12/26] Qarabag Khankendi vs Cebrayil
+#EXTINF:-1 tvg-id="6ypq3nhvxjw7md7" tvg-name="Qarabag Khankendi vs Cebrayil" tvg-logo="https://img.cltvap.cc/football/team/50b4f0f8fd9dcf8f5251c5394e276626.png" group-title="upcoming",[UPCOMING 11h 8m 21:30 WIB 10/12/26] Qarabag Khankendi vs Cebrayil
 https://live2.zktsva.app/live/300523.m3u8
 
-#EXTINF:-1 tvg-id="y0or5jh8pdn2qwz" tvg-name="Al Faisaly vs Al Khaleej" tvg-logo="https://img.cltvap.cc/football/team/4e9f55c1006ca24b2b535054a52187e8.png" group-title="upcoming",[UPCOMING 11h 24m 21:45 WIB 10/12/26] Al Faisaly vs Al Khaleej
+#EXTINF:-1 tvg-id="y0or5jh8pdn2qwz" tvg-name="Al Faisaly vs Al Khaleej" tvg-logo="https://img.cltvap.cc/football/team/4e9f55c1006ca24b2b535054a52187e8.png" group-title="upcoming",[UPCOMING 11h 23m 21:45 WIB 10/12/26] Al Faisaly vs Al Khaleej
 https://live2.zktsva.app/live/289650.m3u8
 
-#EXTINF:-1 tvg-id="dn1m1ghlwyd7moe" tvg-name="Asyut Petroleum vs ZED FC" tvg-logo="https://img.cltvap.cc/football/team/37ba92a7284f471683e5089a19da39a5.png" group-title="upcoming",[UPCOMING 11h 39m 22:00 WIB 10/12/26] Asyut Petroleum vs ZED FC
+#EXTINF:-1 tvg-id="dn1m1ghlwyd7moe" tvg-name="Asyut Petroleum vs ZED FC" tvg-logo="https://img.cltvap.cc/football/team/37ba92a7284f471683e5089a19da39a5.png" group-title="upcoming",[UPCOMING 11h 38m 22:00 WIB 10/12/26] Asyut Petroleum vs ZED FC
 https://live2.zktsva.app/live/307240.m3u8
 
-#EXTINF:-1 tvg-id="k82rekh2980xrep" tvg-name="France U17 vs Italy U17" tvg-logo="https://img.cltvap.cc/football/team/8eb4b4c01bf3375828c5494c2f6e7685.png" group-title="upcoming",[UPCOMING 11h 39m 22:00 WIB 10/12/26] France U17 vs Italy U17
+#EXTINF:-1 tvg-id="k82rekh2980xrep" tvg-name="France U17 vs Italy U17" tvg-logo="https://img.cltvap.cc/football/team/8eb4b4c01bf3375828c5494c2f6e7685.png" group-title="upcoming",[UPCOMING 11h 38m 22:00 WIB 10/12/26] France U17 vs Italy U17
 https://live2.zktsva.app/live/432017.m3u8
 
-#EXTINF:-1 tvg-id="8yomo4h1wn7vq0j" tvg-name="FC Kairat Almaty vs CS Universitatea Craiova" tvg-logo="https://img.cltvap.cc/football/team/3ef04912f88c3166f1a47864cde71949.png" group-title="upcoming",[UPCOMING 12h 9m 22:30 WIB 10/12/26] FC Kairat Almaty vs CS Universitatea Craiova
+#EXTINF:-1 tvg-id="8yomo4h1wn7vq0j" tvg-name="FC Kairat Almaty vs CS Universitatea Craiova" tvg-logo="https://img.cltvap.cc/football/team/3ef04912f88c3166f1a47864cde71949.png" group-title="upcoming",[UPCOMING 12h 8m 22:30 WIB 10/12/26] FC Kairat Almaty vs CS Universitatea Craiova
 https://live2.zktsva.app/live/741294.m3u8
 
-#EXTINF:-1 tvg-id="1l4rjnh98v6nm7v" tvg-name="Anderlecht vs TSG Hoffenheim" tvg-logo="https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Anderlecht vs TSG Hoffenheim
+#EXTINF:-1 tvg-id="1l4rjnh98v6nm7v" tvg-name="Anderlecht vs TSG Hoffenheim" tvg-logo="https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Anderlecht vs TSG Hoffenheim
 https://live2.zktsva.app/live/300523.m3u8
 
-#EXTINF:-1 tvg-id="ednm9whwj1kpryo" tvg-name="Ararat-Armenia FC vs NEC Nijmegen" tvg-logo="https://img.cltvap.cc/football/team/445b142144eafa15449f92563fd1b978.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Ararat-Armenia FC vs NEC Nijmegen
+#EXTINF:-1 tvg-id="ednm9whwj1kpryo" tvg-name="Ararat-Armenia FC vs NEC Nijmegen" tvg-logo="https://img.cltvap.cc/football/team/445b142144eafa15449f92563fd1b978.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Ararat-Armenia FC vs NEC Nijmegen
 https://live2.zktsva.app/live/307240.m3u8
 
-#EXTINF:-1 tvg-id="dn1m1ghl564wmoe" tvg-name="AZ Alkmaar vs Sturm Graz" tvg-logo="https://img.cltvap.cc/football/team/e52b745126bbb6bdddc90b91b44413ae.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] AZ Alkmaar vs Sturm Graz
+#EXTINF:-1 tvg-id="dn1m1ghl564wmoe" tvg-name="AZ Alkmaar vs Sturm Graz" tvg-logo="https://img.cltvap.cc/football/team/e52b745126bbb6bdddc90b91b44413ae.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] AZ Alkmaar vs Sturm Graz
 https://live2.zktsva.app/live/796315.m3u8
 
-#EXTINF:-1 tvg-id="ednm9whwj19pryo" tvg-name="NK Publikum Celje vs Olympiacos Piraeus" tvg-logo="https://img.cltvap.cc/football/team/a893553fb0ef04426d914ac3eb07433b.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] NK Publikum Celje vs Olympiacos Piraeus
+#EXTINF:-1 tvg-id="ednm9whwj19pryo" tvg-name="NK Publikum Celje vs Olympiacos Piraeus" tvg-logo="https://img.cltvap.cc/football/team/a893553fb0ef04426d914ac3eb07433b.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] NK Publikum Celje vs Olympiacos Piraeus
 https://live2.zktsva.app/live/301263.m3u8
 
-#EXTINF:-1 tvg-id="n54qllhnlvxwqvy" tvg-name="Hapoel Beer Sheva vs Juventus" tvg-logo="https://img.cltvap.cc/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Hapoel Beer Sheva vs Juventus
+#EXTINF:-1 tvg-id="n54qllhnlvxwqvy" tvg-name="Hapoel Beer Sheva vs Juventus" tvg-logo="https://img.cltvap.cc/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Hapoel Beer Sheva vs Juventus
 https://live2.zktsva.app/live/432017.m3u8
 
-#EXTINF:-1 tvg-id="k82rekhg5lozrep" tvg-name="Jagiellonia Bialystok vs Crystal Palace" tvg-logo="https://img.cltvap.cc/football/team/b0fa01690e4a5c944c861b245b42d5b4.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Jagiellonia Bialystok vs Crystal Palace
+#EXTINF:-1 tvg-id="k82rekhg5lozrep" tvg-name="Jagiellonia Bialystok vs Crystal Palace" tvg-logo="https://img.cltvap.cc/football/team/b0fa01690e4a5c944c861b245b42d5b4.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Jagiellonia Bialystok vs Crystal Palace
 https://live2.zktsva.app/live/294335.m3u8
 
-#EXTINF:-1 tvg-id="6ypq3nhv2xlnmd7" tvg-name="SC Freiburg vs Panathinaikos" tvg-logo="https://img.cltvap.cc/football/team/ada3b68a2041492b93106bce7e5ee986.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] SC Freiburg vs Panathinaikos
+#EXTINF:-1 tvg-id="6ypq3nhv2xlnmd7" tvg-name="SC Freiburg vs Panathinaikos" tvg-logo="https://img.cltvap.cc/football/team/ada3b68a2041492b93106bce7e5ee986.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] SC Freiburg vs Panathinaikos
 https://live2.zktsva.app/live/741294.m3u8
 
-#EXTINF:-1 tvg-id="23xmvkh6e74zqg8" tvg-name="Marseille vs RC Celta" tvg-logo="https://img.cltvap.cc/football/team/bf38710e138f43618dac312e088195bd.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Marseille vs RC Celta
+#EXTINF:-1 tvg-id="23xmvkh6e74zqg8" tvg-name="Marseille vs RC Celta" tvg-logo="https://img.cltvap.cc/football/team/bf38710e138f43618dac312e088195bd.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Marseille vs RC Celta
 https://live2.zktsva.app/live/303098.m3u8
 
-#EXTINF:-1 tvg-id="1l4rjnh98veom7v" tvg-name="Riga FC vs Atalanta" tvg-logo="https://img.cltvap.cc/football/team/b7413988c01bdaac56c8118536bdd073.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Riga FC vs Atalanta
+#EXTINF:-1 tvg-id="1l4rjnh98veom7v" tvg-name="Riga FC vs Atalanta" tvg-logo="https://img.cltvap.cc/football/team/b7413988c01bdaac56c8118536bdd073.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Riga FC vs Atalanta
 https://live2.zktsva.app/live/289650.m3u8
 
-#EXTINF:-1 tvg-id="pxwrxlhy6d20ryk" tvg-name="Stade Rennais FC vs Dinamo Zagreb" tvg-logo="https://img.cltvap.cc/football/team/d845beab75524154b179cfb4f70da4e5.png" group-title="upcoming",[UPCOMING 14h 24m 00:45 WIB 11/12/26] Stade Rennais FC vs Dinamo Zagreb
+#EXTINF:-1 tvg-id="pxwrxlhy6d20ryk" tvg-name="Stade Rennais FC vs Dinamo Zagreb" tvg-logo="https://img.cltvap.cc/football/team/d845beab75524154b179cfb4f70da4e5.png" group-title="upcoming",[UPCOMING 14h 23m 00:45 WIB 11/12/26] Stade Rennais FC vs Dinamo Zagreb
 https://live2.zktsva.app/live/301238.m3u8
 
-#EXTINF:-1 tvg-id="x7lm7phjl4k8m2w" tvg-name="AC Milan vs Sunderland" tvg-logo="https://img.cltvap.cc/football/team/4fda9a77bc9c4d8c97d68f792dbb95d1.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] AC Milan vs Sunderland
+#EXTINF:-1 tvg-id="x7lm7phjl4k8m2w" tvg-name="AC Milan vs Sunderland" tvg-logo="https://img.cltvap.cc/football/team/4fda9a77bc9c4d8c97d68f792dbb95d1.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] AC Milan vs Sunderland
 https://live2.zktsva.app/live/294335.m3u8
 
-#EXTINF:-1 tvg-id="l7oqdehgv76nr51" tvg-name="Bayer 04 Leverkusen vs Besiktas JK" tvg-logo="https://img.cltvap.cc/football/team/dde60194018144009e079fc9c0af9090.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Bayer 04 Leverkusen vs Besiktas JK
+#EXTINF:-1 tvg-id="l7oqdehgv76nr51" tvg-name="Bayer 04 Leverkusen vs Besiktas JK" tvg-logo="https://img.cltvap.cc/football/team/dde60194018144009e079fc9c0af9090.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Bayer 04 Leverkusen vs Besiktas JK
 https://live2.zktsva.app/live/741294.m3u8
 
-#EXTINF:-1 tvg-id="pxwrxlhy6d1vryk" tvg-name="Benfica vs OFI Crete FC" tvg-logo="https://img.cltvap.cc/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Benfica vs OFI Crete FC
+#EXTINF:-1 tvg-id="pxwrxlhy6d1vryk" tvg-name="Benfica vs OFI Crete FC" tvg-logo="https://img.cltvap.cc/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Benfica vs OFI Crete FC
 https://live2.zktsva.app/live/432017.m3u8
 
-#EXTINF:-1 tvg-id="zp5rzghgn87gq82" tvg-name="Bournemouth AFC vs FC Viktoria Plzeň" tvg-logo="https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Bournemouth AFC vs FC Viktoria Plzeň
+#EXTINF:-1 tvg-id="zp5rzghgn87gq82" tvg-name="Bournemouth AFC vs FC Viktoria Plzeň" tvg-logo="https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Bournemouth AFC vs FC Viktoria Plzeň
 https://live2.zktsva.app/live/304565.m3u8
 
-#EXTINF:-1 tvg-id="4jwq2ghn8lx2m0v" tvg-name="Levski Sofia vs Lillestrom" tvg-logo="https://img.cltvap.cc/football/team/8dbd61602ca445f0b51ab75962031d4a.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Levski Sofia vs Lillestrom
+#EXTINF:-1 tvg-id="4jwq2ghn8lx2m0v" tvg-name="Levski Sofia vs Lillestrom" tvg-logo="https://img.cltvap.cc/football/team/8dbd61602ca445f0b51ab75962031d4a.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Levski Sofia vs Lillestrom
 https://live2.zktsva.app/live/301263.m3u8
 
-#EXTINF:-1 tvg-id="dj2ryohlw8ndq1z" tvg-name="Lyon vs Union Saint-Gilloise" tvg-logo="https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Lyon vs Union Saint-Gilloise
+#EXTINF:-1 tvg-id="dj2ryohlw8ndq1z" tvg-name="Lyon vs Union Saint-Gilloise" tvg-logo="https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Lyon vs Union Saint-Gilloise
 https://live2.zktsva.app/live/300523.m3u8
 
-#EXTINF:-1 tvg-id="zp5rzghgn8x9q82" tvg-name="Sint-Truidense vs AFC Ajax" tvg-logo="https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Sint-Truidense vs AFC Ajax
+#EXTINF:-1 tvg-id="zp5rzghgn8x9q82" tvg-name="Sint-Truidense vs AFC Ajax" tvg-logo="https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Sint-Truidense vs AFC Ajax
 https://live2.zktsva.app/live/796315.m3u8
 
-#EXTINF:-1 tvg-id="318q66hx9lkoqo9" tvg-name="Brighton Hove Albion vs AS Monaco" tvg-logo="https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Brighton Hove Albion vs AS Monaco
+#EXTINF:-1 tvg-id="318q66hx9lkoqo9" tvg-name="Brighton Hove Albion vs AS Monaco" tvg-logo="https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Brighton Hove Albion vs AS Monaco
 https://live2.zktsva.app/live/301238.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hnxdl7qdy" tvg-name="Real Sociedad vs SCU Torreense" tvg-logo="https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Real Sociedad vs SCU Torreense
+#EXTINF:-1 tvg-id="3glrw7hnxdl7qdy" tvg-name="Real Sociedad vs SCU Torreense" tvg-logo="https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Real Sociedad vs SCU Torreense
 https://live2.zktsva.app/live/303098.m3u8
 
-#EXTINF:-1 tvg-id="965mkyhkjpo3r1g" tvg-name="Thun vs KAA Gent" tvg-logo="https://img.cltvap.cc/football/team/d4f6838e12860d6a2965457859657006.png" group-title="upcoming",[UPCOMING 16h 39m 03:00 WIB 11/12/26] Thun vs KAA Gent
+#EXTINF:-1 tvg-id="965mkyhkjpo3r1g" tvg-name="Thun vs KAA Gent" tvg-logo="https://img.cltvap.cc/football/team/d4f6838e12860d6a2965457859657006.png" group-title="upcoming",[UPCOMING 16h 38m 03:00 WIB 11/12/26] Thun vs KAA Gent
 https://live2.zktsva.app/live/289650.m3u8
 
-#EXTINF:-1 tvg-id="pxwrxlhl197kryk" tvg-name="Sporting FC vs CS Cartagines" tvg-logo="https://img.cltvap.cc/football/team/168fd080867baf21c901a7eafd92ad41.png" group-title="upcoming",[UPCOMING 22h 39m 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines
+#EXTINF:-1 tvg-id="pxwrxlhl197kryk" tvg-name="Sporting FC vs CS Cartagines" tvg-logo="https://img.cltvap.cc/football/team/168fd080867baf21c901a7eafd92ad41.png" group-title="upcoming",[UPCOMING 22h 38m 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines
 https://live2.zktsva.app/live/306290.m3u8
 
-#EXTINF:-1 tvg-id="3glrw7hnx4e7qdy" tvg-name="WS Wanderers Women vs Newcastle Jets Women" tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="upcoming",[UPCOMING 28h 39m 15:00 WIB 11/12/26] WS Wanderers Women vs Newcastle Jets Women
+#EXTINF:-1 tvg-id="3glrw7hnx4e7qdy" tvg-name="WS Wanderers Women vs Newcastle Jets Women" tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="upcoming",[UPCOMING 28h 38m 15:00 WIB 11/12/26] WS Wanderers Women vs Newcastle Jets Women
 https://live2.zktsva.app/live/307240.m3u8
 
-#EXTINF:-1 tvg-id="318q66h80k8gqo9" tvg-name="Preston Lions vs South Melbourne" tvg-logo="https://img.cltvap.cc/football/team/6dff2291fe2e822de2e8068a182c4759.jpg" group-title="upcoming",[UPCOMING 29h 9m 15:30 WIB 11/12/26] Preston Lions vs South Melbourne
+#EXTINF:-1 tvg-id="318q66h80k8gqo9" tvg-name="Preston Lions vs South Melbourne" tvg-logo="https://img.cltvap.cc/football/team/6dff2291fe2e822de2e8068a182c4759.jpg" group-title="upcoming",[UPCOMING 29h 8m 15:30 WIB 11/12/26] Preston Lions vs South Melbourne
 https://live2.zktsva.app/live/741294.m3u8
 
-#EXTINF:-1 tvg-id="4wyrn4h638xvq86" tvg-name="Adelaide United vs Macarthur FC" tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="upcoming",[UPCOMING 29h 19m 15:40 WIB 11/12/26] Adelaide United vs Macarthur FC
+#EXTINF:-1 tvg-id="4wyrn4h638xvq86" tvg-name="Adelaide United vs Macarthur FC" tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="upcoming",[UPCOMING 29h 18m 15:40 WIB 11/12/26] Adelaide United vs Macarthur FC
 https://live2.zktsva.app/live/432017.m3u8
 
-#EXTINF:-1 tvg-id="pxwrxlhy4gxyryk" tvg-name="Perth Glory vs Melbourne City" tvg-logo="https://img.cltvap.cc/football/team/43f9c122bf617d349407a95d4f709a0d.png" group-title="upcoming",[UPCOMING 31h 24m 17:45 WIB 11/12/26] Perth Glory vs Melbourne City
+#EXTINF:-1 tvg-id="pxwrxlhy4gxyryk" tvg-name="Perth Glory vs Melbourne City" tvg-logo="https://img.cltvap.cc/football/team/43f9c122bf617d349407a95d4f709a0d.png" group-title="upcoming",[UPCOMING 31h 23m 17:45 WIB 11/12/26] Perth Glory vs Melbourne City
 https://live2.zktsva.app/live/741294.m3u8
 
-#EXTINF:-1 tvg-id="2y8m4zh5lxeoql0" tvg-name="Thep Xanh Nam Dinh FC vs Song Lam Nghe An" tvg-logo="https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png" group-title="upcoming",[UPCOMING 31h 39m 18:00 WIB 11/12/26] Thep Xanh Nam Dinh FC vs Song Lam Nghe An
+#EXTINF:-1 tvg-id="2y8m4zh5lxeoql0" tvg-name="Thep Xanh Nam Dinh FC vs Song Lam Nghe An" tvg-logo="https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png" group-title="upcoming",[UPCOMING 31h 38m 18:00 WIB 11/12/26] Thep Xanh Nam Dinh FC vs Song Lam Nghe An
 https://live2.zktsva.app/live/294335.m3u8
 
-#EXTINF:-1 tvg-id="1l4rjnh97p96m7v" tvg-name="Al Qadsiah vs Al Fateh" tvg-logo="https://img.cltvap.cc/football/team/bc74439d19c8bbaa17c57406b120b86d.png" group-title="upcoming",[UPCOMING 32h 19m 18:40 WIB 11/12/26] Al Qadsiah vs Al Fateh
+#EXTINF:-1 tvg-id="1l4rjnh97p96m7v" tvg-name="Al Qadsiah vs Al Fateh" tvg-logo="https://img.cltvap.cc/football/team/bc74439d19c8bbaa17c57406b120b86d.png" group-title="upcoming",[UPCOMING 32h 18m 18:40 WIB 11/12/26] Al Qadsiah vs Al Fateh
 https://live2.zktsva.app/live/301238.m3u8
 
-#EXTINF:-1 tvg-id="x7lm7phj4dv3m2w" tvg-name="PSIS Semarang vs Persiku Kudus" tvg-logo="https://img.cltvap.cc/football/team/1d9e28ffbeff11319f93a6c396d00537.png" group-title="upcoming",[UPCOMING 32h 39m 19:00 WIB 11/12/26] PSIS Semarang vs Persiku Kudus
+#EXTINF:-1 tvg-id="x7lm7phj4dv3m2w" tvg-name="PSIS Semarang vs Persiku Kudus" tvg-logo="https://img.cltvap.cc/football/team/1d9e28ffbeff11319f93a6c396d00537.png" group-title="upcoming",[UPCOMING 32h 38m 19:00 WIB 11/12/26] PSIS Semarang vs Persiku Kudus
 https://live2.zktsva.app/live/303098.m3u8
 
-#EXTINF:-1 tvg-id="dj2ryohlozp5q1z" tvg-name="Al-Anwar Club vs Al Okhdood" tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png" group-title="upcoming",[UPCOMING 32h 49m 19:10 WIB 11/12/26] Al-Anwar Club vs Al Okhdood
+#EXTINF:-1 tvg-id="dj2ryohlozp5q1z" tvg-name="Al-Anwar Club vs Al Okhdood" tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png" group-title="upcoming",[UPCOMING 32h 48m 19:10 WIB 11/12/26] Al-Anwar Club vs Al Okhdood
 https://live2.zktsva.app/live/304565.m3u8
 
-#EXTINF:-1 tvg-id="8yomo4h1nx6dq0j" tvg-name="The Cong-Viettel vs Hanoi FC" tvg-logo="https://img.cltvap.cc/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png" group-title="upcoming",[UPCOMING 32h 54m 19:15 WIB 11/12/26] The Cong-Viettel vs Hanoi FC
+#EXTINF:-1 tvg-id="8yomo4h1nx6dq0j" tvg-name="The Cong-Viettel vs Hanoi FC" tvg-logo="https://img.cltvap.cc/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png" group-title="upcoming",[UPCOMING 32h 53m 19:15 WIB 11/12/26] The Cong-Viettel vs Hanoi FC
 https://live2.zktsva.app/live/300523.m3u8
 
-#EXTINF:-1 tvg-id="1l4rjnh97wn7m7v" tvg-name="Al Ula FC vs Al Jeel" tvg-logo="https://img.cltvap.cc/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png" group-title="upcoming",[UPCOMING 33h 14m 19:35 WIB 11/12/26] Al Ula FC vs Al Jeel
+#EXTINF:-1 tvg-id="1l4rjnh97wn7m7v" tvg-name="Al Ula FC vs Al Jeel" tvg-logo="https://img.cltvap.cc/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png" group-title="upcoming",[UPCOMING 33h 13m 19:35 WIB 11/12/26] Al Ula FC vs Al Jeel
 https://live2.zktsva.app/live/307240.m3u8
 
-#EXTINF:-1 tvg-id="pxwrxlhlp635ryk" tvg-name="Al-Jazira Al-Hamra vs Dibba Al-Hisn" tvg-logo="https://img.cltvap.cc/football/team/44a360ab3a69a834f2d5732c5b338a18.png" group-title="upcoming",[UPCOMING 33h 19m 19:40 WIB 11/12/26] Al-Jazira Al-Hamra vs Dibba Al-Hisn
+#EXTINF:-1 tvg-id="pxwrxlhlp635ryk" tvg-name="Al-Jazira Al-Hamra vs Dibba Al-Hisn" tvg-logo="https://img.cltvap.cc/football/team/44a360ab3a69a834f2d5732c5b338a18.png" group-title="upcoming",[UPCOMING 33h 18m 19:40 WIB 11/12/26] Al-Jazira Al-Hamra vs Dibba Al-Hisn
 https://live2.zktsva.app/live/301263.m3u8
 
-#EXTINF:-1 tvg-id="zp5rzgh377kgq82" tvg-name="Al-Baqaa vs Al-Hussein SC (Irbid)" tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png" group-title="upcoming",[UPCOMING 33h 39m 20:00 WIB 11/12/26] Al-Baqaa vs Al-Hussein SC (Irbid)
+#EXTINF:-1 tvg-id="zp5rzgh377kgq82" tvg-name="Al-Baqaa vs Al-Hussein SC (Irbid)" tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png" group-title="upcoming",[UPCOMING 33h 38m 20:00 WIB 11/12/26] Al-Baqaa vs Al-Hussein SC (Irbid)
 https://live2.zktsva.app/live/289650.m3u8
 
-#EXTINF:-1 tvg-id="ednm9whwn35jryo" tvg-name="Hajer vs Al-Orobah FC" tvg-logo="https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png" group-title="upcoming",[UPCOMING 35h 14m 21:35 WIB 11/12/26] Hajer vs Al-Orobah FC
+#EXTINF:-1 tvg-id="ednm9whwn35jryo" tvg-name="Hajer vs Al-Orobah FC" tvg-logo="https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png" group-title="upcoming",[UPCOMING 35h 13m 21:35 WIB 11/12/26] Hajer vs Al-Orobah FC
 https://live2.zktsva.app/live/306290.m3u8
 
-#EXTINF:-1 tvg-id="23xmvkh65z87qg8" tvg-name="Al Kholood vs Al Hilal" tvg-logo="https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png" group-title="upcoming",[UPCOMING 35h 29m 21:50 WIB 11/12/26] Al Kholood vs Al Hilal
+#EXTINF:-1 tvg-id="23xmvkh65z87qg8" tvg-name="Al Kholood vs Al Hilal" tvg-logo="https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png" group-title="upcoming",[UPCOMING 35h 28m 21:50 WIB 11/12/26] Al Kholood vs Al Hilal
 https://live2.zktsva.app/live/304565.m3u8
 
-#EXTINF:-1 tvg-id="8yomo4h1p6plq0j" tvg-name="CS Dinamo Bucuresti vs Cetate Suceava" tvg-logo="https://img.cltvap.cc/football/team/38f47a9528dd7f64ad462f6d9b26170e.png" group-title="upcoming",[UPCOMING 35h 39m 22:00 WIB 11/12/26] CS Dinamo Bucuresti vs Cetate Suceava
+#EXTINF:-1 tvg-id="8yomo4h1p6plq0j" tvg-name="CS Dinamo Bucuresti vs Cetate Suceava" tvg-logo="https://img.cltvap.cc/football/team/38f47a9528dd7f64ad462f6d9b26170e.png" group-title="upcoming",[UPCOMING 35h 38m 22:00 WIB 11/12/26] CS Dinamo Bucuresti vs Cetate Suceava
 https://live2.zktsva.app/live/301238.m3u8
 
-#EXTINF:-1 tvg-id="1l4rjnhn117nm7v" tvg-name="Al Wehdat vs Al-Salt" tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="upcoming",[UPCOMING 36h 39m 23:00 WIB 11/12/26] Al Wehdat vs Al-Salt
+#EXTINF:-1 tvg-id="1l4rjnhn117nm7v" tvg-name="Al Wehdat vs Al-Salt" tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="upcoming",[UPCOMING 36h 38m 23:00 WIB 11/12/26] Al Wehdat vs Al-Salt
 https://live2.zktsva.app/live/303098.m3u8
 
-#EXTINF:-1 tvg-id="965mkyhkjw8pr1g" tvg-name="Al Karma vs Al Talaba" tvg-logo="https://img.cltvap.cc/football/team/0aacd83d44fdd8d10edd99a4d1202af6.png" group-title="upcoming",[UPCOMING 37h 9m 23:30 WIB 11/12/26] Al Karma vs Al Talaba
+#EXTINF:-1 tvg-id="965mkyhkjw8pr1g" tvg-name="Al Karma vs Al Talaba" tvg-logo="https://img.cltvap.cc/football/team/0aacd83d44fdd8d10edd99a4d1202af6.png" group-title="upcoming",[UPCOMING 37h 8m 23:30 WIB 11/12/26] Al Karma vs Al Talaba
 https://live2.zktsva.app/live/796315.m3u8
