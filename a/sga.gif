@@ -791,14 +791,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kcl5fo5dml/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f5abeaedf4bf6d5c0255b4ebe570bed:2a3c78b87c0b8693cc4caa56832b373b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zvxv5npdkc/out/v1/396df291459b46999b8a821988510e93/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Thun vs KAA Gent [HD] | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Thun vs KAA Gent [HD] | 11-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8f5abeaedf4bf6d5c0255b4ebe570bed:2a3c78b87c0b8693cc4caa56832b373b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zvxv5npdkc/out/v1/396df291459b46999b8a821988510e93/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FC Thun vs KAA Gent | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FC Thun vs KAA Gent | 11-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -816,14 +808,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zvxv5npdkc/out/v1
 #KODIPROP:inputstream.adaptive.license_key=d0cd53112642cc42cca26cf556e257ff:28dbe5ee489416a81d11b115efab1a75
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1/6786ede03255463fa189e437a8551dae/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hajduk Split vs FC Nordsjaelland [HD] | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hajduk Split vs FC Nordsjaelland [HD] | 11-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d0cd53112642cc42cca26cf556e257ff:28dbe5ee489416a81d11b115efab1a75
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cs05ghgqdf/out/v1/6786ede03255463fa189e437a8551dae/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Hajduk Split vs FC Nordsjaelland | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Hajduk Split vs FC Nordsjaelland | 11-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -896,22 +880,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qsnc3q1gd/out/v1
 #KODIPROP:inputstream.adaptive.license_key=4e98a14b352a9c2ca64040c18a22bbc0:d28eb30d30b1710ad01d2c20be263af5
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qsnc3q1gd/out/v1/ae51f836c8334d448222a8cde6ee40e5/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sint-Truidense vs Ajax Amsterdam [HD] | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sint-Truidense vs Ajax Amsterdam [HD] | 11-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=cdf4e261c6fec1ee7a8f488000e6d924:8a831257dbe8ad1c0072e8022dc97c5c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/johscxcon1/out/v1/661fa424f44d4f41a51df9430ca82b0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sint-Truidense vs Ajax Amsterdam [HD] | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sint-Truidense vs Ajax Amsterdam [HD] | 11-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=cdf4e261c6fec1ee7a8f488000e6d924:8a831257dbe8ad1c0072e8022dc97c5c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/johscxcon1/out/v1/661fa424f44d4f41a51df9430ca82b0d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sint-Truidense vs Ajax Amsterdam | 11-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sint-Truidense vs Ajax Amsterdam | 11-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
