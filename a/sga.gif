@@ -519,14 +519,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qvogf3qy1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8118f4b016fc8c2c76256e5d9e06b5d8:ac15068ff32c91e92840cf7f56c797e7
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu8ywg5mbf/out/v1/4ec494c26cf14225ae0fdef976f1be65/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | F.C. Kobenhavn vs FC Lugano [HD] | 11-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | F.C. Kobenhavn vs FC Lugano [HD] | 11-12-2026 00:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8118f4b016fc8c2c76256e5d9e06b5d8:ac15068ff32c91e92840cf7f56c797e7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu8ywg5mbf/out/v1/4ec494c26cf14225ae0fdef976f1be65/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | F.C. Kobenhavn vs FC Lugano | 11-12-2026 00:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | F.C. Kobenhavn vs FC Lugano | 11-12-2026 00:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
