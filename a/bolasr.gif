@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Olympique Lyon vs St. Gilloise" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/SrKK55dUkCxe4mJsyshfCg_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Olympique Lyon vs St. Gilloise [Europa League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630591.m3u8?txSecret=12e75a538c1638aae44bfb79c1f5ebe7&txTime=6B1C56B9
 #EXTINF:-1 tvg-id="" tvg-name="AC Milan vs Sunderland" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - AC Milan vs Sunderland [Europa League] (11-12 03:00 WIB) [CH1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -15,74 +11,82 @@ https://play.ilauubu.com/live/S0001_73094247.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/hd-en-1-4630497.m3u8?user_session_id=f40bc53c14bafd39e3ae4b6161c6b0a7&sub_m3u8=true&edge_slice=true&txTime=6b1b07aa&txSecret=b559b2c3284fa8dd79ec8650499df95a
-#EXTINF:-1 tvg-id="" tvg-name="Benfica vs OFI Crete" tvg-logo="https://www.flashscore.co.id/res/image/data/AZHdTBf5-APs5hkKG.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Benfica vs OFI Crete [Europa League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630518.m3u8?txSecret=9761cc901653bb184817db2974fecbb2&txTime=6B1C56B9
 #EXTINF:-1 tvg-id="" tvg-name="Bayer Leverkusen vs Besiktas" tvg-logo="https://www.flashscore.co.id/res/image/data/dWZYQIPq-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Bayer Leverkusen vs Besiktas [Europa League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/hd-en-1-4630513.m3u8?txSecret=308f62c117d2e67286cc61f0fb475fe0&txTime=6B1C55C9
-#EXTINF:-1 tvg-id="" tvg-name="Lech Poznan vs Ferencvárosi" tvg-logo="https://www.flashscore.co.id/res/image/data/naukdF86-WYr1gV4A.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Lech Poznan vs Ferencvárosi [Europa League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630577.m3u8?txSecret=c31621e6bd4e777558e4c0fcbbf871a4&txTime=6B1C56B9
 #EXTINF:-1 tvg-id="" tvg-name="Levski Sofia vs Lillestrom" tvg-logo="https://t.resfu.com/img_data/escudos/medium/4011.jpg?size=120x&ext=jpeg" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Levski Sofia vs Lillestrom [Europa League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/hd-en-1-4630580.m3u8?txSecret=f9760777127e4810bc779a1eb4608b39&txTime=6B1C5731
+#EXTINF:-1 tvg-id="" tvg-name="Benfica vs OFI Crete" tvg-logo="https://www.flashscore.co.id/res/image/data/AZHdTBf5-APs5hkKG.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Benfica vs OFI Crete [Europa League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630518.m3u8?txSecret=9761cc901653bb184817db2974fecbb2&txTime=6B1C56B9
+#EXTINF:-1 tvg-id="" tvg-name="Olympique Lyon vs St. Gilloise" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/SrKK55dUkCxe4mJsyshfCg_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Olympique Lyon vs St. Gilloise [Europa League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630591.m3u8?txSecret=12e75a538c1638aae44bfb79c1f5ebe7&txTime=6B1C56B9
+#EXTINF:-1 tvg-id="" tvg-name="Lech Poznan vs Ferencvárosi" tvg-logo="https://www.flashscore.co.id/res/image/data/naukdF86-WYr1gV4A.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Lech Poznan vs Ferencvárosi [Europa League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630577.m3u8?txSecret=c31621e6bd4e777558e4c0fcbbf871a4&txTime=6B1C56B9
 #EXTINF:-1 tvg-id="" tvg-name="Red Bull Salzburg vs Sparta Praha" tvg-logo="https://www.flashscore.com/res/image/data/j9rxqbYg-6TCtIInk.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Red Bull Salzburg vs Sparta Praha [Europa League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/hd-en-1-4630656.m3u8?txSecret=4facb78d2bc3244ac0f17efe00a93bd5&txTime=6B1C5641
-#EXTINF:-1 tvg-id="" tvg-name="Egnatia Rrogozhine vs Kauno Zalgiris" tvg-logo="https://static.flashscore.com/res/image/data/pWu5xJBr-byNKiB8E.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Egnatia Rrogozhine vs Kauno Zalgiris [Conference League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630749.m3u8?txSecret=813955cf9b3616369ad8c07648ef4476&txTime=6B1C57A9
-#EXTINF:-1 tvg-id="" tvg-name="Bournemouth vs Victoria Plzen" tvg-logo="https://static.flashscore.com/res/image/data/2Pb55xWg-fVlIcxl3.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Bournemouth vs Victoria Plzen [Europa League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630525.m3u8?txSecret=f9fe088143dfce45122d80a0146802b6&txTime=6B1C5731
-#EXTINF:-1 tvg-id="" tvg-name="Brighton Albion vs AS Monaco" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/EKIe0e-ZIphOcfQAwsuEEQ_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Brighton Albion vs AS Monaco [Conference League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630609.m3u8?txSecret=cc7cdcccdc3f975d251e585b424cb140&txTime=6B1C57A9
-#EXTINF:-1 tvg-id="" tvg-name="AGF Aarhus vs Twente" tvg-logo="https://www.flashscore.co.id/res/image/data/fsNkF78k-tlABTC0F.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - AGF Aarhus vs Twente [Conference League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630700.m3u8?txSecret=46db47541dd54426455f4ba9fa2716c6&txTime=6B1C5731
-#EXTINF:-1 tvg-id="" tvg-name="Mjallby vs Pafos FC" tvg-logo="https://www.flashscore.co.id/res/image/data/S8bG87fM-GvO4qi9r.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Mjallby vs Pafos FC [Conference League] (11-12 03:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630685.m3u8?txSecret=9b33b63cb14a88b005c11620625d0ac7&txTime=6B1C57A9
 #EXTINF:-1 tvg-id="" tvg-name="Real Sociedad vs Torreense" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/w8tb1aeBfVZIj9tZXf7eZg_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Real Sociedad vs Torreense [Europa League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/hd-en-1-4630644.m3u8?txSecret=6e3e891d2add5d47bd7c9994817ae98e&txTime=6B1C5731
-#EXTINF:-1 tvg-id="" tvg-name="Thun vs KAA Gent" tvg-logo="https://www.flashscore.com/res/image/data/A7C06hf5-IsZb3YW3.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Thun vs KAA Gent [Conference League] (11-12 03:00 WIB)
+#EXTINF:-1 tvg-id="" tvg-name="Bournemouth vs Victoria Plzen" tvg-logo="https://static.flashscore.com/res/image/data/2Pb55xWg-fVlIcxl3.png" group-title="live bola SR [tes vip]",Sepak Bola - Europa League LIVE - Bournemouth vs Victoria Plzen [Europa League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630707.m3u8?txSecret=8cef38a95493787d62b3db2fa22fb234&txTime=6B1C57A9
-#EXTINF:-1 tvg-id="" tvg-name="Heart of Midlothian vs FK Borac Banja Luka" tvg-logo="https://www.flashscore.co.id/res/image/data/lOCLY2A6-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Heart of Midlothian vs FK Borac Banja Luka [Conference League] (11-12 03:00 WIB)
+https://pul-tenm.gkykp.com/live/hd-en-1-4630525.m3u8?txSecret=f9fe088143dfce45122d80a0146802b6&txTime=6B1C5731
+#EXTINF:-1 tvg-id="" tvg-name="Egnatia Rrogozhine vs Kauno Zalgiris" tvg-logo="https://static.flashscore.com/res/image/data/pWu5xJBr-byNKiB8E.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Egnatia Rrogozhine vs Kauno Zalgiris [Conference League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630719.m3u8?txSecret=1a8961a6540e949f59409e08ecff33d5&txTime=6B1C57A9
+https://pul-tenm.gkykp.com/live/hd-en-1-4630749.m3u8?txSecret=813955cf9b3616369ad8c07648ef4476&txTime=6B1C57A9
 #EXTINF:-1 tvg-id="" tvg-name="Saint Truidense vs Ajax" tvg-logo="https://www.flashscore.co.id/res/image/data/bi6P6vkC-2DZOsb2O.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Saint Truidense vs Ajax [Conference League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pulltx.klmysrmyy.com/live/hd-en-6Mxip8J4v8czvhcmhp.m3u8?txSecret=5310f45da63c808bff921eb73ee2eafe&txTime=6B204AED
-#EXTINF:-1 tvg-id="" tvg-name="Hajduk Split vs Nordsjaelland" tvg-logo="https://www.flashscore.co.id/res/image/data/za6xgv7k-6Renvvr9.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Hajduk Split vs Nordsjaelland [Conference League] (11-12 03:00 WIB)
+#EXTINF:-1 tvg-id="" tvg-name="AGF Aarhus vs Twente" tvg-logo="https://www.flashscore.co.id/res/image/data/fsNkF78k-tlABTC0F.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - AGF Aarhus vs Twente [Conference League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/hd-en-1-4630491.m3u8?txSecret=5301e80a3b2cde50c43ca4652132b83e&txTime=6B1C55C9
-#EXTINF:-1 tvg-id="" tvg-name="Universidad De Chile vs Coquimbo Unido" tvg-logo="https://www.flashscore.co.id/res/image/data/AwRGCvU0-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Chile Cup LIVE - Universidad De Chile vs Coquimbo Unido [Chile Cup] (11-12 04:00 WIB)
+https://pul-tenm.gkykp.com/live/hd-en-1-4630700.m3u8?txSecret=46db47541dd54426455f4ba9fa2716c6&txTime=6B1C5731
+#EXTINF:-1 tvg-id="" tvg-name="Brighton Albion vs AS Monaco" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/EKIe0e-ZIphOcfQAwsuEEQ_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Brighton Albion vs AS Monaco [Conference League] (11-12 03:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4673560.m3u8?txSecret=252912c0c55663027589417016139074&txTime=6B1C6D39
+https://pul-tenm.gkykp.com/live/hd-en-1-4630609.m3u8?txSecret=cc7cdcccdc3f975d251e585b424cb140&txTime=6B1C57A9
+#EXTINF:-1 tvg-id="" tvg-name="Mjallby vs Pafos FC" tvg-logo="https://www.flashscore.co.id/res/image/data/S8bG87fM-GvO4qi9r.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Mjallby vs Pafos FC [Conference League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630685.m3u8?txSecret=9b33b63cb14a88b005c11620625d0ac7&txTime=6B1C57A9
+#EXTINF:-1 tvg-id="" tvg-name="Heart of Midlothian vs FK Borac Banja Luka" tvg-logo="https://www.flashscore.co.id/res/image/data/lOCLY2A6-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Heart of Midlothian vs FK Borac Banja Luka [Conference League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630719.m3u8?txSecret=1a8961a6540e949f59409e08ecff33d5&txTime=6B1C57A9
+#EXTINF:-1 tvg-id="" tvg-name="Thun vs KAA Gent" tvg-logo="https://www.flashscore.com/res/image/data/A7C06hf5-IsZb3YW3.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Thun vs KAA Gent [Conference League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630707.m3u8?txSecret=8cef38a95493787d62b3db2fa22fb234&txTime=6B1C57A9
 #EXTINF:-1 tvg-id="" tvg-name="Colo Colo vs Ohiggins" tvg-logo="https://www.flashscore.co.id/res/image/data/j53f7UkC-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Chile Cup LIVE - Colo Colo vs Ohiggins [Chile Cup] (11-12 04:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4673559.m3u8?txSecret=b730efe1084b0e472c783376de371eb8&txTime=6B1C6D39
+#EXTINF:-1 tvg-id="" tvg-name="Universidad De Chile vs Coquimbo Unido" tvg-logo="https://www.flashscore.co.id/res/image/data/AwRGCvU0-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Chile Cup LIVE - Universidad De Chile vs Coquimbo Unido [Chile Cup] (11-12 04:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4673560.m3u8?txSecret=252912c0c55663027589417016139074&txTime=6B1C6D39
+#EXTINF:-1 tvg-id="" tvg-name="Hajduk Split vs Nordsjaelland" tvg-logo="https://www.flashscore.co.id/res/image/data/za6xgv7k-6Renvvr9.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League LIVE - Hajduk Split vs Nordsjaelland [Conference League] (11-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4630491.m3u8?txSecret=5301e80a3b2cde50c43ca4652132b83e&txTime=6B1C55C9
+#EXTINF:-1 tvg-id="" tvg-name="Breogan vs Athletic Bilbao" tvg-logo="https://www.flashscore.co.id/res/image/data/8v0F1BjC-EJoO9TRD.png" group-title="live bola SR [tes vip]",Basket - ACB LIVE - Breogan vs Athletic Bilbao [ACB] (11-12 02:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-2-3932992.m3u8?txSecret=d97d5ab002bd1465a2f0296fd1f884a8&txTime=6B1C4A10
 #EXTINF:-1 tvg-id="" tvg-name="Olimpia Milano vs Bayern Munich" tvg-logo="https://www.flashscore.com/res/image/data/CQ1DkOCr-8b0c2BUn.png" group-title="live bola SR [tes vip]",Basket - Euro League LIVE - Olimpia Milano vs Bayern Munich [Euro League] (11-12 02:30 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -99,7 +103,3 @@ https://pul-tenm.gkykp.com/live/sd-2-3926689.m3u8?txSecret=55f087482a4446d248952
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pull.rmacdr.cn/sport/201_5755324_1.m3u8?txSecret=c48a22711abb14a223ed89c81d984a20&txTime=6B1BB247
-#EXTINF:-1 tvg-id="" tvg-name="Breogan vs Athletic Bilbao" tvg-logo="https://www.flashscore.co.id/res/image/data/8v0F1BjC-EJoO9TRD.png" group-title="live bola SR [tes vip]",Basket - ACB LIVE - Breogan vs Athletic Bilbao [ACB] (11-12 02:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-2-3932992.m3u8?txSecret=d97d5ab002bd1465a2f0296fd1f884a8&txTime=6B1C4A10
