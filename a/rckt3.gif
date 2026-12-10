@@ -3,6 +3,10 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299171-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Thamela/Victoria (BRA) vs Hughes/Batenhorst (USA), Women Pool G on CC vs Itapema (BRA) vs Thamela/Victoria (BRA) vs Hughes/Batenhorst (USA), Women Pool G on CC",Volleyball - Thamela/Victoria (BRA) vs Hughes/Batenhorst (USA), Women Pool G on CC vs Itapema (BRA) vs Thamela/Victoria (BRA) vs Hughes/Batenhorst (USA), Women Pool G on CC [21:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2300796-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Mäder/Kernen (SUI) vs Van Winkle/Martin (USA), Women Pool G on C4 vs Itapema (BRA) vs Mäder/Kernen (SUI) vs Van Winkle/Martin (USA), Women Pool G on C4",Volleyball - Mäder/Kernen (SUI) vs Van Winkle/Martin (USA), Women Pool G on C4 vs Itapema (BRA) vs Mäder/Kernen (SUI) vs Van Winkle/Martin (USA), Women Pool G on C4 [21:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -54,19 +58,39 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297122-3&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/69bb0b30776073b47f6aef25349d1be9.png",tvg-name="KSA PR: Al Faisaly vs Al Khaleej",Football - KSA PR: Al Faisaly vs Al Khaleej [21:45 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912041&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912091&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/69bb0b30776073b47f6aef25349d1be9.png",tvg-name="KSA PR: Al Faisaly vs Al Khaleej",Football - KSA PR: Al Faisaly vs Al Khaleej [21:45 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912041&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912091&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/69bb0b30776073b47f6aef25349d1be9.png",tvg-name="KSA PR: Al Faisaly vs Al Khaleej",Football - KSA PR: Al Faisaly vs Al Khaleej [21:45 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-9912041&ch=8
+https://exsample.d-n-s.name/proxy.php?id=soco-9912091&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/69bb0b30776073b47f6aef25349d1be9.png",tvg-name="KSA PR: Al Faisaly vs Al Khaleej",Football - KSA PR: Al Faisaly vs Al Khaleej [21:45 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912041&ch=9
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912091&ch=9
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/768848.png",tvg-name="GENCE BC vs Rilski Sportist vs GENCE BC",Basketball - GENCE BC vs Rilski Sportist vs GENCE BC [22:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296232-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/768848.png",tvg-name="GENCE BC vs Rilski Sportist vs GENCE BC",Basketball - GENCE BC vs Rilski Sportist vs GENCE BC [22:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296232-2&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/4f594109daffe0926047b82eca02e27b.png",tvg-name="WCU17: France U17 vs Italy U17",Football - WCU17: France U17 vs Italy U17 [22:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912127&ch=6
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/4f594109daffe0926047b82eca02e27b.png",tvg-name="WCU17: France U17 vs Italy U17",Football - WCU17: France U17 vs Italy U17 [22:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912127&ch=7
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/4f594109daffe0926047b82eca02e27b.png",tvg-name="WCU17: France U17 vs Italy U17",Football - WCU17: France U17 vs Italy U17 [22:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-9912127&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261207/c3a845c5b5e10d93f77a11e17bf67a98.png",tvg-name="EGY D1: Asyut Petroleum vs ZED FC",Football - EGY D1: Asyut Petroleum vs ZED FC [22:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -83,18 +107,6 @@ https://exsample.d-n-s.name/proxy.php?id=soco-632877&ch=6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-632877&ch=7
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/4f594109daffe0926047b82eca02e27b.png",tvg-name="WCU17: France U17 vs Italy U17",Football - WCU17: France U17 vs Italy U17 [22:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-552832&ch=6
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/4f594109daffe0926047b82eca02e27b.png",tvg-name="WCU17: France U17 vs Italy U17",Football - WCU17: France U17 vs Italy U17 [22:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-552832&ch=7
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/4f594109daffe0926047b82eca02e27b.png",tvg-name="WCU17: France U17 vs Italy U17",Football - WCU17: France U17 vs Italy U17 [22:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-552832&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png!w80",tvg-name="CLB Petrojet vs Pyramids",Football - CLB Petrojet vs Pyramids [22:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -111,14 +123,6 @@ https://exsample.d-n-s.name/proxy.php?id=cola-clb-petrojet-vs-pyramids-luc-2200-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-petrojet-vs-pyramids-luc-2200-ngay-10-12-2026-vrqwni4yp56f4qn&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/768848.png",tvg-name="GENCE BC vs Rilski Sportist vs GENCE BC",Basketball - GENCE BC vs Rilski Sportist vs GENCE BC [22:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296232-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/768848.png",tvg-name="GENCE BC vs Rilski Sportist vs GENCE BC",Basketball - GENCE BC vs Rilski Sportist vs GENCE BC [22:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2296232-2&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Brunner/Hüberli (SUI) vs Durish/Koenig (USA), Women Pool E on C3 vs Itapema (BRA) vs Brunner/Hüberli (SUI) vs Durish/Koenig (USA), Women Pool E on C3",Volleyball - Brunner/Hüberli (SUI) vs Durish/Koenig (USA), Women Pool E on C3 vs Itapema (BRA) vs Brunner/Hüberli (SUI) vs Durish/Koenig (USA), Women Pool E on C3 [22:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -135,22 +139,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=6731267610568442152&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=6731267610568442152&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/9c61b908b155a0469c7abec3b2b76a5b.png!w80",tvg-name="Downtown FC vs FC Fassell vs Downtown FC",Football - Downtown FC vs FC Fassell vs Downtown FC [23:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538917-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/4569c95ba2c0b2b826fc1f2303582e9c.png!w80",tvg-name="Heaven Eleven vs Paynesville vs Heaven Eleven",Football - Heaven Eleven vs Paynesville vs Heaven Eleven [23:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538957-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/ee5f0bb4d44e1088fa3c9477a3801282.png!w80",tvg-name="Shaita FC vs BEA Mountain FC vs Shaita FC",Football - Shaita FC vs BEA Mountain FC vs Shaita FC [23:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538958-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/4a9e38b3a667f76f1ec87c67505d4190.png!w80",tvg-name="Freeport vs Watanga FC vs Freeport",Football - Freeport vs Watanga FC vs Freeport [23:00 10/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538959-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/9c9318a3c17a4c849a4ef468fd8a9c34.png!w80",tvg-name="Dynamo Kursk Women vs Guvd Dynamo Women vs Dynamo Kursk Women",Basketball - Dynamo Kursk Women vs Guvd Dynamo Women vs Dynamo Kursk Women [23:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -159,6 +147,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297138-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2300910-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/4a9e38b3a667f76f1ec87c67505d4190.png!w80",tvg-name="Freeport vs Watanga FC vs Freeport",Football - Freeport vs Watanga FC vs Freeport [23:00 10/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538959-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/bangladesh---cricket.png",tvg-name="South Africa vs Bangladesh vs South Africa",South Africa vs Bangladesh vs South Africa [23:00 10/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
