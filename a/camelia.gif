@@ -1,18 +1,24 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Atletico Nacional Medellin vs Deportiva Once Caldas - Categoría Primera A [FT] (1-1) 07:30 WIB 10-12-2026" tvg-logo="https://img.thesports.com/football/team/4ee24366d09a9239bb2c4207a5008111.png" group-title="live camelia vip [tes]",Atletico Nacional Medellin vs Deportiva Once Caldas - Categoría Primera A [FT] (1-1) 07:30 WIB 10-12-2026
+#EXTINF:0,tvg-name="Atletico Nacional Medellin vs Deportiva Once Caldas - Categoría Primera A [FT] (1-2) 07:30 WIB 10-12-2026" tvg-logo="https://img.thesports.com/football/team/4ee24366d09a9239bb2c4207a5008111.png" group-title="live camelia vip [tes]",Atletico Nacional Medellin vs Deportiva Once Caldas - Categoría Primera A [FT] (1-2) 07:30 WIB 10-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjopr2pLVwmnL1sd.m3u8?txSecret=d54ecbb12761f5f8ae6ed7ed3db54501&txTime=6B1A0A1F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjopr2pLVwmnL1sd.m3u8?txSecret=5979bf1d69362bd34441ec8d92c6bea5&txTime=6B1A0A89&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Independiente Santa Fe vs Dep.Independiente Medellin - Categoría Primera A [FT] (1-0) 07:30 WIB 10-12-2026" tvg-logo="https://img.thesports.com/football/team/5761c77ebe56b383931a6870372f5e46.png" group-title="live camelia vip [tes]",Independiente Santa Fe vs Dep.Independiente Medellin - Categoría Primera A [FT] (1-0) 07:30 WIB 10-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjopr2oqvhTYb6sy.m3u8?txSecret=3f87f017df6b7e0724f5263b74cc3152&txTime=6B1A0A1F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjopr2oqvhTYb6sy.m3u8?txSecret=c0ac5f21151ea51ca1a89c1183aabe5a&txTime=6B1A0A89&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="LD Alajuelense vs Deportivo Saprissa - Costa Rica Primera Division [LIVE] (0-0) 09:00 WIB 10-12-2026" tvg-logo="https://img.thesports.com/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="live camelia vip [tes]",LD Alajuelense vs Deportivo Saprissa - Costa Rica Primera Division [LIVE] (0-0) 09:00 WIB 10-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot45nYAQ4PPKfm.m3u8?txSecret=32361625d1c4f4db96b6c94e639ba257&txTime=6B1A0A1F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot45nYAQ4PPKfm.m3u8?txSecret=e8608f300c632d63bd3b3538d0288753&txTime=6B1A0A89&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Shanghai Old Boys All-Star FC vs Shandong Taishan Heritage All-Star FC - Heritage Football Star League [LIVE] (0-0) 09:00 WIB 10-12-2026" tvg-logo="https://img.thesports.com/football/team/6b0c0bbb7c5b301db5225513c84c84b4.png" group-title="live camelia vip [tes]",Shanghai Old Boys All-Star FC vs Shandong Taishan Heritage All-Star FC - Heritage Football Star League [LIVE] (0-0) 09:00 WIB 10-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjoVDdFdpV3EvMjM.m3u8?txSecret=bcaff736625d9adb7ecbbefda9488f53&txTime=6B1A0A8A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
