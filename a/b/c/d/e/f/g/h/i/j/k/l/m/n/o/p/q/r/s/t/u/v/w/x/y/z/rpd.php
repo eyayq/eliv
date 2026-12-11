@@ -1,36 +1,45 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.16 WIB 11/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.17 WIB 11/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/miami-heat-e6d85e.webp" group-title="[LIVE 07:30 WIB 11/12/26] Miami Heat vs Cleveland Cavaliers | Server 1",[LIVE 07:30 WIB 11/12/26] Miami Heat vs Cleveland Cavaliers | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796958490-0-0-e0b71a808a657bc3ce0a4adffd78c4d9
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1796958850-0-0-5eb49b120a9eb032488f8a68ef712295
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/miami-heat-e6d85e.webp" group-title="[LIVE 07:30 WIB 11/12/26] Miami Heat vs Cleveland Cavaliers | Server 2",[LIVE 07:30 WIB 11/12/26] Miami Heat vs Cleveland Cavaliers | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796958490-0-0-cbb28871aa88058c5e24b3c1280eb4a3
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1796958850-0-0-90a1d048fd9dadc7574e0d2f4447dc7c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 1",[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796958490-0-0-6e215bc3b99c9ae4a624f8e5c1655eb3
+https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796958850-0-0-f985e95b55b3eb460d87ee93e08ddbcd
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 2",[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796958490-0-0-d919c4b6b26c51834912594c3a8eabea
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796958850-0-0-d619ee7c9beb5fb3397213fba3691776
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 3",[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1796958490-0-0-a2d60f88966ca6e3a21a94d8479275b7
+https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1796958850-0-0-5f4da8c069eaa050dfe278b09d0ccd8e
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 4",[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796958490-0-0-f9e0601fe9bbd4a13ffd45f7dce7b11d
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796958850-0-0-63659ac60d779791aebe5a45a1a85eeb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 5",[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796958490-0-0-b64513d7e77f37745313931ce8a7422d
+https://pull.niues.live/live/stream-597929_lsd.m3u8?auth_key=1796958850-0-0-ce6aa6eeb23bcd657c6dd01b3be0e976
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cd-motagua-a2314d.webp" group-title="[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 6",[LIVE 08:30 WIB 11/12/26] CD Motagua vs Marathon | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796958490-0-0-d27cafe697581c09f89e12bfa8624b5a
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1796958850-0-0-faea24a19e78737df65f5b69845a661c
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 1",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6MxjomaKvXzR8FrsXA.m3u8?txSecret=91697e234cd0d09b67039db7d29c5d86&txTime=6B1C0568
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 2",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/959fa0d343a6d079.m3u8?wsSecret=D9D8C2AD3A0F2B8796007E3D7AA313D0&wsTime=1796955267
+#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/168fd080867baf21c901a7eafd92ad41.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting San Jose vs Cartagines | Server 1",[LIVE 09:00 WIB 11/12/26] Sporting San Jose vs Cartagines | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6Mxjot45nVxvBuZjPa.m3u8?txSecret=d142833fb681302163537036880fcfe1&txTime=6B1C0568
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/phoenix-suns-689313.webp" group-title="[LIVE 09:00 WIB 11/12/26] Phoenix Suns vs Oklahoma City Thunder | Server 1",[LIVE 09:00 WIB 11/12/26] Phoenix Suns vs Oklahoma City Thunder | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796958490-0-0-871d4a09a834193e55a3e0d9053fdafc
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1796958850-0-0-3e135daa4e8cc9a283fb29fe4ca18148
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/phoenix-suns-689313.webp" group-title="[LIVE 09:00 WIB 11/12/26] Phoenix Suns vs Oklahoma City Thunder | Server 2",[LIVE 09:00 WIB 11/12/26] Phoenix Suns vs Oklahoma City Thunder | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796958490-0-0-3c9f14fb048d20c38ee6ddb50f373dfc
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796958850-0-0-074247fa5ed9c72ad3256252d799b106
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 1",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
 https://hls.lauthaitv.cc/live/cruz-guada-mexliga/index.m3u8
@@ -39,73 +48,64 @@ https://hls.lauthaitv.cc/live/cruz-guada-mexliga/index.m3u8
 https://flv.lauthaitv.cc/live/cruz-guada-mexliga.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 3",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b16ed1f5c25f9636dcd9400.m3u8?auth_key=1796976241-0-0-4d59d5777c3656bcabb6a8aa0156da42
+https://pull.fmp.live/sla/1-6b16ed1f5c25f9636dcd9400.m3u8?auth_key=1796976842-0-0-167b4af309f0ad61102ca7fcf6429d8b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 4",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1796958490-0-0-920225cf19f10ef98de0e6730d5ec770
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796958850-0-0-db065bee73b2740e6bae5fe7e69be685
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 5",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796958490-0-0-a56f501738f1cbfce5bcdeff69eba710
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796958850-0-0-2a9f93f1a22a179b1f168a155aea080c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 6",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796958490-0-0-46035200ecdc95fce63f899a2e5c9ab0
+https://pull.niues.live/live/stream-627718_lsd.m3u8?auth_key=1796958850-0-0-55e1acd739ea2f9f5bed42c281423cce
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 7",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 7 (SVR-BHNS 7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796958490-0-0-56e182f96df73de5d25b9df86632dee5
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1796958850-0-0-0252105e733454dd3c6bab6d73d4e4cb
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 8",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 8 (SVR-BHNS 8)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=63271b071f019889c1fe4a3d9e3c4706&txTime=6b1baf6a
+https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1796958850-0-0-95012e2c0a64f03df2172a34cfdec32c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 9",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 9 (SVR-BHNS 9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=f6ad0209c2e6ef138008d46380dfdcfe&txTime=6b1baf6a
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796958850-0-0-959725824822979b35892095415bd568
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 10",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 10 (SVR-BHNS 10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1796958490-0-0-962cb8e6528c29ee6ac0e1fb648a5e27
+https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=64140f74ab6357a5a03254db76aab33d&txTime=6b1bb0d2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 11",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 11 (SVR-BHNS 11)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796958490-0-0-9630b5f7bdb6f2e6a02be8d53ef697aa
+https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=e8de65745009d1fe37f5faf94508df2d&txTime=6b1bb0d2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 12",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 12 (SVR-BHNS 12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-622240_lsd.m3u8?txSecret=2b9842cc999e1f86733d0adebe09f882&txTime=6b1baf6a
+https://pull.niur.live/live/stream-622240_lsd.m3u8?txSecret=e24d380f3d93aa355e9df95cb6e22d83&txTime=6b1bb0d2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 13",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 13 (SVR-BHNS 13)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=6a53f37422c1653d26e1c98d051cfa39&txTime=6b1baf6a
+https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=97afec1c209fc7733aa20711f3ffc45b&txTime=6b1bb0d2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 14",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 14 (SVR-BHNS 14)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796958490-0-0-4511a601fb379230170e8c81450941c6
+https://pull.niues.live/live/stream-9912144_lsd.m3u8?auth_key=1796958850-0-0-04a4650c3a994afbfa613b2c8c69c4c2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 15",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs Club Deportivo Guadalajara | Server 15 (SVR-BHNS 15)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796958490-0-0-c3f2bd702f64d3afb8ad2a44b0cb1f0e
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796958850-0-0-fc1227840fc9dd086b87137eb6945572
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 1",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796958490-0-0-fd9e937f5e47bfd4270bc06d47710e2e
+https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1796958850-0-0-ff36c4f39f062f16576574b4c97ee8a9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 2",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796958490-0-0-b5ce8411b768757458ee3e08d9eac53e
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796958850-0-0-846d7401f00d0bb725abef437f3e8845
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 3",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-626841_lsd.m3u8?auth_key=1796958490-0-0-f3b8843efc5d98182862d677ca1c8fea
+https://pull.niues.live/live/stream-623743_lsd.m3u8?auth_key=1796958850-0-0-d40da0af3381b36543f5d0fcb5e7713e
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 4",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796958490-0-0-6f05d8b748e9c0980f0745a5251d3720
+https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1796958850-0-0-84f633e609f45264117b9cda54e8e318
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 5",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796958490-0-0-e1e997fc755cdd13b01b265707dcdaad
+https://pull.niues.live/live/stream-621887_lsd.m3u8?auth_key=1796958850-0-0-64eee4f851ff448c9a4ebd18531ec510
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 6",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796958490-0-0-292619011cf0ea02e2653bd0288b5a3d
+https://pull.niues.live/live/stream-621887_lhd.m3u8?auth_key=1796958850-0-0-12d782893abad4ed53263f4f21fa06d9
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 7",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 7 (SVR-BHNS 7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-623743_lsd.m3u8?auth_key=1796958490-0-0-245edbd0c77266a5319512f08a6ac6ff
+https://pull.niues.live/live/stream-626841_lsd.m3u8?auth_key=1796958850-0-0-cdeb2b8271cb8fc17be435746d36218e
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/sporting-fc-d3cb35.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 8",[LIVE 09:00 WIB 11/12/26] Sporting FC vs CS Cartagines | Server 8 (SVR-BHNS 8)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1796958490-0-0-57ba38ef7c34f2a6816d498297b668ba
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 1",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjomaKvXzR8FrsXA.m3u8?txSecret=991b4ce98b712ff7fb5eff194feee7d5&txTime=6B1C04B3
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cruz-azul-071811.webp" group-title="[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 2",[LIVE 09:00 WIB 11/12/26] Cruz Azul vs CD Guadalajara Chivas | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/959fa0d343a6d079.m3u8?wsSecret=4193273B32CDD0A357C48D93661A426E&wsTime=1796954907
-#EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/168fd080867baf21c901a7eafd92ad41.png" group-title="[LIVE 09:00 WIB 11/12/26] Sporting San Jose vs Cartagines | Server 1",[LIVE 09:00 WIB 11/12/26] Sporting San Jose vs Cartagines | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjot45nVxvBuZjPa.m3u8?txSecret=a6e2c1ad249eed8f4f1bfd3a898ff184&txTime=6B1C04B3
+https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1796958850-0-0-74a96f56882f496483e47217a827a90f
