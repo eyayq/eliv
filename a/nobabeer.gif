@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="Corum vs Amedspor" tvg-logo="https://static.flashscore.com/res/image/data/M9hMCsdM-nsVkkOor.png" group-title="live nobabeer [vip tes]",LIVE Corum vs Amedspor | Turkish Super League
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4581396.m3u8?txSecret=942fa1b038bebde8f7089569f8515f7b&txTime=6B1D7E09
-#EXTINF:-1 tvg-id="28" tvg-name="Wisla Plock vs Rakow Czestochowa" tvg-logo="https://www.flashscore.co.id/res/image/data/KQKvxB96-fguToQZ6.png" group-title="live nobabeer [vip tes]",LIVE Wisla Plock vs Rakow Czestochowa | Poland Ekstraklasa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4559407.m3u8?txSecret=cf10096abba4e513352ed69768832d5b&txTime=6B1D7E09
 #EXTINF:-1 tvg-id="28" tvg-name="Arminia Bielefeld vs Kaiserslautern" tvg-logo="https://www.flashscore.co.id/res/image/data/tbqzXYS0-8dqXppkD.png" group-title="live nobabeer [vip tes]",LIVE Arminia Bielefeld vs Kaiserslautern | Germany Bundesliga 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
@@ -31,3 +23,7 @@ https://pul-tenm.gkykp.com/live/sd-1-4632904.m3u8?txSecret=cea31297b7c9376b41886
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4567119.m3u8?txSecret=359b8d9b46279161a5636af68a88a63f&txTime=6B1D92A9
+#EXTINF:-1 tvg-id="28" tvg-name="Guingamp vs Dijon" tvg-logo="https://www.flashscore.co.id/res/image/data/23voFsDN-vR0AdECn.png" group-title="live nobabeer [vip tes]",LIVE Guingamp vs Dijon | France Ligue 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4553262.m3u8?txSecret=e945ee53a55ee5178688304d8297356f&txTime=6B1D9A29
