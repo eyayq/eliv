@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a7fe4eed06cc413b0d5bf38b13469f5a.png" group-title="live yls [vip tes]",Football Al-Jazira Al-Hamra vs Dibba Al-Hisn [11 Dec 2026 19:40] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5906130_1.m3u8?auth_key=1797086234-0-0-6db6cf73a6ce2193e68a9433ccdb7330
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a7fe4eed06cc413b0d5bf38b13469f5a.png" group-title="live yls [vip tes]",Football Al-Jazira Al-Hamra vs Dibba Al-Hisn [svr2] [11 Dec 2026 19:40] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5906130_1.flv?auth_key=1797086234-0-0-a68f9a06dc13c9acb95aa506178f61d5
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a7fe4eed06cc413b0d5bf38b13469f5a.png" group-title="live yls [vip tes]",Football Al Arabi(UAE) vs Al-Hamriyah [11 Dec 2026 19:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5906131_1.m3u8?auth_key=1797086334-0-0-75084884a63bd7833a0e69b9bbf570eb
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a7fe4eed06cc413b0d5bf38b13469f5a.png" group-title="live yls [vip tes]",Football Al Arabi(UAE) vs Al-Hamriyah [svr2] [11 Dec 2026 19:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5906131_1.flv?auth_key=1797086334-0-0-2105aa3129b2b0497b9a88f394a63393
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028550ce66e635a62273facff225cdc883.png" group-title="live yls [vip tes]",Football Terengganu FC vs Kelantan Red Warrior [11 Dec 2026 20:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -53,12 +33,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761805_1.flv?auth_key=179708
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d85d236110175b2d0ec4597e6c7a031f.png" group-title="live yls [vip tes]",Football Hapoel Kfar Saba vs Hapoel Rishon Lezion [11 Dec 2026 20:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761807_1.m3u8?auth_key=1797086334-0-0-4f33c027bf0ba659c8572b6ad7de4f11
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761807_1.m3u8?auth_key=1797086534-0-0-3cea725c1a60af42d199c1ae06c9f612
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d85d236110175b2d0ec4597e6c7a031f.png" group-title="live yls [vip tes]",Football Hapoel Kfar Saba vs Hapoel Rishon Lezion [svr2] [11 Dec 2026 20:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761807_1.flv?auth_key=1797086334-0-0-3036c237abafa5fa58ff06ed0405e471
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761807_1.flv?auth_key=1797086534-0-0-a416d1c857f2b36731ab1a3630e4c221
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d85d236110175b2d0ec4597e6c7a031f.png" group-title="live yls [vip tes]",Football Ashdod MS vs Hapoel Afula [11 Dec 2026 20:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
