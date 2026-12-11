@@ -1,21 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football Mushuc Runa vs Deportivo Cuenca [12 Dec 2026 03:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075495_1.m3u8?auth_key=1797114534-0-0-7a54526c83f74ca7aedac378d7f16142
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football Mushuc Runa vs Deportivo Cuenca [svr2] [12 Dec 2026 03:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6075495_1.flv?auth_key=1797114534-0-0-21552adde28cf527d781d8f3d7c3644d
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20232af858e16bf1aebc873cde33b2a3a6a.png" group-title="live yls [vip tes]",Football CA Talleres de Cordoba Women vs Boca Juniors Women [12 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6149081_1.m3u8?auth_key=1797114674-0-0-726383de991933e1084207458d9825bd
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6149081_1.m3u8?auth_key=1797114874-0-0-a5458a310347f1582afaed9c6c875eb6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20232af858e16bf1aebc873cde33b2a3a6a.png" group-title="live yls [vip tes]",Football CA Talleres de Cordoba Women vs Boca Juniors Women [svr2] [12 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6149081_1.flv?auth_key=1797114674-0-0-01c9cc1305dfd6b40ddadd50de82a809
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6149081_1.flv?auth_key=1797114874-0-0-e0dd3365d9c1be9537a56df07045dd83
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013527833765486b6f3eddb5f29a82d1a6.png" group-title="live yls [vip tes]",Basketball Goes vs Urunday Universitario [12 Dec 2026 05:15] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136910_1.m3u8?auth_key=1797114974-0-0-6518761479589cea0ff28a7e8407dc99
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013527833765486b6f3eddb5f29a82d1a6.png" group-title="live yls [vip tes]",Basketball Goes vs Urunday Universitario [svr2] [12 Dec 2026 05:15] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6136910_1.flv?auth_key=1797114974-0-0-ed87c7d7870194bcb9e28926153b3064
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Aurora vs Blooming [12 Dec 2026 05:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6141176_1.m3u8?auth_key=1797114854-0-0-d1e4a105475e23e72ae1b75bcae2c68f
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028151b06a381a47bb442dfc52fd759308.png" group-title="live yls [vip tes]",Football Aurora vs Blooming [svr2] [12 Dec 2026 05:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6141176_1.flv?auth_key=1797114854-0-0-0018ab35b5baa418c8741ee48c703b12
