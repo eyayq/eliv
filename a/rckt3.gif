@@ -23,10 +23,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2300795-4&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539119-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f8f5161cf94df05793592f5fab95138b.jpg!w80",tvg-name="Besa Kavaje vs Beselidhja Lezhe vs Besa Kavaje",Football - Besa Kavaje vs Beselidhja Lezhe vs Besa Kavaje [19:30 11/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4493724-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Bishoftu Ketema vs Burayo Ketema vs Bishoftu Ketema",Football - Bishoftu Ketema vs Burayo Ketema vs Bishoftu Ketema [19:30 11/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -63,14 +59,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4519835-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4536152-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Kouame, Moise vs Rei Sakamoto vs Kouame, Moise",Tennis - Kouame, Moise vs Rei Sakamoto vs Kouame, Moise [21:00 11/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297127-3&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Kouame, Moise vs Rei Sakamoto vs Kouame, Moise",Tennis - Kouame, Moise vs Rei Sakamoto vs Kouame, Moise [21:00 11/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297127-3&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Nijeboer/Schoon (NED) vs Michelle/Corrales (PAR), Women Pool C on C2 vs Itapema (BRA) vs Nijeboer/Schoon (NED) vs Michelle/Corrales (PAR), Women Pool C on C2",Volleyball - Nijeboer/Schoon (NED) vs Michelle/Corrales (PAR), Women Pool C on C2 vs Itapema (BRA) vs Nijeboer/Schoon (NED) vs Michelle/Corrales (PAR), Women Pool C on C2 [21:00 11/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -79,3 +67,11 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301634-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301635-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Kouame, Moise vs Rei Sakamoto vs Kouame, Moise",Tennis - Kouame, Moise vs Rei Sakamoto vs Kouame, Moise [21:00 11/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297127-3&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Kouame, Moise vs Rei Sakamoto vs Kouame, Moise",Tennis - Kouame, Moise vs Rei Sakamoto vs Kouame, Moise [21:00 11/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2297127-3&ch=1
