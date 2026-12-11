@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2011b443256590b08315f9185e3bb6d117e.png" group-title="live yls [vip tes]",Basketball UC Capitals Women vs Link Lightning (W)(w) [11 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5762266_1.m3u8?auth_key=1797061854-0-0-c7933182ef2744d0e247683b673b1a9c
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2011b443256590b08315f9185e3bb6d117e.png" group-title="live yls [vip tes]",Basketball UC Capitals Women vs Link Lightning (W)(w) [svr2] [11 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5762266_1.flv?auth_key=1797061854-0-0-4d7a0c5fa0efda06950b9557e6986e16
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f796ed10cad6c2ea262cc4e7a9647cc9.png" group-title="live yls [vip tes]",Football Bangalore United FC vs Bengaluru B [11 Dec 2026 13:20] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
