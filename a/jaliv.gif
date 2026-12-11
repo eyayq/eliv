@@ -1,10 +1,26 @@
 #EXTM3U
 # Generated 2026-12-11 09:47 WIB
 
+#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-1-4674453-screenshot-10-19-59-1493x840.jpg",Sporting FC VS CS Cartagines [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://bf.shandongjncz.com/live/sd-1-4674453_hd01.m3u8?txSecret=3f3989d7884dda3aeade4e12c94c398a&txTime=6b1b584c
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-102-297260-screenshot-10-16-27-1493x840.jpg",LAG VS Voca [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-102-297260_hd01.m3u8?txSecret=eb265c70a50780b36cabb0b9f8e7b3d3&txTime=6b1b5aa0
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-2-3962047-screenshot-10-19-03-1493x840.jpg",Brooklyn Nets VS New Orleans Pelicans [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://bf.shandongjncz.com/live/sd-2-3962047_hd01.m3u8?txSecret=6f9274b6f37e10d2f8a60378c8bcabc0&txTime=6b1b5d97
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-2-3953598-screenshot-10-17-46-1493x840.jpg",Howard Bison VS Loyola-Chicago [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://bf.shandongjncz.com/live/sd-2-3953598_hd01.m3u8?txSecret=c61e032c6e7c29def9f2101599ce1361&txTime=6b1b5860
+#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-07-20/1649497c06ec16dd4efa51362c487757.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Phoenix Suns VS Oklahoma City Thunder [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://play.hystreamer.com/live/5011033_F5hd01.m3u8?expire=1796969787&sign=967a4bbcaf23622fc87d8f07a2e0d5d5&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-2-3962041-screenshot-10-19-25-1493x840.jpg",Charlotte Hornets VS New York Knicks [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
@@ -17,34 +33,30 @@ https://fflive-be8d4d98ee044272b9643bb241fd0e3d.tos-s3-ap-southeast-1.bytepluses
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-2-3962039_hd01.m3u8?txSecret=e6892b480ad9bf3bf6994d857b9c5151&txTime=6b1b5d92
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/bing/2026-12-10/9dfc9bb97d87c6361895198a93e2f948.jpg",Tutorial Spotbet [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://fflive-be8d4d98ee044272b9643bb241fd0e3d.tos-s3-ap-southeast-1.bytepluses.com/record/record/push.hystreaming.com-609/live/5008154/1796914896_1796915338.m3u8
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-2-3962047-screenshot-10-19-03-1493x840.jpg",Brooklyn Nets VS New Orleans Pelicans [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bf.shandongjncz.com/live/sd-2-3962047_hd01.m3u8?txSecret=6f9274b6f37e10d2f8a60378c8bcabc0&txTime=6b1b5d97
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/81db7feeeafd9f0b601bcec8b2a4ba5f.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Dallas Mavericks VS Portland Trail Blazers [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://play.hystreamer.com/live/5010897_F5hd01.m3u8?expire=1796967809&sign=7e8904b7c3e662f844206266caae531a&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-2-3962049-screenshot-10-19-42-1493x840.jpg",Washington Wizards VS Indiana Pacers [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-2-3962049_hd01.m3u8?txSecret=bf736e976b86e434af5d2d23596a4381&txTime=6b1b56b7
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/bing/2026-12-10/9dfc9bb97d87c6361895198a93e2f948.jpg",Tutorial Spotbet [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://fflive-be8d4d98ee044272b9643bb241fd0e3d.tos-s3-ap-southeast-1.bytepluses.com/record/record/push.hystreaming.com-609/live/5008154/1796914896_1796915338.m3u8
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/81db7feeeafd9f0b601bcec8b2a4ba5f.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Dallas Mavericks VS Portland Trail Blazers [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://play.hystreamer.com/live/5010897_F5hd01.m3u8?expire=1796967809&sign=7e8904b7c3e662f844206266caae531a&authkey=cGMsNTM=
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-12-08/8b502445d9c1cb504d38d4283edb4cee.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Milwaukee Bucks VS Toronto Raptors [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://play.hystreamer.com/live/5010454_F5hd01.m3u8?expire=1796968655&sign=d2c45d53990e7d00cce503b4105595d3&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-01-17/005499ea6c65b7e346216115f5a7cc6f.webp?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Cruz Azul VS Club Deportivo Guadalajara [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://play.hystreamer.com/live/5010871_F5hd01.m3u8?expire=1796967434&sign=1a14ce2d29523c41ceeac829f9cac0a3&authkey=cGMsNTM=
-#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-1-4674453-screenshot-10-19-59-1493x840.jpg",Sporting FC VS CS Cartagines [tes vip] [09:47 11-12-2026 WIB]
+#EXTINF:-1 group-title="Basket [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-12-22/d2fcb1f655e7d551fa7112efa41eb1ac.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Orlando Magic VS Chicago Bulls [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bf.shandongjncz.com/live/sd-1-4674453_hd01.m3u8?txSecret=3f3989d7884dda3aeade4e12c94c398a&txTime=6b1b584c
-#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-07-20/1649497c06ec16dd4efa51362c487757.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Phoenix Suns VS Oklahoma City Thunder [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://play.hystreamer.com/live/5011033_F5hd01.m3u8?expire=1796969787&sign=967a4bbcaf23622fc87d8f07a2e0d5d5&authkey=cGMsNTM=
+https://play.hystreamer.com/live/5010444_F5hd01.m3u8?expire=1796967560&sign=435fd022c657566420185b38d2c5c323&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-11-11/7da7341ced9921c7e3cf045091e0338f.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Bayer 04 Leverkusen VS Besiktas JK [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
@@ -53,34 +65,22 @@ https://play.hystreamer.com/live/5007611_F5hd01.m3u8?expire=1796952386&sign=1d73
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://play.hystreamer.com/live/5008079_F5hd01.m3u8?expire=1796951417&sign=6a0f64f12c365d472f0be18a94ac9296&authkey=cGMsNTM=
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-11/sd-2-3953598-screenshot-10-17-46-1493x840.jpg",Howard Bison VS Loyola-Chicago [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bf.shandongjncz.com/live/sd-2-3953598_hd01.m3u8?txSecret=c61e032c6e7c29def9f2101599ce1361&txTime=6b1b5860
-#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-09-10/d43a3e301fa0d2c8c99686d81b91b53f.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Bournemouth AFC VS FC Viktoria Plzeň [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://play.hystreamer.com/live/5006865_F5hd01.m3u8?expire=1796952188&sign=7966693399205362ef2593b498ca998f&authkey=cGMsNTM=
-#EXTINF:-1 group-title="Basket [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-12-22/d2fcb1f655e7d551fa7112efa41eb1ac.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Orlando Magic VS Chicago Bulls [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://play.hystreamer.com/live/5010444_F5hd01.m3u8?expire=1796967560&sign=435fd022c657566420185b38d2c5c323&authkey=cGMsNTM=
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-12-08/8b502445d9c1cb504d38d4283edb4cee.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Milwaukee Bucks VS Toronto Raptors [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://play.hystreamer.com/live/5010454_F5hd01.m3u8?expire=1796968655&sign=d2c45d53990e7d00cce503b4105595d3&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-12-06/8cbc29356924f2ade1a874bc6b2d0a25.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Grand Prix [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://play.hystreamer.com/live/5005878_F5hd01.m3u8?expire=1796582490&sign=f57ee0b9c9513a96ac890bc1864e919f&authkey=cGMsNTM=
-#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-12-20/a994de870be4ba3fd154d7965852c588.webp?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Rayong FC VS Sukhothai FC [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://play.hystreamer.com/live/5007266_F5hd01.m3u8?expire=1796406516&sign=f5c918d21c060d989a8f451b7024b2a8&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/097a56bd1b296368047cab419b315291.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Suwon KT Sonicboom VS Ulsan Mobis Phoebus [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://play.hystreamer.com/live/5007419_F5hd01.m3u8?expire=1796396123&sign=b60b52280f46a31f28c26024df3969b0&authkey=cGMsNTM=
+#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-09-10/d43a3e301fa0d2c8c99686d81b91b53f.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Bournemouth AFC VS FC Viktoria Plzeň [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://play.hystreamer.com/live/5006865_F5hd01.m3u8?expire=1796952188&sign=7966693399205362ef2593b498ca998f&authkey=cGMsNTM=
+#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-12-20/a994de870be4ba3fd154d7965852c588.webp?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Rayong FC VS Sukhothai FC [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://play.hystreamer.com/live/5007266_F5hd01.m3u8?expire=1796406516&sign=f5c918d21c060d989a8f451b7024b2a8&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/2025-11-16/6d3859569c66e86ce4492084db63c6aa.webp?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Juventus VS Sassuolo [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
@@ -121,10 +121,6 @@ https://bfff1.hystreamer.com/live/5005885_F5hd01.m3u8?expire=1791977393&sign=fb5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bfff1.hystreamer.com/live/5005882_F5hd01.m3u8?expire=1791976439&sign=fe85c9c62601c33a93f8e6fadf872f06&authkey=cGMsNTM=
-#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/81db7feeeafd9f0b601bcec8b2a4ba5f.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Deren FC VS Khaan Khuns-Erchim FC [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bfff1.hystreamer.com/live/5007303_F5hd01.m3u8?expire=1791974640&sign=539febe2988c76aab2e746408c49e17f&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/7a1283702cf0cdefbef20dd3976fa888.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Arsenal VS LOSC Lille [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
@@ -141,6 +137,10 @@ https://bfff1.hystreamer.com/live/5007423_F5hd01.m3u8?expire=1791938726&sign=bcb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bfff1.hystreamer.com/live/5007582_F5hd01.m3u8?expire=1791936572&sign=a47dfe62e211c325f39bee70b794d3c4&authkey=cGMsNTM=
+#EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/81db7feeeafd9f0b601bcec8b2a4ba5f.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Deren FC VS Khaan Khuns-Erchim FC [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://bfff1.hystreamer.com/live/5007303_F5hd01.m3u8?expire=1791974640&sign=539febe2988c76aab2e746408c49e17f&authkey=cGMsNTM=
 #EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-06-23/f3b5cef7b2b05f5dce8acfab0d7ad018.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Galatasaray VS FC Barcelona [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
@@ -165,14 +165,14 @@ https://bfff1.hystreamer.com/live/5008292_F5hd01.m3u8?expire=1787461885&sign=453
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-1-4590564_hd01.m3u8?txSecret=e6e96b787ef0991e9038db6ef6ff7e03&txTime=6a89fef4
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4583508-screenshot-04-21-48-1493x840.jpg",Bodrum FK VS Muglaspor [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bf.shandongjncz.com/live/sd-1-4583508_hd01.m3u8?txSecret=20b25e3b8663999e77ad3bc41d66be21&txTime=6a89f7d6
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4583506-screenshot-04-22-09-1493x840.jpg",Antalyaspor VS Pendikspor [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-1-4583506_hd01.m3u8?txSecret=1427fa5b7356425059754cebc8c5f63f&txTime=6a89f7e7
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4583508-screenshot-04-21-48-1493x840.jpg",Bodrum FK VS Muglaspor [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://bf.shandongjncz.com/live/sd-1-4583508_hd01.m3u8?txSecret=20b25e3b8663999e77ad3bc41d66be21&txTime=6a89f7d6
 #EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4567530-screenshot-04-22-12-1493x840.jpg",FC Dinamo 1948 VS FC Universitatea Cluj [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
@@ -201,19 +201,19 @@ https://bf.shandongjncz.com/live/sd-1-4471360_hd01.m3u8?txSecret=1ec34118660e9b0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-1-4471359_hd01.m3u8?txSecret=528a14dca748b8de545e095016813f51&txTime=6a89f821
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4550849-screenshot-04-19-34-1493x840.jpg",Almagro VS Colegiales [tes vip] [09:47 11-12-2026 WIB]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bf.shandongjncz.com/live/sd-1-4550849_hd01.m3u8?txSecret=f65d91dbfc141b48eb0a93e899f220c3&txTime=6a89f9cb
 #EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4471355-screenshot-04-21-05-1493x840.jpg",Defensores de Belgrano VS Almirante Brown [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bf.shandongjncz.com/live/sd-1-4471355_hd01.m3u8?txSecret=6c6c2aca516bca0b41c3be89947affaf&txTime=6a89f82e
-#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/5e5f01eee209de3c692206ff6be01e07.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",OGC Nice VS Lorient [tes vip] [09:47 11-12-2026 WIB]
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-08-23/sd-1-4550849-screenshot-04-19-34-1493x840.jpg",Almagro VS Colegiales [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://bfff1.hystreamer.com/live/5008290_F5hd01.m3u8?expire=1787441703&sign=e9906b459c040c30762fa264837da4fa&authkey=cGMsNTM=
+https://bf.shandongjncz.com/live/sd-1-4550849_hd01.m3u8?txSecret=f65d91dbfc141b48eb0a93e899f220c3&txTime=6a89f9cb
 #EXTINF:-1 group-title="Sepak Bola [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-07-26/62c2c895a07d8f94f673da01e25f9b6e.jpg?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",Borussia Dortmund VS FC Bayern Munich [tes vip] [09:47 11-12-2026 WIB]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://bfff1.hystreamer.com/live/5008289_F5hd01.m3u8?expire=1787441079&sign=8a0dd6040d5c3dd125f84835a6182dd4&authkey=cGMsNTM=
+#EXTINF:-1 group-title="Lainnya [tes vip]" tvg-logo="https://jalacos.kmjianli.cn/syscm/2025-12-23/5e5f01eee209de3c692206ff6be01e07.png?imageMogr2/format/webp|imageMogr2/thumbnail/854x480",OGC Nice VS Lorient [tes vip] [09:47 11-12-2026 WIB]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
+https://bfff1.hystreamer.com/live/5008290_F5hd01.m3u8?expire=1787441703&sign=e9906b459c040c30762fa264837da4fa&authkey=cGMsNTM=
