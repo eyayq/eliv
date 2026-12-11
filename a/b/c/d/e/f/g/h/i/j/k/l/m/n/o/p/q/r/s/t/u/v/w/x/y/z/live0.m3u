@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 08:35:20 WIB 11-12-2026
-# 🔄 Total Channels: 894
+# ⏰ Latest Updated: 08:37:07 WIB 11-12-2026
+# 🔄 Total Channels: 880
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:35:20 WIB 11-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:37:07 WIB 11-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4LrquJDxmTTNjZWKL4kLUgd3bO8dK53NyheomofFlrQ&s=10" group-title="LIVE EVENT",14:00 WIB MNCTV Sport Asean U16 Girl'S Futsal Championship 2026 | MNCTV | Gvision TV
@@ -53,57 +53,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c3b159f13e02f418a94b826ab7c1777a:713b7e644cfc2cc25debf2d34363c0bb
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",09:10 WIB Australia vs New Zealand | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=82f9b429be61ffa503f454003d8d4324:2ddd8e55409b57d91d2cf59748fe203c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",09:10 WIB Australia vs New Zealand | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=82f9b429be61ffa503f454003d8d4324:2ddd8e55409b57d91d2cf59748fe203c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",09:10 WIB Australia vs New Zealand | Cricket | TEN SPORTS HD | Gvision TV
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8f00e710fad0a7768f222d39e3b0daf:75db73a6b63151b8096c16139371a201
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8f00e710fad0a7768f222d39e3b0daf:75db73a6b63151b8096c16139371a201
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | SKY CRICKET - AQ | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | A SPORTS HD | Gvision TV
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | SonyLiv Prime - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3f702778326237adc8b7d60d954a3880:d060eaad8540495db84efad2b92b02a8
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzgd0fhtge/out/v1/0f3f1b38a97c429e8b74f75eeca263e3/cenc.mpd
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | STARZPLAY - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | WILLOW- ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=686a75de44dfbd6d8b7d5b4e9f4ad4d5:7887e700ce88c7c1892306126e963421
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q8vcojus01/out/v1/2d41d3343cc14b5ab5b3b6bae5458dd7/cenc.mpd
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | SonyLiv | Gvision TV
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797006304~acl=/*~id=13085800564217082804690701018041~hmac=f6ce072ccbc06a099789cdb051d29734167d354dac14c610081667f852070dd5
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | TEN CRICKET HD | Gvision TV
-https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="Live Event: Badminton",BWF World Tour Finals 2026 | Court 1 | HUYA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://m.huya.com/
@@ -114,7 +63,7 @@ http://gvisiontv2.channell.my.id/chx/tch/huya.php/.flv?id=30805928
 #EXTVLCOPT:http-referrer=http://m.huya.com/
 #EXTVLCOPT:http-origin=http://m.huya.com
 http://gvisiontv2.channell.my.id/chx/tch/huya.php/.flv?id=30805929
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",14:00 WIB WS Wanderers W vs Newcastle W | Australia A-League | FAWA | Gvision TV
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",15:00 WIB WS Wanderers W vs Newcastle W | Australia A-League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/QAQAQA.m3u8
@@ -122,14 +71,10 @@ http://193.47.62.59/hls/QAQAQA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/A333Q.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="Live Event: Fawa",08:00 WIB Boxing : Diaz vs Chaves | Boxing | Server 1 | FAWA | Gvision TV
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 15:40 WIB Adelaide United vs Macarthur FC | Australia A-League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/dddd.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="Live Event: Fawa",08:00 WIB Boxing : Diaz vs Chaves | Boxing | Server 2 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://temp.formaturamaxi.com.br/ppv2.m3u8
+http://193.47.62.59/hls/QAQAQAA.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80" group-title="Live Event: ColaTV",15:00 WIB WS Wanderers Nu vs Newcastle Nu | ColaTV | Gvision TV
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6dff2291fe2e822de2e8068a182c4759.jpg!w80" group-title="Live Event: ColaTV",15:30 WIB Preston Lions vs South Melbourne | ColaTV | Gvision TV
