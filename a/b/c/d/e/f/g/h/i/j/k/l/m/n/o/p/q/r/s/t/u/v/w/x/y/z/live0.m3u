@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 15:55:32 WIB 11-12-2026
-# 🔄 Total Channels: 895
+# ⏰ Latest Updated: 15:57:13 WIB 11-12-2026
+# 🔄 Total Channels: 891
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:55:32 WIB 11-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:57:13 WIB 11-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",21:50 WIB Al Kholood vs Al Hilal | Saudi Premier League | FAWA | Gvision TV
@@ -69,21 +69,6 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mp
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8f00e710fad0a7768f222d39e3b0daf:75db73a6b63151b8096c16139371a201
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8f00e710fad0a7768f222d39e3b0daf:75db73a6b63151b8096c16139371a201
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | SKY CRICKET - AQ | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | A SPORTS HD | Gvision TV
-https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/269199/image" group-title="Live Event: CFY",21:50 WIB Al-Kholood vs Al-Hilal | Football | DAZN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
