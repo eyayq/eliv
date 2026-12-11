@@ -1,6 +1,12 @@
 #EXTM3U
+#EXTINF:0,tvg-name="Cruz Azul vs Club Deportivo Guadalajara - Mexico Liga MX [LIVE] (0-0) 09:00 WIB 11-12-2026" tvg-logo="https://img.thesports.com/football/team/2addd50487c8f61276d5fff8714f6a5c.png" group-title="live camelia vip [tes]",Cruz Azul vs Club Deportivo Guadalajara - Mexico Liga MX [LIVE] (0-0) 09:00 WIB 11-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjomaKvXzR8FrYeT.m3u8?txSecret=a131cf6e767f2fdb0f6e505e92330300&txTime=6B1B5D28&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
 #EXTINF:0,tvg-name="Sporting FC vs CS Cartagines - Costa Rica Primera Division [LIVE] (0-0) 09:00 WIB 11-12-2026" tvg-logo="https://img.thesports.com/football/team/168fd080867baf21c901a7eafd92ad41.png" group-title="live camelia vip [tes]",Sporting FC vs CS Cartagines - Costa Rica Primera Division [LIVE] (0-0) 09:00 WIB 11-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjot45nVxvBuZQWs.m3u8?txSecret=cea64a3c471de2061354b7ff0c1078a3&txTime=6B1B5CBA&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjot45nVxvBuZQWs.m3u8?txSecret=a2953bf7455ef7c6e974ac7eca8c1701&txTime=6B1B5D28&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
