@@ -1,51 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Los Angeles Lakers vs Utah Jazz [11 Dec 2026 10:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100666_2.m3u8?auth_key=1797054354-0-0-0888089cd3e1e80de326c510694a7c90
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Los Angeles Lakers vs Utah Jazz [svr2] [11 Dec 2026 10:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100666_2.flv?auth_key=1797054354-0-0-c7945c12d26b44a343b11895c0a3a97a
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Los Angeles Lakers vs Utah Jazz [11 Dec 2026 10:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100666_1.m3u8?auth_key=1797054354-0-0-c0eb65b77a816df28d34f7435e200664
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Los Angeles Lakers vs Utah Jazz [svr2] [11 Dec 2026 10:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100666_1.flv?auth_key=1797054354-0-0-17ece377ef35e8ed67764540b6664372
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Clippers vs Houston Rockets [11 Dec 2026 10:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_2.m3u8?auth_key=1797054474-0-0-ee0225905a66e1d97f65c5955f962e4f
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_2.m3u8?auth_key=1797054674-0-0-12f2641ac266145d9e26ae42e738c7ce
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Clippers vs Houston Rockets [svr2] [11 Dec 2026 10:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_2.flv?auth_key=1797054474-0-0-96f96ab39a0f1614f8f9ea6913b2cdb5
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_2.flv?auth_key=1797054674-0-0-32f711526428c89d37b7e9d57e02b76e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Clippers vs Houston Rockets [11 Dec 2026 10:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_1.m3u8?auth_key=1797054474-0-0-65bc7c0785746d6bc8178dbeead8e7ad
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_1.m3u8?auth_key=1797054674-0-0-70b0929fb090da96932394af56358975
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Clippers vs Houston Rockets [svr2] [11 Dec 2026 10:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_1.flv?auth_key=1797054474-0-0-403b355a79b02e5b06af3e9756c54297
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6100662_1.flv?auth_key=1797054674-0-0-eb1f1c1b3ea574a35a72730c560523f0
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Juggernauts vs Outriders [11 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6157752_1.m3u8?auth_key=1797054474-0-0-4e197b7b2016d919318b28e32da1402e
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6157752_1.m3u8?auth_key=1797054674-0-0-1a3472f4d30ea08b419041d8efd5d32e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Juggernauts vs Outriders [svr2] [11 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6157752_1.flv?auth_key=1797054474-0-0-0133a295758d7c76ac82a5bf55496628
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6157752_1.flv?auth_key=1797054674-0-0-a62313646399a6f51bb7fab0314fda21
