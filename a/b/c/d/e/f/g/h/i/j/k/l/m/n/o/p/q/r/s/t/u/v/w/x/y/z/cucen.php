@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [19.39 WIB 11/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [19.41 WIB 11/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1633956" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[LIVE 18:00 WIB 11/12/26] Nam Dinh vs Song Lam Nghe An",[LIVE 18:00 WIB 11/12/26] Nam Dinh vs Song Lam Nghe An (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -21,72 +21,72 @@ https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593715" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[LIVE 17:45 WIB 11/12/26] Perth Glory vs Melbourne City",[LIVE 17:45 WIB 11/12/26] Perth Glory vs Melbourne City (HD1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1593715" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[LIVE 17:45 WIB 11/12/26] Perth Glory vs Melbourne City",[LIVE 17:45 WIB 11/12/26] Perth Glory vs Melbourne City (HD2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1601171" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 0j 20m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC",[UPCOMING 0j 20m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC (HD1)
+#EXTINF:-1 tvg-id="1601171" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 0j 18m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC",[UPCOMING 0j 18m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1601171" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 0j 20m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC",[UPCOMING 0j 20m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC (HD2)
+#EXTINF:-1 tvg-id="1601171" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 0j 18m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC",[UPCOMING 0j 18m 20:00 WIB 11/12/26] Terengganu vs Kelantan Red Warrior FC (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1603103" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 2j 10m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC",[UPCOMING 2j 10m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC (HD1)
+#EXTINF:-1 tvg-id="1603103" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 2j 8m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC",[UPCOMING 2j 8m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1603103" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 2j 10m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC",[UPCOMING 2j 10m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC (HD2)
+#EXTINF:-1 tvg-id="1603103" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 2j 8m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC",[UPCOMING 2j 8m 21:50 WIB 11/12/26] Al Kholood vs Al-Hilal Saudi FC (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628072" tvg-logo="https://media.chuoichientv.net/media/20251115_120027_905e137e.png" group-title="[UPCOMING 3j 20m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba",[UPCOMING 3j 20m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba (HD1)
+#EXTINF:-1 tvg-id="1628072" tvg-logo="https://media.chuoichientv.net/media/20251115_120027_905e137e.png" group-title="[UPCOMING 3j 18m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba",[UPCOMING 3j 18m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1628072" tvg-logo="https://media.chuoichientv.net/media/20251115_120027_905e137e.png" group-title="[UPCOMING 3j 20m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba",[UPCOMING 3j 20m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba (HD2)
+#EXTINF:-1 tvg-id="1628072" tvg-logo="https://media.chuoichientv.net/media/20251115_120027_905e137e.png" group-title="[UPCOMING 3j 18m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba",[UPCOMING 3j 18m 23:00 WIB 11/12/26] Al-Karma vs Al Talaba (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1603102" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 50m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah",[UPCOMING 4j 50m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah (HD1)
+#EXTINF:-1 tvg-id="1603102" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 48m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah",[UPCOMING 4j 48m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1603102" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 50m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah",[UPCOMING 4j 50m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah (HD2)
+#EXTINF:-1 tvg-id="1603102" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 48m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah",[UPCOMING 4j 48m 00:30 WIB 12/12/26] Al-Ittihad FC vs Al-Ahli Jeddah (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1550236" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 7j 5m 02:45 WIB 12/12/26] Udinese vs Frosinone",[UPCOMING 7j 5m 02:45 WIB 12/12/26] Udinese vs Frosinone (HD1)
+#EXTINF:-1 tvg-id="1575253" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 6j 48m 02:30 WIB 12/12/26] Hamburger SV vs FC Schalke 04",[UPCOMING 6j 48m 02:30 WIB 12/12/26] Hamburger SV vs FC Schalke 04 (HD1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
+#EXTINF:-1 tvg-id="1575253" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 6j 48m 02:30 WIB 12/12/26] Hamburger SV vs FC Schalke 04",[UPCOMING 6j 48m 02:30 WIB 12/12/26] Hamburger SV vs FC Schalke 04 (HD2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
+#EXTINF:-1 tvg-id="1550236" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 7j 3m 02:45 WIB 12/12/26] Udinese vs Frosinone",[UPCOMING 7j 3m 02:45 WIB 12/12/26] Udinese vs Frosinone (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1550236" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 7j 5m 02:45 WIB 12/12/26] Udinese vs Frosinone",[UPCOMING 7j 5m 02:45 WIB 12/12/26] Udinese vs Frosinone (HD2)
+#EXTINF:-1 tvg-id="1550236" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 7j 3m 02:45 WIB 12/12/26] Udinese vs Frosinone",[UPCOMING 7j 3m 02:45 WIB 12/12/26] Udinese vs Frosinone (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="997746" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 12j 20m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America",[UPCOMING 12j 20m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America (HD1)
+#EXTINF:-1 tvg-id="997746" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 12j 18m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America",[UPCOMING 12j 18m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="997746" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 12j 20m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America",[UPCOMING 12j 20m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America (HD2)
+#EXTINF:-1 tvg-id="997746" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 12j 18m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America",[UPCOMING 12j 18m 08:00 WIB 12/12/26] Pumas UNAM W vs Club America (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
