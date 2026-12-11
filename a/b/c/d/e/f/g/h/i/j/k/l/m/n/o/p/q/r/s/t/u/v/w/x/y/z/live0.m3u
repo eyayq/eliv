@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 08:02:59 WIB 11-12-2026
-# 🔄 Total Channels: 887
+# ⏰ Latest Updated: 08:04:44 WIB 11-12-2026
+# 🔄 Total Channels: 891
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:02:59 WIB 11-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:04:44 WIB 11-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4LrquJDxmTTNjZWKL4kLUgd3bO8dK53NyheomofFlrQ&s=10" group-title="LIVE EVENT",14:00 WIB MNCTV Sport Asean U16 Girl'S Futsal Championship 2026 | MNCTV | Gvision TV
@@ -53,6 +53,21 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oetrttj7fb/out/v1/242fdaaa5e0446f8aef44a7c7d9bf040/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",09:10 WIB Australia vs New Zealand | Cricket | TEN SPORTS HD | Gvision TV
 https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | WILLOW - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8f00e710fad0a7768f222d39e3b0daf:75db73a6b63151b8096c16139371a201
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | WILLOW - ALT | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8f00e710fad0a7768f222d39e3b0daf:75db73a6b63151b8096c16139371a201
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d4mpplnoph/out/v1/3aab2bab091c4d43969d597eb7f21619/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | SKY CRICKET - AQ | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",15:00 WIB South Africa Women vs India Women | Cricket | A SPORTS HD | Gvision TV
+https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&amp;s=10" group-title="Live Event: CFY",12:00 WIB Women U19 Asia Cup | Cricket | WILLOW - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
