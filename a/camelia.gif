@@ -1,84 +1,72 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Al Ittihad vs Al Ahli - Saudi Pro League [FT] (1-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="live camelia vip [tes]",Al Ittihad vs Al Ahli - Saudi Pro League [FT] (1-1) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarmCipESZ1vE3vX_md.m3u8?txSecret=5aa631c1f9b7087001a4e395964a7876&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="1. FC Magdeburg vs 1. FC Nürnberg - German Bundesliga 2 [FT] (1-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/e4dba0e2b72f3f545ece098b91b811a1.png" group-title="live camelia vip [tes]",1. FC Magdeburg vs 1. FC Nürnberg - German Bundesliga 2 [FT] (1-1) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaDjhkTcTuWjeAb.m3u8?txSecret=847d1711fc27f14a5c1e0d1c470a90f7&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="First Vienna FC 1894 vs SK Rapid II - Austrian 2.Liga [FT] (2-0) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0636fa6adc628b663bad30b92e1aa319.png" group-title="live camelia vip [tes]",First Vienna FC 1894 vs SK Rapid II - Austrian 2.Liga [FT] (2-0) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaZDEeNLcwycNwR.m3u8?txSecret=ba52a7b9610e604563b570b2600cd124&txTime=6B1C4F50&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Arminia Bielefeld vs 1. FC Kaiserslautern - German Bundesliga 2 [FT] (2-2) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/8739d9ef9a67d757cc8ef67d12c58f62.png" group-title="live camelia vip [tes]",Arminia Bielefeld vs 1. FC Kaiserslautern - German Bundesliga 2 [FT] (2-2) 00:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaDjhaZx3kJ7T8b.m3u8?txSecret=4281dfa5df66fe694d945c2beaaab1a3&txTime=6B1C4F50&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweaDjhaZx3kJ7T8b.m3u8?txSecret=a54f5cc5b8906b59828b0cfe84366c6a&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Al Ittihad vs Al Ahli - Saudi Pro League [FT] (1-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="live camelia vip [tes]",Al Ittihad vs Al Ahli - Saudi Pro League [FT] (1-1) 00:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarmCipESZ1vE3vX_md.m3u8?txSecret=ecb8b49791c4acaa69af3cbf4e8897c0&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="FC Viktoria Köln vs Fortuna Dusseldorf - German 3.Liga [FT] (1-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/9e421f7303c803d3c69440526ebe92a7.png" group-title="live camelia vip [tes]",FC Viktoria Köln vs Fortuna Dusseldorf - German 3.Liga [FT] (1-0) 01:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6kadMA7zJjE8to.m3u8?txSecret=526625e0eb0061eda2df495f69c8c7f6&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6kadMA7zJjE8to.m3u8?txSecret=6d675c7433870a1a6c5f8db9947e6149&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="SC Austria Lustenau vs TSV Hartberg - Austrian Bundesliga [UPC] (0-3) 01:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/12c180baf632b3936c187f6ceee5f2b0.png" group-title="live camelia vip [tes]",SC Austria Lustenau vs TSV Hartberg - Austrian Bundesliga [UPC] (0-3) 01:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaAQGur8ipckFZ1.m3u8?txSecret=e58131deb5b52a7e87700196a13b5347&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="FC Nantes vs FC Annecy - French Ligue 2 [LIVE] (0-1) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/3e8ecd181a512ff663ff60ec85c8bed1.png" group-title="live camelia vip [tes]",FC Nantes vs FC Annecy - French Ligue 2 [LIVE] (0-1) 02:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPKUcgJFwjYb.m3u8?txSecret=584f4b492229ee93fb83fd29193f05d2&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweaAQGur8ipckFZ1.m3u8?txSecret=024d6f58aadbd22f223fda7e32283468&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Stade Lavallois MFC vs USL Dunkerque - French Ligue 2 [LIVE] (2-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/f4a20fb2ff268799ad07c8593295231c.png" group-title="live camelia vip [tes]",Stade Lavallois MFC vs USL Dunkerque - French Ligue 2 [LIVE] (2-0) 02:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPKHdGwrp9n7.m3u8?txSecret=576d5a44e56103e98eafbe91d97cf896&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Tottenham Hotspur Women vs Charlton Women - English FA Women's Super League [LIVE] (1-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/d10be5a20040a05a05fc02c0cbdaa1ac.png" group-title="live camelia vip [tes]",Tottenham Hotspur Women vs Charlton Women - English FA Women's Super League [LIVE] (1-0) 02:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiZaLva7Fs9n2QGf.m3u8?txSecret=3d59e546baaab94c9ed2ee4ac4dba10d&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPKHdGwrp9n7.m3u8?txSecret=b61d4e88d37bd5948a2394058679bd78&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Nancy vs Clermont - French Ligue 2 [LIVE] (0-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/bc6a3878c6c35a50764da297004493e1.png" group-title="live camelia vip [tes]",Nancy vs Clermont - French Ligue 2 [LIVE] (0-0) 02:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPKN2EgpTz5u.m3u8?txSecret=463ef8bbd2f4cfa3012c5b44bb29c1c2&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Boulogne vs Rodez Aveyron - French Ligue 2 [LIVE] (1-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/2c61be832465c05fe591b927e063c83f.png" group-title="live camelia vip [tes]",Boulogne vs Rodez Aveyron - French Ligue 2 [LIVE] (1-0) 02:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPKDEKCuAKUK.m3u8?txSecret=18a7518b977357804419c12af08a71ab&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Excelsior Virton vs RFC de Liege - Belgian Challenger Pro League [LIVE] (0-1) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/cfba4d239f7af4effb10559bde751de2.png" group-title="live camelia vip [tes]",Excelsior Virton vs RFC de Liege - Belgian Challenger Pro League [LIVE] (0-1) 02:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwea3tH5tuxwHKBM1.m3u8?txSecret=963a54beb0fa7fd3703016520c4457d4&txTime=6B1C4F4F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Guingamp vs Dijon - French Ligue 2 [LIVE] (0-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/75077c06dbb1232255b1c6c66e34e64f.png" group-title="live camelia vip [tes]",Guingamp vs Dijon - French Ligue 2 [LIVE] (0-0) 02:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPKKpkpLe4w1.m3u8?txSecret=8d29ab8b01851b330061702e05b491b0&txTime=6B1C4F50&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPKN2EgpTz5u.m3u8?txSecret=8134bc96c895bac1c33d9cce05bae590&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Everton FC Women vs Arsenal Women - English FA Women's Super League [LIVE] (0-1) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/6550678bf94ca14194fe646fa9a18ee0.png" group-title="live camelia vip [tes]",Everton FC Women vs Arsenal Women - English FA Women's Super League [LIVE] (0-1) 02:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiZaLvZzfRYLYeoy.m3u8?txSecret=e52d4987ba0f70128e43f2914ad7ba7b&txTime=6B1C4F50&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiZaLvZzfRYLYeoy.m3u8?txSecret=2792fd320101acbbb9f629df913179a4&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Tottenham Hotspur Women vs Charlton Women - English FA Women's Super League [LIVE] (1-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/d10be5a20040a05a05fc02c0cbdaa1ac.png" group-title="live camelia vip [tes]",Tottenham Hotspur Women vs Charlton Women - English FA Women's Super League [LIVE] (1-0) 02:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxiZaLva7Fs9n2QGf.m3u8?txSecret=a05931c1678128fdd2bae0eb9e1ad02d&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Boulogne vs Rodez Aveyron - French Ligue 2 [LIVE] (1-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/2c61be832465c05fe591b927e063c83f.png" group-title="live camelia vip [tes]",Boulogne vs Rodez Aveyron - French Ligue 2 [LIVE] (1-0) 02:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPKDEKCuAKUK.m3u8?txSecret=5009b69a2fefc4cd545b9443fa2d91bd&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Guingamp vs Dijon - French Ligue 2 [LIVE] (0-0) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/75077c06dbb1232255b1c6c66e34e64f.png" group-title="live camelia vip [tes]",Guingamp vs Dijon - French Ligue 2 [LIVE] (0-0) 02:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPKKpkpLe4w1.m3u8?txSecret=f3e514f7cbba196d62b685bd2f228390&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Nantes vs FC Annecy - French Ligue 2 [LIVE] (1-1) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/3e8ecd181a512ff663ff60ec85c8bed1.png" group-title="live camelia vip [tes]",FC Nantes vs FC Annecy - French Ligue 2 [LIVE] (1-1) 02:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPKUcgJFwjYb.m3u8?txSecret=ce22cf146fac15e48363aff736085047&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Excelsior Virton vs RFC de Liege - Belgian Challenger Pro League [LIVE] (0-1) 02:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/cfba4d239f7af4effb10559bde751de2.png" group-title="live camelia vip [tes]",Excelsior Virton vs RFC de Liege - Belgian Challenger Pro League [LIVE] (0-1) 02:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwea3tH5tuxwHKBM1.m3u8?txSecret=91cad539aa4345f87fcb477ee70bdc9b&txTime=6B1C4FBD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
