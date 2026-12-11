@@ -1,84 +1,72 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Wisla Plock vs Rakow Czestochowa - PKO Bank Polski EKSTRAKLASA [FT] (1-2) 00:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/fe2e0149c2ee47aee1338f2b152e2962.png" group-title="live camelia vip [tes]",Wisla Plock vs Rakow Czestochowa - PKO Bank Polski EKSTRAKLASA [FT] (1-2) 00:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdqMRpkpXQ3Z1E2s.m3u8?txSecret=b6f16c5fae3c199f31485ff76245d94f&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Corum FK vs Amedspor - Turkish Super League [FT] (0-4) 00:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0f2a369af39d8b5f8de389cca2a217ad.png" group-title="live camelia vip [tes]",Corum FK vs Amedspor - Turkish Super League [FT] (0-4) 00:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6hHQUXzcvy8k6T.m3u8?txSecret=cfbe87921a0e001323c7764855057fd5&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Antalyaspor vs Manisa Futbol Kulübü - Turkish First League [FT] (2-1) 00:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/5f8b2ea5af09dc3f9de834892bb20ce9.png" group-title="live camelia vip [tes]",Antalyaspor vs Manisa Futbol Kulübü - Turkish First League [FT] (2-1) 00:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6aoe7KD9xwePou.m3u8?txSecret=b2ae0a6123ac1f99d53f0abadecbc5de&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="1. FC Magdeburg vs 1. FC Nürnberg - German Bundesliga 2 [FT] (0-0) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/e4dba0e2b72f3f545ece098b91b811a1.png" group-title="live camelia vip [tes]",1. FC Magdeburg vs 1. FC Nürnberg - German Bundesliga 2 [FT] (0-0) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaDjhkTcTuWjeAb.m3u8?txSecret=8b1e7b3b19a812ce4a0636719657ccd3&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Admira Wacker vs FAC WIEN - Austrian 2.Liga [FT] (1-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/17f25472211b78b396faf8c420e7ea8c.png" group-title="live camelia vip [tes]",Admira Wacker vs FAC WIEN - Austrian 2.Liga [FT] (1-1) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaZDFeaNhnta2YX.m3u8?txSecret=634457dbae282abfbd2c908b7c8d72bf&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Arminia Bielefeld vs 1. FC Kaiserslautern - German Bundesliga 2 [FT] (2-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/8739d9ef9a67d757cc8ef67d12c58f62.png" group-title="live camelia vip [tes]",Arminia Bielefeld vs 1. FC Kaiserslautern - German Bundesliga 2 [FT] (2-1) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaDjhaZx3kJ7T8b.m3u8?txSecret=bcb369dcbdda39bce364b15384b8f696&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Al Ittihad vs Al Ahli - Saudi Pro League [FT] (0-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="live camelia vip [tes]",Al Ittihad vs Al Ahli - Saudi Pro League [FT] (0-1) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarmCipESZ1vE3vX_md.m3u8?txSecret=de9c9a602821ffc4fa93232a8c035bbf&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="SKU Ertl Glas Amstetten vs Kapfenberg SV 1919 - Austrian 2.Liga [FT] (0-0) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/67ee4fb3a5f27fc67e64eb0e3854ca46.png" group-title="live camelia vip [tes]",SKU Ertl Glas Amstetten vs Kapfenberg SV 1919 - Austrian 2.Liga [FT] (0-0) 00:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaZDFUcKKtiJ1Cj.m3u8?txSecret=c44b26ec725a6dafab81e4ffc91c5653&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6aoe7KD9xwePou.m3u8?txSecret=ad889059753d790c2cd179b41c2bbbad&txTime=6B1C4930&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="First Vienna FC 1894 vs SK Rapid II - Austrian 2.Liga [FT] (0-0) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0636fa6adc628b663bad30b92e1aa319.png" group-title="live camelia vip [tes]",First Vienna FC 1894 vs SK Rapid II - Austrian 2.Liga [FT] (0-0) 00:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaZDEeNLcwycNwR.m3u8?txSecret=9a5840dd2116d77ecf58a011ccb86958&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweaZDEeNLcwycNwR.m3u8?txSecret=ea8a7f72536099b8a267e6a980fc41a4&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Al Ittihad vs Al Ahli - Saudi Pro League [FT] (0-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="live camelia vip [tes]",Al Ittihad vs Al Ahli - Saudi Pro League [FT] (0-1) 00:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarmCipESZ1vE3vX_md.m3u8?txSecret=a40676c042cf16528ba39640beb0a844&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Admira Wacker vs FAC WIEN - Austrian 2.Liga [FT] (1-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/17f25472211b78b396faf8c420e7ea8c.png" group-title="live camelia vip [tes]",Admira Wacker vs FAC WIEN - Austrian 2.Liga [FT] (1-1) 00:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaZDFeaNhnta2YX.m3u8?txSecret=5e5bdb8c4f1bac714318ce5cbaa6c4b0&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="SKU Ertl Glas Amstetten vs Kapfenberg SV 1919 - Austrian 2.Liga [FT] (0-0) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/67ee4fb3a5f27fc67e64eb0e3854ca46.png" group-title="live camelia vip [tes]",SKU Ertl Glas Amstetten vs Kapfenberg SV 1919 - Austrian 2.Liga [FT] (0-0) 00:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaZDFUcKKtiJ1Cj.m3u8?txSecret=beeb42d07896927cea398214f4f51df4&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Arminia Bielefeld vs 1. FC Kaiserslautern - German Bundesliga 2 [FT] (2-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/8739d9ef9a67d757cc8ef67d12c58f62.png" group-title="live camelia vip [tes]",Arminia Bielefeld vs 1. FC Kaiserslautern - German Bundesliga 2 [FT] (2-1) 00:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaDjhaZx3kJ7T8b.m3u8?txSecret=31e5f8985aede877b640b28bb35c78c5&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="1. FC Magdeburg vs 1. FC Nürnberg - German Bundesliga 2 [FT] (0-1) 00:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/e4dba0e2b72f3f545ece098b91b811a1.png" group-title="live camelia vip [tes]",1. FC Magdeburg vs 1. FC Nürnberg - German Bundesliga 2 [FT] (0-1) 00:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaDjhkTcTuWjeAb.m3u8?txSecret=99ba232c6548c18627586ee78675d64f&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="FC Viktoria Köln vs Fortuna Dusseldorf - German 3.Liga [UPC] (0-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/9e421f7303c803d3c69440526ebe92a7.png" group-title="live camelia vip [tes]",FC Viktoria Köln vs Fortuna Dusseldorf - German 3.Liga [UPC] (0-0) 01:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6kadMA7zJjE8to.m3u8?txSecret=94d3b8aab0b5361b1561c83ad64ac231&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="KACM Marrakech vs Maghrib Association Tetouan - The Botola Pro [UPC] (0-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/e6d014b447c5ebded36c1976fd866cb4.png" group-title="live camelia vip [tes]",KACM Marrakech vs Maghrib Association Tetouan - The Botola Pro [UPC] (0-0) 01:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxip1pHtBYSUMoVnF.m3u8?txSecret=ca1262e87ba1e60e7fbbbb609d249b97&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="FC Universitatea Cluj vs CFR Cluj - Romanian Super Liga [UPC] (1-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/74c37787bcf9656e1372913981f69859.png" group-title="live camelia vip [tes]",FC Universitatea Cluj vs CFR Cluj - Romanian Super Liga [UPC] (1-0) 01:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaAWBUYVxCLUPcs.m3u8?txSecret=c2806b9cb8cc682c72364fc03fd8604b&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6kadMA7zJjE8to.m3u8?txSecret=aa4815e8d141626b305884064128d508&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="CD Mafra vs Lusitano Evora - Portuguese Liga 3 [UPC] (1-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/cb77637e1d20cac74b83b0c567f8eb05.png" group-title="live camelia vip [tes]",CD Mafra vs Lusitano Evora - Portuguese Liga 3 [UPC] (1-0) 01:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZVvtHvFLaM6izj.m3u8?txSecret=8492b58984949c3affa3d6cc2e748ffb&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjZVvtHvFLaM6izj.m3u8?txSecret=99f5517c0735752e80f59e763250d57d&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="KACM Marrakech vs Maghrib Association Tetouan - The Botola Pro [UPC] (0-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/e6d014b447c5ebded36c1976fd866cb4.png" group-title="live camelia vip [tes]",KACM Marrakech vs Maghrib Association Tetouan - The Botola Pro [UPC] (0-0) 01:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxip1pHtBYSUMoVnF.m3u8?txSecret=4e67957369bd3fd896d41bc44712b98c&txTime=6B1C4930&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Universitatea Cluj vs CFR Cluj - Romanian Super Liga [UPC] (1-0) 01:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/74c37787bcf9656e1372913981f69859.png" group-title="live camelia vip [tes]",FC Universitatea Cluj vs CFR Cluj - Romanian Super Liga [UPC] (1-0) 01:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaAWBUYVxCLUPcs.m3u8?txSecret=1b842ccc161024bf4f8cc217267fb9be&txTime=6B1C4930&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="SC Austria Lustenau vs TSV Hartberg - Austrian Bundesliga [LIVE] (0-1) 01:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/12c180baf632b3936c187f6ceee5f2b0.png" group-title="live camelia vip [tes]",SC Austria Lustenau vs TSV Hartberg - Austrian Bundesliga [LIVE] (0-1) 01:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaAQGur8ipckFZ1.m3u8?txSecret=cfed66b7f678e84283f952d8521b72a1&txTime=6B1C48BB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweaAQGur8ipckFZ1.m3u8?txSecret=30f917306a36fc19fba6a5eeea882b28&txTime=6B1C492F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
