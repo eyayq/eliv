@@ -109,10 +109,15 @@ http://193.47.62.44/hls/OMMMA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/39f048a7-6626-4fe5-9892-c26955510eb5/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Boxing : Diaz vs Chaves",Boxing : Diaz vs Chaves - 01/12/2026 08:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Boxing : Diaz vs Chaves --- CH 1",Boxing : Diaz vs Chaves --- CH 1 - 01/12/2026 08:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.55/hls/dddd.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Boxing : Diaz vs Chaves --- CH 2",Boxing : Diaz vs Chaves --- CH 2 - 01/12/2026 08:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://temp.formaturamaxi.com.br/ppv2.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Milwaukee Bucks vs Toronto Raptors --- CH 1",Milwaukee Bucks vs Toronto Raptors --- CH 1 - 01/12/2026 08:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
