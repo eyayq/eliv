@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="Gil Vicente vs Sporting Lisbon" tvg-logo="https://www.flashscore.co.id/res/image/data/OlcT5cjl-ELQZn9Ad.png" group-title="live nobabeer [vip tes]",LIVE Gil Vicente vs Sporting Lisbon [Server 1] | Portugal Primeira Liga
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-1-4578272.m3u8?user_session_id=399964f24c53bf55cc57ce3912540a79&txTime=6b1dc382&edge_slice=true&txSecret=135fcd82ae5116008664058d558034b8&sub_m3u8=true
-#EXTINF:-1 tvg-id="28" tvg-name="Gil Vicente vs Sporting Lisbon" tvg-logo="https://www.flashscore.co.id/res/image/data/OlcT5cjl-ELQZn9Ad.png" group-title="live nobabeer [vip tes]",LIVE Gil Vicente vs Sporting Lisbon [Server 2] | Portugal Primeira Liga
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://kehu01.tyzb.dpdns.org/%E6%96%97%E7%90%83%E7%9B%B4%E6%92%AD/channel6.php?format=.m3u8&match_id=13960116&sport_id=1
 #EXTINF:-1 tvg-id="28" tvg-name="Delfin vs Tecnico U" tvg-logo="https://www.flashscore.com/res/image/data/viqa4vzB-xxqzsUai.png" group-title="live nobabeer [vip tes]",LIVE Delfin vs Tecnico U | Ecuador Liga Pro
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
