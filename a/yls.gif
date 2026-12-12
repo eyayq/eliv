@@ -40,6 +40,16 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096501_1.m3u8?auth_key=17971
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_6096501_1.flv?auth_key=1797132334-0-0-2f8258b50bec378e17d373462bc97df9
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Oregon State vs Lamar [12 Dec 2026 09:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963237_1.m3u8?auth_key=1797132514-0-0-f50fddfa45e1513f2151a256582e03ad
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Oregon State vs Lamar [svr2] [12 Dec 2026 09:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963237_1.flv?auth_key=1797132514-0-0-509ebc77e6bec5275dc6353c5e6b56b8
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201786cb09cf4a58059b6110387a4eed1a5.png" group-title="live yls [vip tes]",Basketball Himeji Egrets(w) vs BB Albirex Niigata Rabbits (W)(w) [12 Dec 2026 09:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
