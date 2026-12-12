@@ -63,7 +63,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -71,7 +71,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -79,7 +87,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -87,7 +103,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -95,7 +119,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -103,7 +135,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -111,7 +151,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,7 +167,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -127,7 +183,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] [HD] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,7 +199,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,7 +215,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,7 +231,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +247,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
-#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] | 13-12-2026 05:00 WIB
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Español] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Español] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] | Video 1 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] | Video 1 | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,6 +263,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1261aac02f8968c6186dab8dd54f171d:a7b40c33f65cd52bef77d178858770b9
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6kzehwjdt6/out/v1/81504d574812431797984ad0150e4ff5/cenc.mpd
+#EXTINF:-1 tvg-id="mma" tvg-name="Dash | LIVE | UFC 335: Fight Pass Prelims [Português] | Video 2 | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/mma.webp" group-title="MMA [vip tes]",Dash | LIVE | UFC 335: Fight Pass Prelims [Português] | Video 2 | 13-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62733698b0694caa1f208307b968cc27:829d61b26e059b49309adbcacd49df7f
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bsrskxsnmr/out/v1/d49d6f76653c45138d698df1b064b08d/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | ARGENTINA Liga Profesional Final: Rosario Central vs River Plate [HD] | 13-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | ARGENTINA Liga Profesional Final: Rosario Central vs River Plate [HD] | 13-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
