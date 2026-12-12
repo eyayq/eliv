@@ -231,14 +231,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2300954-8&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2300955-8&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/fe52243f841423b2ea4c632076088b09.png!w80",tvg-name="Tampa Bay Lightning vs Pittsburgh Penguins vs Tampa Bay Lightning",Hockey - Tampa Bay Lightning vs Pittsburgh Penguins vs Tampa Bay Lightning [03:30 13/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299940-11&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/7cd80cb4c11d7f8dd6f276a8c2b1b314.png!w80",tvg-name="Minnesota Wild vs Winnipeg Jets vs Minnesota Wild",Hockey - Minnesota Wild vs Winnipeg Jets vs Minnesota Wild [03:30 13/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299941-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261209/53007b6f3352a54d83aff146b8054ee0.png",tvg-name="POR D1: Gil Vicente vs Sporting CP",Football - POR D1: Gil Vicente vs Sporting CP [03:30 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -255,6 +247,14 @@ https://exsample.d-n-s.name/proxy.php?id=soco-603914&ch=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-603914&ch=5
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/fe52243f841423b2ea4c632076088b09.png!w80",tvg-name="Tampa Bay Lightning vs Pittsburgh Penguins vs Tampa Bay Lightning",Hockey - Tampa Bay Lightning vs Pittsburgh Penguins vs Tampa Bay Lightning [03:30 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299940-11&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/7cd80cb4c11d7f8dd6f276a8c2b1b314.png!w80",tvg-name="Minnesota Wild vs Winnipeg Jets vs Minnesota Wild",Hockey - Minnesota Wild vs Winnipeg Jets vs Minnesota Wild [03:30 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299941-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/07/18/67b454136c24e75a2d97eebcd4c39884.jpg",tvg-name="Esgueira vs SC Braga vs Esgueira",Basketball - Esgueira vs SC Braga vs Esgueira [04:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
