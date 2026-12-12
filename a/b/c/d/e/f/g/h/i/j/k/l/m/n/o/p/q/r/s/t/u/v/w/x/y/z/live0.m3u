@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:29:20 WIB 12-12-2026
-# 🔄 Total Channels: 956
+# ⏰ Latest Updated: 18:30:56 WIB 12-12-2026
+# 🔄 Total Channels: 960
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:29:20 WIB 12-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:30:56 WIB 12-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FDOiPI4.jpg" group-title="LIVE EVENT",23:15 WIB PSG vs Paris
@@ -72,6 +72,16 @@ https://hlsdemo2.furcaloid.com/live/00588116.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/K444QQ.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2527/image" group-title="LIVE EVENT",00:30 WIB Borussia Mgladbach vs Eintracht Frankfurt | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6647b4262a9eb9767e8453f1b1fb384b:d9bf57f5e036d5d43556966640d5e69e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ozvrbxiz7g/out/v1/803d5d8c62414d57b457bbfd5d2d8445/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2527/image" group-title="LIVE EVENT",00:30 WIB Borussia Mgladbach vs Eintracht Frankfurt | Football | SKY BUNDESLIGA - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd
 #EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="LIVE EVENT",00:30 WIB Manchester City vs Chelsea
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558640_gqzm.m3u8?auth_key=1797099964-0-0-8b82ad0215c6fc6a482bfeacff3895d1&token=114ae4677e6339a0&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="LIVE EVENT",00:30 WIB Manchester City vs Chelsea
@@ -96,7 +106,7 @@ https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/hiiiaA.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="LIVE EVENT",BWF World Tour Finals 2026 | Court 1 | HUYA | Gvision TV
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=43499f8e7898aeed10d4b09596e8548c&wsTime=6b1ee377&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=2554926615739&uuid=1765567003&sdk_sid=1797100025886&a_block=0
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=9020d21f3bbfc3ee3c12cd479536867d&wsTime=6b1ee3b5&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=6375431419581&uuid=2005237986&sdk_sid=1797100087167&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="LIVE EVENT",BWF World Tour Finals | Court 1 | Weibisai | Gvision TV
 https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="LIVE EVENT",BWF World Tour Finals | Court 2 | Weibisai | Gvision TV
@@ -198,11 +208,23 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="Live Event: Badminton",BWF World Tour Finals 2026 | Court 1 | HUYA | Gvision TV
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=9020d21f3bbfc3ee3c12cd479536867d&wsTime=6b1ee3b5&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=6375431419581&uuid=2005237986&sdk_sid=1797100087167&a_block=0
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=b22dbc9cea095e4dac786bbf172222d9&wsTime=6b1ee3ef&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=6532197220884&uuid=1584291752&sdk_sid=1797100146947&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="Live Event: Badminton",BWF World Tour Finals | Court 1 | Weibisai | Gvision TV
 https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="Live Event: Badminton",BWF World Tour Finals | Court 2 | Weibisai | Gvision TV
 https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiSD.m3u8?txSecret=571103f07c5bd909b995df4702f92e17&txTime=6B1E1840
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1851617615753498624/riLhZ_Rx_400x400.jpg" group-title="Live Event: Fawa",01:30 WIB SK Rapid vs Ried | Austria Bundesliga | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/hiiiaAAQQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Live Event: Fawa",01:30 WIB Vasas vs Ujpest | Hungary NB 1 Liga | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/hiiiaAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",01:30 WIB Sampdoria vs Vicenza | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/hiiiaAA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2020878171302682624/jp8LCE0_.jpg" group-title="Live Event: Fawa",01:00 WIB Glory Kickboxing Collision 10 | Glory Kickboxing | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -242,7 +264,7 @@ https://hlsdemo2.furcaloid.com/live/00584134.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Live Event: Fawa",00:30 WIB Manchester City vs Chelsea | English Premier League | Server 3 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558640_gqzm.m3u8?auth_key=1797100090-0-0-67d51d58f7424bcf7a6709faed5bf675&token=379b2fbf56a97329&device=4&platform=rrty
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558640_gqzm.m3u8?auth_key=1797103581-0-0-96c4897b760f8f064d2353ead72cd04c&token=38862fb9c91dfa93&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Live Event: Fawa",00:30 WIB Malaga vs FC Barcelona | Spanish La Liga | Server 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -371,18 +393,14 @@ http://193.47.62.44/hls/syyyaAAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/J000AAAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1851617615753498624/riLhZ_Rx_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 01:30 WIB SK Rapid vs Ried | Austria Bundesliga | FAWA | Gvision TV
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:00 WIB Darts PDC World Championship | Darts | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/hiiiaAAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 01:30 WIB Vasas vs Ujpest | Hungary NB 1 Liga | FAWA | Gvision TV
+http://193.47.62.44/hls/F666Q.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:00 WIB Snooker Shoot-Out | Snooker | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/hiiiaAAQ.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 01:30 WIB Sampdoria vs Vicenza | Italy Serie B | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/hiiiaAA.m3u8
+http://193.47.62.59/hls/TTTTAAA.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c4a6528a2ee147b99c9885ef24385a4e.png!w80" group-title="Live Event: ColaTV",00:30 WIB Manchester  City vs Chelsea | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9c7c68ee0cad47be69a9d57e43261484.png!w80" group-title="Live Event: ColaTV",00:30 WIB Malaga vs FC Barcelona | ColaTV | Gvision TV
