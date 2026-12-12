@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="Erzurumspor FK vs Kasimpasa" tvg-logo="https://static.flashscore.com/res/image/data/nJYjgug5-M7kx67AJ.png" group-title="live nobabeer [vip tes]",LIVE Erzurumspor FK vs Kasimpasa | Turkish Super League
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=4581397&sport=football&provider=panda.1&expires=1797071923&signature=8a17274f3ef3fb452de69b7735b0cb87deb04eadc441aed2c542e6326b827b60&format=.m3u8
 #EXTINF:-1 tvg-id="28" tvg-name="Lamphun Warrior vs Prachuap" tvg-logo="https://www.flashscore.com/res/image/data/W0X4m5U0-jq9ih1dt.png" group-title="live nobabeer [vip tes]",LIVE Lamphun Warrior vs Prachuap | Thailand League 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
@@ -35,3 +31,7 @@ https://pulltx.klmysrmyy.com/live/sd-6MweaDix6S3qDo1GDL.m3u8?txSecret=69c3db4e54
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://pulltx.klmysrmyy.com/live/sd-6MwarKAEpZ5kaydKw4.m3u8?txSecret=8c5985f7745cf346a8c3f6187ed7fe5b&txTime=6B2283C1
+#EXTINF:-1 tvg-id="28" tvg-name="Csikszereda M. Ciuc vs Farul Constanta" tvg-logo="https://static.flashscore.com/res/image/data/xp1oVwU0-8r67AZON.png" group-title="live nobabeer [vip tes]",LIVE Csikszereda M. Ciuc vs Farul Constanta | Romania Super Liga
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pulltx.klmysrmyy.com/live/sd-6MweaAVRKG8McExXFU.m3u8?txSecret=a6c4e2b82d0dc12f3e2079ce35e6ef74&txTime=6B228439
