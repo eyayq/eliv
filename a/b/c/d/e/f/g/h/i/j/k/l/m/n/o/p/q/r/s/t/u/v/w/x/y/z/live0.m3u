@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 22:07:39 WIB 12-12-2026
-# 🔄 Total Channels: 941
+# ⏰ Latest Updated: 22:09:23 WIB 12-12-2026
+# 🔄 Total Channels: 943
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:07:39 WIB 12-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:09:23 WIB 12-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2130625355924811776/iFmoO9fH.jpg" group-title="LIVE EVENT",02:00 WIB Metz vs Reims | France Ligue 2 | FAWA | Gvision TV
@@ -57,7 +57,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1835773190385328128/4fVrF1UI_400x400.jpg" group-title="LIVE EVENT",05:00 WIB UFC 335 : Oliviera vs Lopes | UFC Fight Night | Server 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://admin2.formaturamaxi.com.br/para.m3u8
+https://temp2.formaturamaxi.com.br/simplyabby.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="LIVE EVENT",05:00 WIB Memphis Grizzlies vs Milwaukee Bucks | NBA Basketball | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -70,6 +70,13 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/373c5f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/NHNHNHAAA.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/461781/image" group-title="LIVE EVENT",05:00 WIB UFC LIVE | Boxing | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=89254126d4d791c60652a59e70dcffe4:223bde6ccce31b260323c36bd4cb751f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/461781/image" group-title="LIVE EVENT",05:00 WIB UFC LIVE | Boxing | UFC LIVE - AQ | Gvision TV
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="LIVE EVENT",BWF World Tour Finals | Court 1 | Weibisai | Gvision TV
 https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="LIVE EVENT",BWF World Tour Finals | Court 2 | Weibisai | Gvision TV
