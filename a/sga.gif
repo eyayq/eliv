@@ -95,14 +95,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=933bcfd7c8c37cccbd027e4cb268c93a:eeed1e1e1f84675e9210448810ab641d
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i63c3zys2b/out/v1/a55d5276ddc04ff69aa3e430a0411c9e/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Preston North End vs Middlesbrough [HD] | 12-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Preston North End vs Middlesbrough [HD] | 12-12-2026 19:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=933bcfd7c8c37cccbd027e4cb268c93a:eeed1e1e1f84675e9210448810ab641d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i63c3zys2b/out/v1/a55d5276ddc04ff69aa3e430a0411c9e/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Preston North End vs Middlesbrough | 12-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Preston North End vs Middlesbrough | 12-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
