@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/cd9304f60c2064bbee0b1554c32614fa.png!w80",tvg-name="New Zealand vs Australia vs New Zealand",New Zealand vs Australia vs New Zealand [09:20 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302015-6&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="W Supreme vs Khon Kaen Star vs W Supreme",Volleyball - W Supreme vs Khon Kaen Star vs W Supreme [11:50 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -19,10 +23,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298207-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298208-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/rRIWGtXH-bojqjUnr.png",tvg-name="Tokyo Sungoliath vs Black Rams vs Tokyo Sungoliath",Rugby - Tokyo Sungoliath vs Black Rams vs Tokyo Sungoliath [13:05 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299409-8&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/f60a94aa3a758d1b2c14edd4775c3d1b.png",tvg-name="NBL: Cairns Taipans vs Brisbane Bullets",Basketball - NBL: Cairns Taipans vs Brisbane Bullets [13:30 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -39,34 +39,26 @@ https://exsample.d-n-s.name/proxy.php?id=soco-9912106&ch=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912106&ch=5
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/05160cc9c217d7bc9677133fb04cd8fc.png!w80",tvg-name="New Taipei CTBC DEA vs Taoyuan Leopards vs New Taipei CTBC DEA",Basketball - New Taipei CTBC DEA vs Taoyuan Leopards vs New Taipei CTBC DEA [13:30 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298213-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/df5c70d45e8e013f82e098da8d134134.png!w80",tvg-name="FC Osaka vs SC Sagamihara vs Osaka FC",Football - FC Osaka vs SC Sagamihara vs Osaka FC [13:30 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4418867-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/eadd99bb3d03bd80c6204376501542ff.png!w80",tvg-name="IBK Women vs AI Peppers Women vs IBK Women",Volleyball - IBK Women vs AI Peppers Women vs IBK Women [14:00 12/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/05160cc9c217d7bc9677133fb04cd8fc.png!w80",tvg-name="New Taipei CTBC DEA vs Taoyuan Leopards vs New Taipei CTBC DEA",Basketball - New Taipei CTBC DEA vs Taoyuan Leopards vs New Taipei CTBC DEA [13:30 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298667-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/eadd99bb3d03bd80c6204376501542ff.png!w80",tvg-name="IBK Women vs AI Peppers Women vs IBK Women",Volleyball - IBK Women vs AI Peppers Women vs IBK Women [14:00 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298667-13&ch=1
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298213-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/aedd5f2fadfbfdb807a3dcfd28b8e784.png",tvg-name="JPN D1: Gamba Osaka vs Tokyo Verdy",Football - JPN D1: Gamba Osaka vs Tokyo Verdy [14:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-622240&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912140&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/aedd5f2fadfbfdb807a3dcfd28b8e784.png",tvg-name="JPN D1: Gamba Osaka vs Tokyo Verdy",Football - JPN D1: Gamba Osaka vs Tokyo Verdy [14:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-622240&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912140&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/aedd5f2fadfbfdb807a3dcfd28b8e784.png",tvg-name="JPN D1: Gamba Osaka vs Tokyo Verdy",Football - JPN D1: Gamba Osaka vs Tokyo Verdy [14:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-622240&ch=8
+https://exsample.d-n-s.name/proxy.php?id=soco-9912140&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/658bb260bf2d0692e2cfdd34f68c9a82.png!w80",tvg-name="Valkyrie Women vs Hang Yuan FC Women vs Valkyrie Women",Football - Valkyrie Women vs Hang Yuan FC Women vs Valkyrie Women [14:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -75,6 +67,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4514871-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539678-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/eadd99bb3d03bd80c6204376501542ff.png!w80",tvg-name="IBK Women vs AI Peppers Women vs IBK Women",Volleyball - IBK Women vs AI Peppers Women vs IBK Women [14:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298667-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/eadd99bb3d03bd80c6204376501542ff.png!w80",tvg-name="IBK Women vs AI Peppers Women vs IBK Women",Volleyball - IBK Women vs AI Peppers Women vs IBK Women [14:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298667-13&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d8df78ff3d3b135144b73fa48dc888fe.png!w80",tvg-name="Nagasaki verka vs Shiga Lake Stars vs Nagasaki verka",Basketball - Nagasaki verka vs Shiga Lake Stars vs Nagasaki verka [14:05 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -103,14 +103,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4514857-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301623-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/a83bdd91c936c745bcf96817e5669d4e.png!w80",tvg-name="Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits",Baseball - Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits [15:00 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298337-4&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d6cb2502a7234b899e48b8cccddcaa0b.png!w80",tvg-name="Thailand Siam Storm vs Manila Bay Titans vs Thailand Siam Storm",Basketball - Thailand Siam Storm vs Manila Bay Titans vs Thailand Siam Storm [15:00 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299233-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/0140309239d885f833152e3d74abcf13.png!w80",tvg-name="Hualien Women vs Taipei Brao Women vs Hualien (w)",Football - Hualien Women vs Taipei Brao Women vs Hualien (w) [15:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -127,6 +119,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539607-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539794-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d6cb2502a7234b899e48b8cccddcaa0b.png!w80",tvg-name="Thailand Siam Storm vs Manila Bay Titans vs Thailand Siam Storm",Basketball - Thailand Siam Storm vs Manila Bay Titans vs Thailand Siam Storm [15:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299233-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/a83bdd91c936c745bcf96817e5669d4e.png!w80",tvg-name="Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits",Baseball - Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits [15:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298337-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/7d82975f4b3354e8b70c04bf8dc0ba02.png!w80",tvg-name="India vs South Africa vs India",India vs South Africa vs India [15:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -162,12 +162,12 @@ https://exsample.d-n-s.name/proxy.php?id=cola-clb-madura-united-vs-adhyaksa-fc-b
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/35cd85ebb7e6abe104797c2c80f1db13.png",tvg-name="AUS D1: Melbourne Victory vs Newcastle Jets",Football - AUS D1: Melbourne Victory vs Newcastle Jets [15:40 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-627718&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912144&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/35cd85ebb7e6abe104797c2c80f1db13.png",tvg-name="AUS D1: Melbourne Victory vs Newcastle Jets",Football - AUS D1: Melbourne Victory vs Newcastle Jets [15:40 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-627718&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912144&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261208/35cd85ebb7e6abe104797c2c80f1db13.png",tvg-name="AUS D1: Melbourne Victory vs Newcastle Jets",Football - AUS D1: Melbourne Victory vs Newcastle Jets [15:40 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-627718&ch=8
+https://exsample.d-n-s.name/proxy.php?id=soco-9912144&ch=8
