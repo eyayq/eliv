@@ -3,22 +3,10 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302015-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Viet Nam Padel Open – Heineken Cup 2026 vs Day 1 - Part 1 vs Viet Nam Padel Open – Heineken Cup 2026",Tennis - Viet Nam Padel Open – Heineken Cup 2026 vs Day 1 - Part 1 vs Viet Nam Padel Open – Heineken Cup 2026 [09:30 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301584-3&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="W Supreme vs Khon Kaen Star vs W Supreme",Volleyball - W Supreme vs Khon Kaen Star vs W Supreme [11:50 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301622-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/c36d58fa7a2fd1271f5279ad62c87a51.png!w80",tvg-name="Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm",Volleyball - Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm [12:00 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298666-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/c36d58fa7a2fd1271f5279ad62c87a51.png!w80",tvg-name="Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm",Volleyball - Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm [12:00 12/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298666-13&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/d5018b911df25cf3f5db48431f39780b.png",tvg-name="KBL: Anyang JungKwanJang vs Goyang Sono",Basketball - KBL: Anyang JungKwanJang vs Goyang Sono [12:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -47,6 +35,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912112&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=soco-9912112&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/a6bbbf90cd934f978e053c5fd369ef84.png!w80",tvg-name="Fujitsu Redwave Women vs Chanson V Magic Women vs Fujitsu Redwave Women",Basketball - Fujitsu Redwave Women vs Chanson V Magic Women vs Fujitsu Redwave Women [12:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298183-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/6a60b628dac01ada2744c2e95c873ecd.png!w80",tvg-name="Tokushima Gambarous ALT vs Toyotsu Fighting Eagles Nagoya vs Tokushima Gambarous ALT",Basketball - Tokushima Gambarous ALT vs Toyotsu Fighting Eagles Nagoya vs Tokushima Gambarous ALT [12:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298187-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png!w80",tvg-name="Hana 1Q vs Woori Bank Wibee vs Hana 1Q",Basketball - Hana 1Q vs Woori Bank Wibee vs Hana 1Q [12:00 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -119,10 +115,22 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4436717-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302016-6&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/c36d58fa7a2fd1271f5279ad62c87a51.png!w80",tvg-name="Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm",Volleyball - Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm [12:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298666-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/c36d58fa7a2fd1271f5279ad62c87a51.png!w80",tvg-name="Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm",Volleyball - Suwon KEPCO Vixtorm vs Samsung Blue Fangs vs Suwon KEPCO Vixtorm [12:00 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298666-13&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/29f80ba7947910cdcebb747a145ec440.png!w80",tvg-name="TryHoop Okayama vs Bambitious Nara vs TryHoop Okayama",Basketball - TryHoop Okayama vs Bambitious Nara vs TryHoop Okayama [12:05 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298196-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d1f21b4d887417fa73a700b77d948f36.png!w80",tvg-name="Ehime Orange Vikings vs Tokyo Excellence vs Ehime Orange Vikings",Basketball - Ehime Orange Vikings vs Tokyo Excellence vs Ehime Orange Vikings [12:05 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298197-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/539d090229339fa80d8a72d9edea2d61.png!w80",tvg-name="Tokyo Hachioji Trains vs Tachikawa Dice vs Tokyo Hachioji Trains",Basketball - Tokyo Hachioji Trains vs Tachikawa Dice vs Tokyo Hachioji Trains [12:05 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -187,6 +195,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4418706-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298207-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/ab5885f55b8ee6bfae8b65c8fe725694.png!w80",tvg-name="Ibaraki Robots vs Toshiba Brave Thunders vs Ibaraki Robots",Basketball - Ibaraki Robots vs Toshiba Brave Thunders vs Ibaraki Robots [13:05 12/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2298209-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/974399e43d0f70056e0393740c62deba.png!w80",tvg-name="Otsuka Alphas vs Saitama Broncos vs Otsuka Alphas",Basketball - Otsuka Alphas vs Saitama Broncos vs Otsuka Alphas [13:05 12/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
