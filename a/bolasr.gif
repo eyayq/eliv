@@ -1,9 +1,13 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Erzurumspor FK vs Kasimpasa" tvg-logo="https://static.flashscore.com/res/image/data/nJYjgug5-M7kx67AJ.png" group-title="live bola SR [tes vip]",Sepak Bola - Turkish Super League LIVE - Erzurumspor FK vs Kasimpasa [Turkish Super League] (12-12 17:30 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://kehu01.tyzb.dpdns.org/%E5%AE%A2%E6%88%B7%E7%BD%91%E7%AB%99%E6%8E%A5%E5%85%A5/api_partner.php?action=play&client=kehu01_test&id=4581397&sport=football&provider=panda.1&expires=1797071923&signature=8a17274f3ef3fb452de69b7735b0cb87deb04eadc441aed2c542e6326b827b60&format=.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Penang vs Johor Darul Takzim" tvg-logo="https://www.flashscore.co.id/res/image/data/SIuNpyU0-jq9ih1dt.png" group-title="live bola SR [tes vip]",Sepak Bola - Malaysia Super League LIVE - Penang vs Johor Darul Takzim [Malaysia Super League] (12-12 16:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://kehu01.tyzb.dpdns.org/%E6%96%97%E7%90%83%E7%9B%B4%E6%92%AD/channel6.php?format=.m3u8&match_id=14049503&sport_id=1
-#EXTINF:-1 tvg-id="" tvg-name="Melbourne Victory vs Newcastle Jets" tvg-logo="https://t.resfu.com/img_data/escudos/medium/1671.jpg?size=120x&ext=jpeg" group-title="live bola SR [tes vip]",Sepak Bola - Australia A-League LIVE - Melbourne Victory vs Newcastle Jets [Australia A-League] (12-12 15:40 WIB)
+#EXTINF:-1 tvg-id="" tvg-name="Bordo Bandirma vs Fenerbahce" tvg-logo="https://static.flashscore.com/res/image/data/CIuyHeS0-dzXnIWqI.png" group-title="live bola SR [tes vip]",Basket - BSL LIVE - Bordo Bandirma vs Fenerbahce [BSL] (12-12 17:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4590384.m3u8?txSecret=6218ca786055b57f9b2cc9cb7405cb54&txTime=6B1E5C39
+https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/sd-2-3929878.m3u8?edge_slice=true&sub_m3u8=true&txSecret=d7cb5a06253deb63657a89b6a429a1d5&user_session_id=c6ac65d7193a94ab7eb955f9c85adc58&txTime=6b1d245e
