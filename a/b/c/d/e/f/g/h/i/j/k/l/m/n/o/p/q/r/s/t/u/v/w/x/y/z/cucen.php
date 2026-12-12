@@ -1,302 +1,302 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [20.20 WIB 12/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [20.21 WIB 12/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1575250" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 1j 9m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg",[UPCOMING 1j 9m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg (HD1)
+#EXTINF:-1 tvg-id="1575250" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 1j 8m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg",[UPCOMING 1j 8m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1575250" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 1j 9m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg",[UPCOMING 1j 9m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg (HD2)
+#EXTINF:-1 tvg-id="1575250" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 1j 8m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg",[UPCOMING 1j 8m 21:30 WIB 12/12/26] Borussia Dortmund vs FC Augsburg (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557511" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 39m 22:00 WIB 12/12/26] Fulham vs Brentford",[UPCOMING 1j 39m 22:00 WIB 12/12/26] Fulham vs Brentford (HD1)
+#EXTINF:-1 tvg-id="1557511" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 38m 22:00 WIB 12/12/26] Fulham vs Brentford",[UPCOMING 1j 38m 22:00 WIB 12/12/26] Fulham vs Brentford (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1557511" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 39m 22:00 WIB 12/12/26] Fulham vs Brentford",[UPCOMING 1j 39m 22:00 WIB 12/12/26] Fulham vs Brentford (HD2)
+#EXTINF:-1 tvg-id="1557511" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 38m 22:00 WIB 12/12/26] Fulham vs Brentford",[UPCOMING 1j 38m 22:00 WIB 12/12/26] Fulham vs Brentford (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557513" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 39m 22:00 WIB 12/12/26] Ipswich vs Newcastle",[UPCOMING 1j 39m 22:00 WIB 12/12/26] Ipswich vs Newcastle (HD1)
+#EXTINF:-1 tvg-id="1557513" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 38m 22:00 WIB 12/12/26] Ipswich vs Newcastle",[UPCOMING 1j 38m 22:00 WIB 12/12/26] Ipswich vs Newcastle (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1557513" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 39m 22:00 WIB 12/12/26] Ipswich vs Newcastle",[UPCOMING 1j 39m 22:00 WIB 12/12/26] Ipswich vs Newcastle (HD2)
+#EXTINF:-1 tvg-id="1557513" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 38m 22:00 WIB 12/12/26] Ipswich vs Newcastle",[UPCOMING 1j 38m 22:00 WIB 12/12/26] Ipswich vs Newcastle (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557514" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 39m 22:00 WIB 12/12/26] Liverpool vs Leeds",[UPCOMING 1j 39m 22:00 WIB 12/12/26] Liverpool vs Leeds (HD1)
+#EXTINF:-1 tvg-id="1557514" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 38m 22:00 WIB 12/12/26] Liverpool vs Leeds",[UPCOMING 1j 38m 22:00 WIB 12/12/26] Liverpool vs Leeds (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1557514" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 39m 22:00 WIB 12/12/26] Liverpool vs Leeds",[UPCOMING 1j 39m 22:00 WIB 12/12/26] Liverpool vs Leeds (HD2)
+#EXTINF:-1 tvg-id="1557514" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 1j 38m 22:00 WIB 12/12/26] Liverpool vs Leeds",[UPCOMING 1j 38m 22:00 WIB 12/12/26] Liverpool vs Leeds (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1550233" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 39m 00:00 WIB 13/12/26] Lecce vs Sassuolo",[UPCOMING 3j 39m 00:00 WIB 13/12/26] Lecce vs Sassuolo (HD1)
+#EXTINF:-1 tvg-id="1550233" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 38m 00:00 WIB 13/12/26] Lecce vs Sassuolo",[UPCOMING 3j 38m 00:00 WIB 13/12/26] Lecce vs Sassuolo (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1550233" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 39m 00:00 WIB 13/12/26] Lecce vs Sassuolo",[UPCOMING 3j 39m 00:00 WIB 13/12/26] Lecce vs Sassuolo (HD2)
+#EXTINF:-1 tvg-id="1550233" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 38m 00:00 WIB 13/12/26] Lecce vs Sassuolo",[UPCOMING 3j 38m 00:00 WIB 13/12/26] Lecce vs Sassuolo (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557515" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 4j 9m 00:30 WIB 13/12/26] Manchester City vs Chelsea",[UPCOMING 4j 9m 00:30 WIB 13/12/26] Manchester City vs Chelsea (HD1)
+#EXTINF:-1 tvg-id="1557515" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 4j 8m 00:30 WIB 13/12/26] Manchester City vs Chelsea",[UPCOMING 4j 8m 00:30 WIB 13/12/26] Manchester City vs Chelsea (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1557515" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 4j 9m 00:30 WIB 13/12/26] Manchester City vs Chelsea",[UPCOMING 4j 9m 00:30 WIB 13/12/26] Manchester City vs Chelsea (HD2)
+#EXTINF:-1 tvg-id="1557515" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 4j 8m 00:30 WIB 13/12/26] Manchester City vs Chelsea",[UPCOMING 4j 8m 00:30 WIB 13/12/26] Manchester City vs Chelsea (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1575249" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 4j 9m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt",[UPCOMING 4j 9m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt (HD1)
+#EXTINF:-1 tvg-id="1575249" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 4j 8m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt",[UPCOMING 4j 8m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1575249" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 4j 9m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt",[UPCOMING 4j 9m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt (HD2)
+#EXTINF:-1 tvg-id="1575249" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 4j 8m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt",[UPCOMING 4j 8m 00:30 WIB 13/12/26] Borussia Mönchengladbach vs Eintracht Frankfurt (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1603104" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 9m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab",[UPCOMING 4j 9m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab (HD1)
+#EXTINF:-1 tvg-id="1603104" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 8m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab",[UPCOMING 4j 8m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1603104" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 9m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab",[UPCOMING 4j 9m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab (HD2)
+#EXTINF:-1 tvg-id="1603104" tvg-logo="https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png" group-title="[UPCOMING 4j 8m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab",[UPCOMING 4j 8m 00:30 WIB 13/12/26] Al-Nassr vs Al Shabab (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1550229" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 24m 02:45 WIB 13/12/26] Como vs Bologna",[UPCOMING 6j 24m 02:45 WIB 13/12/26] Como vs Bologna (HD1)
+#EXTINF:-1 tvg-id="1550229" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 23m 02:45 WIB 13/12/26] Como vs Bologna",[UPCOMING 6j 23m 02:45 WIB 13/12/26] Como vs Bologna (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1550229" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 24m 02:45 WIB 13/12/26] Como vs Bologna",[UPCOMING 6j 24m 02:45 WIB 13/12/26] Como vs Bologna (HD2)
+#EXTINF:-1 tvg-id="1550229" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 23m 02:45 WIB 13/12/26] Como vs Bologna",[UPCOMING 6j 23m 02:45 WIB 13/12/26] Como vs Bologna (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593719" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 16j 39m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix",[UPCOMING 16j 39m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1593719" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 16j 38m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix",[UPCOMING 16j 38m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1632136" tvg-logo="https://media.chuoichientv.net/media/20251115_111532_af6fdb08.png" group-title="[UPCOMING 16j 39m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W",[UPCOMING 16j 39m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1632136" tvg-logo="https://media.chuoichientv.net/media/20251115_111532_af6fdb08.png" group-title="[UPCOMING 16j 38m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W",[UPCOMING 16j 38m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1633961" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 20j 39m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh",[UPCOMING 20j 39m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1633961" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 20j 38m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh",[UPCOMING 20j 38m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550232" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 22j 9m 18:30 WIB 13/12/26] Lazio vs AS Roma",[UPCOMING 22j 9m 18:30 WIB 13/12/26] Lazio vs AS Roma (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550232" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 22j 8m 18:30 WIB 13/12/26] Lazio vs AS Roma",[UPCOMING 22j 8m 18:30 WIB 13/12/26] Lazio vs AS Roma (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1633962" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 22j 54m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai",[UPCOMING 22j 54m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1633962" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 22j 53m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai",[UPCOMING 22j 53m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1570483" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 23j 39m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia",[UPCOMING 23j 39m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1570483" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 23j 38m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia",[UPCOMING 23j 38m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550230" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 0j 39m 21:00 WIB 13/12/26] Inter vs Torino",[UPCOMING 0j 39m 21:00 WIB 13/12/26] Inter vs Torino (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550230" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 0j 38m 21:00 WIB 13/12/26] Inter vs Torino",[UPCOMING 0j 38m 21:00 WIB 13/12/26] Inter vs Torino (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557507" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 39m 21:00 WIB 13/12/26] Arsenal vs Bournemouth",[UPCOMING 0j 39m 21:00 WIB 13/12/26] Arsenal vs Bournemouth (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557507" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 38m 21:00 WIB 13/12/26] Arsenal vs Bournemouth",[UPCOMING 0j 38m 21:00 WIB 13/12/26] Arsenal vs Bournemouth (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557508" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 39m 21:00 WIB 13/12/26] Brighton vs Everton",[UPCOMING 0j 39m 21:00 WIB 13/12/26] Brighton vs Everton (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557508" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 38m 21:00 WIB 13/12/26] Brighton vs Everton",[UPCOMING 0j 38m 21:00 WIB 13/12/26] Brighton vs Everton (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 3j 9m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 3j 9m 23:30 WIB 13/12/26] Coventry vs Aston Villa (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 3j 8m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 3j 8m 23:30 WIB 13/12/26] Coventry vs Aston Villa (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 3j 9m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 3j 9m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 3j 8m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 3j 8m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 39m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 3j 39m 00:00 WIB 14/12/26] Parma vs Fiorentina (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 38m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 3j 38m 00:00 WIB 14/12/26] Parma vs Fiorentina (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 4j 9m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 4j 9m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 4j 8m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 4j 8m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1575255" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 5j 9m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen",[UPCOMING 5j 9m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1575255" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 5j 8m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen",[UPCOMING 5j 8m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557510" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 5j 39m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United",[UPCOMING 5j 39m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557510" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 5j 38m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United",[UPCOMING 5j 38m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550234" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 24m 02:45 WIB 14/12/26] Napoli vs AC Milan",[UPCOMING 6j 24m 02:45 WIB 14/12/26] Napoli vs AC Milan (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550234" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 23m 02:45 WIB 14/12/26] Napoli vs AC Milan",[UPCOMING 6j 23m 02:45 WIB 14/12/26] Napoli vs AC Milan (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1552854" tvg-logo="https://media.chuoichientv.net/media/20251115_111256_36f3873d.png" group-title="[UPCOMING 6j 24m 02:45 WIB 14/12/26] Lyon vs Marseille",[UPCOMING 6j 24m 02:45 WIB 14/12/26] Lyon vs Marseille (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1552854" tvg-logo="https://media.chuoichientv.net/media/20251115_111256_36f3873d.png" group-title="[UPCOMING 6j 23m 02:45 WIB 14/12/26] Lyon vs Marseille",[UPCOMING 6j 23m 02:45 WIB 14/12/26] Lyon vs Marseille (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1570490" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 6j 39m 03:00 WIB 14/12/26] Real Madrid vs Osasuna",[UPCOMING 6j 39m 03:00 WIB 14/12/26] Real Madrid vs Osasuna (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1570490" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 6j 38m 03:00 WIB 14/12/26] Real Madrid vs Osasuna",[UPCOMING 6j 38m 03:00 WIB 14/12/26] Real Madrid vs Osasuna (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1654322" tvg-logo="https://media.chuoichientv.net/media/20251115_113523_a785d597.png" group-title="[UPCOMING 8j 39m 05:00 WIB 14/12/26] Alianza Lima vs Universitario",[UPCOMING 8j 39m 05:00 WIB 14/12/26] Alianza Lima vs Universitario (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1654322" tvg-logo="https://media.chuoichientv.net/media/20251115_113523_a785d597.png" group-title="[UPCOMING 8j 38m 05:00 WIB 14/12/26] Alianza Lima vs Universitario",[UPCOMING 8j 38m 05:00 WIB 14/12/26] Alianza Lima vs Universitario (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1654481" tvg-logo="https://media.chuoichientv.net/media/20251115_111332_8349f6ae.png" group-title="[UPCOMING 9j 39m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn",[UPCOMING 9j 39m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1654481" tvg-logo="https://media.chuoichientv.net/media/20251115_111332_8349f6ae.png" group-title="[UPCOMING 9j 38m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn",[UPCOMING 9j 38m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 12j 46m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 12j 46m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 12j 45m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 12j 45m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1593719" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 16j 39m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix",[UPCOMING 16j 39m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1593719" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 16j 38m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix",[UPCOMING 16j 38m 13:00 WIB 13/12/26] Western Sydney Wanderers vs Wellington Phoenix (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1632136" tvg-logo="https://media.chuoichientv.net/media/20251115_111532_af6fdb08.png" group-title="[UPCOMING 16j 39m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W",[UPCOMING 16j 39m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1632136" tvg-logo="https://media.chuoichientv.net/media/20251115_111532_af6fdb08.png" group-title="[UPCOMING 16j 38m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W",[UPCOMING 16j 38m 13:00 WIB 13/12/26] Central Coast Mariners W vs Brisbane Roar FC W (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1633961" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 20j 39m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh",[UPCOMING 20j 39m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1633961" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 20j 38m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh",[UPCOMING 20j 38m 17:00 WIB 13/12/26] Thanh Hóa vs TP. Hồ Chí Minh (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550232" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 22j 9m 18:30 WIB 13/12/26] Lazio vs AS Roma",[UPCOMING 22j 9m 18:30 WIB 13/12/26] Lazio vs AS Roma (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550232" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 22j 8m 18:30 WIB 13/12/26] Lazio vs AS Roma",[UPCOMING 22j 8m 18:30 WIB 13/12/26] Lazio vs AS Roma (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1633962" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 22j 54m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai",[UPCOMING 22j 54m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1633962" tvg-logo="https://media.chuoichientv.net/media/20251115_115528_e3fc33af.png" group-title="[UPCOMING 22j 53m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai",[UPCOMING 22j 53m 19:15 WIB 13/12/26] Công An Hà Nội vs Hoang Anh Gia Lai (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1570483" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 23j 39m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia",[UPCOMING 23j 39m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1570483" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 23j 38m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia",[UPCOMING 23j 38m 20:00 WIB 13/12/26] Atletico Madrid vs Valencia (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550230" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 0j 39m 21:00 WIB 13/12/26] Inter vs Torino",[UPCOMING 0j 39m 21:00 WIB 13/12/26] Inter vs Torino (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550230" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 0j 38m 21:00 WIB 13/12/26] Inter vs Torino",[UPCOMING 0j 38m 21:00 WIB 13/12/26] Inter vs Torino (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557507" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 39m 21:00 WIB 13/12/26] Arsenal vs Bournemouth",[UPCOMING 0j 39m 21:00 WIB 13/12/26] Arsenal vs Bournemouth (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557507" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 38m 21:00 WIB 13/12/26] Arsenal vs Bournemouth",[UPCOMING 0j 38m 21:00 WIB 13/12/26] Arsenal vs Bournemouth (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557508" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 39m 21:00 WIB 13/12/26] Brighton vs Everton",[UPCOMING 0j 39m 21:00 WIB 13/12/26] Brighton vs Everton (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557508" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 38m 21:00 WIB 13/12/26] Brighton vs Everton",[UPCOMING 0j 38m 21:00 WIB 13/12/26] Brighton vs Everton (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 3j 9m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 3j 9m 23:30 WIB 13/12/26] Coventry vs Aston Villa (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 3j 8m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 3j 8m 23:30 WIB 13/12/26] Coventry vs Aston Villa (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 3j 9m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 3j 9m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 3j 8m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 3j 8m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 39m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 3j 39m 00:00 WIB 14/12/26] Parma vs Fiorentina (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 3j 38m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 3j 38m 00:00 WIB 14/12/26] Parma vs Fiorentina (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 4j 9m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 4j 9m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 4j 8m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 4j 8m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1575255" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 5j 9m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen",[UPCOMING 5j 9m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1575255" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 5j 8m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen",[UPCOMING 5j 8m 01:30 WIB 14/12/26] Werder Bremen vs Bayer Leverkusen (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1557510" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 5j 39m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United",[UPCOMING 5j 39m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1557510" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 5j 38m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United",[UPCOMING 5j 38m 02:00 WIB 14/12/26] Crystal Palace vs Manchester United (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1550234" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 24m 02:45 WIB 14/12/26] Napoli vs AC Milan",[UPCOMING 6j 24m 02:45 WIB 14/12/26] Napoli vs AC Milan (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1550234" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 6j 23m 02:45 WIB 14/12/26] Napoli vs AC Milan",[UPCOMING 6j 23m 02:45 WIB 14/12/26] Napoli vs AC Milan (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1552854" tvg-logo="https://media.chuoichientv.net/media/20251115_111256_36f3873d.png" group-title="[UPCOMING 6j 24m 02:45 WIB 14/12/26] Lyon vs Marseille",[UPCOMING 6j 24m 02:45 WIB 14/12/26] Lyon vs Marseille (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1552854" tvg-logo="https://media.chuoichientv.net/media/20251115_111256_36f3873d.png" group-title="[UPCOMING 6j 23m 02:45 WIB 14/12/26] Lyon vs Marseille",[UPCOMING 6j 23m 02:45 WIB 14/12/26] Lyon vs Marseille (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1570490" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 6j 39m 03:00 WIB 14/12/26] Real Madrid vs Osasuna",[UPCOMING 6j 39m 03:00 WIB 14/12/26] Real Madrid vs Osasuna (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1570490" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 6j 38m 03:00 WIB 14/12/26] Real Madrid vs Osasuna",[UPCOMING 6j 38m 03:00 WIB 14/12/26] Real Madrid vs Osasuna (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1654322" tvg-logo="https://media.chuoichientv.net/media/20251115_113523_a785d597.png" group-title="[UPCOMING 8j 39m 05:00 WIB 14/12/26] Alianza Lima vs Universitario",[UPCOMING 8j 39m 05:00 WIB 14/12/26] Alianza Lima vs Universitario (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1654322" tvg-logo="https://media.chuoichientv.net/media/20251115_113523_a785d597.png" group-title="[UPCOMING 8j 38m 05:00 WIB 14/12/26] Alianza Lima vs Universitario",[UPCOMING 8j 38m 05:00 WIB 14/12/26] Alianza Lima vs Universitario (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1654481" tvg-logo="https://media.chuoichientv.net/media/20251115_111332_8349f6ae.png" group-title="[UPCOMING 9j 39m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn",[UPCOMING 9j 39m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1654481" tvg-logo="https://media.chuoichientv.net/media/20251115_111332_8349f6ae.png" group-title="[UPCOMING 9j 38m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn",[UPCOMING 9j 38m 06:00 WIB 14/12/26] Colon Santa Fe vs Deportivo Madryn (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 12j 46m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 12j 46m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 12j 45m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 12j 45m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
