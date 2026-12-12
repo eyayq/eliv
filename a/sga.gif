@@ -695,7 +695,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -703,7 +703,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -711,7 +719,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [HD] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [HD] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [HD] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [HD] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -719,7 +735,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [HD] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [HD] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -727,7 +751,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] [HD] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] [HD] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] [HD] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] [HD] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] [HD] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -735,7 +767,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] [HD] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] [HD] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -743,7 +783,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] [HD] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -751,7 +799,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -759,7 +815,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Español] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Español] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -767,7 +831,15 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] | 12-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Deutsch] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] | Video 1 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] | Video 1 | 12-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://bm-cache01.atnicdn.com:443
 #EXTVLCOPT:http-referrer=https://bm-cache01.atnicdn.com:443/
@@ -775,6 +847,14 @@ https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_socce
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
 https://bm-cache01.atnicdn.com:443/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Nassr vs Al Shabab [Português] | Video 2 | 12-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Al Nassr vs Al Shabab [Português] | Video 2 | 12-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c6be99c41e4dc00214a4fbfcaf6528c9:4fc1eb7f76b9becbeb143482f53918eb
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f1gyvtth01/out/v1/646922421f4a438abb242471b59ae929/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Paris Saint-Germain vs Paris FC [HD] | 12-12-2026 23:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -831,131 +911,131 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo [Italiano] [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lecce vs Sassuolo [Italiano] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] [HD] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] [HD] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] [HD] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Español] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Deutsch] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] | 13-12-2026 00:00 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] | 13-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | FIFA Intercontinental Cup: Palmeiras vs Mamelodi Sundowns [Italiano] | 13-12-2026 00:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
