@@ -1,84 +1,108 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Selangor FC vs Negeri Sembilan - Malaysian Super League [FT] (4-1) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/585f46e1975ca0a4cce84365f5290111.png" group-title="live camelia vip [tes]",Selangor FC vs Negeri Sembilan - Malaysian Super League [FT] (4-1) 19:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarpVD3GEFmkVtRM.m3u8?txSecret=a01336f5f65088d29a73de9715212b8d&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Preston North End vs Middlesbrough - English Football League Championship [FT] (1-2) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/dbad1348304545f3d121cfd3e59395ab.png" group-title="live camelia vip [tes]",Preston North End vs Middlesbrough - English Football League Championship [FT] (1-2) 19:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweZwSiMDwNCGuhBm_md.m3u8?txSecret=3e0e8dc42b795ccb8cb0f08addcc3ca9&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Stoke City vs West Bromwich Albion - English Football League Championship [FT] (1-0) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0940f5d85ff24758b56578fcae90c750.png" group-title="live camelia vip [tes]",Stoke City vs West Bromwich Albion - English Football League Championship [FT] (1-0) 19:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweZwSiBLGx34HW9m.m3u8?txSecret=751bb418e3c0b4aaae4b7aa93a5d824d&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweZwSiMDwNCGuhBm_md.m3u8?txSecret=f73913c9d5c9276ec4eede76b99cf490&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Queens Park Rangers vs Watford - English Football League Championship [FT] (2-2) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/701e0713c180fa36266b425447d2f9c0.png" group-title="live camelia vip [tes]",Queens Park Rangers vs Watford - English Football League Championship [FT] (2-2) 19:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweZwSiLjN7t3AnC7.m3u8?txSecret=d19c5ec3559e41bab827440777305868&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweZwSiLjN7t3AnC7.m3u8?txSecret=4970adff3e20a1074bc7f40582e5c8df&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Oud Heverlee Leuven Women vs Standard Liege Women - Belgian Women's Super League [FT] (3-2) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/4a6f0dec2089b275a6c6ddd854072fbf.png" group-title="live camelia vip [tes]",Oud Heverlee Leuven Women vs Standard Liege Women - Belgian Women's Super League [FT] (3-2) 19:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwea3wEhLrmGwZ8go.m3u8?txSecret=cc8e2fb291189dd1fef7d7cc90c2abb4&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwea3wEhLrmGwZ8go.m3u8?txSecret=0c81d2d5e2a04416024b98d5948e9cb8&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Selangor FC vs Negeri Sembilan - Malaysian Super League [FT] (4-1) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/585f46e1975ca0a4cce84365f5290111.png" group-title="live camelia vip [tes]",Selangor FC vs Negeri Sembilan - Malaysian Super League [FT] (4-1) 19:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarpVD3GEFmkVtRM.m3u8?txSecret=1ba50014f392bb6a29bf3677330b77c4&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Stoke City vs West Bromwich Albion - English Football League Championship [FT] (1-0) 19:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0940f5d85ff24758b56578fcae90c750.png" group-title="live camelia vip [tes]",Stoke City vs West Bromwich Albion - English Football League Championship [FT] (1-0) 19:30 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweZwSiBLGx34HW9m.m3u8?txSecret=32cf66ab4ffed233b425b788e0c61127&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Neom SC vs Al Taawoun - Saudi Pro League [FT] (0-0) 19:40 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/e5516d35314acec9169f33834a199842.png" group-title="live camelia vip [tes]",Neom SC vs Al Taawoun - Saudi Pro League [FT] (0-0) 19:40 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarmCipPEUVqXiY7.m3u8?txSecret=e7385b6e6c83fcf686513ae32b719a0b&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Baniyas Club vs Shabab Al Ahli - United Arab Emirates Adnoc Pro-League [FT] (0-2) 19:45 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0596d85aec8d39eb3343593869b886b0.png" group-title="live camelia vip [tes]",Baniyas Club vs Shabab Al Ahli - United Arab Emirates Adnoc Pro-League [FT] (0-2) 19:45 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK1E3NhEi1w37Nw.m3u8?txSecret=95e985125d260ce9126033ae91527700&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Chelsea FC Women vs London City Lionesses Women - English FA Women's Super League [FT] (4-0) 19:45 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/be4671c3b73541959a18e358dd8de4d2.png" group-title="live camelia vip [tes]",Chelsea FC Women vs London City Lionesses Women - English FA Women's Super League [FT] (4-0) 19:45 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiZaLva2ruQpNZxs.m3u8?txSecret=ce6d4e8a3ff294d88c324853b3d3cd58&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwarmCipPEUVqXiY7.m3u8?txSecret=c9e0b5dad931d76a4b28a25b002b41af&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Al-Ain FC vs Hatta - United Arab Emirates Adnoc Pro-League [FT] (3-0) 19:45 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0a275ee78225885853d8bb904e037247.png" group-title="live camelia vip [tes]",Al-Ain FC vs Hatta - United Arab Emirates Adnoc Pro-League [FT] (3-0) 19:45 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK1E3PBoxLAn2Nb.m3u8?txSecret=ec72e99d54b3086361407723de1d6415&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjK1E3PBoxLAn2Nb.m3u8?txSecret=87a8e921605213c524fc2d2f02bcc006&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Pau FC vs AS Saint-Étienne - French Ligue 2 [UPC] (1-2) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7e3a84b5a5d586f6c4024c758b78dd78.png" group-title="live camelia vip [tes]",Pau FC vs AS Saint-Étienne - French Ligue 2 [UPC] (1-2) 20:00 WIB 12-12-2026
+#EXTINF:0,tvg-name="Baniyas Club vs Shabab Al Ahli - United Arab Emirates Adnoc Pro-League [FT] (0-3) 19:45 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0596d85aec8d39eb3343593869b886b0.png" group-title="live camelia vip [tes]",Baniyas Club vs Shabab Al Ahli - United Arab Emirates Adnoc Pro-League [FT] (0-3) 19:45 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPKSRCRn7pPh.m3u8?txSecret=d8da461697083ed05e49a41eaefa61d6&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Levante vs Deportivo Alavés - La Liga [UPC] (2-0) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png" group-title="live camelia vip [tes]",Levante vs Deportivo Alavés - La Liga [UPC] (2-0) 20:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaGyxLNjDGaheiK_md.m3u8?txSecret=e057b8f4fee38ddc321430355be498e4&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjK1E3NhEi1w37Nw.m3u8?txSecret=9747ed1bf625e108c59481fa7d029f30&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Red Star FC 93 vs Grenoble - French Ligue 2 [UPC] (0-0) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/edbfeea99762e34ba21a25d78fe741dc.png" group-title="live camelia vip [tes]",Red Star FC 93 vs Grenoble - French Ligue 2 [UPC] (0-0) 20:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpnpPJwqx7YNuQ3.m3u8?txSecret=d6a11a43bab6eccf8c5d62e98d43951a&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPJwqx7YNuQ3.m3u8?txSecret=eb1372d7a32d759d6c35e4cf73e999ed&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="CD Leganes vs AD Ceuta - Spanish Segunda Division [UPC] (1-1) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/b6728832f1504989e57f8a43479429ec.png" group-title="live camelia vip [tes]",CD Leganes vs AD Ceuta - Spanish Segunda Division [UPC] (1-1) 20:00 WIB 12-12-2026
+#EXTINF:0,tvg-name="Levante vs Deportivo Alavés - La Liga [UPC] (2-0) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png" group-title="live camelia vip [tes]",Levante vs Deportivo Alavés - La Liga [UPC] (2-0) 20:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaASVYgNddWSbbD.m3u8?txSecret=fe683a7b9d56b755a0988b14ffdfaecc&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweaGyxLNjDGaheiK_md.m3u8?txSecret=bb28365e445265439a069a254790bf93&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Alanyaspor vs Samsunspor - Turkish Super League [UPC] (0-2) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="live camelia vip [tes]",Alanyaspor vs Samsunspor - Turkish Super League [UPC] (0-2) 20:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6hHQURQBKXezdm.m3u8?txSecret=cb530aeeb07919967999c40df3ccf93f&txTime=6B1D54FF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6hHQURQBKXezdm.m3u8?txSecret=a0c80c0adf8d642aafb94a2de4df78b9&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Pau FC vs AS Saint-Étienne - French Ligue 2 [UPC] (1-2) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7e3a84b5a5d586f6c4024c758b78dd78.png" group-title="live camelia vip [tes]",Pau FC vs AS Saint-Étienne - French Ligue 2 [UPC] (1-2) 20:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdpnpPKSRCRn7pPh.m3u8?txSecret=8c99d7bb3148d7a9faea907e900221dc&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="CD Leganes vs AD Ceuta - Spanish Segunda Division [UPC] (1-1) 20:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/b6728832f1504989e57f8a43479429ec.png" group-title="live camelia vip [tes]",CD Leganes vs AD Ceuta - Spanish Segunda Division [UPC] (1-1) 20:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaASVYgNddWSbbD.m3u8?txSecret=f0251999b1913797d0f723b7c4c7e354&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Pisa vs Ascoli - Italian Serie B [LIVE] (0-0) 21:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7ca5de14056c7290f6787e0943aa11ad.png" group-title="live camelia vip [tes]",Pisa vs Ascoli - Italian Serie B [LIVE] (0-0) 21:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarbSU48QT1KfbG3.m3u8?txSecret=004e08ea18d287e8c4e40e485e4d4514&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FK Mladá Boleslav vs FK Pardubice - Czech Chance Liga [LIVE] (0-0) 21:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/6e770639e316afd0a0db733a97c9400e.png" group-title="live camelia vip [tes]",FK Mladá Boleslav vs FK Pardubice - Czech Chance Liga [LIVE] (0-0) 21:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaZK8MxB6MvepDM.m3u8?txSecret=dfdb551f52e42501bf9b1576da310aef&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Cagliari vs Venezia - Serie A [LIVE] (0-0) 21:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png" group-title="live camelia vip [tes]",Cagliari vs Venezia - Serie A [LIVE] (0-0) 21:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwe5jbEYQxaH65xNK.m3u8?txSecret=e20bd6eaa56b50b758895e6d40f0f45d&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="HNK Gorica vs NK Istra 1961 - Croatian Football League [LIVE] (0-0) 21:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/3e6e5e8786dec658af1eb302b1869c61.png" group-title="live camelia vip [tes]",HNK Gorica vs NK Istra 1961 - Croatian Football League [LIVE] (0-0) 21:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdprAXdH9k37ZWbR.m3u8?txSecret=27465ade42f0d38b9a8f1d6f45da4977&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="SK Artis Brno vs FC Baník Ostrava - Czech Chance Liga [LIVE] (0-0) 21:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7ff892bf59463a54fa406496ca8e4f3f.png" group-title="live camelia vip [tes]",SK Artis Brno vs FC Baník Ostrava - Czech Chance Liga [LIVE] (0-0) 21:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweaZK8Msn8cxzyuZ.m3u8?txSecret=57af76e15c23fe3c7aaf2d00bafe2efe&txTime=6B1D5568&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
