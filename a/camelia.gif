@@ -1,60 +1,54 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FC Köln vs RB Leipzig - Bundesliga [FT] (4-1) 21:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/8820980d12a844e7a76ceac3b6e67730.png" group-title="live camelia vip [tes]",FC Köln vs RB Leipzig - Bundesliga [FT] (4-1) 21:30 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaDfzorgLK4BNPH.m3u8?txSecret=307e9a096c10add0369e2e56473e7fa8&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Borussia Dortmund vs FC Augsburg - Bundesliga [FT] (4-2) 21:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7bdb9eee769c433798a9be5a4fc32792.png" group-title="live camelia vip [tes]",Borussia Dortmund vs FC Augsburg - Bundesliga [FT] (4-2) 21:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568345_4jwq2ghnj0evm0v_md.m3u8?txSecret=55828a589a80fe8bbd9c480d40fdf28c&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Liverpool vs Leeds United - Premier League [FT] (0-0) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/b3df4496e857030cbd50532969bad9a6.png" group-title="live camelia vip [tes]",Liverpool vs Leeds United - Premier League [FT] (0-0) 22:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551406_x7lm7phjde5pm2w_md.m3u8?txSecret=18130643552eb1a8c6adafc1aa3352fd&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Ipswich Town vs Newcastle United - Premier League [FT] (0-3) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="live camelia vip [tes]",Ipswich Town vs Newcastle United - Premier League [FT] (0-3) 22:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568348_3glrw7hne5lyqdy_md.m3u8?txSecret=203326752ec19474fe8c16aeffbd35f6&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Fulham vs Brentford - Premier League [FT] (0-2) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="live camelia vip [tes]",Fulham vs Brentford - Premier League [FT] (0-2) 22:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551407_x7lm7phjde5km2w_md.m3u8?txSecret=28131c782cb5d55f6457e8947529b819&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="West Ham United vs Bristol City - English Football League Championship [FT] (0-0) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/d71ebda5c7fbca9093a1c2978c46f619.png" group-title="live camelia vip [tes]",West Ham United vs Bristol City - English Football League Championship [FT] (0-0) 22:00 WIB 12-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551405_jw2r09hkvxjprz8.m3u8?txSecret=286d4f63bbe5d533d87af7e85ef22341&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568345_4jwq2ghnj0evm0v_md.m3u8?txSecret=a347d52c0cea79ce2cdccdf3486bee2c&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Wolverhampton Wanderers vs Millwall - English Football League Championship [FT] (1-1) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/5759932ca2512c6701d86dfbd58380a7.png" group-title="live camelia vip [tes]",Wolverhampton Wanderers vs Millwall - English Football League Championship [FT] (1-1) 22:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551404_l7oqdehgk40dr51.m3u8?txSecret=8c63ee68d8118c08d707a4de6ed0d538&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551404_l7oqdehgk40dr51.m3u8?txSecret=cba79d28b6d79374ee54f53acc80d11a&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Liverpool vs Leeds United - Premier League [FT] (0-0) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/b3df4496e857030cbd50532969bad9a6.png" group-title="live camelia vip [tes]",Liverpool vs Leeds United - Premier League [FT] (0-0) 22:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12551406_x7lm7phjde5pm2w_md.m3u8?txSecret=ff6aadc7a4da7ce5524223d38f081ce4&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ipswich Town vs Newcastle United - Premier League [FT] (0-3) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="live camelia vip [tes]",Ipswich Town vs Newcastle United - Premier League [FT] (0-3) 22:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568348_3glrw7hne5lyqdy_md.m3u8?txSecret=24dddabd3c6bfd194284535098318c45&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Fulham vs Brentford - Premier League [FT] (0-2) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="live camelia vip [tes]",Fulham vs Brentford - Premier League [FT] (0-2) 22:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12551407_x7lm7phjde5km2w_md.m3u8?txSecret=b14741991dfb976af5d29eb5c03ec02c&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="West Ham United vs Bristol City - English Football League Championship [FT] (0-0) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/d71ebda5c7fbca9093a1c2978c46f619.png" group-title="live camelia vip [tes]",West Ham United vs Bristol City - English Football League Championship [FT] (0-0) 22:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12551405_jw2r09hkvxjprz8.m3u8?txSecret=dab8dd49d48d2d814ee731da24115503&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Villarreal CF vs Rayo Vallecano - La Liga [FT] (1-0) 22:15 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/c23f7906c95f439eafebb8575c30e7e3.png" group-title="live camelia vip [tes]",Villarreal CF vs Rayo Vallecano - La Liga [FT] (1-0) 22:15 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_dj2ryohl0215q1z.m3u8?txSecret=56c3f1504a773185184b1e0daf9d0148&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568347_dj2ryohl0215q1z.m3u8?txSecret=3a4ac7603eb11e10f56ca946d4d0f144&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Al Nassr vs Al Shabab - Saudi Pro League [LIVE] (0-0) 23:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="live camelia vip [tes]",Al Nassr vs Al Shabab - Saudi Pro League [LIVE] (0-0) 23:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12385001_zp5rzghgkegyq82_md.m3u8?txSecret=301e52cc2fab3e57733ef383fcae6e25&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12385001_zp5rzghgkegyq82_md.m3u8?txSecret=c37426a1791c0040cc4b1d0959742686&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Eyupspor vs Galatasaray - Turkish Super League [LIVE] (0-1) 23:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/5a15fbeafbace6653cf789b2a252615f.png" group-title="live camelia vip [tes]",Eyupspor vs Galatasaray - Turkish Super League [LIVE] (0-1) 23:00 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568363_318q66hxy2y8qo9.m3u8?txSecret=c3a430c5a1e264d65aca4192f4fa42cc&txTime=6B1D7695&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568363_318q66hxy2y8qo9.m3u8?txSecret=5ede33872880397079355f44490c4df5&txTime=6B1D76EE&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
