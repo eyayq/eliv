@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.11 WIB 12/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [08.12 WIB 12/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 1",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
@@ -9,109 +9,109 @@ https://hls.lauthaitv.cc/live/oriente-oruro-bolprim/index.m3u8
 https://flv.lauthaitv.cc/live/oriente-oruro-bolprim.flv
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 3",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b147460322638f99fb05cf8.m3u8?auth_key=1797059161-0-0-fb47c50c4d68901b481d9c9bc4e21817
+https://pull.fmp.live/sla/1-6b147460322638f99fb05cf8.m3u8?auth_key=1797059342-0-0-dd2c5ca2f54a7a2a15b8bb7d6038f047
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 4",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/242ea1dae355c824.m3u8?wsSecret=447A50134B096DA75F45B532BF23CED0&wsTime=1797037510
+https://play.lacrima2000.com/live/242ea1dae355c824.m3u8?wsSecret=FD7CAD87F061C0911B2974DB1F9A0557&wsTime=1797037690
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 5",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912128_lsd.m3u8?auth_key=1797041110-0-0-ecc720945d73e954411f1ec0fa164761
+https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1797041290-0-0-12130fe91fd9b0817441b7ef0daa50b2
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 6",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797041110-0-0-f5effc3a62880a8ab5fcd335188a08ef
+https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1797041290-0-0-df31602596f895fb7c4b65dcba6c7f8f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 7",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 7 (SVR-BHNS 7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627318_lsd.m3u8?auth_key=1797041110-0-0-99f618549a91880844ace495776c366e
+https://pull.niues.live/live/stream-9912128_lsd.m3u8?auth_key=1797041290-0-0-27893fcfdcba32dfe583be1d5032e795
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 8",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 8 (SVR-BHNS 8)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1797041110-0-0-2f5221bdc1d99595f7ab4a3e550616bf
+https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1797041290-0-0-95625626ba527b71e599e61818d2c367
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 9",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 9 (SVR-BHNS 9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-406865_lsd.m3u8?txSecret=063b8c00cfcf63d6f5dd0ea2f1ed9873&txTime=6b1cf226
+https://pull.niur.live/live/stream-406865_lsd.m3u8?txSecret=549a246bdee0055f017b6804fb1f8d3b&txTime=6b1cf2da
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 10",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 10 (SVR-BHNS 10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=471d88ece90ca95a0553c399def6a6ed&txTime=6b1cf226
+https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=a7c72824ad700642d22e010160e2682a&txTime=6b1cf2da
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 11",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 11 (SVR-BHNS 11)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912110_lsd.m3u8?txSecret=09caabb58fbb401127761ed52d138874&txTime=6b1cf226
+https://pull.niur.live/live/stream-9912110_lsd.m3u8?txSecret=ed6301b0e74963ddebb39f45d49a135d&txTime=6b1cf2da
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 12",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 12 (SVR-BHNS 12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=81640b6a796eece3d50181caf1c4428f&txTime=6b1cf226
+https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=e428e134c32d9b67ae30d278c63338f4&txTime=6b1cf2da
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 13",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 13 (SVR-BHNS 13)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1797041110-0-0-73d269821d216d4016cc3da1d6ac0d83
+https://pull.niues.live/live/stream-321443_lsd.m3u8?auth_key=1797041290-0-0-cfff6479f6395c2478fa014c9a4263fc
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 14",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 14 (SVR-BHNS 14)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1797041110-0-0-39051bb94ce4c710e156387f9de66577
+https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1797041290-0-0-54c0068a35c67ae2197c9756c8d6bd07
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 15",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 15 (SVR-BHNS 15)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912129_lsd.m3u8?auth_key=1797041110-0-0-2b9937df441b771a039317b035ffbe05
+https://pull.niues.live/live/stream-9912129_lsd.m3u8?auth_key=1797041290-0-0-cefd8115f1ae2001f33d7957578a1c25
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 16",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Real Oruro | Server 16 (SVR-BHNS 16)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1797041110-0-0-5ce62d39c750f782531dbee913bb0bf0
+https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1797041290-0-0-8f491208846c8c634ff3f4fe6a68055c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/oriente-petrolero-9f2abd.png" group-title="[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Oruro thật | Server 1",[LIVE 07:30 WIB 12/12/26] Oriente Petrolero vs Oruro thật | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6MxjomVtfUgHS9gqu6.m3u8?txSecret=8a12a5c269b67e285a643592f0321998&txTime=6B1D46BB
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 1",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6afeddc6fbc4c8ef091765f0.m3u8?auth_key=1797059161-0-0-405a767449a7c10ce0948d5bbb0bce9e
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 2",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1797041110-0-0-b00eff18a06ff80405bc550eb5e39cab
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 3",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1797041110-0-0-2e0326cd95f4f1e276314962a981d724
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 4",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1797041110-0-0-6e4ced468cbb6300ff2f010d1ea70918
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 5",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 5 (SVR-BHNS 5)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1797041110-0-0-fe59c0661263a3622536903f469db97a
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 6",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 6 (SVR-BHNS 6)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912102_lsd.m3u8?txSecret=75039ebe993b1c3e965d614feae68308&txTime=6b1cf226
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 7",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 7 (SVR-BHNS 7)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912102_lhd.m3u8?txSecret=59a70f9df56bf79cae81e64d54585fcc&txTime=6b1cf226
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 8",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 8 (SVR-BHNS 8)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1797041110-0-0-85e70a15268e3f59930abb4194722cf4
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 9",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 9 (SVR-BHNS 9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1797041110-0-0-891b3b18b5a44c8e31b122fe33a7e567
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 10",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 10 (SVR-BHNS 10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=eb437efe9d1bc8ea6c5622b4265bf9e6&txTime=6b1cf226
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 11",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 11 (SVR-BHNS 11)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=bc29cade8717915c55ef6ac6693e5655&txTime=6b1cf226
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 12",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 12 (SVR-BHNS 12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-327159_lsd.m3u8?auth_key=1797041110-0-0-0f971d6ce865b25852e90e02a8acf555
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 13",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 13 (SVR-BHNS 13)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1797041110-0-0-557d61431bc8993afb5ad05c9ac08fab
-#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/pumas-unam-w-d8ce43.png" group-title="[LIVE 08:00 WIB 12/12/26] Pumas UNAM (W) vs Club America (W) | Server 1",[LIVE 08:00 WIB 12/12/26] Pumas UNAM (W) vs Club America (W) | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://play.lacrima2000.com/live/461fed243b7d6a11.m3u8?wsSecret=6F3B5DBD0B11E7BE257CDB173475CA3A&wsTime=1797037510
+https://live.cds78y11d.org/live/sd-6MxjomVtfUgHS9gqu6.m3u8?txSecret=3bdab935a6a7518d0216a905bccdda41&txTime=6B1D4824
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/boston-celtics-cd96ad.webp" group-title="[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 1",[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1797041110-0-0-4567e8dfa44bb2fd536ec59607eac9a1
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1797041290-0-0-598515fbcbcf9219fc99cfd433715369
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/boston-celtics-cd96ad.webp" group-title="[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 2",[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797041110-0-0-40ead300cae04a6672263335fc2253d8
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797041290-0-0-5c6838a273ef40cd64588a51a1277b4b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/boston-celtics-cd96ad.webp" group-title="[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 3",[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1797041110-0-0-2b4189f415f8df99e8923ffae05f1f6e
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1797041290-0-0-a05e549aced6f3eb272c47df0ccddcbd
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/boston-celtics-cd96ad.webp" group-title="[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 4",[LIVE 08:00 WIB 12/12/26] Boston Celtics vs San Antonio Spurs | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1797041110-0-0-924e7acfbc41f1d50fdb7b57e3ad0b90
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1797041290-0-0-e0abb09d141638b75805432402447c1c
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 1",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://pull.fmp.live/sla/1-6afeddc6fbc4c8ef091765f0.m3u8?auth_key=1797059342-0-0-1b9c4e955d17127e1f68aea2350c50f9
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 2",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lsd.m3u8?auth_key=1797041290-0-0-a268dd1555ddc7002f0da43f403caf6d
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 3",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1797041290-0-0-05e8a4ab161f2998d6ac34c75d7a1042
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 4",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912102_lsd.m3u8?txSecret=c9f6393d08824f2e10a54c3b3ca9bbbb&txTime=6b1cf2da
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 5",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 5 (SVR-BHNS 5)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912102_lhd.m3u8?txSecret=55bf39a64257f38f55fdd13d1f377513&txTime=6b1cf2da
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 6",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 6 (SVR-BHNS 6)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912145_lsd.m3u8?auth_key=1797041290-0-0-0f9f0426ee3a1cbfacfedbd3975e31ef
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 7",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 7 (SVR-BHNS 7)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1797041290-0-0-ed64da9f00339fc664c8644b5cd7b736
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 8",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 8 (SVR-BHNS 8)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-380460_lsd.m3u8?auth_key=1797041290-0-0-c07e4f6c2480aa1e55a047b41d4cbc21
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 9",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 9 (SVR-BHNS 9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1797041290-0-0-1c848954842752d84bbe16ea08f14854
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 10",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 10 (SVR-BHNS 10)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912122_lsd.m3u8?txSecret=fa29a41b921249b04f84947b26c80c0b&txTime=6b1cf2da
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 11",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 11 (SVR-BHNS 11)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=c3c3301836525f4ad7ea86d406167eb9&txTime=6b1cf2da
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 12",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 12 (SVR-BHNS 12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-327159_lsd.m3u8?auth_key=1797041290-0-0-5edb5c98ca9dfd9f1ecb66e7e2063646
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/unam-pumas-women-d2f815.webp" group-title="[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 13",[LIVE 08:00 WIB 12/12/26] Unam Pumas Women vs Club America Women | Server 13 (SVR-BHNS 13)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1797041290-0-0-0ecfbb7ceeb11c1d63193f04d1c0742e
 #EXTINF:-1 tvg-logo="https://static.wex1sora.com/thesports/football/team/920c76f9a745c87b6d43aaeb8483a960.png" group-title="[LIVE 08:00 WIB 12/12/26] U.N.A.M.- Pumas Nữ vs Club America Nữ | Server 1",[LIVE 08:00 WIB 12/12/26] U.N.A.M.- Pumas Nữ vs Club America Nữ | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxjof3bcMKgbVfbu6.m3u8?txSecret=1baa42236f15910a4c3ef0af3648ffb5&txTime=6B1D46BB
+https://live.cds78y11d.org/live/sd-6Mxjof3bcMKgbVfbu6.m3u8?txSecret=b38c5cadf1ca49327507ee4d90fa2655&txTime=6B1D4824
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/pumas-unam-w-d8ce43.png" group-title="[LIVE 08:00 WIB 12/12/26] Pumas UNAM (W) vs Club America (W) | Server 1",[LIVE 08:00 WIB 12/12/26] Pumas UNAM (W) vs Club America (W) | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://play.lacrima2000.com/live/461fed243b7d6a11.m3u8?wsSecret=AC0C6314932190422B3DA159096E9017&wsTime=1797037690
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/quimsa-6dbf54.webp" group-title="[LIVE 08:10 WIB 12/12/26] Quimsa vs Aguada | Server 1",[LIVE 08:10 WIB 12/12/26] Quimsa vs Aguada | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1797041110-0-0-f8b429ad882c2fde78540adea48ebd85
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1797041290-0-0-7139a341f6052b567528e7c2396df73d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/quimsa-6dbf54.webp" group-title="[LIVE 08:10 WIB 12/12/26] Quimsa vs Aguada | Server 2",[LIVE 08:10 WIB 12/12/26] Quimsa vs Aguada | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797041110-0-0-4f7cdee026066643f241e453e5a4ff94
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1797041290-0-0-a29a589ca9ec50bc98dc95f5749c19d4
