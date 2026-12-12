@@ -3,10 +3,16 @@
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568346_3glrw7hn5l72qdy_md.m3u8?txSecret=e2a861f49397e97d14f1e90de5345c88&txTime=6B1D61D3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568346_3glrw7hn5l72qdy_md.m3u8?txSecret=fee38622347afb990f33d7e026ece530&txTime=6B1D6238&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Borussia Dortmund vs FC Augsburg - Bundesliga [LIVE] (1-0) 21:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7bdb9eee769c433798a9be5a4fc32792.png" group-title="live camelia vip [tes]",Borussia Dortmund vs FC Augsburg - Bundesliga [LIVE] (1-0) 21:30 WIB 12-12-2026
+#EXTINF:0,tvg-name="Borussia Dortmund vs FC Augsburg - Bundesliga [LIVE] (2-0) 21:30 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/7bdb9eee769c433798a9be5a4fc32792.png" group-title="live camelia vip [tes]",Borussia Dortmund vs FC Augsburg - Bundesliga [LIVE] (2-0) 21:30 WIB 12-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568345_4jwq2ghnj0evm0v_md.m3u8?txSecret=30aeea89047ec93f7bd4d2cabe499266&txTime=6B1D61D3&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568345_4jwq2ghnj0evm0v_md.m3u8?txSecret=88c0c7efbb08259de2b002aa75abe100&txTime=6B1D6238&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Ipswich Town vs Newcastle United - Premier League [NS] (0-0) 22:00 WIB 12-12-2026" tvg-logo="https://img.thesports.com/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="live camelia vip [tes]",Ipswich Town vs Newcastle United - Premier League [NS] (0-0) 22:00 WIB 12-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568348_3glrw7hne5lyqdy.m3u8?txSecret=d180ff729e050b59c3d0c3826614f6a5&txTime=6B1D6238&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
