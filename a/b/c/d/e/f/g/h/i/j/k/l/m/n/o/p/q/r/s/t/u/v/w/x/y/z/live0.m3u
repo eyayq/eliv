@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 19:38:42 WIB 12-12-2026
-# 🔄 Total Channels: 976
+# ⏰ Latest Updated: 19:40:25 WIB 12-12-2026
+# 🔄 Total Channels: 968
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:38:42 WIB 12-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:40:25 WIB 12-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1963/image" group-title="LIVE EVENT",00:00 WIB Palmeiras vs Mamelodi Sundowns | Football | beIN SPORTS - AQ | Gvision TV
@@ -108,7 +108,7 @@ http://193.47.62.44/hls/hiiiaA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/KBBBAAA.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="LIVE EVENT",BWF World Tour Finals 2026 | Court 1 | HUYA | Gvision TV
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=a44c40be4d1464311174b5bfa333d57e&wsTime=6b1ef3a5&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=3183619703378&uuid=1093229664&sdk_sid=1797104167176&a_block=0
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=3de41613823c8c2b91a89c670fd25f6d&wsTime=6b1ef41d&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=6829181528831&uuid=1117894319&sdk_sid=1797104288128&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="LIVE EVENT",BWF World Tour Finals | Court 1 | Weibisai | Gvision TV
 https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="LIVE EVENT",BWF World Tour Finals | Court 2 | Weibisai | Gvision TV
@@ -157,51 +157,16 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlg
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",23:00 WIB South Africa vs Bangladesh | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36aa042b53c09e6601c467e6d47b5fdc:323b2ddb6441400d6adb0e50440429cb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g5cheigvoa/out/v1/33bded7cb93c4c7f89271dd6102c8797/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",23:00 WIB South Africa vs Bangladesh | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36aa042b53c09e6601c467e6d47b5fdc:323b2ddb6441400d6adb0e50440429cb
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g5cheigvoa/out/v1/33bded7cb93c4c7f89271dd6102c8797/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",23:00 WIB South Africa vs Bangladesh | Cricket | SKY CRICKET - AQ | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",23:00 WIB South Africa vs Bangladesh | Cricket | A SPORTS HD | Gvision TV
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2527/image" group-title="Live Event: CFY",00:30 WIB Borussia Mgladbach vs Eintracht Frankfurt | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6647b4262a9eb9767e8453f1b1fb384b:d9bf57f5e036d5d43556966640d5e69e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ozvrbxiz7g/out/v1/803d5d8c62414d57b457bbfd5d2d8445/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2527/image" group-title="Live Event: CFY",00:30 WIB Borussia Mgladbach vs Eintracht Frankfurt | Football | SKY BUNDESLIGA - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/17/image" group-title="Live Event: CFY",00:30 WIB Manchester City vs Chelsea | Football | SKY SPORTS EPL | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/17/image" group-title="Live Event: CFY",00:30 WIB Manchester City vs Chelsea | Football | Live 2 | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558640_gqzm.m3u8?auth_key=1797099964-0-0-8b82ad0215c6fc6a482bfeacff3895d1&token=114ae4677e6339a0&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2830/image" group-title="Live Event: CFY",00:30 WIB Malaga CF vs FC Barcelona | Football | DAZN SPORTS - AQ | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2595/image" group-title="Live Event: CFY",02:30 WIB SG Dynamo Dresden vs Energie Cottbus | Football | SKY BUNDESLIGA - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=acc4d93b0f0a2db72f97d5068cf4af3e:6c8a1c20471e606fabb8a31eae233849
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4vqqwhzaqs/out/v1/e19b35302b474cc9a04c42ebfb4ead85/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2830/image" group-title="Live Event: CFY",00:30 WIB Malaga CF vs FC Barcelona | Football | beIN ENGLISH - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2830/image" group-title="Live Event: CFY",00:30 WIB Malaga CF vs FC Barcelona | Football | ESPN DEPORTES - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/1963/image" group-title="Live Event: CFY",00:00 WIB Palmeiras vs Mamelodi Sundowns | Football | beIN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -209,7 +174,7 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FFFF00" group-title="Live Event: Badminton",BWF World Tour Finals 2026 | Court 1 | HUYA | Gvision TV
-http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=3829bc3b1f93372a9b64c7d1642b5f86&wsTime=6b1ef3e0&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=2563746695871&uuid=1024016015&sdk_sid=1797104225752&a_block=0
+http://al.flv.huya.com/src/2356-0-0-2479087855020-10057-A-0-1-imgplus.flv?wsSecret=804b818d6b2103293548bfd09e2de0b7&wsTime=6b1ef458&ctype=tars_mobiledMod=mseh-0&sdkPcdn=1_1&uid=5534283206495&uuid=1345026019&sdk_sid=1797104346874&a_block=0
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="Live Event: Badminton",BWF World Tour Finals | Court 1 | Weibisai | Gvision TV
 https://576572429726c2abb81829f2b3d1d81c.v.smtcdns.net/play.cbalive.weibisai.com/live/4396492507130061_AiHD.m3u8?txSecret=24b348da1a77fcb18b2693f7736e0c4d&txTime=6B1E1840
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co.com%2FrGySkbHm%2F20260806-155101.png&bg=FF8C00" group-title="Live Event: Badminton",BWF World Tour Finals | Court 2 | Weibisai | Gvision TV
