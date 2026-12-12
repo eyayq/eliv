@@ -304,6 +304,11 @@ http://193.47.62.44/hls/H444AA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://hlsdemo2.furcaloid.com/live/00588120.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Stuttgart vs Union Berlin --- CH 1",Stuttgart vs Union Berlin --- CH 1 - 01/12/2026 21:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTT.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Stuttgart vs Union Berlin --- CH 2",Stuttgart vs Union Berlin --- CH 2 - 01/12/2026 21:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -518,3 +523,38 @@ http://193.47.62.59/hls/KSSS.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/SIII.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Kortrijk vs Lommel SK",Kortrijk vs Lommel SK - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTaaaaqqq.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Seraing vs Beerschot VA",Seraing vs Beerschot VA - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTaaaaqq.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Hasselt vs Anderlecht U23",Hasselt vs Anderlecht U23 - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTaaaaq.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/507081100246519808/ZWpIsC8C_400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Kalamata vs Panetolikos",Kalamata vs Panetolikos - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTaaaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/896717277533544448/7XbOsUdT_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Brondby vs Nykobing",Brondby vs Nykobing - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTaaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/474124902702657536/j0UJNMZa_400x400.jpeg" group-title="live & nantikan [tes vip 1]" tvg-name="Siroki Brijeg vs Velez Mostar",Siroki Brijeg vs Velez Mostar - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Corvinul vs FC Botosani",Corvinul vs FC Botosani - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/VTTTa.m3u8
