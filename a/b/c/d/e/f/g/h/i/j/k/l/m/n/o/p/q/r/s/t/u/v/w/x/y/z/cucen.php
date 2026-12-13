@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [22.50 WIB 13/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [22.52 WIB 13/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1550230" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[LIVE 21:00 WIB 13/12/26] Inter vs Torino",[LIVE 21:00 WIB 13/12/26] Inter vs Torino (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -31,62 +31,62 @@ https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1656436" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 9m 23:00 WIB 13/12/26] Spain U17 vs Italy U17",[UPCOMING 0j 9m 23:00 WIB 13/12/26] Spain U17 vs Italy U17 (HD1)
+#EXTINF:-1 tvg-id="1656436" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 7m 23:00 WIB 13/12/26] Spain U17 vs Italy U17",[UPCOMING 0j 7m 23:00 WIB 13/12/26] Spain U17 vs Italy U17 (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1656436" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 9m 23:00 WIB 13/12/26] Spain U17 vs Italy U17",[UPCOMING 0j 9m 23:00 WIB 13/12/26] Spain U17 vs Italy U17 (HD2)
+#EXTINF:-1 tvg-id="1656436" tvg-logo="https://media.api-sports.io/football/leagues/587.png" group-title="[UPCOMING 0j 7m 23:00 WIB 13/12/26] Spain U17 vs Italy U17",[UPCOMING 0j 7m 23:00 WIB 13/12/26] Spain U17 vs Italy U17 (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 39m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 0j 39m 23:30 WIB 13/12/26] Coventry vs Aston Villa (HD1)
+#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 37m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 0j 37m 23:30 WIB 13/12/26] Coventry vs Aston Villa (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 39m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 0j 39m 23:30 WIB 13/12/26] Coventry vs Aston Villa (HD2)
+#EXTINF:-1 tvg-id="1557509" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 37m 23:30 WIB 13/12/26] Coventry vs Aston Villa",[UPCOMING 0j 37m 23:30 WIB 13/12/26] Coventry vs Aston Villa (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 0j 39m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 0j 39m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (HD1)
+#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 0j 37m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 0j 37m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 0j 39m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 0j 39m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (HD2)
+#EXTINF:-1 tvg-id="1575248" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 0j 37m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München",[UPCOMING 0j 37m 23:30 WIB 13/12/26] 1899 Hoffenheim vs Bayern München (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 9m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 1j 9m 00:00 WIB 14/12/26] Parma vs Fiorentina (HD1)
+#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 7m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 1j 7m 00:00 WIB 14/12/26] Parma vs Fiorentina (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 9m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 1j 9m 00:00 WIB 14/12/26] Parma vs Fiorentina (HD2)
+#EXTINF:-1 tvg-id="1550235" tvg-logo="https://media.chuoichientv.net/media/20251115_113434_59a0fece.png" group-title="[UPCOMING 1j 7m 00:00 WIB 14/12/26] Parma vs Fiorentina",[UPCOMING 1j 7m 00:00 WIB 14/12/26] Parma vs Fiorentina (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 39m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 1j 39m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (HD1)
+#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 37m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 1j 37m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 39m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 1j 39m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (HD2)
+#EXTINF:-1 tvg-id="1570491" tvg-logo="https://media.chuoichientv.net/media/20251115_113435_320106f9.png" group-title="[UPCOMING 1j 37m 00:30 WIB 14/12/26] Real Sociedad vs Getafe",[UPCOMING 1j 37m 00:30 WIB 14/12/26] Real Sociedad vs Getafe (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 10j 16m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 10j 16m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (HD1)
+#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 10j 14m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 10j 14m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 10j 16m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 10j 16m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (HD2)
+#EXTINF:-1 tvg-id="1654581" tvg-logo="https://media.chuoichientv.net/media/20251115_113519_5f3a9d40.png" group-title="[UPCOMING 10j 14m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul",[UPCOMING 10j 14m 09:07 WIB 14/12/26] Guadalajara Chivas vs Cruz Azul (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
