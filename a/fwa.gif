@@ -259,10 +259,15 @@ http://193.47.62.44/hls/E777QQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/E777.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Deportivo la Coruna vs Athletic Bilbao",Deportivo la Coruna vs Athletic Bilbao - 01/12/2026 22:15
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Deportivo la Coruna vs Athletic Bilbao --- CH 1",Deportivo la Coruna vs Athletic Bilbao --- CH 1 - 01/12/2026 22:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/E777QQQQQAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Deportivo la Coruna vs Athletic Bilbao --- CH 2",Deportivo la Coruna vs Athletic Bilbao --- CH 2 - 01/12/2026 22:15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://hdl4.hzzdkj.cn/live/10902583.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Granada CF vs Girona",Granada CF vs Girona - 01/12/2026 22:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
