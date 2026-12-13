@@ -7,10 +7,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302236-12&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299884-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="CB Zaragoza vs Basket Cartagena vs CB Zaragoza",Basketball - CB Zaragoza vs Basket Cartagena vs CB Zaragoza [18:00 13/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302003-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Club Baloncesto Toledo Basket vs Cultural y Deportiva Leonesa vs Club Baloncesto Toledo Basket",Basketball - Club Baloncesto Toledo Basket vs Cultural y Deportiva Leonesa vs Club Baloncesto Toledo Basket [18:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -391,26 +387,34 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4420040-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4430092-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/866111.png",tvg-name="Gandzasar Kapan vs FC Noah vs Gandzasar Kapan",Football - Gandzasar Kapan vs FC Noah vs Gandzasar Kapan [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4430992-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/9876.png",tvg-name="SudTirol vs Hellas Verona vs SudTirol",Football - SudTirol vs Hellas Verona vs SudTirol [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4450296-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/53c9353ae031916156eef52442da9fb9.png!w80",tvg-name="Cremonese vs Carrarese vs Cremonese",Football - Cremonese vs Carrarese vs Cremonese [21:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4450301-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f0707814bc4e7dc52ce7a8f7cc4823eb.png!w80",tvg-name="Como 1907 Women vs Parma Women vs Como 1907 Women",Football - Como 1907 Women vs Parma Women vs Como 1907 Women [21:00 13/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/20affb2a60de46489833d2ffdcbf83e5.png!w80",tvg-name="ACD Virtus Entella vs Arezzo vs ACD Virtus Entella",Football - ACD Virtus Entella vs Arezzo vs ACD Virtus Entella [21:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4451086-1&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4450305-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/ed29eaa9ff770c3cf6932185c400212e.png!w80",tvg-name="Anorthosis Famagusta FC vs AEL Limassol vs Anorthosis Famagusta FC",Football - Anorthosis Famagusta FC vs AEL Limassol vs Anorthosis Famagusta FC [21:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4453805-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f6fd9013a1e10442708bc6e9d09ee236.png!w80",tvg-name="West Ham United Women vs Aston Villa Women vs West Ham United (w)",Football - West Ham United Women vs Aston Villa Women vs West Ham United (w) [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4461180-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f59d8d3db21b4054ac9e83a15f7b2609.png!w80",tvg-name="Birmingham Women vs Liverpool Women vs Birmingham (w)",Football - Birmingham Women vs Liverpool Women vs Birmingham (w) [21:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4461182-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f59d8d3db21b4054ac9e83a15f7b2609.png!w80",tvg-name="Birmingham Women vs Liverpool Women vs Birmingham (w)",Football - Birmingham Women vs Liverpool Women vs Birmingham (w) [21:00 13/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4461182-1&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/578650.png",tvg-name="Churchill Brothers vs FC Goa vs Churchill Brothers",Football - Churchill Brothers vs FC Goa vs Churchill Brothers [21:00 13/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -419,3 +423,19 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4517224-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4534920-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/a8778394709af4bb580896cee60382c1.png!w80",tvg-name="Panathinaikos vs Iraklis vs Panathinaikos",Basketball - Panathinaikos vs Iraklis vs Panathinaikos [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2299810-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/03ec4642081170c1c19fb804e780b820.png!w80",tvg-name="Lugano Tigers U23 vs GC Zurich Wildcats U23 vs Lugano Tigers U23",Basketball - Lugano Tigers U23 vs GC Zurich Wildcats U23 vs Lugano Tigers U23 [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302467-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f0707814bc4e7dc52ce7a8f7cc4823eb.png!w80",tvg-name="Como 1907 Women vs Parma Women vs Como 1907 Women",Football - Como 1907 Women vs Parma Women vs Como 1907 Women [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4451086-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/ed6859aa0279f6e99dd8301a28b74efa.png!w80",tvg-name="Napoli Women vs Ternana Women vs Napoli Women",Football - Napoli Women vs Ternana Women vs Napoli Women [21:00 13/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4451090-1&ch=0
