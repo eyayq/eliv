@@ -204,10 +204,15 @@ https://hdl4.hzzdkj.cn/live/95148614.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558627_gqzm.m3u8?auth_key=1797173668-0-0-a3171917cc90f8fa269766c3acd08f9f&token=0a464a1eaf5f4abf&device=4&platform=rrty
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Lincoln vs Norwich City",Lincoln vs Norwich City - 01/12/2026 21:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Lincoln vs Norwich City --- CH 1",Lincoln vs Norwich City --- CH 1 - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/K111AAQA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Lincoln vs Norwich City --- CH 2",Lincoln vs Norwich City --- CH 2 - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563745_gqzm.m3u8?auth_key=1797173915-0-0-9c5237938d4db2f1716553e02c8fb4d9&token=e6096027070b49d5&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Anorthosis vs AEL Limassol",Anorthosis vs AEL Limassol - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
