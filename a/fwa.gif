@@ -229,10 +229,15 @@ http://193.47.62.44/hls/NOOOOAAAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/POOOAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="live & nantikan [tes vip 1]" tvg-name="Hearts vs Motherwell",Hearts vs Motherwell - 01/12/2026 22:00
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="live & nantikan [tes vip 1]" tvg-name="Hearts vs Motherwell --- CH 1",Hearts vs Motherwell --- CH 1 - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/POOOAAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/c/cf/Scottish_Premiership.png" group-title="live & nantikan [tes vip 1]" tvg-name="Hearts vs Motherwell --- CH 2",Hearts vs Motherwell --- CH 2 - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4557659_gqzm.m3u8?auth_key=1797177390-0-0-3db4b0e7422f1e2b4d3e068faf013001&token=e97d165252cd5f41&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/507081100246519808/ZWpIsC8C_400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Atromitos vs Olympiacos",Atromitos vs Olympiacos - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
