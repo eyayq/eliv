@@ -1,23 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2064694664293203968/ni6S1e_V.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Golf Mauritius Open",Golf Mauritius Open - 01/12/2026 15:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/GOOO.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Alpine Skiing World Cup",Alpine Skiing World Cup - 01/12/2026 16:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.41/hls/CDDDAAA.m3u8
-
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Cross Country Skiing World Cup",Cross Country Skiing World Cup - 01/12/2026 17:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/M777AAAAQQQAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Czech Republic vs Sweden",Czech Republic vs Sweden - 01/12/2026 17:45
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/K333AAAA.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lazio vs AS Roma --- CH 1",Lazio vs AS Roma --- CH 1 - 01/12/2026 18:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -28,26 +13,6 @@ http://193.47.62.50/hls/K888AAAAx.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549230_gqzm.m3u8?auth_key=1797169782-0-0-dbc369e9600ab3d1c9ba3487cd6316cc&token=336f7c2a62bb5d55&device=4&platform=rrty
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Sassuolo W vs Lazio W",Sassuolo W vs Lazio W - 01/12/2026 18:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.50/hls/K888AAAAQQ.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2105656126155198464/NyaL6m2J_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Mumbai City vs East Bengal",Mumbai City vs East Bengal - 01/12/2026 18:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.50/hls/K888AAAAQ.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Uthai Thani vs Pathum United",Uthai Thani vs Pathum United - 01/12/2026 18:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.50/hls/K888AAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Pattani vs Rayong FC",Pattani vs Rayong FC - 01/12/2026 18:30
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.50/hls/K888AA.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Manchester Utd W vs Brighton W",Manchester Utd W vs Brighton W - 01/12/2026 19:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -239,6 +204,11 @@ https://hdl4.hzzdkj.cn/live/95148614.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/K111AAQA.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Anorthosis vs AEL Limassol",Anorthosis vs AEL Limassol - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/K111AA.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Inter Milan vs Torino --- CH 1",Inter Milan vs Torino --- CH 1 - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -253,11 +223,6 @@ https://hdl4.hzzdkj.cn/live/50717287.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/K111.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Anorthosis vs AEL Limassol",Anorthosis vs AEL Limassol - 01/12/2026 21:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/K111AA.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/474124902702657536/j0UJNMZa_400x400.jpeg" group-title="live & nantikan [tes vip 1]" tvg-name="Zeljeznicar vs Radnik Bijeljina",Zeljeznicar vs Radnik Bijeljina - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
