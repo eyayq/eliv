@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Bangkok United vs Chonburi" tvg-logo="https://static.flashscore.com/res/image/data/Y1NdwVVg-YTZHs7OG.png" group-title="live bola SR [tes vip]",Sepak Bola - Thailand League 1 LIVE - Bangkok United vs Chonburi [Thailand League 1] (13-12 18:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4591817.m3u8?txSecret=b8cddb8e58b13cec81446f0d83fabac0&txTime=6B1FCCA9
 #EXTINF:-1 tvg-id="" tvg-name="Kocaelispor vs Genclerbirligi" tvg-logo="https://static.flashscore.com/res/image/data/GjjYdAcM-pfQVcl7E.png" group-title="live bola SR [tes vip]",Sepak Bola - Turkish Super League LIVE - Kocaelispor vs Genclerbirligi [Turkish Super League] (13-12 17:30 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -15,14 +11,18 @@ https://pul-tenm.gkykp.com/live/sd-1-4569746.m3u8?txSecret=7785515e3f53b3b1cdf0d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4591818.m3u8?txSecret=fbfebe37712f129954b2f6e58725dcbc&txTime=6B1FCCA9
-#EXTINF:-1 tvg-id="" tvg-name="Veres-Rivne vs FC Kharkiv" tvg-logo="https://www.flashscore.com/res/image/data/2BQ4YAWH-bD8HhLBn.png" group-title="live bola SR [tes vip]",Sepak Bola - Ukraine Premier League LIVE - Veres-Rivne vs FC Kharkiv [Ukraine Premier League] (13-12 18:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4569752-1797159659.ts?txspiseq=107833941275919560033
 #EXTINF:-1 tvg-id="" tvg-name="Polissya Zhytomyr vs Chernomorets Odessa" tvg-logo="https://static.flashscore.com/res/image/data/4tDSfyDa-2aYKHyBP.png" group-title="live bola SR [tes vip]",Sepak Bola - Ukraine Premier League LIVE - Polissya Zhytomyr vs Chernomorets Odessa [Ukraine Premier League] (13-12 18:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4569750.m3u8?txSecret=b277b2052dbf8dc96563bbee8e6aa342&txTime=6B1FCD21
+#EXTINF:-1 tvg-id="" tvg-name="Bangkok United vs Chonburi" tvg-logo="https://static.flashscore.com/res/image/data/Y1NdwVVg-YTZHs7OG.png" group-title="live bola SR [tes vip]",Sepak Bola - Thailand League 1 LIVE - Bangkok United vs Chonburi [Thailand League 1] (13-12 18:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4591817.m3u8?txSecret=b8cddb8e58b13cec81446f0d83fabac0&txTime=6B1FCCA9
+#EXTINF:-1 tvg-id="" tvg-name="Veres-Rivne vs FC Kharkiv" tvg-logo="https://www.flashscore.com/res/image/data/2BQ4YAWH-bD8HhLBn.png" group-title="live bola SR [tes vip]",Sepak Bola - Ukraine Premier League LIVE - Veres-Rivne vs FC Kharkiv [Ukraine Premier League] (13-12 18:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4569752-1797159659.ts?txspiseq=107833941275919560033
 #EXTINF:-1 tvg-id="" tvg-name="Turk Telekom vs Trabzonspor" tvg-logo="https://static.flashscore.com/res/image/data/fP3eJae5-OtF4vdrQ.png" group-title="live bola SR [tes vip]",Basket - BSL LIVE - Turk Telekom vs Trabzonspor [BSL] (13-12 17:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
