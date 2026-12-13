@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 03:44:23 WIB 13-12-2026
-# 🔄 Total Channels: 910
+# ⏰ Latest Updated: 03:45:59 WIB 13-12-2026
+# 🔄 Total Channels: 911
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [03:44:23 WIB 13-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [03:45:59 WIB 13-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/461781/image" group-title="LIVE EVENT",05:00 WIB UFC LIVE | Boxing | PARAMOUNT+ - AQ | Gvision TV
@@ -167,6 +167,10 @@ https://admin2.formaturamaxi.com.br/ppv3.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/BBBB.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 11:00 WIB Adelaide vs Sydney | Basketball NBL | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/BBBBf.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png!w80" group-title="Live Event: ColaTV",09:00 WIB CLB Deportivo Saprissa vs Alajuelense | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/527dcdb6260004a2c8f61fae9345f133.png!w80" group-title="Live Event: ColaTV",09:10 WIB Vancouver Whitecaps vs Thanh pho St. Louis SC | ColaTV | Gvision TV
