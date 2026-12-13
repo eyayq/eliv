@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:45:17 WIB 13-12-2026
-# 🔄 Total Channels: 965
+# ⏰ Latest Updated: 18:46:54 WIB 13-12-2026
+# 🔄 Total Channels: 963
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:45:17 WIB 13-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:46:54 WIB 13-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FDOiPI4.jpg" group-title="LIVE EVENT",23:15 WIB Rennes vs Monaco
@@ -239,16 +239,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mffq23gaiq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12973630be977ee06e14daecbe16fb60:07284f7db0e8c9dd5372ee15639cda84
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/irwuzfonkl/out/v1/34f60e5e27a74a06a59f9b57d4709b65/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2569/image" group-title="Live Event: CFY",23:30 WIB TSG Hoffenheim vs FC Bayern Munchen | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fcb04d60ee5384765819ebb2e070ffee:810f9117cf189a89343532b568c38350
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l6rss6gmom/out/v1/229d0bbebb5e4f2fa5d68d0b3b4f52f0/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2569/image" group-title="Live Event: CFY",23:30 WIB TSG Hoffenheim vs FC Bayern Munchen | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7946f402e6828c7731ef09b089035dda:c11af5729ed62fb4f393009a75e3d16c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1dreuhbh4t/out/v1/89405b9592d2467b821c993049f7851e/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2534/image" group-title="Live Event: CFY",01:30 WIB SV Werder Bremen vs Bayer 04 Leverkusen | Football | DAZN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
