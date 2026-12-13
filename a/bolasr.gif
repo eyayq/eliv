@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Kocaelispor vs Genclerbirligi" tvg-logo="https://static.flashscore.com/res/image/data/GjjYdAcM-pfQVcl7E.png" group-title="live bola SR [tes vip]",Sepak Bola - Turkish Super League LIVE - Kocaelispor vs Genclerbirligi [Turkish Super League] (13-12 17:30 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4581402.m3u8?txSecret=5914f3b6a59f8edd9bd768f4c7f2686e&txTime=6B1FC529
 #EXTINF:-1 tvg-id="" tvg-name="Turk Telekom vs Trabzonspor" tvg-logo="https://static.flashscore.com/res/image/data/fP3eJae5-OtF4vdrQ.png" group-title="live bola SR [tes vip]",Basket - BSL LIVE - Turk Telekom vs Trabzonspor [BSL] (13-12 17:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
