@@ -3,10 +3,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301812-9&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",tvg-name="Seattle Seahawks vs New York Giants vs Seattle Seahawks",NFL - Seattle Seahawks vs New York Giants vs Seattle Seahawks [04:25 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301814-9&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",tvg-name="San Francisco 49ers vs Los Angeles Rams vs San Francisco 49ers",NFL - San Francisco 49ers vs Los Angeles Rams vs San Francisco 49ers [04:25 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -15,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301813-9&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301813-9&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",tvg-name="Seattle Seahawks vs New York Giants vs Seattle Seahawks",NFL - Seattle Seahawks vs New York Giants vs Seattle Seahawks [04:25 14/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301814-9&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="live 🔴 fiba #3x3worldtour rio de janeiro final 2026 vs finals vs live 🔴 fiba #3x3worldtour rio de janeiro final 2026",Basketball - live 🔴 fiba #3x3worldtour rio de janeiro final 2026 vs finals vs live 🔴 fiba #3x3worldtour rio de janeiro final 2026 [04:30 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -35,6 +35,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=7334584449776471872&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=7334584449776471872&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Campbell Women vs Virginia Tech Women vs Campbell Women",Basketball - Campbell Women vs Virginia Tech Women vs Campbell Women [05:00 14/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304020-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/e932490a91acec61748668268085a9ff.png",tvg-name="PER D1: Alianza Lima vs Universitario De Deportes",Football - PER D1: Alianza Lima vs Universitario De Deportes [05:00 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -55,26 +59,18 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-485739&ch=6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539390-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Campbell Women vs Virginia Tech Women vs Campbell Women",Basketball - Campbell Women vs Virginia Tech Women vs Campbell Women [05:00 14/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/a6f145998e2b8e78b88365c963df7238.png!w80",tvg-name="New York Rangers vs Columbus Blue Jackets vs New York Rangers",Hockey - New York Rangers vs Columbus Blue Jackets vs New York Rangers [06:00 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304020-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/e932490a91acec61748668268085a9ff.png",tvg-name="PER D1: Alianza Lima vs Universitario De Deportes",Football - PER D1: Alianza Lima vs Universitario De Deportes [05:00 14/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301266-11&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/bf7d5b85601e54fc26df7d6605e3dd01.png!w80",tvg-name="Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women",Volleyball - Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women [06:00 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912119&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/e932490a91acec61748668268085a9ff.png",tvg-name="PER D1: Alianza Lima vs Universitario De Deportes",Football - PER D1: Alianza Lima vs Universitario De Deportes [05:00 14/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2303171-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/bf7d5b85601e54fc26df7d6605e3dd01.png!w80",tvg-name="Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women",Volleyball - Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women [06:00 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912119&ch=4
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/e932490a91acec61748668268085a9ff.png",tvg-name="PER D1: Alianza Lima vs Universitario De Deportes",Football - PER D1: Alianza Lima vs Universitario De Deportes [05:00 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-9912119&ch=5
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261210/e932490a91acec61748668268085a9ff.png",tvg-name="PER D1: Alianza Lima vs Universitario De Deportes",Football - PER D1: Alianza Lima vs Universitario De Deportes [05:00 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912119&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2303171-13&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/268b265ed6bd947743a8bdcf65588fb0.png",tvg-name="Chicago Bulls vs Houston Rockets",Basketball - Chicago Bulls vs Houston Rockets [06:00 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -95,42 +91,10 @@ https://exsample.d-n-s.name/proxy.php?id=8487505954383318848&ch=5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302219-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/a6f145998e2b8e78b88365c963df7238.png!w80",tvg-name="New York Rangers vs Columbus Blue Jackets vs New York Rangers",Hockey - New York Rangers vs Columbus Blue Jackets vs New York Rangers [06:00 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301266-11&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/bf7d5b85601e54fc26df7d6605e3dd01.png!w80",tvg-name="Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women",Volleyball - Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women [06:00 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2303171-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/bf7d5b85601e54fc26df7d6605e3dd01.png!w80",tvg-name="Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women",Volleyball - Eczacibasi Women vs Vakifbank Women vs Eczacibasi Women [06:00 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2303171-13&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/4c4c0987f3f8d224f1d8c429438c95b5.png!w80",tvg-name="Sioux City Musketeers vs Lincoln Stars vs Sioux City Musketeers",Hockey - Sioux City Musketeers vs Lincoln Stars vs Sioux City Musketeers [06:05 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301268-11&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-633416&ch=6
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-633416&ch=7
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-633416&ch=8
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-633416&ch=9
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/d5fcb1f5fa4781a872eb40a81563c526.png!w80",tvg-name="San Luis Quillota vs CSD Antofagasta vs San Luis Quillota",Football - San Luis Quillota vs CSD Antofagasta vs San Luis Quillota [06:30 14/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538929-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/b6efb2c6906590cac43353923384c448.png!w80",tvg-name="Colegio Los Leones vs Universidad Concepcion vs Colegio Los Leones",Basketball - Colegio Los Leones vs Universidad Concepcion vs Colegio Los Leones [06:30 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -138,19 +102,23 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302157-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912009&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-501412&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912009&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-501412&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-9912009&ch=8
+https://exsample.d-n-s.name/proxy.php?id=soco-501412&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/b5f6a2c5d533b01e3d58011579ab11f7.png",tvg-name="COL D1: Independiente Santa Fe vs Atletico Bucaramanga",Football - COL D1: Independiente Santa Fe vs Atletico Bucaramanga [06:30 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912009&ch=9
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-501412&ch=9
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/d5fcb1f5fa4781a872eb40a81563c526.png!w80",tvg-name="San Luis Quillota vs CSD Antofagasta vs San Luis Quillota",Football - San Luis Quillota vs CSD Antofagasta vs San Luis Quillota [06:30 14/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538929-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261212/1e451cf94d900205121a143599d5e87b.png",tvg-name="NBA: San Antonio Spurs vs Los Angeles Clippers",Basketball - NBA: San Antonio Spurs vs Los Angeles Clippers [07:00 14/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
