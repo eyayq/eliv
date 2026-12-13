@@ -122,7 +122,7 @@ http://193.47.62.50/hls/K888.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lazio vs AS Roma --- CH 1",Lazio vs AS Roma --- CH 1 - 01/12/2026 18:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.50/hls/K888AAAA.m3u8
+http://193.47.62.50/hls/K888AAAAx.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lazio vs AS Roma --- CH 2",Lazio vs AS Roma --- CH 2 - 01/12/2026 18:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -229,16 +229,6 @@ http://193.47.62.44/hls/M777AA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/M777AAAAQQQA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Union Berlin W vs Mainz W",Union Berlin W vs Mainz W - 01/12/2026 20:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/LUUUAAAAQQQQQAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1804462637155016704/wTbeoAGR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="CSKA 1948 Sofia vs Botev Vratsa",CSKA 1948 Sofia vs Botev Vratsa - 01/12/2026 20:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/LUUUAAAAQQQQQA.m3u8
-
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Atletico Madrid vs Valencia",Atletico Madrid vs Valencia - 01/12/2026 20:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -248,6 +238,21 @@ http://193.47.62.44/hls/LUUUAAAAQQQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/LUUUAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1697181182796935168/vcSAuYKk_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Exeter Chiefs vs Connacht",Exeter Chiefs vs Connacht - 01/12/2026 20:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/LUUUAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1697181182796935168/vcSAuYKk_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Vannes vs Edinburgh",Vannes vs Edinburgh - 01/12/2026 20:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/LUUUA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1697181182796935168/vcSAuYKk_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Cheetahs vs Dragons",Cheetahs vs Dragons - 01/12/2026 20:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/LUUU.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Rizespor vs Basaksehir",Rizespor vs Basaksehir - 01/12/2026 20:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -274,17 +279,12 @@ http://193.47.62.44/hls/LUUUAAAAQQQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/LUUUAAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1697181182796935168/vcSAuYKk_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Exeter Chiefs vs Connacht",Exeter Chiefs vs Connacht - 01/12/2026 20:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1804462637155016704/wTbeoAGR_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="CSKA 1948 Sofia vs Botev Vratsa",CSKA 1948 Sofia vs Botev Vratsa - 01/12/2026 20:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/LUUUAA.m3u8
+http://193.47.62.44/hls/LUUUAAAAQQQQQA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1697181182796935168/vcSAuYKk_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Vannes vs Edinburgh",Vannes vs Edinburgh - 01/12/2026 20:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Union Berlin W vs Mainz W",Union Berlin W vs Mainz W - 01/12/2026 20:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/LUUUA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1697181182796935168/vcSAuYKk_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Cheetahs vs Dragons",Cheetahs vs Dragons - 01/12/2026 20:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/LUUU.m3u8
+http://193.47.62.44/hls/LUUUAAAAQQQQQAA.m3u8
