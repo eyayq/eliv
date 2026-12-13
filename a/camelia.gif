@@ -3,64 +3,58 @@
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaZDEUSUivHAGkX.m3u8?txSecret=de73fcfc783270b6e1b725a42ae3075b&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Eastern SC vs Kitchee - Chinese Hong Kong Premier League [FT] (1-3) 17:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/9f0f544c0746d8090d6908ee8b45cf93.png" group-title="live camelia vip [tes]",Eastern SC vs Kitchee - Chinese Hong Kong Premier League [FT] (1-3) 17:00 WIB 13-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiZdYxNWofQ67Ces.m3u8?txSecret=95a1d69f2c2d4b2dfe99ccbf115351e9&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Spartak Varna vs FC Dobrudzha Dobrich - Bulgarian Cup [UPC] (1-0) 17:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/075bb7a438193c9a2f71330a817c0058.png" group-title="live camelia vip [tes]",Spartak Varna vs FC Dobrudzha Dobrich - Bulgarian Cup [UPC] (1-0) 17:00 WIB 13-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVGah17TsHQYGf.m3u8?txSecret=a70e4f5af80c4656b67a507e69140b4b&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweaZDEUSUivHAGkX.m3u8?txSecret=98be2e721b93ba10051f4d8576659e0c&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Marsaxlokk FC vs Floriana F.C. - Malta Premier League [UPC] (0-1) 17:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/e5cf06fb6da4bec7dd97f987a5c49267.png" group-title="live camelia vip [tes]",Marsaxlokk FC vs Floriana F.C. - Malta Premier League [UPC] (0-1) 17:00 WIB 13-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk4S1DxrrX2VUkxf.m3u8?txSecret=f9ed9ff88ae2d1895bfc34fe7bf016cc&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk4S1DxrrX2VUkxf.m3u8?txSecret=cc73825c8ec6df844fce2d7f26f5be47&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Eastern SC vs Kitchee - Chinese Hong Kong Premier League [FT] (1-3) 17:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/9f0f544c0746d8090d6908ee8b45cf93.png" group-title="live camelia vip [tes]",Eastern SC vs Kitchee - Chinese Hong Kong Premier League [FT] (1-3) 17:00 WIB 13-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxiZdYxNWofQ67Ces.m3u8?txSecret=4ba82ca432a296dc938c2af4da914411&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Spartak Varna vs FC Dobrudzha Dobrich - Bulgarian Cup [FT] (1-0) 17:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/075bb7a438193c9a2f71330a817c0058.png" group-title="live camelia vip [tes]",Spartak Varna vs FC Dobrudzha Dobrich - Bulgarian Cup [FT] (1-0) 17:00 WIB 13-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjoVGah17TsHQYGf.m3u8?txSecret=9be11b231114c94b492f76111d0ce52d&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Shanghai Old Boys All-Star FC vs Liaoning Football All-Star FC - Heritage Football Star League [LIVE] (1-0) 17:30 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/6b0c0bbb7c5b301db5225513c84c84b4.png" group-title="live camelia vip [tes]",Shanghai Old Boys All-Star FC vs Liaoning Football All-Star FC - Heritage Football Star League [LIVE] (1-0) 17:30 WIB 13-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVEPQszbkrcdpb.m3u8?txSecret=cd26c9e2e26286ff6869964765150546&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Kocaelispor vs Genclerbirligi S.K. - Turkish Super League [LIVE] (1-1) 17:30 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/cc07308e2f4326c6929fd8cece5668d1.png" group-title="live camelia vip [tes]",Kocaelispor vs Genclerbirligi S.K. - Turkish Super League [LIVE] (1-1) 17:30 WIB 13-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6hJAoDTPN3YDNw.m3u8?txSecret=0c02be0d29d29f442e476689a0e80e53&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVEPQszbkrcdpb.m3u8?txSecret=9167afdb2553aca74d55864bcfe1d324&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Tainan City Steel vs Tatung FC - Chinese Taipei Intercity League [LIVE] (1-0) 17:30 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/490ca64de18b8b5457c1f1079b30d1d1.png" group-title="live camelia vip [tes]",Tainan City Steel vs Tatung FC - Chinese Taipei Intercity League [LIVE] (1-0) 17:30 WIB 13-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZ77vuBNGmRUygK.m3u8?txSecret=0d03ea4ae602ec78a242e7e77680ad4f&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjZ77vuBNGmRUygK.m3u8?txSecret=8687e48914df212fe47e5b6e9a52ba45&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Kocaelispor vs Genclerbirligi S.K. - Turkish Super League [LIVE] (1-1) 17:30 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/cc07308e2f4326c6929fd8cece5668d1.png" group-title="live camelia vip [tes]",Kocaelispor vs Genclerbirligi S.K. - Turkish Super League [LIVE] (1-1) 17:30 WIB 13-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwb6hJAoDTPN3YDNw.m3u8?txSecret=5b0c41a910e9de411998ae850ccf6cf0&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Sporting CP B vs Academica Coimbra - Liga Portugal 2 [LIVE] (0-1) 18:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/8026a197f68a4a36a0a91e2bbff14f78.png" group-title="live camelia vip [tes]",Sporting CP B vs Academica Coimbra - Liga Portugal 2 [LIVE] (0-1) 18:00 WIB 13-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweKnKJD7mRA8c2aT.m3u8?txSecret=274098ba53d61820467b5d4e0537be44&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="SC Farense vs Amarante - Liga Portugal 2 [LIVE] (0-0) 18:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/98c2ee8cb3277cf417eeab8c4ee0b936.png" group-title="live camelia vip [tes]",SC Farense vs Amarante - Liga Portugal 2 [LIVE] (0-0) 18:00 WIB 13-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweKnKJD9xu2cRwjM.m3u8?txSecret=9adea58987b2c6dc5cd0c303f6e25254&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Taichung Rock FC vs Sunny Bank Athletic Club Taipei - Chinese Taipei Intercity League [LIVE] (0-0) 18:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/9a451473b1e838c66b49ef1871a74cd3.png" group-title="live camelia vip [tes]",Taichung Rock FC vs Sunny Bank Athletic Club Taipei - Chinese Taipei Intercity League [LIVE] (0-0) 18:00 WIB 13-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZ77vuHxiNrxj91.m3u8?txSecret=72a54deff07fbc5acb639fca018e127c&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="SC Farense vs Amarante - Liga Portugal 2 [LIVE] (1-0) 18:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/98c2ee8cb3277cf417eeab8c4ee0b936.png" group-title="live camelia vip [tes]",SC Farense vs Amarante - Liga Portugal 2 [LIVE] (1-0) 18:00 WIB 13-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKnKJD9xu2cRwjM.m3u8?txSecret=b538c573a084f2e0a90dc5c8cd6f1ccf&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sporting CP B vs Academica Coimbra - Liga Portugal 2 [LIVE] (0-0) 18:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/8026a197f68a4a36a0a91e2bbff14f78.png" group-title="live camelia vip [tes]",Sporting CP B vs Academica Coimbra - Liga Portugal 2 [LIVE] (0-0) 18:00 WIB 13-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKnKJD7mRA8c2aT.m3u8?txSecret=0573015bb605d9a3ed7d5301f8ca7735&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Stal Mielec vs Unia Skierniewice - Poland Liga 1 [LIVE] (0-0) 18:00 WIB 13-12-2026" tvg-logo="https://img.thesports.com/football/team/49e4ff5b51f311b1ed45ce0eaa07aefa.png" group-title="live camelia vip [tes]",Stal Mielec vs Unia Skierniewice - Poland Liga 1 [LIVE] (0-0) 18:00 WIB 13-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwea7BVdTUdXirbzP.m3u8?txSecret=ff21ab367b25c96102bc7b75ab1842f9&txTime=6B1E7D88&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjZ77vuHxiNrxj91.m3u8?txSecret=b674c9d30814fe75820abdee225fe514&txTime=6B1E7DE1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
