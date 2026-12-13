@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 01:45:22 WIB 13-12-2026
+# ⏰ Latest Updated: 01:46:57 WIB 13-12-2026
 # 🔄 Total Channels: 917
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [01:45:22 WIB 13-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [01:46:57 WIB 13-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2010875735523647488/w5gtN67X_400x400.jpg" group-title="LIVE EVENT",05:00 WIB Rosario Central vs River Plate | Argentina Liga Profesional | FAWA | Gvision TV
@@ -195,8 +195,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28dd8d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/Y444A.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f1b7c49790e05778f194ed436515b240.png!w80" group-title="Live Event: ColaTV",06:40 WIB CLB New England Revolution vs Charlotte FC | ColaTV | Gvision TV
-https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png!w80" group-title="Live Event: ColaTV",07:30 WIB Philadelphia 76ers vs Orlando Magic | ColaTV | Gvision TV
 https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c32ddb0be3a23ceca9a2ccfb599438eb.png!w80" group-title="Live Event: ColaTV",08:00 WIB Monterrey Nu vs Chivas Guadalajara Nu | ColaTV | Gvision TV
@@ -205,6 +203,8 @@ https://live05.wecile.app/live/59444581.m3u8
 https://live05.wecile.app/live/56998120.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80" group-title="Live Event: ColaTV",08:30 WIB Miami Heat vs New York Knicks | ColaTV | Gvision TV
 https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 09:00 WIB Phoenix suns vs Minnesota Timberwolves | ColaTV | Gvision TV
+https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/527dcdb6260004a2c8f61fae9345f133.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 09:00 WIB Vancouver Whitecaps vs Thanh pho St. Louis SC | ColaTV | Gvision TV
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 09:00 WIB CLB Deportivo Saprissa vs Alajuelense | ColaTV | Gvision TV
