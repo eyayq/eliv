@@ -247,6 +247,30 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Birmingham W vs Liverpool W [HD] | 13-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Birmingham W vs Liverpool W [HD] | 13-12-2026 21:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8eb4b6a4cf0210460f68e3b79aa1d219:12fe91381a2e9a8dbdd4111f1cd669c6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tyifsliesb/out/v1/bb68b350f2cd445082fa5be80800bdff/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Birmingham W vs Liverpool W [HD] | 13-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Birmingham W vs Liverpool W [HD] | 13-12-2026 21:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8eb4b6a4cf0210460f68e3b79aa1d219:12fe91381a2e9a8dbdd4111f1cd669c6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tyifsliesb/out/v1/bb68b350f2cd445082fa5be80800bdff/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Birmingham W vs Liverpool W | 13-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Birmingham W vs Liverpool W | 13-12-2026 21:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8eb4b6a4cf0210460f68e3b79aa1d219:12fe91381a2e9a8dbdd4111f1cd669c6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tyifsliesb/out/v1/bb68b350f2cd445082fa5be80800bdff/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | West Ham United W vs Aston Villa W [HD] | 13-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | West Ham United W vs Aston Villa W [HD] | 13-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
@@ -783,7 +807,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [HD] | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [HD] | 13-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [HD] | Video 1 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [HD] | Video 1 | 13-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -791,7 +815,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] [HD] | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] [HD] | 13-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [HD] | Video 2 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [HD] | Video 2 | 13-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] [HD] | Video 1 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] [HD] | Video 1 | 13-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -799,7 +831,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | 13-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] [HD] | Video 2 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] [HD] | Video 2 | 13-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 1 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 1 | 13-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -807,7 +847,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | 13-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 2 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 2 | 13-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 1 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 1 | 13-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -815,7 +863,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] | 13-12-2026 22:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 2 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers | Video 2 | 13-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] | Video 1 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] | Video 1 | 13-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -823,3 +879,51 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] | Video 2 | 13-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SCOTLAND League Cup Final: Hibernian vs Rangers [Deutsch] | Video 2 | 13-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Bordeaux Begles vs Stormers [HD] | 13-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Bordeaux Begles vs Stormers [HD] | 13-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Bordeaux Begles vs Stormers [HD] | 13-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Bordeaux Begles vs Stormers [HD] | 13-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Bordeaux Begles vs Stormers [HD] | 13-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Bordeaux Begles vs Stormers [HD] | 13-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Bordeaux Begles vs Stormers | 13-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Bordeaux Begles vs Stormers | 13-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | UPCOMING | Bordeaux Begles vs Stormers | 13-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | UPCOMING | Bordeaux Begles vs Stormers | 13-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
