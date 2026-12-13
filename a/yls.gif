@@ -1,24 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football CD Universidad Católica vs Liga Dep Universitaria Quito [14 Dec 2026 04:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5820281_1.m3u8?auth_key=1797289874-0-0-73d825d9dfcfd26cc4e80eb054796c22
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202208194d56e4a5678df72b7fb2c51ab1e.png" group-title="live yls [vip tes]",Football CD Universidad Católica vs Liga Dep Universitaria Quito [svr2] [14 Dec 2026 04:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5820281_1.flv?auth_key=1797289874-0-0-be236cb746d9eeea234a338508d621a8
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029a361610d759d918d1fa85d66b4ffe18.png" group-title="live yls [vip tes]",Football Alianza Lima vs Universitario De Deportes [14 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6140792_1.m3u8?auth_key=1797290954-0-0-2494853e7679b33f95b869e7d35e1da7
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6140792_1.m3u8?auth_key=1797291154-0-0-c7889330c55f87a159e5691f9ffdced0
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029a361610d759d918d1fa85d66b4ffe18.png" group-title="live yls [vip tes]",Football Alianza Lima vs Universitario De Deportes [svr2] [14 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6140792_1.flv?auth_key=1797290954-0-0-d7f9be48faea60fa97dad67044eeeeb8
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6140792_1.flv?auth_key=1797291154-0-0-89d6db3b5269ca8bc4234c983d5ba49b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Indiana Pacers vs Detroit Pistons [14 Dec 2026 05:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
