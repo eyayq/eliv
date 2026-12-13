@@ -687,7 +687,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [HD] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [HD] | 14-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [HD] | Video 1 | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [HD] | Video 1 | 14-12-2026 02:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [HD] | Video 2 | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [HD] | Video 2 | 14-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -751,14 +759,6 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [Français] [HD] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [Français] [HD] | 14-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [Italiano] [HD] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [Italiano] [HD] | 14-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -807,14 +807,6 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [Français] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [Français] | 14-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Crystal Palace vs Manchester United [Italiano] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Crystal Palace vs Manchester United [Italiano] | 14-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -829,8 +821,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=875bd52d473f4ea7fe6060327e253507:1e04eea678aaf25d49afb244d2a3258a
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ers9vwniqh/out/v1/e818c8b75e924a4bbe148359a7e8230f/cenc.mpd
 #EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D3 Eve [Deutsch] [HD] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D3 Eve [Deutsch] [HD] | 14-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://ac-009.live.p7s1video.net
@@ -864,14 +856,6 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 #KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
 https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 #EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D3 Eve [Deutsch] [HD] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D3 Eve [Deutsch] [HD] | 14-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://ac-009.live.p7s1video.net
-#EXTVLCOPT:http-referrer=https://ac-009.live.p7s1video.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D3 Eve [Italiano] [HD] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D3 Eve [Italiano] [HD] | 14-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://ac-009.live.p7s1video.net
 #EXTVLCOPT:http-referrer=https://ac-009.live.p7s1video.net/
@@ -904,14 +888,6 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 #KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
 https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 #EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D3 Eve [Deutsch] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D3 Eve [Deutsch] | 14-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://ac-009.live.p7s1video.net
-#EXTVLCOPT:http-referrer=https://ac-009.live.p7s1video.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D3 Eve [Italiano] | 14-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D3 Eve [Italiano] | 14-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://ac-009.live.p7s1video.net
 #EXTVLCOPT:http-referrer=https://ac-009.live.p7s1video.net/
