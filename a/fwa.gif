@@ -114,10 +114,15 @@ http://193.47.62.44/hls/YCCCAAAAAQA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/F222.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Napoli vs AC Milan",Napoli vs AC Milan - 02/12/2026 02:45
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Napoli vs AC Milan --- CH 1",Napoli vs AC Milan --- CH 1 - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/F222A.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Napoli vs AC Milan --- CH 2",Napoli vs AC Milan --- CH 2 - 02/12/2026 02:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://hdl4.hzzdkj.cn/live/95148614.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lyon vs Marseille",Lyon vs Marseille - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
