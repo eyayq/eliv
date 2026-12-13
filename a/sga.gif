@@ -119,14 +119,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8eb4b6a4cf0210460f68e3b79aa1d219:12fe91381a2e9a8dbdd4111f1cd669c6
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tyifsliesb/out/v1/bb68b350f2cd445082fa5be80800bdff/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Birmingham W vs Liverpool W [HD] | 13-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Birmingham W vs Liverpool W [HD] | 13-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8eb4b6a4cf0210460f68e3b79aa1d219:12fe91381a2e9a8dbdd4111f1cd669c6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tyifsliesb/out/v1/bb68b350f2cd445082fa5be80800bdff/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Birmingham W vs Liverpool W | 13-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Birmingham W vs Liverpool W | 13-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
