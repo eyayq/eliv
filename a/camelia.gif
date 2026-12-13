@@ -1,18 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Lyon vs Marseille - Ligue 1 [FT] (1-2) 02:45 WIB 14-12-2026" tvg-logo="https://img.thesports.com/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="live camelia vip [tes]",Lyon vs Marseille - Ligue 1 [FT] (1-2) 02:45 WIB 14-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwdpxgYHxvTBRR84P_md.m3u8?txSecret=8598b20b1d88e46e62141f1a7ddd8344&txTime=6B1F1247&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Real Madrid vs CA Osasuna - La Liga [FT] (4-0) 03:00 WIB 14-12-2026" tvg-logo="https://img.thesports.com/football/team/5d83fbd4a22c445080c53e8ab832a889.png" group-title="live camelia vip [tes]",Real Madrid vs CA Osasuna - La Liga [FT] (4-0) 03:00 WIB 14-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568346_jw2r09hkv121rz8_md.m3u8?txSecret=2b000098c9c823babdc6f21ffc205c3b&txTime=6B1F1247&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568346_jw2r09hkv121rz8_md.m3u8?txSecret=3358bdf92d26f21e7f91af7e24e8fbe2&txTime=6B1F12A9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="FC Porto vs CF Estrela Amadora SAD - Primeira Liga [UPC] (2-1) 03:30 WIB 14-12-2026" tvg-logo="https://img.thesports.com/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="live camelia vip [tes]",FC Porto vs CF Estrela Amadora SAD - Primeira Liga [UPC] (2-1) 03:30 WIB 14-12-2026
+#EXTINF:0,tvg-name="FC Porto vs CF Estrela Amadora SAD - Primeira Liga [FT] (2-1) 03:30 WIB 14-12-2026" tvg-logo="https://img.thesports.com/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="live camelia vip [tes]",FC Porto vs CF Estrela Amadora SAD - Primeira Liga [FT] (2-1) 03:30 WIB 14-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551404_jw2r09hkyj9prz8_md.m3u8?txSecret=6d3ed470caa984d5275d7bb5591a6c74&txTime=6B1F1247&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551404_jw2r09hkyj9prz8_md.m3u8?txSecret=76d7eceb96efa0f6b58905d02d8882f3&txTime=6B1F12A9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
