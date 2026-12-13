@@ -114,10 +114,15 @@ http://193.47.62.44/hls/F222A.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549209_gqzm.m3u8?auth_key=1797200051-0-0-8f9da9ef88758de9c33947cbf9c03cf1&token=c9fa9d88cd7b9f91&device=4&platform=rrty
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lyon vs Marseille",Lyon vs Marseille - 02/12/2026 02:45
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lyon vs Marseille --- CH 1",Lyon vs Marseille --- CH 1 - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/F222AA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2130253637603512320/KwbXpeRT.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lyon vs Marseille --- CH 2",Lyon vs Marseille --- CH 2 - 02/12/2026 02:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550967_gqzm.m3u8?auth_key=1797198210-0-0-6eeab1b8bb7cbe0f7c092e93e0d1819e&token=ce41719af798e596&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Real Madrid vs Osasuna --- CH 2",Real Madrid vs Osasuna --- CH 2 - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
