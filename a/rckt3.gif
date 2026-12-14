@@ -103,10 +103,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4475378-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301946-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/813315.png",tvg-name="Maccabi Ashdod vs Hapoel Eilat vs Maccabi Ashdod",Basketball - Maccabi Ashdod vs Hapoel Eilat vs Maccabi Ashdod [01:05 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301834-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/813311.png",tvg-name="Ironi Kiryat Ata vs Hapoel Holon vs Ironi Kiryat Ata",Basketball - Ironi Kiryat Ata vs Hapoel Holon vs Ironi Kiryat Ata [01:15 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -223,3 +219,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=2554011899134363496&ch=11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=2554011899134363496&ch=12
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/dbe654efc87ce0afe509faeb47e7314b.png",tvg-name="POR D1: Benfica vs Sporting Braga",Football - POR D1: Benfica vs Sporting Braga [03:15 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912114&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/dbe654efc87ce0afe509faeb47e7314b.png",tvg-name="POR D1: Benfica vs Sporting Braga",Football - POR D1: Benfica vs Sporting Braga [03:15 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912114&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/dbe654efc87ce0afe509faeb47e7314b.png",tvg-name="POR D1: Benfica vs Sporting Braga",Football - POR D1: Benfica vs Sporting Braga [03:15 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-9912114&ch=3
