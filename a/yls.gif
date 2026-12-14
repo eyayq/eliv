@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20298bcc752fc713ac498f55fb7dd51bf20.png" group-title="live yls [vip tes]",Football SV Britannia vs SV Dakota [14 Dec 2026 07:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5942551_1.m3u8?auth_key=1797299754-0-0-92f0327f2928fd3ef7f308ef220b6011
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20298bcc752fc713ac498f55fb7dd51bf20.png" group-title="live yls [vip tes]",Football SV Britannia vs SV Dakota [svr2] [14 Dec 2026 07:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5942551_1.flv?auth_key=1797299754-0-0-da96d7dda246b8ed72632c7469ccf97b
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball San Antonio Spurs vs Clippers [14 Dec 2026 07:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -43,22 +33,22 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6137683_1.flv?auth_key=179729
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20219acfc31cb943630e61ed928417a1193.png" group-title="live yls [vip tes]",Football Point Fortin FC vs National Defense Forces [14 Dec 2026 07:10] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6152976_1.m3u8?auth_key=1797299734-0-0-71156a5b55658ab4828c19702004936b
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6152976_1.m3u8?auth_key=1797299934-0-0-b8c450cb6f4efa55539e4e4b764ddb5d
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20219acfc31cb943630e61ed928417a1193.png" group-title="live yls [vip tes]",Football Point Fortin FC vs National Defense Forces [svr2] [14 Dec 2026 07:10] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6152976_1.flv?auth_key=1797299734-0-0-844976c59da69e1ac90cb029011b0673
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6152976_1.flv?auth_key=1797299934-0-0-1dfcc8824fa740328e10836528710858
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Conquerors vs Mavericks [14 Dec 2026 08:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6165179_1.m3u8?auth_key=1797299754-0-0-ff41b84d9fd815d070732a6fd05a68a1
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6165179_1.m3u8?auth_key=1797299934-0-0-2e3f5615226591edb1df813da3ba90c4
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Conquerors vs Mavericks [svr2] [14 Dec 2026 08:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6165179_1.flv?auth_key=1797299754-0-0-2ba9ff74311b3f90d76da71591d82203
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6165179_1.flv?auth_key=1797299934-0-0-20cdca37be40f6b0d2c8365303f5987f
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Sacramento Kings vs New Orleans Pelicans [14 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
