@@ -69,3 +69,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783901_1.m3u8?auth_key=17973
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783901_1.flv?auth_key=1797345394-0-0-7dcc361b1140d14e9652dd468d1584f1
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2019385fe433918d90305bd765b8c0d2b05.png" group-title="live yls [vip tes]",Basketball Obi vs Kavkasia [14 Dec 2026 21:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6165814_1.m3u8?auth_key=1797345594-0-0-3dd985747feb799e18368e78d4e60764
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2019385fe433918d90305bd765b8c0d2b05.png" group-title="live yls [vip tes]",Basketball Obi vs Kavkasia [svr2] [14 Dec 2026 21:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6165814_1.flv?auth_key=1797345594-0-0-322462b00b289d6f2d7194e037374a55
