@@ -10,6 +10,16 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6164354_1.m3u8?auth_key=17973
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_6164354_1.flv?auth_key=1797311094-0-0-7afde2369f73b280992b8cf932be44be
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202379479c3900f5e91207d89d04960de54.png" group-title="live yls [vip tes]",Football Nagoya Grampus U21 vs Jubilo Iwata U21 [14 Dec 2026 12:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6046990_1.m3u8?auth_key=1797311294-0-0-a5236703c387512c5ee85db6a873555c
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202379479c3900f5e91207d89d04960de54.png" group-title="live yls [vip tes]",Football Nagoya Grampus U21 vs Jubilo Iwata U21 [svr2] [14 Dec 2026 12:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6046990_1.flv?auth_key=1797311294-0-0-83aab5165eff7fa584a5525153a7e0d7
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Avalanche vs Ironclads [14 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
