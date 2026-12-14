@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/43b8a4956906a41d9a1f932601a67965.png!w80",tvg-name="Ottawa Senators vs Buffalo Sabres",Hockey - Ottawa Senators vs Buffalo Sabres [02:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=sonl-73b8927cf4bf901d&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/43b8a4956906a41d9a1f932601a67965.png!w80",tvg-name="Ottawa Senators vs Buffalo Sabres",Hockey - Ottawa Senators vs Buffalo Sabres [02:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=sonl-73b8927cf4bf901d&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/277.png",tvg-name="Ottawa Senators vs Buffalo Sabres vs Ottawa Senators",Hockey - Ottawa Senators vs Buffalo Sabres vs Ottawa Senators [02:00 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -15,10 +7,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301928-11&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301928-11&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/4023.png",tvg-name="Cuprum vs GKS Katowice vs Cuprum",Volleyball - Cuprum vs GKS Katowice vs Cuprum [02:30 15/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/43b8a4956906a41d9a1f932601a67965.png!w80",tvg-name="Ottawa Senators vs Buffalo Sabres",Hockey - Ottawa Senators vs Buffalo Sabres [02:00 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301948-13&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=sonl-73b8927cf4bf901d&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/43b8a4956906a41d9a1f932601a67965.png!w80",tvg-name="Ottawa Senators vs Buffalo Sabres",Hockey - Ottawa Senators vs Buffalo Sabres [02:00 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=sonl-73b8927cf4bf901d&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/1d6e461df015562ab49d5b6af780d256.png!w80",tvg-name="Eldense vs Andorra",Football - Eldense vs Andorra [02:30 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -35,6 +31,10 @@ https://exsample.d-n-s.name/proxy.php?id=cola-eldense-vs-andorra-luc-0230-ngay-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4462182-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/4023.png",tvg-name="Cuprum vs GKS Katowice vs Cuprum",Volleyball - Cuprum vs GKS Katowice vs Cuprum [02:30 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301948-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/03/13/d08b44b1aa1eb378e67426a82263e205.jpg",tvg-name="Juventus vs Monza",Football - Juventus vs Monza [02:45 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
