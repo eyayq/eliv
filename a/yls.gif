@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2022f150ec01869c0c1e98a6889111172b5.png" group-title="live yls [vip tes]",Football Tripoli Sporting Club vs Al Nejmeh SC [14 Dec 2026 19:15] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5869299_1.m3u8?auth_key=1797344094-0-0-35dd4b85fb5f976b341b1a6777122e09
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2022f150ec01869c0c1e98a6889111172b5.png" group-title="live yls [vip tes]",Football Tripoli Sporting Club vs Al Nejmeh SC [svr2] [14 Dec 2026 19:15] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5869299_1.flv?auth_key=1797344094-0-0-b65f88e46dd096f50abb80042d975057
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029d74584a43e336e7691328d77e764eaa.png" group-title="live yls [vip tes]",Football Al-Tai vs Al Najma(KSA) [14 Dec 2026 19:20] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761905_1.m3u8?auth_key=1797344214-0-0-ae6a1c249b405060e05d75bc406be628
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2029d74584a43e336e7691328d77e764eaa.png" group-title="live yls [vip tes]",Football Al-Tai vs Al Najma(KSA) [svr2] [14 Dec 2026 19:20] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5761905_1.flv?auth_key=1797344214-0-0-1ec490043693e2ef4d5fd18a65726f39
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2017fbd9d7654e510a806db0452c7134d7f.png" group-title="live yls [vip tes]",Basketball Novosibirsk vs Rusichi Kursk [14 Dec 2026 19:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
