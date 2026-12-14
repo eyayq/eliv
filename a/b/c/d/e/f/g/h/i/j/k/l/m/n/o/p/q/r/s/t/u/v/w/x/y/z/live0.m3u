@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:39:19 WIB 14-12-2026
-# 🔄 Total Channels: 916
+# ⏰ Latest Updated: 18:41:07 WIB 14-12-2026
+# 🔄 Total Channels: 917
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:39:19 WIB 14-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:41:07 WIB 14-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/5138/image" group-title="LIVE EVENT",00:00 WIB Gaziantep FK vs Besiktas JK | Football | beIN SPORTS - AQ | Gvision TV
@@ -186,6 +186,10 @@ http://193.47.62.59/hls/ycccaa.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/yccca.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:00 WIB Hungary W vs Denmark W | Handball EHF Euro Women | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/NGGG.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Live Event: ColaTV",00:30 WIB Atalanta vs Genoa | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png!w80" group-title="Live Event: ColaTV",00:00 WIB Gaziantep Buyuksehir Belediyesi vs Besiktas JK | ColaTV | Gvision TV
