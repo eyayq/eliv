@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [06.42 WIB 15/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [06.44 WIB 15/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1655319" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 1j 17m 08:00 WIB 15/12/26] América W vs Pumas UNAM W",[UPCOMING 1j 17m 08:00 WIB 15/12/26] América W vs Pumas UNAM W (HD1)
+#EXTINF:-1 tvg-id="1655319" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 1j 15m 08:00 WIB 15/12/26] América W vs Pumas UNAM W",[UPCOMING 1j 15m 08:00 WIB 15/12/26] América W vs Pumas UNAM W (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1655319" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 1j 17m 08:00 WIB 15/12/26] América W vs Pumas UNAM W",[UPCOMING 1j 17m 08:00 WIB 15/12/26] América W vs Pumas UNAM W (HD2)
+#EXTINF:-1 tvg-id="1655319" tvg-logo="https://media.chuoichientv.net/media/20251115_120046_00fdc725.png" group-title="[UPCOMING 1j 15m 08:00 WIB 15/12/26] América W vs Pumas UNAM W",[UPCOMING 1j 15m 08:00 WIB 15/12/26] América W vs Pumas UNAM W (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
