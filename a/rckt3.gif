@@ -7,6 +7,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=sonl-73b8927cf4bf901d&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=sonl-73b8927cf4bf901d&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/4023.png",tvg-name="Cuprum vs GKS Katowice vs Cuprum",Volleyball - Cuprum vs GKS Katowice vs Cuprum [02:30 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301948-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/1d6e461df015562ab49d5b6af780d256.png!w80",tvg-name="Eldense vs Andorra",Football - Eldense vs Andorra [02:30 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -19,10 +23,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-eldense-vs-andorra-luc-0230-ngay-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-eldense-vs-andorra-luc-0230-ngay-15-12-2026-xvkjoi8pv0ji879&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/4023.png",tvg-name="Cuprum vs GKS Katowice vs Cuprum",Volleyball - Cuprum vs GKS Katowice vs Cuprum [02:30 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301948-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png!w80",tvg-name="Sochaux vs Montpellier HSC",Football - Sochaux vs Montpellier HSC [02:45 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
