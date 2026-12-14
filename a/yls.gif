@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028e46b0d29706fd0f2ffebe269c22a0d3.png" group-title="live yls [vip tes]",Football Club Deportivo Guadalajara vs Cruz Azul [14 Dec 2026 09:10] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6145837_1.m3u8?auth_key=1797310314-0-0-601ff35eb4449881a30a001aea2631fc
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2028e46b0d29706fd0f2ffebe269c22a0d3.png" group-title="live yls [vip tes]",Football Club Deportivo Guadalajara vs Cruz Azul [svr2] [14 Dec 2026 09:10] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6145837_1.flv?auth_key=1797310314-0-0-e3334914dbfd0b5cd313401b3150cd82
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2025abfb51039923ff71a1c09f7c9715ed3.png" group-title="live yls [vip tes]",Football Salgaocar Sports Club vs Kickstart Karnataka FC [14 Dec 2026 10:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
