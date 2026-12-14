@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 19:52:33 WIB 14-12-2026
-# 🔄 Total Channels: 913
+# ⏰ Latest Updated: 19:54:18 WIB 14-12-2026
+# 🔄 Total Channels: 925
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:52:33 WIB 14-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:54:18 WIB 14-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDteETwkjsHbZAkUTcWQ9xllXRdZXGjxf51ayFX3RCTA&s=10" group-title="LIVE EVENT",00:30 WIB Atalanta vs Genoa
@@ -28,6 +28,16 @@ http://193.47.62.59/hls/yccca.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/ycccaaaa.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/47321/image" group-title="LIVE EVENT",02:30 WIB CD Eldense vs FC Andorra | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea58d81cbef81531b149e14b88d6edbc:8618f1979fb46d4a78b250a81da3e3ec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nd1fee2y2g/out/v1/1b15df605da5404192362d571b3b63c2/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/47321/image" group-title="LIVE EVENT",02:30 WIB CD Eldense vs FC Andorra | Football | LaLiga Hypermotion | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="LIVE EVENT",02:45 WIB Juventus vs Monza | Italy Serie A | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -40,6 +50,23 @@ https://hdl4.hzzdkj.cn/live/97291238.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/ycccaaaaqq.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",02:45 WIB Juventus vs Monza | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",02:45 WIB Juventus vs Monza | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6186b00335d1dc747ff49251ffe68e6d:5c6850c33641ac4912152cd3708738d5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pamv9ewky3/out/v1/79b0e625e0c843cab449f143e125a53a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",02:45 WIB Juventus vs Monza | Football | DAZN ITALIA - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=63fe93781b3f9e8b9ee2436f27d15fb1:ae7d359596a518a5c65c783dc4f6bcfc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1/1e6c66cb17b24af89c7543166ae9ba0a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="LIVE EVENT",02:45 WIB Juventus vs Monza | Football | HD SERVER | Gvision TV
+https://hdl4.hzzdkj.cn/live/97291238.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDteETwkjsHbZAkUTcWQ9xllXRdZXGjxf51ayFX3RCTA&s=10" group-title="LIVE EVENT",02:45 WIB Juventus vs Monza
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -76,6 +103,33 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",02:45 WIB Juventus vs Monza | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",02:45 WIB Juventus vs Monza | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6186b00335d1dc747ff49251ffe68e6d:5c6850c33641ac4912152cd3708738d5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pamv9ewky3/out/v1/79b0e625e0c843cab449f143e125a53a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",02:45 WIB Juventus vs Monza | Football | DAZN ITALIA - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=63fe93781b3f9e8b9ee2436f27d15fb1:ae7d359596a518a5c65c783dc4f6bcfc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xfykd4i8ls/out/v1/1e6c66cb17b24af89c7543166ae9ba0a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2687/image" group-title="Live Event: CFY",02:45 WIB Juventus vs Monza | Football | HD SERVER | Gvision TV
+https://hdl4.hzzdkj.cn/live/97291238.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/47321/image" group-title="Live Event: CFY",02:30 WIB CD Eldense vs FC Andorra | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea58d81cbef81531b149e14b88d6edbc:8618f1979fb46d4a78b250a81da3e3ec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nd1fee2y2g/out/v1/1b15df605da5404192362d571b3b63c2/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/47321/image" group-title="Live Event: CFY",02:30 WIB CD Eldense vs FC Andorra | Football | LaLiga Hypermotion | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Live Event: Fawa",02:45 WIB Juventus vs Monza | Italy Serie A | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
