@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 11:04:43 WIB 14-12-2026
-# 🔄 Total Channels: 884
+# ⏰ Latest Updated: 11:06:21 WIB 14-12-2026
+# 🔄 Total Channels: 886
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:04:43 WIB 14-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:06:21 WIB 14-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="LIVE EVENT",15:30 WIB PSIM Yogyakarta vs Arema FC | Indonesia Liga 1 | FAWA | Gvision TV
@@ -34,7 +34,7 @@ https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=aad0fb5060ec696783a742dfc7144812:b92db48dc6c2e30ff3a8b3bb4587e51d
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f3btivcclg/out/v1/d0edbcf9ffe34f0fb68682bcc5ada417/cenc.mpd
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9XL0JXX01FRElBWF9BVklGX01FQVNVUkVNRU5UXzEzMDY2OTYtVDQvaW1hZ2VzL1MvbGUtdGFyZ2V0LWltYWdlcy1wcm9kL2Ftem4xLmR2Lmd0aS4yYWQ3YWEyNy0wOWQ1LTQ1YmEtYWI5MC05MDEyY2Y0MWQzODAvNC9CT1hBUlQtMTZYOS9lbi1VUy5fVVIxOTIwLTEwODBfQ0xzJTdDMTkyMC0xMDgwJTdDL0cvYnVuZGxlL0JvdHRvbVJpZ2h0Q2FyZEdyYWRpZW50MTZ4OS5wbmctL0cvMDEvZGlnaXRhbC92aWRlby9tZXJjaC9zdWJzL2JlbmVmaXQtaWQvYS1mL2ZyZWV3aXRoYWRzL2xvZ29zL2NoYW5uZWxzLWxvZ28td2hpdGUucG5nJTdDMC0wLTE5MjAtMTA4MCswLTAtMTkyMC0xMDgwKzE1NzgtODQ3LTI2My0xNTZfa3YwNTM0OThmNjJkMjE4MDNmZmNiZjI4ZGEyMzRjZmU5Zl9TWDYyNF9GTWpwZ18uanBlZw" group-title="Live Event: Prime Sports",Bangladesh U19 vs. Nepal U19  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -86,12 +86,16 @@ http://193.47.62.41/hls/VEEEA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/VEEE.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/545790121cf7b80b0f02caec40a31ea6.png!w80" group-title="Live Event: ColaTV",16:00 WIB Yangon Utd vs Shan United | ColaTV | Gvision TV
-https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/19ec1494454de9b2f61bdf76bdaf5838.png!w80" group-title="Live Event: ColaTV",16:30 WIB Rajasthan Club vs FC Bengaluru United | ColaTV | Gvision TV
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80" group-title="Live Event: ColaTV",17:00 WIB LG Sakers vs Seoul Samsung Thunders | ColaTV | Gvision TV
 https://live05.wecile.app/live/82054853.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 18:35 WIB Beijing Shougang vs Fujian Xunxing | ColaTV | Gvision TV
+https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/858cde8d2c075296f24e7ee61929fbeb.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 18:35 WIB Guangzhou Loong Lions vs Beijing Konggu | ColaTV | Gvision TV
+https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/03173dab50b9418d1a834a91104d90a4.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 18:35 WIB Liaoning Bengang vs Tianjin Pioneers | ColaTV | Gvision TV
+https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
