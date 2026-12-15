@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:12:25 WIB 15-12-2026
-# 🔄 Total Channels: 895
+# ⏰ Latest Updated: 12:14:37 WIB 15-12-2026
+# 🔄 Total Channels: 891
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:12:25 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:14:37 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHBAqJQ7LPbcPTznmTVQBMG_vhaT3q5SSpn3Nix4XdQ&s=10" group-title="LIVE EVENT",17:00 WIB Hyundai Skywalkers vs Woori
@@ -46,21 +46,6 @@ https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/in
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Sydney Sixers | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Sydney Sixers | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Sydney Sixers | Cricket | SKY CRICKET - AQ | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Sydney Sixers | Cricket | TEN SPORTS HD | Gvision TV
-https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Live Event: Fawa",19:00 WIB Prachuap vs Nakhon Phanom United | Thailand Thai League Cup | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
