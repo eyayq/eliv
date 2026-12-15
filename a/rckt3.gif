@@ -15,10 +15,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304994-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304995-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/0db8725161e4938f55e431575bc8308f.png!w80",tvg-name="Romania Women vs Spain Women vs Romania Women",Romania Women vs Spain Women vs Romania Women [21:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301967-16&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/a23dbac06e19118748f8ca9a20b02d5e.png",tvg-name="POR LRU23: Benfica U23 vs Portimonense U23",Football - POR LRU23: Benfica U23 vs Portimonense U23 [21:00 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -35,6 +31,10 @@ https://exsample.d-n-s.name/proxy.php?id=soco-9912144&ch=6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912144&ch=7
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/0db8725161e4938f55e431575bc8308f.png!w80",tvg-name="Romania Women vs Spain Women vs Romania Women",Romania Women vs Spain Women vs Romania Women [21:00 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2301967-16&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/dacd39ad5f612310d441bd0be3919a75.png!w80",tvg-name="Netherlands Women vs Poland vs Netherlands Women",Netherlands Women vs Poland vs Netherlands Women [21:30 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -91,6 +91,22 @@ https://exsample.d-n-s.name/proxy.php?id=soco-603914&ch=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-603914&ch=5
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-607552&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-607552&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-607552&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-607552&ch=5
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/952c5e79bb7eb6d41947d3828e421a37.png",tvg-name="POR LRU23: Leixoes U23 vs Santa Clara U23",Football - POR LRU23: Leixoes U23 vs Santa Clara U23 [22:00 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -123,22 +139,6 @@ https://exsample.d-n-s.name/proxy.php?id=soco-536185&ch=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-536185&ch=5
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-607552&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-607552&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-607552&ch=4
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/329646f90233b70d570b504bfd212f04.png",tvg-name="POR LRU23: Estrela FC U23 vs Gil Vicente U23",Football - POR LRU23: Estrela FC U23 vs Gil Vicente U23 [22:00 15/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-607552&ch=5
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261211/d8c23a139472beac35b9424fd58e8fbe.png",tvg-name="POR LRU23: Vizela U23 vs Moreirense U23",Football - POR LRU23: Vizela U23 vs Moreirense U23 [22:00 15/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
