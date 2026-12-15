@@ -39,3 +39,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6169149_1.m3u8?auth_key=17974
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_6169149_1.flv?auth_key=1797408394-0-0-9658d226d663ca79a4cfcdcdf42f00d4
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20174ce3348a6492b5feb8b24219d50284d.png" group-title="live yls [vip tes]",Basketball Buriram Broncos vs Philippines Ola Logistics [15 Dec 2026 15:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6152190_1.m3u8?auth_key=1797408594-0-0-710fabe9e88386e74aab2940619fc09c
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20174ce3348a6492b5feb8b24219d50284d.png" group-title="live yls [vip tes]",Basketball Buriram Broncos vs Philippines Ola Logistics [svr2] [15 Dec 2026 15:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6152190_1.flv?auth_key=1797408594-0-0-976610a675363d8280044eac9020b850
