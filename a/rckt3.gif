@@ -15,10 +15,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302535-2&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302535-2&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/5a68ae3289477637c9f5b0c8e0f60a2f.png!w80",tvg-name="Vasas Women vs Paris Women vs Vasas Women",Volleyball - Vasas Women vs Paris Women vs Vasas Women [00:30 16/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302871-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1679724.png",tvg-name="BC Kalev Cramo vs Manchester Basketball vs BC Kalev Cramo",Basketball - BC Kalev Cramo vs Manchester Basketball vs BC Kalev Cramo [00:30 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -35,6 +31,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302556-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304199-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/5a68ae3289477637c9f5b0c8e0f60a2f.png!w80",tvg-name="Vasas Women vs Paris Women vs Vasas Women",Volleyball - Vasas Women vs Paris Women vs Vasas Women [00:30 16/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302871-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/15/959e2e664263c804bb936001cb4e6454.jpg",tvg-name="CE Europa vs Malaga",Football - CE Europa vs Malaga [01:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -115,18 +115,22 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302563-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304239-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/5943244c39e7bc5f0cb9e916b1a7aec5.png!w80",tvg-name="Zawiercie vs Sirjan vs Zawiercie",Volleyball - Zawiercie vs Sirjan vs Zawiercie [01:30 16/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302877-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/fb378724aba415eac1ef2079f8993c31.png!w80",tvg-name="Derthona Basket vs Aris Tt Bank vs Derthona Basket",Basketball - Derthona Basket vs Aris Tt Bank vs Derthona Basket [01:30 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302569-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/5943244c39e7bc5f0cb9e916b1a7aec5.png!w80",tvg-name="Zawiercie vs Sirjan vs Zawiercie",Volleyball - Zawiercie vs Sirjan vs Zawiercie [01:30 16/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302877-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/ec7d596ed5aeaf1340a0614a3eb0a22f.png!w80",tvg-name="Hungary Women vs Norway Women vs Hungary Women",Hungary Women vs Norway Women vs Hungary Women [02:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302913-16&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f44c1047959020d9e7b98a318e080615.png!w80",tvg-name="Nancy vs Wilki Morskie Szczecin vs Nancy",Basketball - Nancy vs Wilki Morskie Szczecin vs Nancy [02:00 16/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302570-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/40d227b105f73134e5f392d0ebd607fe.png!w80",tvg-name="Elan Chalon-Saone vs KB Bashkimi vs Elan Chalon-Saone",Basketball - Elan Chalon-Saone vs KB Bashkimi vs Elan Chalon-Saone [02:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
