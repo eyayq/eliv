@@ -1,5 +1,15 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201e0f96ccdae3825ce7cc4712a8a942490.png" group-title="live yls [vip tes]",Basketball Taipei University Women vs Chinese Culture University Women [15 Dec 2026 11:50] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168780_1.m3u8?auth_key=1797400954-0-0-ca7ffb0cbf09802987ed39d19299d493
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201e0f96ccdae3825ce7cc4712a8a942490.png" group-title="live yls [vip tes]",Basketball Taipei University Women vs Chinese Culture University Women [svr2] [15 Dec 2026 11:50] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168780_1.flv?auth_key=1797400954-0-0-6a001c5997d2103b8aa1c4bd018bcc92
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Highlanders vs Juggernauts [15 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
