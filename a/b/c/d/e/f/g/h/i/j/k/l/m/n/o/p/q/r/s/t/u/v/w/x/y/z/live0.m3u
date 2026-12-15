@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 17:30:16 WIB 15-12-2026
-# 🔄 Total Channels: 893
+# ⏰ Latest Updated: 17:31:57 WIB 15-12-2026
+# 🔄 Total Channels: 898
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:30:16 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:31:57 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TgBbxcTSr50/hq720.jpg" group-title="LIVE EVENT",00:00 WIB Dukla LIBEREC vs Allianz MTV STUTTGART - 8th Finals CEV Volleyball CupVollyBre | Gvision TV
@@ -15,6 +15,8 @@ https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c806
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/UFFFAAA.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iHCEA8IM4VQ/hq720.jpg" group-title="LIVE EVENT",00:30 WIB Vasas Obuda BUDAPEST vs LEVALLOIS PARIS Saint Cloud - CEV Champions League VolleyVollyBre | Gvision TV
+https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/CLgYKeuW9qTi/2026/12/15/16_21_57/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",21:50 WIB Al Hazem vs Al Qadsiah | Saudi Premier League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -35,8 +37,12 @@ https://hugh.cdn.rumble.cloud/live/4gf18j5s/live-hls/ui2g-wx6u/chunklist_i0_DVR.
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/p1KRUqCAPpUK/2026/12/15/15_3_33/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TgBbxcTSr50/hq720.jpg" group-title="Live Event: VollyBre",00:00 WIB Dukla LIBEREC (CZE) vs Allianz MTV STUTTGART (GER) - 8th Finals CEV Volleyball CupVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/7gJQeYtQFK5w/2026/12/15/16_37_53/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iHCEA8IM4VQ/hq720.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 00:30 WIB Vasas Obuda BUDAPEST (HUN) vs LEVALLOIS PARIS Saint Cloud (FRA) - CEV Champions League VolleyVollyBre | Gvision TV
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iHCEA8IM4VQ/hq720.jpg" group-title="Live Event: VollyBre",00:30 WIB Vasas Obuda BUDAPEST (HUN) vs LEVALLOIS PARIS Saint Cloud (FRA) - CEV Champions League VolleyVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/CLgYKeuW9qTi/2026/12/15/16_21_57/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018292396694372354/nBdWXvtu_400x400.jpg" group-title="Live Event: Fawa",00:30 WIB Salon Vilpas vs AEK Athens | Basketball Champions League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/SDSSDSDS.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Live Event: Fawa",00:15 WIB Anadolu Efes vs Partizan | Basketball Euroleague | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -101,10 +107,6 @@ http://193.47.62.41/hls/D333A.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D333.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018292396694372354/nBdWXvtu_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 00:30 WIB Salon Vilpas vs AEK Athens | Basketball Champions League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/SDSSDSDS.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png!w80" group-title="Live Event: ColaTV",00:00 WIB Al Ahli SC vs Al Ettifaq | ColaTV | Gvision TV
 https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fe56623a71d6056e9e1a93a6241e033f.png!w80" group-title="Live Event: ColaTV",23:00 WIB Levski vs Ludogorets Razgrad | ColaTV | Gvision TV
@@ -113,6 +115,14 @@ https://live05.wecile.app/live/14707124.m3u8
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ed3be0e2c3ba0a819ac72de239f60bb4.png!w80" group-title="Live Event: ColaTV",00:00 WIB CLB Concordia vs Steaua Bucuresti | ColaTV | Gvision TV
 https://live05.wecile.app/live/16226575.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55386ac2954504ac784d54894ffc935a.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 01:00 WIB CLB Europa vs Malaga | ColaTV | Gvision TV
+https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/364a478536782c24d0edced5aaffc492.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 01:00 WIB Zamora vs Real Betis Balompie | ColaTV | Gvision TV
+https://live05.wecile.app/live/78905744.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 01:00 WIB CLB Olympic El Qanal vs Al Ittihad Alexandria | ColaTV | Gvision TV
+https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 01:00 WIB Enppi vs El Gaish | ColaTV | Gvision TV
+https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
