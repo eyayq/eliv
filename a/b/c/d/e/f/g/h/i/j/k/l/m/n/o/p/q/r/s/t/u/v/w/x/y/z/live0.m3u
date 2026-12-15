@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:26:33 WIB 15-12-2026
-# 🔄 Total Channels: 911
+# ⏰ Latest Updated: 18:28:10 WIB 15-12-2026
+# 🔄 Total Channels: 908
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:26:33 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:28:10 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TgBbxcTSr50/hq720.jpg" group-title="LIVE EVENT",00:00 WIB Dukla LIBEREC vs Allianz MTV STUTTGART - 8th Finals CEV Volleyball CupVollyBre | Gvision TV
@@ -34,10 +34,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pxa7i435wx/out/v1/19fb6a17a83548aa9ab6014096bd1c29/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24379/image" group-title="LIVE EVENT",01:00 WIB Zamora CF vs Real Betis | Football | HD SERVER | Gvision TV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-6.m3u8?auth_key=3000001797357062-0-0-f6cebb0e9c0a719774cf093bbd865444
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/ZSopIbJa-480.jpg" group-title="LIVE EVENT",22:00 WIB Jakarta Bhayangkara - Al Ahly SC - Men's Club World CupVollyBre | Gvision TV
-https://hugh.cdn.rumble.cloud/live/4gf18j5s/live-hls/ui2g-wx6u/chunklist_i0_DVR.m3u8
-#EXTINF:-1 tvg-logo="http://i.ytimg.com/vi/qzfc_90i7To/hq720.jpg" group-title="LIVE EVENT",23:00 WIB Galatasaray Daikin ISTANBUL vs C.S.O. VOLUNTARI 2005 - CEV Champions League VolleyVollyBre | Gvision TV
-https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/p1KRUqCAPpUK/2026/12/15/15_3_33/index.m3u8
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/34469/image" group-title="Live Event: CFY",00:30 WIB Al-Ahli vs Al-Ettifaq | Football | DAZN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -55,10 +51,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pxa7i435wx/out/v1/19fb6a17a83548aa9ab6014096bd1c29/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24379/image" group-title="Live Event: CFY",01:00 WIB Zamora CF vs Real Betis | Football | HD SERVER | Gvision TV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-6.m3u8?auth_key=3000001797357062-0-0-f6cebb0e9c0a719774cf093bbd865444
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/ZSopIbJa-480.jpg" group-title="Live Event: VollyBre",22:00 WIB Jakarta Bhayangkara (INA) - Al Ahly SC (EGY) - Men's Club World CupVollyBre | Gvision TV
-https://hugh.cdn.rumble.cloud/live/4gf18j5s/live-hls/ui2g-wx6u/chunklist_i0_DVR.m3u8
-#EXTINF:-1 tvg-logo="http://i.ytimg.com/vi/qzfc_90i7To/hq720.jpg" group-title="Live Event: VollyBre",23:00 WIB Galatasaray Daikin ISTANBUL (TUR) vs C.S.O. VOLUNTARI 2005 (ROU) - CEV Champions League VolleyVollyBre | Gvision TV
-https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/p1KRUqCAPpUK/2026/12/15/15_3_33/index.m3u8
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/I5jh69XF-480.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 01:30 WIB Aluron CMC Warta Zawiercie (POL) - Foolad Sirjan Iranian (IRI) - Men's Club World CupVollyBre | Gvision TV
+https://hugh.cdn.rumble.cloud/live/4gf18j5s/live-hls/ui6u/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/TgBbxcTSr50/hq720.jpg" group-title="Live Event: VollyBre",00:00 WIB Dukla LIBEREC (CZE) vs Allianz MTV STUTTGART (GER) - 8th Finals CEV Volleyball CupVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/7gJQeYtQFK5w/2026/12/15/16_37_53/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iHCEA8IM4VQ/hq720.jpg" group-title="Live Event: VollyBre",00:30 WIB Vasas Obuda BUDAPEST (HUN) vs LEVALLOIS PARIS Saint Cloud (FRA) - CEV Champions League VolleyVollyBre | Gvision TV
