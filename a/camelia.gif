@@ -1,24 +1,30 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Karpaty U21 vs Kryvbas U21 - Ukrainian Youth Team Championship [FT] (2-1) 17:00 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/635f940d10ef8f9a356a85dadb428f7c.png" group-title="live camelia vip [tes]",Karpaty U21 vs Kryvbas U21 - Ukrainian Youth Team Championship [FT] (2-1) 17:00 WIB 15-12-2026
+#EXTINF:0,tvg-name="Karpaty U21 vs Kryvbas U21 - Ukrainian Youth Team Championship [FT] (3-1) 17:00 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/635f940d10ef8f9a356a85dadb428f7c.png" group-title="live camelia vip [tes]",Karpaty U21 vs Kryvbas U21 - Ukrainian Youth Team Championship [FT] (3-1) 17:00 WIB 15-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxia8sCGtAc6er5dq.m3u8?txSecret=23c05b8c8beee73cde0b5afcf5a302d7&txTime=6B2121AB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxia8sCGtAc6er5dq.m3u8?txSecret=8ff389a5acb61d646332786eddacf850&txTime=6B21221B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Obolon Kiev U21 vs Epitsentr U21 - Ukrainian Youth Team Championship [LIVE] (0-0) 17:00 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/4ec474222e325e2608731032b8386e90.png" group-title="live camelia vip [tes]",Obolon Kiev U21 vs Epitsentr U21 - Ukrainian Youth Team Championship [LIVE] (0-0) 17:00 WIB 15-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxia8sCGPbMnR7AeB.m3u8?txSecret=a4a98d5b0147dde8623027aa3632102f&txTime=6B21221B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Chanmari FC vs Gokulam Kerala FC - Indian League Division 1 [LIVE] (1-2) 17:30 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/205111004b08c5b99ee531ade038964e.png" group-title="live camelia vip [tes]",Chanmari FC vs Gokulam Kerala FC - Indian League Division 1 [LIVE] (1-2) 17:30 WIB 15-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk43An6oQ976p9FD.m3u8?txSecret=70dc880d4c3687a8ca6840810e4f2f34&txTime=6B2121AB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sisaket United vs Samui United - Thai FA Cup [LIVE] (0-0) 18:00 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/49fd8e61435ffb68f10b8e9353f948fc.png" group-title="live camelia vip [tes]",Sisaket United vs Samui United - Thai FA Cup [LIVE] (0-0) 18:00 WIB 15-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVHLMV3rzm4EwR.m3u8?txSecret=e75df65dbded191fc5aa09f8ed2993a5&txTime=6B2121AB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk43An6oQ976p9FD.m3u8?txSecret=21bef427d0c12761ec64776eb0bfecdb&txTime=6B21221B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Farense U23 vs Felgueiras U23 - Portuguese U23 League [LIVE] (0-0) 18:00 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/edc92b9e77bc242d84f4d1332d09d311.png" group-title="live camelia vip [tes]",Farense U23 vs Felgueiras U23 - Portuguese U23 League [LIVE] (0-0) 18:00 WIB 15-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxia8vu3DTWq6WzrB.m3u8?txSecret=34def835a5cdd7a6d057768855e14ca3&txTime=6B2121AB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxia8vu3DTWq6WzrB.m3u8?txSecret=3cb651edc6d13100f6d3ed552a334b46&txTime=6B21221B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Sisaket United vs Samui United - Thai FA Cup [LIVE] (0-0) 18:00 WIB 15-12-2026" tvg-logo="https://img.thesports.com/football/team/49fd8e61435ffb68f10b8e9353f948fc.png" group-title="live camelia vip [tes]",Sisaket United vs Samui United - Thai FA Cup [LIVE] (0-0) 18:00 WIB 15-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjoVHLMV3rzm4EwR.m3u8?txSecret=6f41dd5674942aa19ccbe109970415d4&txTime=6B21221B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
