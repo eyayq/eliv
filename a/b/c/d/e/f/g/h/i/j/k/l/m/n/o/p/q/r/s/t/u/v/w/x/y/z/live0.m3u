@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 22:24:28 WIB 15-12-2026
-# 🔄 Total Channels: 910
+# ⏰ Latest Updated: 22:26:16 WIB 15-12-2026
+# 🔄 Total Channels: 894
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:24:28 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:26:16 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809211263053824/Zo_4i328_400x400.png" group-title="LIVE EVENT",02:45 WIB Peterborough vs Notts County | English League One | FAWA | Gvision TV
@@ -25,46 +25,6 @@ http://193.47.62.43/hls/FOOO.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.43/hls/LSSSSAAAQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/17/image" group-title="LIVE EVENT",03:00 WIB Manchester City vs Bradford City | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=965e84da492b849eb6a58bb4458b4757:b347a4177712d1b8c77939203012e4e6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7uamn2vx4y/out/v1/34c1d065ea004f1e9b76b682d961de12/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/17/image" group-title="LIVE EVENT",03:00 WIB Manchester City vs Bradford City | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73635617e976c60b6c6cd1627a5deece:35c6ed229f811509916e6ff9836d2265
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2685/image" group-title="LIVE EVENT",03:00 WIB Bologna vs Palermo | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=62a58dda431725e24849538880615ca3:d9a0d5ba4b38380f0be2f7c4ab63e154
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2685/image" group-title="LIVE EVENT",03:00 WIB Bologna vs Palermo | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24323/image" group-title="LIVE EVENT",03:00 WIB Antequera vs Villarreal | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24329/image" group-title="LIVE EVENT",03:00 WIB FC Cartagena vs Sevilla | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2815/image" group-title="LIVE EVENT",03:00 WIB Real Zaragoza vs FC Barcelona | Football | PREMIER SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2815/image" group-title="LIVE EVENT",03:00 WIB Real Zaragoza vs FC Barcelona | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUPUXlPhSSXjHB9YLFunKSRuFpSm6XRdeysrnrw-s5SQ&s=10" group-title="LIVE EVENT",03:00 WIB Manchester City vs Bradford City
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -85,46 +45,6 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/17/image" group-title="Live Event: CFY",03:00 WIB Manchester City vs Bradford City | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=965e84da492b849eb6a58bb4458b4757:b347a4177712d1b8c77939203012e4e6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7uamn2vx4y/out/v1/34c1d065ea004f1e9b76b682d961de12/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/17/image" group-title="Live Event: CFY",03:00 WIB Manchester City vs Bradford City | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73635617e976c60b6c6cd1627a5deece:35c6ed229f811509916e6ff9836d2265
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2685/image" group-title="Live Event: CFY",03:00 WIB Bologna vs Palermo | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=62a58dda431725e24849538880615ca3:d9a0d5ba4b38380f0be2f7c4ab63e154
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2685/image" group-title="Live Event: CFY",03:00 WIB Bologna vs Palermo | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24323/image" group-title="Live Event: CFY",03:00 WIB Antequera vs Villarreal | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24329/image" group-title="Live Event: CFY",03:00 WIB FC Cartagena vs Sevilla | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2815/image" group-title="Live Event: CFY",03:00 WIB Real Zaragoza vs FC Barcelona | Football | PREMIER SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2815/image" group-title="Live Event: CFY",03:00 WIB Real Zaragoza vs FC Barcelona | Football | DAZN DE - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1346475508427444227/5uvtuoM-_400x400.jpg" group-title="Live Event: Fawa",03:00 WIB Manchester City vs Bradford City | English EFL Cup | Server 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
