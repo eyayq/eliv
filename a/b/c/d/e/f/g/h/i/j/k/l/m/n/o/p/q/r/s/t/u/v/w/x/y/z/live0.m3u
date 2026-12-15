@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 15:02:24 WIB 15-12-2026
+# ⏰ Latest Updated: 15:04:12 WIB 15-12-2026
 # 🔄 Total Channels: 884
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:02:24 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:04:12 WIB 15-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",21:50 WIB Al Hazem vs Al Qadsiah | Saudi Premier League | FAWA | Gvision TV
@@ -61,12 +61,8 @@ http://193.47.62.41/hls/D333A.m3u8
 http://193.47.62.41/hls/D333.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0459eff25f56626beed63c97e0e67dcf.png!w80" group-title="Live Event: ColaTV",21:50 WIB CLB Al Hazm vs Al Qadisiya | ColaTV | Gvision TV
 https://live05.wecile.app/live/78905744.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png!w80" group-title="Live Event: ColaTV",20:00 WIB Nagaland vs Sreenidi Deccan | ColaTV | Gvision TV
-https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png!w80" group-title="Live Event: ColaTV",22:00 WIB El Gouna vs CLB Abo Qair Semads | ColaTV | Gvision TV
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/165bfe439429851f53ac8eb52aeec998.png!w80" group-title="Live Event: ColaTV",20:00 WIB Monza U19 vs Empoli U19 | ColaTV | Gvision TV
-https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4cbf56fa033e3995f35a10e4738b127.png!w80" group-title="Live Event: ColaTV",21:00 WIB CLB U23 Benfica vs CLB U23 Portimonense | ColaTV | Gvision TV
 https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d5db95a6441ae92e5dd150663f89dc64.png!w80" group-title="Live Event: ColaTV",22:00 WIB Leixoes U23 vs Santa Clara U23 | ColaTV | Gvision TV
@@ -79,6 +75,10 @@ https://live05.wecile.app/live/16226575.m3u8
 https://live05.wecile.app/live/97885009.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d48bf087cac6d7c3f62fb7c8d55f89b5.png!w80" group-title="Live Event: ColaTV",22:00 WIB Hoc vien Viseu U23 vs CLB U23 Rio Ave | ColaTV | Gvision TV
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/df0b08035001e18bf074031afaf69d29.png!w80" group-title="Live Event: ColaTV",18:30 WIB Chennaiyin vs Inter Kashi | ColaTV | Gvision TV
+https://live05.wecile.app/live/75915087.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png!w80" group-title="Live Event: ColaTV",19:10 WIB Al Anwar SA vs Al Jabalain | ColaTV | Gvision TV
+https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
