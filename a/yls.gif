@@ -1,34 +1,24 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Ulsan Mobis Phoebus 2 vs Dongbu Promy Reserves [15 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168836_1.m3u8?auth_key=1797406514-0-0-3456248dbb11b92ebdb045a8356b5938
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Ulsan Mobis Phoebus 2 vs Dongbu Promy Reserves [svr2] [15 Dec 2026 13:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168836_1.flv?auth_key=1797406514-0-0-be2a2c380736109051a0511fe33e2ead
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201b49775fc1f9a2419c222e04a2f15f4d6.png" group-title="live yls [vip tes]",Basketball University of the Philippines vs Malaysia Universiteti [15 Dec 2026 13:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168853_1.m3u8?auth_key=1797406534-0-0-eef83dfdd976441733c6a46ea03135ed
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168853_1.m3u8?auth_key=1797406754-0-0-cd6af936cb8b62ca91f75b9d32d865f0
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201b49775fc1f9a2419c222e04a2f15f4d6.png" group-title="live yls [vip tes]",Basketball University of the Philippines vs Malaysia Universiteti [svr2] [15 Dec 2026 13:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168853_1.flv?auth_key=1797406534-0-0-3a1460fbe60a0e2fd777aeca9a8f3b30
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168853_1.flv?auth_key=1797406754-0-0-dca94db8f2aef4a8b548af7cbc63af4c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201e0f96ccdae3825ce7cc4712a8a942490.png" group-title="live yls [vip tes]",Basketball NTUB Women vs Chinese Taiwan Normal University(w) [15 Dec 2026 13:40] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168781_1.m3u8?auth_key=1797406534-0-0-8161bc37d4d6ee14a99e5e5740851980
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168781_1.m3u8?auth_key=1797406754-0-0-494fe6e93c9ab04d1a8c88dc306851eb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201e0f96ccdae3825ce7cc4712a8a942490.png" group-title="live yls [vip tes]",Basketball NTUB Women vs Chinese Taiwan Normal University(w) [svr2] [15 Dec 2026 13:40] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168781_1.flv?auth_key=1797406534-0-0-bb93fc96739ed7a616b7c399577525d5
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6168781_1.flv?auth_key=1797406754-0-0-09b008a99989d5b7bacbcfc5c604bba6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20252d8cd404df6ba9795e142cadc4cf2a8.png" group-title="live yls [vip tes]",Football PVF Vietnam U23 vs Thể Công - Viettel U19 II [15 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -43,9 +33,9 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168948_1.flv?auth_key=179740
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Rangers vs Avalanche [15 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6169149_1.m3u8?auth_key=1797406534-0-0-b8080285721d2774bab7242d87119f13
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6169149_1.m3u8?auth_key=1797406754-0-0-bca63a54125933fb32643da6ca6996fe
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Rangers vs Avalanche [svr2] [15 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6169149_1.flv?auth_key=1797406534-0-0-7a75ab126f62465bc156f41d0f322ff8
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6169149_1.flv?auth_key=1797406754-0-0-0aac8b29ea77ebae307da4d4ed41936d
