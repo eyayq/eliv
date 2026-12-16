@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [23.13 WIB 16/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [23.15 WIB 16/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1612306" tvg-logo="https://media.chuoichientv.net/media/20251115_115436_37e97955.png" group-title="[LIVE 22:00 WIB 16/12/26] El Mokawloon vs Future FC",[LIVE 22:00 WIB 16/12/26] El Mokawloon vs Future FC (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -31,72 +31,72 @@ https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654367" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 46m 01:00 WIB 17/12/26] Girona vs Alaves",[UPCOMING 1j 46m 01:00 WIB 17/12/26] Girona vs Alaves (HD1)
+#EXTINF:-1 tvg-id="1654367" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 44m 01:00 WIB 17/12/26] Girona vs Alaves",[UPCOMING 1j 44m 01:00 WIB 17/12/26] Girona vs Alaves (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1654367" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 46m 01:00 WIB 17/12/26] Girona vs Alaves",[UPCOMING 1j 46m 01:00 WIB 17/12/26] Girona vs Alaves (HD2)
+#EXTINF:-1 tvg-id="1654367" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 44m 01:00 WIB 17/12/26] Girona vs Alaves",[UPCOMING 1j 44m 01:00 WIB 17/12/26] Girona vs Alaves (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 46m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 1j 46m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD1)
+#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 44m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 1j 44m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 46m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 1j 46m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD2)
+#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 1j 44m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 1j 44m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1647901" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 16m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland",[UPCOMING 3j 16m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland (HD1)
+#EXTINF:-1 tvg-id="1647901" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 14m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland",[UPCOMING 3j 14m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1647901" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 16m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland",[UPCOMING 3j 16m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland (HD2)
+#EXTINF:-1 tvg-id="1647901" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 14m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland",[UPCOMING 3j 14m 02:30 WIB 17/12/26] Crystal Palace vs Sunderland (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1647902" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 46m 03:00 WIB 17/12/26] Liverpool vs Bournemouth",[UPCOMING 3j 46m 03:00 WIB 17/12/26] Liverpool vs Bournemouth (HD1)
+#EXTINF:-1 tvg-id="1647902" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 44m 03:00 WIB 17/12/26] Liverpool vs Bournemouth",[UPCOMING 3j 44m 03:00 WIB 17/12/26] Liverpool vs Bournemouth (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1647902" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 46m 03:00 WIB 17/12/26] Liverpool vs Bournemouth",[UPCOMING 3j 46m 03:00 WIB 17/12/26] Liverpool vs Bournemouth (HD2)
+#EXTINF:-1 tvg-id="1647902" tvg-logo="https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png" group-title="[UPCOMING 3j 44m 03:00 WIB 17/12/26] Liverpool vs Bournemouth",[UPCOMING 3j 44m 03:00 WIB 17/12/26] Liverpool vs Bournemouth (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1654370" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 3j 46m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid",[UPCOMING 3j 46m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid (HD1)
+#EXTINF:-1 tvg-id="1654370" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 3j 44m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid",[UPCOMING 3j 44m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1654370" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 3j 46m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid",[UPCOMING 3j 46m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid (HD2)
+#EXTINF:-1 tvg-id="1654370" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 3j 44m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid",[UPCOMING 3j 44m 03:00 WIB 17/12/26] Arosa vs Atletico Madrid (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1639883" tvg-logo="https://media.chuoichientv.net/media/20251115_115616_9e8ef384.png" group-title="[UPCOMING 3j 46m 03:00 WIB 17/12/26] Napoli vs Fiorentina",[UPCOMING 3j 46m 03:00 WIB 17/12/26] Napoli vs Fiorentina (HD1)
+#EXTINF:-1 tvg-id="1639883" tvg-logo="https://media.chuoichientv.net/media/20251115_115616_9e8ef384.png" group-title="[UPCOMING 3j 44m 03:00 WIB 17/12/26] Napoli vs Fiorentina",[UPCOMING 3j 44m 03:00 WIB 17/12/26] Napoli vs Fiorentina (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1639883" tvg-logo="https://media.chuoichientv.net/media/20251115_115616_9e8ef384.png" group-title="[UPCOMING 3j 46m 03:00 WIB 17/12/26] Napoli vs Fiorentina",[UPCOMING 3j 46m 03:00 WIB 17/12/26] Napoli vs Fiorentina (HD2)
+#EXTINF:-1 tvg-id="1639883" tvg-logo="https://media.chuoichientv.net/media/20251115_115616_9e8ef384.png" group-title="[UPCOMING 3j 44m 03:00 WIB 17/12/26] Napoli vs Fiorentina",[UPCOMING 3j 44m 03:00 WIB 17/12/26] Napoli vs Fiorentina (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1622883" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 16j 16m 15:30 WIB 18/12/26] Persik Kediri vs Malut United",[UPCOMING 16j 16m 15:30 WIB 18/12/26] Persik Kediri vs Malut United (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1622883" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 16j 14m 15:30 WIB 18/12/26] Persik Kediri vs Malut United",[UPCOMING 16j 14m 15:30 WIB 18/12/26] Persik Kediri vs Malut United (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1622883" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 16j 16m 15:30 WIB 18/12/26] Persik Kediri vs Malut United",[UPCOMING 16j 16m 15:30 WIB 18/12/26] Persik Kediri vs Malut United (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1622883" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 16j 14m 15:30 WIB 18/12/26] Persik Kediri vs Malut United",[UPCOMING 16j 14m 15:30 WIB 18/12/26] Persik Kediri vs Malut United (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
