@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [18.05 WIB 16/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [18.06 WIB 16/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1556158" tvg-logo="https://media.chuoichientv.net/media/20251115_115529_547a98d8.png" group-title="[LIVE 17:00 WIB 16/12/26] Gamba Osaka vs Kashiwa Reysol",[LIVE 17:00 WIB 16/12/26] Gamba Osaka vs Kashiwa Reysol (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -61,32 +61,32 @@ https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1551240" tvg-logo="https://media.chuoichientv.net/media/20251115_120343_44e8c120.png" group-title="[UPCOMING 0j 54m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi",[UPCOMING 0j 54m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi (HD1)
+#EXTINF:-1 tvg-id="1551240" tvg-logo="https://media.chuoichientv.net/media/20251115_120343_44e8c120.png" group-title="[UPCOMING 0j 53m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi",[UPCOMING 0j 53m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1551240" tvg-logo="https://media.chuoichientv.net/media/20251115_120343_44e8c120.png" group-title="[UPCOMING 0j 54m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi",[UPCOMING 0j 54m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi (HD2)
+#EXTINF:-1 tvg-id="1551240" tvg-logo="https://media.chuoichientv.net/media/20251115_120343_44e8c120.png" group-title="[UPCOMING 0j 53m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi",[UPCOMING 0j 53m 19:00 WIB 16/12/26] Pusamania Borneo vs Ratchaburi (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1657014" tvg-logo="https://media.chuoichientv.net/media/20251115_120350_0ccbf207.png" group-title="[UPCOMING 4j 54m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns",[UPCOMING 4j 54m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns (HD1)
+#EXTINF:-1 tvg-id="1657014" tvg-logo="https://media.chuoichientv.net/media/20251115_120350_0ccbf207.png" group-title="[UPCOMING 4j 53m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns",[UPCOMING 4j 53m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1657014" tvg-logo="https://media.chuoichientv.net/media/20251115_120350_0ccbf207.png" group-title="[UPCOMING 4j 54m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns",[UPCOMING 4j 54m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns (HD2)
+#EXTINF:-1 tvg-id="1657014" tvg-logo="https://media.chuoichientv.net/media/20251115_120350_0ccbf207.png" group-title="[UPCOMING 4j 53m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns",[UPCOMING 4j 53m 23:00 WIB 16/12/26] Paris Saint Germain vs Mamelodi Sundowns (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 6j 54m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 6j 54m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD1)
+#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 6j 53m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 6j 53m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 6j 54m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 6j 54m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD2)
+#EXTINF:-1 tvg-id="1654368" tvg-logo="https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png" group-title="[UPCOMING 6j 53m 01:00 WIB 17/12/26] Reddis vs Real Sociedad",[UPCOMING 6j 53m 01:00 WIB 17/12/26] Reddis vs Real Sociedad (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
