@@ -1,22 +1,18 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:59:56 WIB 16-12-2026
-# 🔄 Total Channels: 912
+# ⏰ Latest Updated: 13:01:48 WIB 16-12-2026
+# 🔄 Total Channels: 910
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:59:56 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:01:48 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ7QYlDWiZt9UlaZ3ESY2m-bTr3Zh4OpVY7v1BV0o1jw&s=10" group-title="LIVE EVENT",19:00 WIB Borneo vs Ratchaburi
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://nontonlagi.rctiplus.id/abvia/jualan/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHBAqJQ7LPbcPTznmTVQBMG_vhaT3q5SSpn3Nix4XdQ&s=10" group-title="LIVE EVENT",17:00 WIB OK Financial Group vs KB Stars
-https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss2u0002/fgy4ymhmy36cvmhi3wiuqfdk9bf27smh3oeg/okcniwowfxi2oligrle3f6rbf27smh3kbe_hls_playlist.m3u8?hdnts=st=1797414238~exp=1797475448~acl=*/fgy4ymhmy36cvmhi3wiuqfdk9bf27smh3oeg/*~hmac=1df9245a699aa10a2055a4ea3632aefdfe7652d0b16739949c830d3e8b316bb8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHBAqJQ7LPbcPTznmTVQBMG_vhaT3q5SSpn3Nix4XdQ&s=10" group-title="LIVE EVENT",17:00 WIB Daejeon KGC W vs Hungkuk W
-https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss2u0002/kkaibe5nbktem1etjmwxiopo8bf27vkcu1kg/hdntl=st%3d1797414299%7eexp%3d1797475509%7eacl%3d%2a%2fkkaibe5nbktem1etjmwxiopo8bf27vkcu1kg%2f%2a%7edata%3dhdntl%7ehmac%3d6dd7ac79197caba764d76166e1c74a978293e9bf152478b7ebd8d58d48350ba3/1080p/r2ftka6rsqpzpdyr3yeh9mdbf27vkcty8h_hls_chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ7QYlDWiZt9UlaZ3ESY2m-bTr3Zh4OpVY7v1BV0o1jw&s=10" group-title="LIVE EVENT",18:00 WIB Manila Digger vs Buriram | ASEAN Championship | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -218,7 +214,7 @@ https://live05.wecile.app/live/82054853.m3u8
 https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png!w80" group-title="Live Event: ColaTV",19:40 WIB Al-Okhdood vs Al Jeel | ColaTV | Gvision TV
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/87253ad073f688e6f06b92c663eec68b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 20:00 WIB Cesena U19 vs Inter U19 | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/87253ad073f688e6f06b92c663eec68b.png!w80" group-title="Live Event: ColaTV",20:00 WIB Cesena U19 vs Inter U19 | ColaTV | Gvision TV
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
