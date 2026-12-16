@@ -1,41 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202545d33e4b10e6559233910f523fa71cb.png" group-title="live yls [vip tes]",Football Napoli vs Fiorentina [17 Dec 2026 03:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5816166_2.m3u8?auth_key=1797545574-0-0-d4bd3733fae509bb28a843649a3c6088
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202545d33e4b10e6559233910f523fa71cb.png" group-title="live yls [vip tes]",Football Napoli vs Fiorentina [svr2] [17 Dec 2026 03:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5816166_2.flv?auth_key=1797545574-0-0-165b2e3ca0a27836445dae01b88cd39c
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202545d33e4b10e6559233910f523fa71cb.png" group-title="live yls [vip tes]",Football Napoli vs Fiorentina [17 Dec 2026 03:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5816166_1.m3u8?auth_key=1797545574-0-0-2963548bca64868b1e8b7fc467f20136
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202545d33e4b10e6559233910f523fa71cb.png" group-title="live yls [vip tes]",Football Napoli vs Fiorentina [svr2] [17 Dec 2026 03:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5816166_1.flv?auth_key=1797545574-0-0-90eca9f10f9e76fcf77984289468e7ef
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Sporting CP vs Atletico Clube Purtugal [17 Dec 2026 03:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_2.m3u8?auth_key=1797545734-0-0-0f3819e3edb5631a52f50e1c718389b4
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_2.m3u8?auth_key=1797545934-0-0-992c35011f21d9bdf176a7b023d3cac7
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Sporting CP vs Atletico Clube Purtugal [svr2] [17 Dec 2026 03:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_2.flv?auth_key=1797545734-0-0-75ed98b005a7075ffa3e8e12d8ee2b0b
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_2.flv?auth_key=1797545934-0-0-e82183d8c14b98424e93481200c22ce1
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Sporting CP vs Atletico Clube Purtugal [17 Dec 2026 03:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_1.m3u8?auth_key=1797545734-0-0-ba11ef7ea97418f4c17c2577a52e280f
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_1.m3u8?auth_key=1797545934-0-0-7b0d923c93ce23c7e84eecfe58e1a8a8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Sporting CP vs Atletico Clube Purtugal [svr2] [17 Dec 2026 03:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_1.flv?auth_key=1797545734-0-0-d7f08a1fb12a71a900682aade668515b
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079762_1.flv?auth_key=1797545934-0-0-ce6428f4674505de8a40b56f85ea83eb
