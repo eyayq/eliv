@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:18:47 WIB 16-12-2026
-# 🔄 Total Channels: 914
+# ⏰ Latest Updated: 12:20:30 WIB 16-12-2026
+# 🔄 Total Channels: 916
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:18:47 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:20:30 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHBAqJQ7LPbcPTznmTVQBMG_vhaT3q5SSpn3Nix4XdQ&s=10" group-title="LIVE EVENT",17:00 WIB OK Financial Group vs KB Stars
@@ -219,6 +219,10 @@ https://live05.wecile.app/live/87379114.m3u8
 https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/03173dab50b9418d1a834a91104d90a4.png!w80" group-title="Live Event: ColaTV",18:35 WIB Liaoning Bengang vs Beijing Shougang | ColaTV | Gvision TV
 https://live05.wecile.app/live/82054853.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:25 WIB Al Jndal vs Al-Orubah | ColaTV | Gvision TV
+https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:40 WIB Al-Okhdood vs Al Jeel | ColaTV | Gvision TV
+https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -2620,7 +2624,7 @@ http://master3.s3stream.top/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-2.motorsport.com/images/amp/YMd9ENV2/s6/motogp-logo-2.jpg" group-title="ALL SPORTS🔥",MotoGP TV RUSIA
 https://s1.strea.ru/index_src/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="ALL SPORTS🔥",PTV
-http://gvisiontv2.channell.my.id/chx/id/ptv.m3u8
+http://gvisiontv2.channell.my.id/chxy/id/ptv.m3u8
 #EXTINF:-1 tvg-logo="" group-title="ALL SPORTS🔥",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUY6nPH10SFphf8ypK18xemwWgop7vQ0GkWd5hJEvCdA&s=10" group-title="ALL SPORTS🔥",4k IRIB UHD
@@ -2833,29 +2837,29 @@ http://op-flashcon-digdayahd-1.dens.tv/h/h71/wedo_sport.m3u8?app_type=web&userid
 #EXTVLCOPT:http-referrer=https://cignalplay.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cignalplay.com/
-http://gvisiontv2.channell.my.id/chx/ph/ones.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/ones.php/.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvsG6PgcdcU6Ked5eoWUSjFB9rhTbElQtALBXp6uNTcw&s" group-title="SPORTS FILIPINA   ",TAP Sports
-http://gvisiontv2.channell.my.id/chx/ph/taps.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/taps.php/.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWmzl4C9qJv1mfODCOQzGjNLXxKBX_UCevUY62ljt2KQ&s" group-title="SPORTS FILIPINA   ",Premier Sports
-http://gvisiontv2.channell.my.id/chx/ph/premiers.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/premiers.php/.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ61Ifz3RNezWniTpAcP1JjqQbYVqHL8MSs87UNsPbT4g&s=10" group-title="SPORTS FILIPINA   ",Edge Sport
-http://gvisiontv2.channell.my.id/chx/ph/edges.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/edges.php/.mpd
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/russel/images/e/eb/Solar_Sports_Logo_2022.png/revision/latest?cb=20211226131005" group-title="SPORTS FILIPINA   ",Solar Sports
-http://gvisiontv2.channell.my.id/chx/ph/solars.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/solars.php/.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNWG1ZIxgAdeiY7OLldbWcSzA08cVdDJxTQpuogYyEVg&s=10" group-title="SPORTS FILIPINA   ",RPTV | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/rptv.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/rptv.php/.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/geuq18u.png" group-title="SPORTS FILIPINA   ",GTV | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/gtv.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/gtv.php/.mpd
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/russel/images/d/dc/PTV_4_Para_Sa_Bayan_Alternative_Logo_June_2017.png/revision/latest?cb=20171019065428" group-title="SPORTS FILIPINA   ",PTV4 | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/ptv4.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/ptv4.php/.mpd
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/russel/images/8/85/A2Z_Channel_11_without_Channel_11_3D_Logo_2020.png/revision/latest?cb=20231101144828" group-title="SPORTS FILIPINA   ",A2Z | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/a2z.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/a2z.php/.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WcYS3S3.png" group-title="SPORTS FILIPINA   ",Kapamilya Channel | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/kapamilya.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/kapamilya.php/.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pPPubX5.png" group-title="SPORTS FILIPINA   ",NET 25 | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/net25.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/net25.php/.mpd
 #EXTINF:-1 tvg-logo="https://brandlogo.org/wp-content/uploads/2024/05/All-TV-Logo-300x300.png.webp" group-title="SPORTS FILIPINA   ",ALL TV | Event Only
-http://gvisiontv2.channell.my.id/chx/ph/alltv.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/alltv.php/.mpd
 #EXTINF:-1 tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/7.png" group-title="SPORTS THAILAND",T Sports 7
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -2863,11 +2867,11 @@ http://gvisiontv2.channell.my.id/chx/ph/alltv.php/.mpd
 #KODIPROP:inputstream.adaptive.license_key=63055a8904644407a64a57874703f71e:0fd611777d37a7ff8afce19d9cee2e91
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6187523f92b9475bb5b192f70cef1342:5119311f482144d58dacabc5bc1fa4ba
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=7
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=7
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/vi/5/52/GMM_25_Logo_dai_truyen_hinh.png" group-title="SPORTS THAILAND",GMM25
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae986b6dd3d84b2bb868c8765c604815:89bf3c85580249d5bac4d3edaec019ec
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=25
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=25
 #EXTINF:-1 tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/29.png" group-title="SPORTS THAILAND",Mono 29 | Server 1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -2885,11 +2889,11 @@ https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/31/31.mpd
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8z5sMgBf/IMG-2395.png" group-title="SPORTS THAILAND",Ch8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4a0a9dd380b4409c8dad910691283a0d:1447c104caa244d9a367549534e0b807
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=27
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=27
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WzT9cJHK/IMG-2565.png" group-title="SPORTS THAILAND",Workpoint TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8e66726c1191403588f95c0757613ff1:67c26ba7f9b84024944808e01bbe6f47
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=23
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=23
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8cpTGLZf/IMG-2397.png" group-title="SPORTS THAILAND",MCOT | Server 1
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/NBT_Logo.png" group-title="SPORTS THAILAND",NBT2 | Server 1
@@ -2897,11 +2901,11 @@ https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/play
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/babygen-sys/yut/main/hd-thairath.png" group-title="SPORTS THAILAND",Thairath TV | Server 1
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/32/32.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/babygen-sys/yut/main/amarin.png" group-title="SPORTS THAILAND",Amarin TV
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=34
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=34
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/babygen-sys/yut/main/hd-ch3.png" group-title="SPORTS THAILAND",CH3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9d76aea451d441a4913d4d70c4e586ab:051027a6ff54494b949ba792928e9008
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=33
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=33
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://image.makewebcdn.com/makeweb/m_1920x0/fwsVrxqVa/3PPTV36/PPTV_By_HSTN.jpg" group-title="SPORTS THAILAND",PPTV36 Server 1
 #EXTVLCOPT:network-caching=1000
 https://live-us1.thaimomo.com/live-as/chpptv-1/playlist.m3u8
@@ -3358,7 +3362,7 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=96a14b36335645b391bbbb48c424fec7:e6971b27837a4822832d8215156bb516
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=29
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=29
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAML6E5PA-rYERAjz6gw9rrEPHPI-zGPIDtOWfLCo2dA&s" group-title="UEFA Nations League",PRIMA SPORTS 4
 #EXTVLCOPT:http-referrer=https://pu1se1.xn--ukq5h.shop/000/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -3441,9 +3445,9 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=660a37a91aa00b7e2e0bc7dca349b982:3593a4a2bfbd7d9585efff083b769cf5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-http://gvisiontv2.channell.my.id/chx/th/sbs.php/.m3u8?ch=truesportsd5
+http://gvisiontv2.channell.my.id/chxy/th/sbs.php/.m3u8?ch=truesportsd5
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBm8JpvdlcROg1wC7WsyMn4v8_89O9TkhcRo0p5WeKhg&s" group-title="🔵UFC👊🏻🥊",True Sports 7
-http://gvisiontv2.channell.my.id/chx/th/sbs.php/.m3u8?ch=truesportsd7
+http://gvisiontv2.channell.my.id/chxy/th/sbs.php/.m3u8?ch=truesportsd7
 #EXTINF:-1 tvg-logo="" group-title="🔵UFC👊🏻🥊",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/One%20Friday%20Fights%20Vs%20One%20Friday%20Fights.jpg" group-title="One Fight",One Fight
@@ -3476,7 +3480,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=96a14b36335645b391bbbb48c424fec7:e6971b27837a4822832d8215156bb516
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=29
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=29
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2mxmL_CPC110vKGsvn1MfZUo8FH_8KsmEZk983ew2Q&s=10" group-title="Premier League ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 ",TNT SPORTS 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3707,7 +3711,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=3d756d566ca94e6499518ffb1474d5d0:dbe4ad6803e74739b8f954d23cc58e7b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-xhttp://gvisiontv2.channell.my.id/chx/untukos6vs/https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
+xhttp://gvisiontv2.channell.my.id/chxy/untukos6vs/https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-8eFnxcvSLhAIy8n30rYJ1Cx-MlhILrD1_3enDxQdocyytnkZBA8WPk&s=10" group-title="Saudi Pro League ⚽🇸🇦 ",SPOTV PH
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
@@ -3715,7 +3719,7 @@ xhttp://gvisiontv2.channell.my.id/chx/untukos6vs/https://d6m3sfa7e58z5.cloudfron
 #EXTVLCOPT:http-referrer=https://cignalplay.com/
 https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #EXTINF:-1 tvg-logo="https://images.indihometv.com/images/channels/image_ch_spotv.png" group-title="Saudi Pro League ⚽🇸🇦 ",SPOTV TH
-http://gvisiontv2.channell.my.id/chx/th/sbs.php/.m3u8?ch=spotv1
+http://gvisiontv2.channell.my.id/chxy/th/sbs.php/.m3u8?ch=spotv1
 #EXTINF:-1 tvg-logo="https://sportsbusiness.at/wp-content/uploads/2020/09/Sportdigital_Fu%C3%9Fball.jpg" group-title="Saudi Pro League ⚽🇸🇦 ",FSBL SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3765,7 +3769,7 @@ https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 https://pu1se1.xn--ukq5h.shop/puk4/usergendx3j2x4tqrnd.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyf5oWms2XFnokEZqJoZ9hCTOsaOrADQILbe2-fcpNmg&s=10" group-title="BASKET🏀 ",ONE SPORTS
-http://gvisiontv2.channell.my.id/chx/ph/ones.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/ones.php/.mpd
 #EXTINF:-1 tvg-logo="https://file.garden/aN9J-XbDsxz3RbSu/antik/novasport2.jpg" group-title="BASKET??",Nova Sport 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
