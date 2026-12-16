@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Al Fayha vs Al Nassr - Saudi Pro League [LIVE] (0-0) 23:00 WIB 16-12-2026" tvg-logo="https://img.thesports.com/football/team/2b0b85fcec97994a4758002512957d7a.png" group-title="live camelia vip [tes]",Al Fayha vs Al Nassr - Saudi Pro League [LIVE] (0-0) 23:00 WIB 16-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551407_y39mp1h6l861moj.m3u8?txSecret=efa2791dee5ebb738ed5ea07a97b7e98&txTime=6B22B73D&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Paris Saint Germain vs Mamelodi Sundowns - FIFA Intercontinental Cup [LIVE] (0-0) 23:00 WIB 16-12-2026" tvg-logo="https://img.thesports.com/football/team/52b1faac01114db59798b5191df5c925.png" group-title="live camelia vip [tes]",Paris Saint Germain vs Mamelodi Sundowns - FIFA Intercontinental Cup [LIVE] (0-0) 23:00 WIB 16-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551406_l7oqdehjnw45r51.m3u8?txSecret=94bde7ef77b940ffa2df910b717a6327&txTime=6B22B73D&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551406_l7oqdehjnw45r51.m3u8?txSecret=9f83297ff0ba19222c8cd66693e0c805&txTime=6B22B7AF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Al Fayha vs Al Nassr - Saudi Pro League [LIVE] (0-0) 23:00 WIB 16-12-2026" tvg-logo="https://img.thesports.com/football/team/2b0b85fcec97994a4758002512957d7a.png" group-title="live camelia vip [tes]",Al Fayha vs Al Nassr - Saudi Pro League [LIVE] (0-0) 23:00 WIB 16-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12551407_y39mp1h6l861moj.m3u8?txSecret=b951867ad9b4917fbefdbaf27cb93ae4&txTime=6B22B7AF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
