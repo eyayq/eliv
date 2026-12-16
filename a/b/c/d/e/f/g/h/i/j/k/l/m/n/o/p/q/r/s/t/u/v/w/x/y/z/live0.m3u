@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:29:42 WIB 16-12-2026
-# 🔄 Total Channels: 903
+# ⏰ Latest Updated: 18:31:22 WIB 16-12-2026
+# 🔄 Total Channels: 905
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:29:42 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:31:22 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAENdRA3iHLzZI4QysKjwLJKsnOfkTsgDYccYXulsVYw&s=10" group-title="LIVE EVENT",23:00 WIB PSG vs Mamelodi Sundowns
@@ -30,14 +30,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",23:00 WIB Al Fayha vs Al Nassr | Saudi Premier League | Server 1 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.43/hls/HIIIIA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",23:00 WIB Al Fayha vs Al Nassr | Saudi Premier League | Server 2 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4599677_gqzm.m3u8?auth_key=1797446825-0-0-f95e5d9fa3a11cd94d25cb6f97e457b1&token=2a8c9ec2e9cba4a4&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/yeSot4XM-480.jpg" group-title="LIVE EVENT",01:30 WIB Aluron CMC Warta Zawiercie - Ziraat Bankkart - Men's Club World CupVollyBre | Gvision TV
+https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/wmjq-lt94/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9XL0JXX01FRElBWF9BVklGX01FQVNVUkVNRU5UXzEzMDY2OTYtVDQvaW1hZ2VzL1MvbGUtdGFyZ2V0LWltYWdlcy1wcm9kL2Ftem4xLmR2Lmd0aS5mZmYwZGVlNy0yNWFhLTQyNjAtOThjMS03NTFkNTdlYzY5ZTkvMi9CT1hBUlQtMTZYOS9lbi1VUy5fVVIxOTIwLTEwODBfQ0xzJTdDMTkyMC0xMDgwJTdDL0cvYnVuZGxlL0JvdHRvbVJpZ2h0Q2FyZEdyYWRpZW50MTZ4OS5wbmctL0cvMDEvZGlnaXRhbC92aWRlby9tZXJjaC9zdWJzL2JlbmVmaXQtaWQvcy16L3dpbGxvd3R2L2xvZ29zL2NoYW5uZWxzLWxvZ28td2hpdGUtc3RhY2tlZC5wbmclN0MwLTAtMTkyMC0xMDgwKzAtMC0xOTIwLTEwODArMTcyNC04ODUtMTE3LTExN19rdmViZWQzNmU3OGVhYTAzMzBmMjAwYmI2MDQ1YTUyYWNhX1NYNjI0X0ZNanBnXy5qcGVn" group-title="Live Event: Prime Sports",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -58,7 +52,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/xMVO2YQW2ac/hq720.jpg" group-title="Live Event: VollyBre",00:00 WIB KS Developres RZESZOW (POL) vs A. Carraro Prosecco DOC CONEGLIANO (ITA) - CEV Champions League VolleyVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/9F3ufmTl4IBY/2026/12/16/16_3_28/index.m3u8
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/yeSot4XM-480.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 01:30 WIB Aluron CMC Warta Zawiercie (POL) - Ziraat Bankkart (TUR) - Men's Club World CupVollyBre | Gvision TV
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/yeSot4XM-480.jpg" group-title="Live Event: VollyBre",01:30 WIB Aluron CMC Warta Zawiercie (POL) - Ziraat Bankkart (TUR) - Men's Club World CupVollyBre | Gvision TV
 https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/wmjq-lt94/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018292396694372354/nBdWXvtu_400x400.jpg" group-title="Live Event: Fawa",01:00 WIB PAOK vs Lietkabelis | Basketball Eurocup | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
@@ -152,6 +146,10 @@ http://193.47.62.41/hls/D333A.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/D333.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:00 WIB Darts PDC World Championship | Darts | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.56/hls/ycccaaa.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3b720f181ce9993f9422d276acf7b292.png!w80" group-title="Live Event: ColaTV",23:00 WIB Paris Saint-Germain vs CLB Mamelodi Sundowns | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/006ce259b33ef72dd5570cfa8dc39f38.png!w80" group-title="Live Event: ColaTV",01:00 WIB CLB Girona vs Alaves | ColaTV | Gvision TV
@@ -170,6 +168,10 @@ https://live05.wecile.app/live/41943555.m3u8
 https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80" group-title="Live Event: ColaTV",01:00 WIB Enppi vs El Gaish | ColaTV | Gvision TV
 https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b0fa01690e4a5c944c861b245b42d5b4.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 02:00 WIB Jagiellonia Bialystok vs CLB Pogon | ColaTV | Gvision TV
+https://live05.wecile.app/live/88508431.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4bfe273a36f260e9b6cd3394c103b3a1.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 02:00 WIB Hoek vs AZ Alkmaar | ColaTV | Gvision TV
+https://live05.wecile.app/live/97885009.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
