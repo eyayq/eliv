@@ -3,14 +3,14 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304972-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/274.png",tvg-name="Utah Hockey Club vs New York Islanders vs Utah Hockey Club",Hockey - Utah Hockey Club vs New York Islanders vs Utah Hockey Club [09:00 16/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302837-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/SS0r1oS0-KlvwqUwJ.png",tvg-name="North Texas vs Buffalo vs North Texas",NFL - North Texas vs Buffalo vs North Texas [09:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2303503-9&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/274.png",tvg-name="Utah Hockey Club vs New York Islanders vs Utah Hockey Club",Hockey - Utah Hockey Club vs New York Islanders vs Utah Hockey Club [09:00 16/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2302837-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/273.png",tvg-name="Dallas Stars vs Washington Capitals vs Dallas Stars",Hockey - Dallas Stars vs Washington Capitals vs Dallas Stars [09:30 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -26,7 +26,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304973-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/01146b30615928f9cfc5036194ee3256.png",tvg-name="Portland Trail Blazers vs Denver Nuggets",Basketball - Portland Trail Blazers vs Denver Nuggets [11:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=588192207975468864&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=588192207975468864&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/01146b30615928f9cfc5036194ee3256.png",tvg-name="Portland Trail Blazers vs Denver Nuggets",Basketball - Portland Trail Blazers vs Denver Nuggets [11:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -34,4 +34,8 @@ https://exsample.d-n-s.name/proxy.m3u8?id=588192207975468864&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/01146b30615928f9cfc5036194ee3256.png",tvg-name="Portland Trail Blazers vs Denver Nuggets",Basketball - Portland Trail Blazers vs Denver Nuggets [11:00 16/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=588192207975468864&ch=8
+https://exsample.d-n-s.name/proxy.m3u8?id=588192207975468864&ch=8
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/01146b30615928f9cfc5036194ee3256.png",tvg-name="Portland Trail Blazers vs Denver Nuggets",Basketball - Portland Trail Blazers vs Denver Nuggets [11:00 16/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=588192207975468864&ch=9
