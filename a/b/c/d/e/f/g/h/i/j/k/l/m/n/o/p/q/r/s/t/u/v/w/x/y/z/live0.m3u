@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:30:21 WIB 16-12-2026
-# 🔄 Total Channels: 916
+# ⏰ Latest Updated: 12:33:37 WIB 16-12-2026
+# 🔄 Total Channels: 917
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:30:21 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:33:37 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHBAqJQ7LPbcPTznmTVQBMG_vhaT3q5SSpn3Nix4XdQ&s=10" group-title="LIVE EVENT",17:00 WIB OK Financial Group vs KB Stars
@@ -223,6 +223,8 @@ https://live05.wecile.app/live/82054853.m3u8
 https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:40 WIB Al-Okhdood vs Al Jeel | ColaTV | Gvision TV
 https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/87253ad073f688e6f06b92c663eec68b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 20:00 WIB Cesena U19 vs Inter U19 | ColaTV | Gvision TV
+https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -3362,7 +3364,7 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=96a14b36335645b391bbbb48c424fec7:e6971b27837a4822832d8215156bb516
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=29
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=29
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAML6E5PA-rYERAjz6gw9rrEPHPI-zGPIDtOWfLCo2dA&s" group-title="UEFA Nations League",PRIMA SPORTS 4
 #EXTVLCOPT:http-referrer=https://pu1se1.xn--ukq5h.shop/000/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -3445,9 +3447,9 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=660a37a91aa00b7e2e0bc7dca349b982:3593a4a2bfbd7d9585efff083b769cf5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-http://gvisiontv2.channell.my.id/chx/th/sbs.php/.m3u8?ch=truesportsd5
+http://gvisiontv2.channell.my.id/chxy/th/sbs.php/.m3u8?ch=truesportsd5
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBm8JpvdlcROg1wC7WsyMn4v8_89O9TkhcRo0p5WeKhg&s" group-title="🔵UFC👊🏻🥊",True Sports 7
-http://gvisiontv2.channell.my.id/chx/th/sbs.php/.m3u8?ch=truesportsd7
+http://gvisiontv2.channell.my.id/chxy/th/sbs.php/.m3u8?ch=truesportsd7
 #EXTINF:-1 tvg-logo="" group-title="🔵UFC👊🏻🥊",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/One%20Friday%20Fights%20Vs%20One%20Friday%20Fights.jpg" group-title="One Fight",One Fight
@@ -3480,7 +3482,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=96a14b36335645b391bbbb48c424fec7:e6971b27837a4822832d8215156bb516
-http://gvisiontv2.channell.my.id/chx/th/th1.php/.mpd?=29
+http://gvisiontv2.channell.my.id/chxy/th/th1.php/.mpd?=29
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2mxmL_CPC110vKGsvn1MfZUo8FH_8KsmEZk983ew2Q&s=10" group-title="Premier League ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 ",TNT SPORTS 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3711,7 +3713,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=3d756d566ca94e6499518ffb1474d5d0:dbe4ad6803e74739b8f954d23cc58e7b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-xhttp://gvisiontv2.channell.my.id/chx/untukos6vs/https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
+xhttp://gvisiontv2.channell.my.id/chxy/untukos6vs/https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-8eFnxcvSLhAIy8n30rYJ1Cx-MlhILrD1_3enDxQdocyytnkZBA8WPk&s=10" group-title="Saudi Pro League ⚽🇸🇦 ",SPOTV PH
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
@@ -3719,7 +3721,7 @@ xhttp://gvisiontv2.channell.my.id/chx/untukos6vs/https://d6m3sfa7e58z5.cloudfron
 #EXTVLCOPT:http-referrer=https://cignalplay.com/
 https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #EXTINF:-1 tvg-logo="https://images.indihometv.com/images/channels/image_ch_spotv.png" group-title="Saudi Pro League ⚽🇸🇦 ",SPOTV TH
-http://gvisiontv2.channell.my.id/chx/th/sbs.php/.m3u8?ch=spotv1
+http://gvisiontv2.channell.my.id/chxy/th/sbs.php/.m3u8?ch=spotv1
 #EXTINF:-1 tvg-logo="https://sportsbusiness.at/wp-content/uploads/2020/09/Sportdigital_Fu%C3%9Fball.jpg" group-title="Saudi Pro League ⚽🇸🇦 ",FSBL SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3769,7 +3771,7 @@ https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 https://pu1se1.xn--ukq5h.shop/puk4/usergendx3j2x4tqrnd.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyf5oWms2XFnokEZqJoZ9hCTOsaOrADQILbe2-fcpNmg&s=10" group-title="BASKET🏀 ",ONE SPORTS
-http://gvisiontv2.channell.my.id/chx/ph/ones.php/.mpd
+http://gvisiontv2.channell.my.id/chxy/ph/ones.php/.mpd
 #EXTINF:-1 tvg-logo="https://file.garden/aN9J-XbDsxz3RbSu/antik/novasport2.jpg" group-title="BASKET??",Nova Sport 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
