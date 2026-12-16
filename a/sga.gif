@@ -7,22 +7,6 @@
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 16-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 16-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open | 16-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open | 16-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Siena vs Monmouth [HD] | 16-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Siena vs Monmouth [HD] | 16-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -103,14 +87,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Stony Brook vs Ohio State [HD] | 16-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Stony Brook vs Ohio State [HD] | 16-12-2026 06:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Stony Brook vs Ohio State | 16-12-2026 06:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Stony Brook vs Ohio State | 16-12-2026 06:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -119,51 +95,3 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Florida Panthers [HD] | 16-12-2026 07:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Florida Panthers | 16-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Florida Panthers | 16-12-2026 07:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Boston Bruins vs Florida Panthers | 16-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Boston Bruins vs Florida Panthers | 16-12-2026 07:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
