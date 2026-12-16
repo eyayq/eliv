@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:05:21 WIB 16-12-2026
-# 🔄 Total Channels: 918
+# ⏰ Latest Updated: 18:07:19 WIB 16-12-2026
+# 🔄 Total Channels: 920
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:05:21 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:07:19 WIB 16-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAENdRA3iHLzZI4QysKjwLJKsnOfkTsgDYccYXulsVYw&s=10" group-title="LIVE EVENT",23:00 WIB PSG vs Mamelodi Sundowns
@@ -118,6 +118,16 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/24264/image" group-title="Live Event: CFY",01:00 WIB Girona FC vs Deportivo Alaves | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/486292/image" group-title="Live Event: CFY",01:00 WIB Reus FC Reddis vs Real Sociedad | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/xMVO2YQW2ac/hq720.jpg" group-title="Live Event: VollyBre",00:00 WIB KS Developres RZESZOW (POL) vs A. Carraro Prosecco DOC CONEGLIANO (ITA) - CEV Champions League VolleyVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/9F3ufmTl4IBY/2026/12/16/16_3_28/index.m3u8
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/yeSot4XM-480.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 01:30 WIB Aluron CMC Warta Zawiercie (POL) - Ziraat Bankkart (TUR) - Men's Club World CupVollyBre | Gvision TV
