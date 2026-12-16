@@ -29,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5777053_1.m3u8?auth_key=17974
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5777053_1.flv?auth_key=1797480614-0-0-e48f791ed62dc471c70766b15804575a
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Changwon LG Sakers 2 vs Sangmu 2 [16 Dec 2026 11:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6170266_1.m3u8?auth_key=1797480814-0-0-1fd425d64c075d70521457209a4ef1e1
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Changwon LG Sakers 2 vs Sangmu 2 [svr2] [16 Dec 2026 11:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6170266_1.flv?auth_key=1797480814-0-0-5e2ee79cc7403d1ec08d67da3677016e
