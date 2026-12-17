@@ -1,42 +1,48 @@
 #EXTM3U
-#EXTINF:0,tvg-name="AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [UPC] (1-1) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/261520ec471d97c80855e6fb3eb03aea.png" group-title="live camelia vip [tes]",AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [UPC] (1-1) 18:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKj2opv5RnCQQxf.m3u8?txSecret=f64c220b3d84453b4bcd2f516b6112fa&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Sabah Baku vs Sumgayit FK - Azerbaijan Premier League [UPC] (4-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/3333e7a476b2b7e0555c0c7607d1a10e.png" group-title="live camelia vip [tes]",Sabah Baku vs Sumgayit FK - Azerbaijan Premier League [UPC] (4-0) 18:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarY9zAgxBDXWZ4j.m3u8?txSecret=91af90bca495b2b904e44d58f7d5a1cc&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Torino U20 vs Lazio U20 - Italian Campionato Primavera 1 [UPC] (1-1) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/9e8bf3759f711459b127ba5e47736ae2.png" group-title="live camelia vip [tes]",Torino U20 vs Lazio U20 - Italian Campionato Primavera 1 [UPC] (1-1) 18:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKj2oq74q8bXzj9.m3u8?txSecret=0c70512c4362c16a3adb807931279fa2&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwarY9zAgxBDXWZ4j.m3u8?txSecret=33459d034c4532b380121d913ef85452&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Hong Linh Ha Tinh vs Ninh Binh FC - Vietnam National Champion League [UPC] (0-1) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/83dd94c5ca68e8f9a3980f036afcb511.png" group-title="live camelia vip [tes]",Hong Linh Ha Tinh vs Ninh Binh FC - Vietnam National Champion League [UPC] (0-1) 18:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxipEp4a3PRAu7fPV.m3u8?txSecret=8195be7b66aaa500448cedefd7ec579d&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxipEp4a3PRAu7fPV.m3u8?txSecret=f5c2ea3d32f8ed554d208740c3230ece&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Torino U20 vs Lazio U20 - Italian Campionato Primavera 1 [UPC] (1-1) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/9e8bf3759f711459b127ba5e47736ae2.png" group-title="live camelia vip [tes]",Torino U20 vs Lazio U20 - Italian Campionato Primavera 1 [UPC] (1-1) 18:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweKj2oq74q8bXzj9.m3u8?txSecret=a3535d7fce773dd69b7d3f332adc93ed&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [FT] (1-1) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/261520ec471d97c80855e6fb3eb03aea.png" group-title="live camelia vip [tes]",AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [FT] (1-1) 18:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweKj2opv5RnCQQxf.m3u8?txSecret=b6aa351b09401355f4cb8c417b468422&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Shan United vs Port FC - Asean Club Championship Shopee Cup [LIVE] (0-3) 18:30 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/81591ca25d2179a9877ec9c24bbe59e3.png" group-title="live camelia vip [tes]",Shan United vs Port FC - Asean Club Championship Shopee Cup [LIVE] (0-3) 18:30 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZPNhWBiHpnjJab.m3u8?txSecret=a2e01e34347aebefd7b7de2e0d9da728&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjZPNhWBiHpnjJab.m3u8?txSecret=02e56a57c27fe5e45df647ab0473475c&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - Indian Super League [LIVE] (2-1) 18:30 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/e1389bf32867c3b93e09fc194cb545d8.png" group-title="live camelia vip [tes]",Mumbai City FC vs Mohun Bagan Super Giant - Indian Super League [LIVE] (2-1) 18:30 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK4UGUArP8fZj3d.m3u8?txSecret=f2dc81578c5087d36f4ae3454480c83c&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjK4UGUArP8fZj3d.m3u8?txSecret=fea910dabbd65c0581081c07c0509734&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Preah Khan Reach Svay Rieng FC vs Lion City Sailors - Asean Club Championship Shopee Cup [LIVE] (0-0) 19:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/8b784b23ff2eac9bbdb4437cbc291d52.png" group-title="live camelia vip [tes]",Preah Khan Reach Svay Rieng FC vs Lion City Sailors - Asean Club Championship Shopee Cup [LIVE] (0-0) 19:00 WIB 17-12-2026
+#EXTINF:0,tvg-name="Preah Khan Reach Svay Rieng FC vs Lion City Sailors - Asean Club Championship Shopee Cup [LIVE] (0-1) 19:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/8b784b23ff2eac9bbdb4437cbc291d52.png" group-title="live camelia vip [tes]",Preah Khan Reach Svay Rieng FC vs Lion City Sailors - Asean Club Championship Shopee Cup [LIVE] (0-1) 19:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwea3yRpiFdLYWLhm.m3u8?txSecret=6d958965e77d46c76042cb36ede502c6&txTime=6B23D150&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwea3yRpiFdLYWLhm.m3u8?txSecret=609325579e750a01c79d8ac70f8eb645&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Dewa United FC vs Isenmulang Kalteng - Liga 1 [LIVE] (0-0) 19:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/76db1148a0e8a7c8e98ab05814cab691.png" group-title="live camelia vip [tes]",Dewa United FC vs Isenmulang Kalteng - Liga 1 [LIVE] (0-0) 19:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxiKavokYqdwnfS23.m3u8?txSecret=bcdb64ad7589e0c080bae4a17ccad5c2&txTime=6B23D1AD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
