@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Real Avila CF vs Real Madrid" tvg-logo="https://static.flashscore.com/res/image/data/ry83Tfh5-SzRv5eKI.png" group-title="live bola SR [tes vip]",Sepak Bola - Copa del Rey LIVE - Real Avila CF vs Real Madrid [Copa del Rey] (18-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://txpull.qjkngv.com/live/stream-560166_lhd.m3u8?txSecret=baec0655e4585bd8fd53bad2b25085c1&txTime=6b2492f7
+#EXTINF:-1 tvg-id="" tvg-name="FC Andorra vs Tenerife" tvg-logo="https://www.flashscore.com/res/image/data/AqQKdNHG-n3xhwejd.png" group-title="live bola SR [tes vip]",Sepak Bola - Copa del Rey LIVE - FC Andorra vs Tenerife [Copa del Rey] (18-12 01:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/hd-en-1-4675839.m3u8?txTime=6b242592&edge_slice=true&txSecret=d77d1090abba6ed876344dfd9c396584&sub_m3u8=true&user_session_id=c45258e6928f61baf4250049dd641152
 #EXTINF:-1 tvg-id="" tvg-name="Wisla Plock vs Lech Poznan" tvg-logo="https://www.flashscore.co.id/res/image/data/KQKvxB96-fguToQZ6.png" group-title="live bola SR [tes vip]",Sepak Bola - Poland Ekstraklasa LIVE - Wisla Plock vs Lech Poznan [Poland Ekstraklasa] (18-12 02:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -7,18 +15,10 @@ https://pul-tenm.gkykp.com/live/sd-1-4559280.m3u8?txSecret=1795d1a8d5c1ed185a66d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://play.ilauubu.com/live/S0001_79546211.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="FC Andorra vs Tenerife" tvg-logo="https://www.flashscore.com/res/image/data/AqQKdNHG-n3xhwejd.png" group-title="live bola SR [tes vip]",Sepak Bola - Copa del Rey LIVE - FC Andorra vs Tenerife [Copa del Rey] (18-12 01:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/hd-en-1-4675839.m3u8?txTime=6b242592&edge_slice=true&txSecret=d77d1090abba6ed876344dfd9c396584&sub_m3u8=true&user_session_id=c45258e6928f61baf4250049dd641152
 #EXTINF:-1 tvg-id="" tvg-name="Lyon Villeurbanne vs BC Dubai" tvg-logo="https://www.flashscore.co.id/bola-basket/perancis/lnb/peringkat/res/image/data/dxEkBTEa-EJoO9TRD.png" group-title="live bola SR [tes vip]",Basket - Euro League LIVE - Lyon Villeurbanne vs BC Dubai [Euro League] (18-12 02:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-2-3926795.m3u8?txSecret=43a7ec2b5d40c8ee07114b0160229e3d&txTime=6B2583A1
-#EXTINF:-1 tvg-id="" tvg-name="Nanterre vs Le Mans" tvg-logo="https://www.flashscore.com/res/image/data/lI7ZdUoe-jq9ih1dt.png" group-title="live bola SR [tes vip]",Basket - LNB LIVE - Nanterre vs Le Mans [LNB] (18-12 02:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-2-3941684.m3u8?txSecret=1810931a0c9c168ee75c0f101dc1f848&txTime=6B2583A1
 #EXTINF:-1 tvg-id="" tvg-name="Fenerbahce vs Maccabi Tel Aviv" tvg-logo="https://www.flashscore.com/res/image/data/2NnRTQjl-r35faQC1.png" group-title="live bola SR [tes vip]",Basket - Euro League LIVE - Fenerbahce vs Maccabi Tel Aviv [Euro League] (18-12 02:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -27,3 +27,15 @@ https://pul-tenm.gkykp.com/live/sd-2-3926660.m3u8?txSecret=beebef56d6d3edfed9574
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-2-3926645.m3u8?txSecret=79e0fdf83910960cc555a78b7deec129&txTime=6B258FD0
+#EXTINF:-1 tvg-id="" tvg-name="Nanterre vs Le Mans" tvg-logo="https://www.flashscore.com/res/image/data/lI7ZdUoe-jq9ih1dt.png" group-title="live bola SR [tes vip]",Basket - LNB LIVE - Nanterre vs Le Mans [LNB] (18-12 02:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-2-3941684.m3u8?txSecret=1810931a0c9c168ee75c0f101dc1f848&txTime=6B2583A1
+#EXTINF:-1 tvg-id="" tvg-name="KAA Gent vs Brann" tvg-logo="https://www.flashscore.co.id/res/image/data/hr2efhUH-8dqXppkD.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League KAA Gent vs Brann [Conference League] (18-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://hwyypull.ncctrials.com/live/stream-617898_lhd.m3u8?auth_key=1797541151-0-0-1f8d807b690a645e16e687b3457bac44
+#EXTINF:-1 tvg-id="" tvg-name="Nordsjaelland vs KuPS" tvg-logo="https://www.flashscore.com/res/image/data/nuSqtrjl-rkK0wP93.png" group-title="live bola SR [tes vip]",Sepak Bola - Conference League Nordsjaelland vs KuPS [Conference League] (18-12 03:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://hwyypull.ncctrials.com/live/stream-9995127_lhd.m3u8?auth_key=1797541091-0-0-67715d15aa6851f8b5f327143a2968a9
