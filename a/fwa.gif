@@ -1,29 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="South Africa vs England",South Africa vs England - 01/12/2026 15:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/KKKKA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Horse Racing --- CH 1",Horse Racing --- CH 1 - 01/12/2026 17:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/vavavava.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Horse Racing --- CH 2",Horse Racing --- CH 2 - 01/12/2026 17:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.55/hls/vavavavaq.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Al Hilal vs Abha",Al Hilal vs Abha - 01/12/2026 23:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.59/hls/VEEEQQQQAAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1874131743009382400/4xdlDIiK_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Al-Shamal vs Shabab Al Ahli",Al-Shamal vs Shabab Al Ahli - 01/12/2026 23:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.59/hls/bddd.m3u8
-
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1742489355363450880/qQW645XW_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Kongsvinger vs HamKam",Kongsvinger vs HamKam - 02/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -113,3 +88,123 @@ http://193.47.62.56/hls/ycccaaa.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.41/hls/S444QQQQAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1346475508427444227/5uvtuoM-_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Fleetwood vs Everton",Fleetwood vs Everton - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/JDDD.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="UEFA Conference League Simulcast",UEFA Conference League Simulcast - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/VDDDDQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Panathinaikos vs Brighton",Panathinaikos vs Brighton - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.59/hls/UDDDQQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Pafos vs Hearts",Pafos vs Hearts - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/KIKIKIQQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Ajax vs Getafe",Ajax vs Getafe - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.55/hls/FGGGAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Atalanta vs Mjallby",Atalanta vs Mjallby - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.50/hls/LEEEQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Univ Craiova vs FC Copenhagen",Univ Craiova vs FC Copenhagen - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.59/hls/UDDDQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Twente vs Kairat Almaty",FC Twente vs Kairat Almaty - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/KIKIKIQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="AS Monaco vs Lincoln Red Imps",AS Monaco vs Lincoln Red Imps - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.55/hls/FGGGAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Gent vs Brann",Gent vs Brann - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.50/hls/LEEEQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Nordsjaelland vs KuPS",Nordsjaelland vs KuPS - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.59/hls/UDDDQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Crvena Zvezda vs Trabzonspor",Crvena Zvezda vs Trabzonspor - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/KIKIKIQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Midtjylland vs Hajduk Split",Midtjylland vs Hajduk Split - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.55/hls/FGGGA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Lugano vs STVV",Lugano vs STVV - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.50/hls/LEEEQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Kauno Zalgiris vs Freiburg",Kauno Zalgiris vs Freiburg - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.59/hls/UDDDQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Sporting Braga vs Egnatia",Sporting Braga vs Egnatia - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/KIKIKIQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Jablonec vs Iberia 1999",Jablonec vs Iberia 1999 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.55/hls/FGGG.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Inter Escaldes vs Aarhus",Inter Escaldes vs Aarhus - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.50/hls/LEEE.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="CSKA Sofia vs Thun",CSKA Sofia vs Thun - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.59/hls/UDDD.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Borac Banja Luka vs Riga FC",Borac Banja Luka vs Riga FC - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.44/hls/KIKIKI.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Granada CF vs Athletic Bilbao",Granada CF vs Athletic Bilbao - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/VDDDD.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809302329757696/8JzdRXMH_400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Crewe vs Salford",Crewe vs Salford - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/S444QQQQAAAQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="US Dax vs Grenoble FC",US Dax vs Grenoble FC - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/VDDDDQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Benfica vs Tondela",Benfica vs Tondela - 02/12/2026 03:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/VDDDDQQ.m3u8
