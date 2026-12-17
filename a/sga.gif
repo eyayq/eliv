@@ -407,22 +407,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zdzgjneupn/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | KAA Gent vs SK Brann [HD] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | KAA Gent vs SK Brann [HD] | 18-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | KAA Gent vs SK Brann | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | KAA Gent vs SK Brann | 18-12-2026 03:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Kauno Zalgiris vs SC Freiburg [HD] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Kauno Zalgiris vs SC Freiburg [HD] | 18-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
