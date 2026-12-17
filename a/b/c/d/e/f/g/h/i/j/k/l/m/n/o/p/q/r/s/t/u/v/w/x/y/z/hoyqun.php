@@ -1,7 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE garikugarikde
-https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444084354537227133_hd/index.m3u8?expire=1798723053&sign=59f1033c07a4904acf98b0fa252b45b2
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE mariuarr
-https://pull-hls-f16-sg01.tiktokcdn.com/stage/stream-1850010875823915077_hd/index.m3u8?expire=1798723056&sign=416cd733640ffb37cb9919efee7cfc95
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE shadowriderdk
-https://pull-hls-f16-tt04.tiktokcdn.com/stage/stream-1273550292364821825_hd/index.m3u8?expire=1798723060&sign=456b71f3d2fac67ff9a762a5cc2e25b7
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE merima_st
+https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444084580293018493_hd/index.m3u8?expire=1798723152&sign=201093affd3c2f3ca37395ba50866047
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE senobiahuanca
+https://pull-hls-w5-sg01.tiktokcdn.com/stage/stream-1561780690131615790_hd/index.m3u8?expire=1798723155&sign=479ddb7d5df0533e6223b5bac97a435b
