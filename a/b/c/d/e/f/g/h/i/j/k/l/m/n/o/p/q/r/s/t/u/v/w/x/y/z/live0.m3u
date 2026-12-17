@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 19:44:47 WIB 17-12-2026
-# 🔄 Total Channels: 953
+# ⏰ Latest Updated: 19:48:08 WIB 17-12-2026
+# 🔄 Total Channels: 951
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:44:47 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:48:08 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3-LmUhbuB4U/hq720.jpg" group-title="LIVE EVENT",00:00 WIB Eczacibasi Peron ISTANBUL vs Savino Del Bene SCANDICCI - CEV Champions League VolleyVollyBre | Gvision TV
@@ -144,6 +144,10 @@ https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c806
 https://hugh.cdn.rumble.cloud/live/fi1x0ov/live-hls/l7lg-yqo2/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/qhEHBagVGak/hq720.jpg" group-title="Live Event: VollyBre",02:30 WIB Numia Vero Volley MILANO (ITA) vs Fenerbahce Medicana ISTANBUL (TUR) - CEV Champions League VolleyVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/0M7AjcL9TgCw/2026/12/17/18_49_12/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Live Event: Fawa",02:45 WIB Real Madrid vs Valencia | Basketball Euroleague | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/S444QQQQAAA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Live Event: Fawa",02:15 WIB Darts PDC World Championship | Darts | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -220,10 +224,6 @@ http://193.47.62.41/hls/D333AA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/EEEE.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:45 WIB Real Madrid vs Valencia | Basketball Euroleague | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/S444QQQQAAA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1346475508427444227/5uvtuoM-_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 03:00 WIB Fleetwood vs Everton | English EFL Cup | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -320,19 +320,15 @@ http://193.47.62.41/hls/VDDDDQ.m3u8
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/87b05db9f90fc41e0faa409474ada50c.png!w80" group-title="Live Event: ColaTV",01:00 WIB Andorra vs CLB Tenerife | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/97812dff3719553c96815ff86d079473.png!w80" group-title="Live Event: ColaTV",00:45 WIB Excelsior 31 vs CLB NEC Nijmegen | ColaTV | Gvision TV
-https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fe2e0149c2ee47aee1338f2b152e2962.png!w80" group-title="Live Event: ColaTV",02:00 WIB CLB Wisla Plock vs Lech Poznan | ColaTV | Gvision TV
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bd7aa5be4c2c9a2f20e6597ee2c1738b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Panathinaikos vs Brighton & Hove Albion FC | ColaTV | Gvision TV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Atalanta B.C. vs Mjallby | ColaTV | Gvision TV
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e9e4ef61f8774c7df9bcfc7a4cc32a08.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB CLB Fleetwood Town vs Everton | ColaTV | Gvision TV
-https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Braga vs Egnatia | ColaTV | Gvision TV
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Cau lac bo AFC Ajax vs Getafe CF | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB AFC Ajax vs Getafe CF | ColaTV | Gvision TV
 https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/693af0d277fe3179594695614dce8666.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB AS Monaco vs Lincoln Red Imps | ColaTV | Gvision TV
 https://live05.wecile.app/live/07428422.m3u8
@@ -342,7 +338,7 @@ https://live05.wecile.app/live/07808742.m3u8
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/61a1f9406cde098a265280a3683da9b7.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Cau lac bo Bong da Sao Do vs CLB Trabzonspor | ColaTV | Gvision TV
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f8ac17559f204d139563929dc7eeedeb.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Cau lac bo bong da Granada vs Athletic Bilbao | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f8ac17559f204d139563929dc7eeedeb.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Granada vs Athletic Bilbao | ColaTV | Gvision TV
 https://live05.wecile.app/live/78905744.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85dba904543baa486fb260944631ca82.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:00 WIB Real Avila vs Real Madrid CF | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
