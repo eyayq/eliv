@@ -1,54 +1,48 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FK MOIK Baku vs Qarabag Khankendi - Azerbaijan First Division [UPC] (0-1) 17:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/0cf592b401f347755712729a9001f154.png" group-title="live camelia vip [tes]",FK MOIK Baku vs Qarabag Khankendi - Azerbaijan First Division [UPC] (0-1) 17:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZ72kzXiUTPVPkj.m3u8?txSecret=c9663edae6a1d82c3240027fe66e9a72&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="CLB Thanh Hoa vs Hanoi FC - Vietnam National Champion League [UPC] (1-1) 17:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/56ce2ac5d2d7477de4df40e27bcdfd7b.png" group-title="live camelia vip [tes]",CLB Thanh Hoa vs Hanoi FC - Vietnam National Champion League [UPC] (1-1) 17:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxipEp4aXxfV8raP9.m3u8?txSecret=a5d39e5169c3ad46e0e9a515a59e9bf7&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxipEp4aXxfV8raP9.m3u8?txSecret=854befe2f84b10f6bf4dae751f7847ac&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Thể Công - Viettel U19 II vs Ninh Binh U19 - Vietnam U19 Championship [UPC] (0-3) 17:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/3f07dad61c0387923a4588b5c83c6c42.png" group-title="live camelia vip [tes]",Thể Công - Viettel U19 II vs Ninh Binh U19 - Vietnam U19 Championship [UPC] (0-3) 17:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxgagc8wq8mBn9BY3.m3u8?txSecret=aeb1ef1205abb53a63afecec96dedd1f&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxgagc8wq8mBn9BY3.m3u8?txSecret=3fba55b0c6bbc995b3094bd66250b8d6&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FK MOIK Baku vs Qarabag Khankendi - Azerbaijan First Division [UPC] (0-1) 17:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/0cf592b401f347755712729a9001f154.png" group-title="live camelia vip [tes]",FK MOIK Baku vs Qarabag Khankendi - Azerbaijan First Division [UPC] (0-1) 17:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjZ72kzXiUTPVPkj.m3u8?txSecret=5a6c48b552f8d083274a16859b607f6f&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="PFK Zaqatala vs Karvan Evlakh - Azerbaijan First Division [UPC] (0-1) 17:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/62df271d4693324655e258e10b20b913.png" group-title="live camelia vip [tes]",PFK Zaqatala vs Karvan Evlakh - Azerbaijan First Division [UPC] (0-1) 17:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjZ72kzZuxKsKJud.m3u8?txSecret=667f3a614708d8149b89973b97b649a9&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sabah Baku vs Sumgayit FK - Azerbaijan Premier League [LIVE] (0-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/3333e7a476b2b7e0555c0c7607d1a10e.png" group-title="live camelia vip [tes]",Sabah Baku vs Sumgayit FK - Azerbaijan Premier League [LIVE] (0-0) 18:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarY9zAgxBDXWZ4j.m3u8?txSecret=95893e319e68c10434e789b049511a53&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [LIVE] (1-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/261520ec471d97c80855e6fb3eb03aea.png" group-title="live camelia vip [tes]",AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [LIVE] (1-0) 18:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKj2opv5RnCQQxf.m3u8?txSecret=0dd0bf998be2ec04eb0e1979cd3a88f4&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Chanthaburi FC vs Phichit FC - Thai FA Cup [LIVE] (0-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/9ba451304d68845e529644753aefe199.png" group-title="live camelia vip [tes]",Chanthaburi FC vs Phichit FC - Thai FA Cup [LIVE] (0-0) 18:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVHLXJKKR22bfd.m3u8?txSecret=4e020b5976b34ece935a10355b9f80d5&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Hong Linh Ha Tinh vs Ninh Binh FC - Vietnam National Champion League [LIVE] (0-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/83dd94c5ca68e8f9a3980f036afcb511.png" group-title="live camelia vip [tes]",Hong Linh Ha Tinh vs Ninh Binh FC - Vietnam National Champion League [LIVE] (0-0) 18:00 WIB 17-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxipEp4a3PRAu7fPV.m3u8?txSecret=7b8c3f92a571242edf775e785ce47a52&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjZ72kzZuxKsKJud.m3u8?txSecret=c3e60ae6bbb81b705c15f1bfcdd6b382&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Torino U20 vs Lazio U20 - Italian Campionato Primavera 1 [LIVE] (0-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/9e8bf3759f711459b127ba5e47736ae2.png" group-title="live camelia vip [tes]",Torino U20 vs Lazio U20 - Italian Campionato Primavera 1 [LIVE] (0-0) 18:00 WIB 17-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweKj2oq74q8bXzj9.m3u8?txSecret=3907778bf68acaee431b064dbdc7f25d&txTime=6B23C372&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweKj2oq74q8bXzj9.m3u8?txSecret=541d19d5d61fbd9959785984ebe97917&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Sabah Baku vs Sumgayit FK - Azerbaijan Premier League [LIVE] (0-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/3333e7a476b2b7e0555c0c7607d1a10e.png" group-title="live camelia vip [tes]",Sabah Baku vs Sumgayit FK - Azerbaijan Premier League [LIVE] (0-0) 18:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarY9zAgxBDXWZ4j.m3u8?txSecret=8d8c08d3a278b990b4bec95d989eb18f&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Hong Linh Ha Tinh vs Ninh Binh FC - Vietnam National Champion League [LIVE] (0-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/83dd94c5ca68e8f9a3980f036afcb511.png" group-title="live camelia vip [tes]",Hong Linh Ha Tinh vs Ninh Binh FC - Vietnam National Champion League [LIVE] (0-0) 18:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxipEp4a3PRAu7fPV.m3u8?txSecret=fd5dd44d85b1e69fb964181da22a2ca9&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [LIVE] (1-0) 18:00 WIB 17-12-2026" tvg-logo="https://img.thesports.com/football/team/261520ec471d97c80855e6fb3eb03aea.png" group-title="live camelia vip [tes]",AS Roma U20 vs AlbinoLeffe Youth - Italian Campionato Primavera 1 [LIVE] (1-0) 18:00 WIB 17-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweKj2opv5RnCQQxf.m3u8?txSecret=c09df214e2ce845d1774ece8871f2554&txTime=6B23C3D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
