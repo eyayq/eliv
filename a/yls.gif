@@ -1,34 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Benfica vs CD Tondela [18 Dec 2026 03:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079756_2.m3u8?auth_key=1797633454-0-0-a49332444b2333d9fe2ed8ec21cde5ff
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Benfica vs CD Tondela [svr2] [18 Dec 2026 03:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079756_2.flv?auth_key=1797633454-0-0-8eee54851a8344b3164fbb427ccb5f59
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Benfica vs CD Tondela [18 Dec 2026 03:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079756_1.m3u8?auth_key=1797633454-0-0-8314e2e3d04f08ece246d5c4f63e97a1
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2027e5449d99daed1bc3210144378199992.png" group-title="live yls [vip tes]",Football Benfica vs CD Tondela [svr2] [18 Dec 2026 03:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6079756_1.flv?auth_key=1797633454-0-0-248a0726c4caca207a7ae45b632c9ec6
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202733d41419ee183f574bbef1b157e952e.png" group-title="live yls [vip tes]",Football Xelaju MC vs CSD Municipal [18 Dec 2026 04:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168803_1.m3u8?auth_key=1797633454-0-0-2f130158a27f712cbab4648968ad4df2
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168803_1.m3u8?auth_key=1797633654-0-0-b553eb33702ceb79d0542c377b6033eb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202733d41419ee183f574bbef1b157e952e.png" group-title="live yls [vip tes]",Football Xelaju MC vs CSD Municipal [svr2] [18 Dec 2026 04:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168803_1.flv?auth_key=1797633454-0-0-a69c2e1b7855ade010855d854ce81e9a
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168803_1.flv?auth_key=1797633654-0-0-9a455f764f9ba8388602734ded83e292
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013527833765486b6f3eddb5f29a82d1a6.png" group-title="live yls [vip tes]",Basketball Urunday Universitario vs Hebraica y Macabi [18 Dec 2026 05:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
