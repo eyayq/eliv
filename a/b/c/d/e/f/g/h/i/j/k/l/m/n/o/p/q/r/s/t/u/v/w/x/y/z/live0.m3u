@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:44:25 WIB 17-12-2026
-# 🔄 Total Channels: 896
+# ⏰ Latest Updated: 18:46:09 WIB 17-12-2026
+# 🔄 Total Channels: 897
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:44:25 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:46:09 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3-LmUhbuB4U/hq720.jpg" group-title="LIVE EVENT",00:00 WIB Eczacibasi Peron ISTANBUL vs Savino Del Bene SCANDICCI - CEV Champions League VolleyVollyBre | Gvision TV
@@ -46,7 +46,7 @@ https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126fa
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3-LmUhbuB4U/hq720.jpg" group-title="Live Event: VollyBre",00:00 WIB Eczacibasi Peron ISTANBUL (TUR) vs Savino Del Bene SCANDICCI (ITA) - CEV Champions League VolleyVollyBre | Gvision TV
 https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/9MOGF3j64RWH/2026/12/17/16_19_42/index.m3u8
 #EXTINF:-1 tvg-logo="https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/h6AliNEKO1E9/thumbnails/1797158798030.jpeg" group-title="Live Event: VollyBre",[Belum Mulai] 02:00 WIB SLIEDRECHT Sport (NED) vs Megabox Group VALLEFOGLIA (ITA) - 8th Finals CEV Challenge CupVollyBre | Gvision TV
-insertar.m3u8
+https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/h6AliNEKO1E9/2026/12/17/18_14_33/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/qhEHBagVGak/hq720.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 02:30 WIB Numia Vero Volley MILANO (ITA) vs Fenerbahce Medicana ISTANBUL (TUR) - CEV Champions League VolleyVollyBre | Gvision TV
 insertar.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Live Event: Fawa",01:00 WIB Cadiz CF vs Gijon | Spanish Copa del Rey | FAWA | Gvision TV
@@ -133,6 +133,10 @@ http://193.47.62.41/hls/S444QQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/EEEEAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:15 WIB Darts PDC World Championship | Darts | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.56/hls/ycccaaa.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13ad117ddb310052841244f0d1ed3c1e.png!w80" group-title="Live Event: ColaTV",01:00 WIB Cadiz CF vs Sporting Gijon | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/87b05db9f90fc41e0faa409474ada50c.png!w80" group-title="Live Event: ColaTV",01:00 WIB Andorra vs CLB Tenerife | ColaTV | Gvision TV
