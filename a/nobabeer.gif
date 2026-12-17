@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="Wisla Plock vs Lech Poznan" tvg-logo="https://www.flashscore.co.id/res/image/data/KQKvxB96-fguToQZ6.png" group-title="live nobabeer [vip tes]",LIVE Wisla Plock vs Lech Poznan | Poland Ekstraklasa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4559280.m3u8?txSecret=1795d1a8d5c1ed185a66d6eb71e849f7&txTime=6B258328
 #EXTINF:-1 tvg-id="28" tvg-name="Real Avila CF vs Real Madrid" tvg-logo="https://static.flashscore.com/res/image/data/ry83Tfh5-SzRv5eKI.png" group-title="live nobabeer [vip tes]",LIVE Real Avila CF vs Real Madrid [Server 1] | Copa del Rey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
@@ -87,3 +83,7 @@ https://veo.gmiauefa42.com/video4.html?url=https://hls.suanzsd6.com/live/hd-en-6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://pull.qjkngv.com/live/stream-602837_lhd.m3u8?auth_key=1797541271-0-0-11341a23279ebf90896581e184099c5b
+#EXTINF:-1 tvg-id="28" tvg-name="Benfica vs Tondela" tvg-logo="https://www.flashscore.co.id/res/image/data/AZHdTBf5-APs5hkKG.png" group-title="live nobabeer [vip tes]",LIVE Benfica vs Tondela | Portugal Cup
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://kehu01.tyzb.dpdns.org/%E6%96%97%E7%90%83%E7%9B%B4%E6%92%AD/channel6.php?format=.m3u8&match_id=15189148&sport_id=1
