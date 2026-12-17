@@ -1,13 +1,23 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Philadelphia 76ers vs Dallas Mavericks",Philadelphia 76ers vs Dallas Mavericks - 01/12/2026 07:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Philadelphia 76ers vs Dallas Mavericks --- CH 1",Philadelphia 76ers vs Dallas Mavericks --- CH 1 - 01/12/2026 07:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.59/hls/LFFFA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Indiana Pacers vs Portland Trail Blazers",Indiana Pacers vs Portland Trail Blazers - 01/12/2026 07:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Philadelphia 76ers vs Dallas Mavericks --- CH 2",Philadelphia 76ers vs Dallas Mavericks --- CH 2 - 01/12/2026 07:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24c383b6-ac85-4081-887f-7a4822c2d490/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Indiana Pacers vs Portland Trail Blazers --- CH 1",Indiana Pacers vs Portland Trail Blazers --- CH 1 - 01/12/2026 07:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.44/hls/LFFF.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Indiana Pacers vs Portland Trail Blazers --- CH 2",Indiana Pacers vs Portland Trail Blazers --- CH 2 - 01/12/2026 07:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/00924fd5-17f1-408d-a39a-823bb9c1b107/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Washington Capitals vs Detroit Red Wings",Washington Capitals vs Detroit Red Wings - 01/12/2026 07:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -49,10 +59,15 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b12b7b
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b5dd66d5-187f-4540-8257-04d880785d80/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Denver Nuggets vs Atlanta Hawks",Denver Nuggets vs Atlanta Hawks - 01/12/2026 09:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Denver Nuggets vs Atlanta Hawks --- CH 1",Denver Nuggets vs Atlanta Hawks --- CH 1 - 01/12/2026 09:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.59/hls/LFFFAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Denver Nuggets vs Atlanta Hawks --- CH 2",Denver Nuggets vs Atlanta Hawks --- CH 2 - 01/12/2026 09:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Utah Mammoth vs Carolina Hurricanes",Utah Mammoth vs Carolina Hurricanes - 01/12/2026 09:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
