@@ -27,6 +27,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=8514527552147541824&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=8514527552147541824&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Bellboii Rea Reo Jember vs GTS Pujut Lombok vs Putra: Bellboii Rea Reo Jember",Volleyball - Putra: Bellboii Rea Reo Jember vs GTS Pujut Lombok vs Putra: Bellboii Rea Reo Jember [10:00 17/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307417-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Blaze vs Rocks vs Blaze",Baseball - Blaze vs Rocks vs Blaze [10:00 17/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -35,10 +39,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307414-4&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2303866-11&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Bellboii Rea Reo Jember vs GTS Pujut Lombok vs Putra: Bellboii Rea Reo Jember",Volleyball - Putra: Bellboii Rea Reo Jember vs GTS Pujut Lombok vs Putra: Bellboii Rea Reo Jember [10:00 17/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307417-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Yuso Sleman vs Griya Sehat Voli Club Salatiga vs Putra: Yuso Sleman",Volleyball - Putra: Yuso Sleman vs Griya Sehat Voli Club Salatiga vs Putra: Yuso Sleman [12:00 17/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
