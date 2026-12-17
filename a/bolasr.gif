@@ -1,9 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Al Hilal Riyadh vs Abha" tvg-logo="https://static.flashscore.com/res/image/data/8YrWgbEG-joUWHZ1t.png" group-title="live bola SR [tes vip]",Sepak Bola - Saudi Arabia Pro League LIVE - Al Hilal Riyadh vs Abha [Saudi Arabia Pro League] (17-12 23:00 WIB)
+#EXTINF:-1 tvg-id="" tvg-name="FC Andorra vs Cadiz" tvg-logo="https://www.flashscore.com/res/image/data/AqQKdNHG-n3xhwejd.png" group-title="live bola SR [tes vip]",Sepak Bola - Copa del Rey LIVE - FC Andorra vs Cadiz [Copa del Rey] (18-12 01:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://play.ilauubu.com/live/S0001_73094247.m3u8
+https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live/hd-en-1-4675839.m3u8?txTime=6b242592&edge_slice=true&txSecret=d77d1090abba6ed876344dfd9c396584&sub_m3u8=true&user_session_id=c45258e6928f61baf4250049dd641152
+#EXTINF:-1 tvg-id="" tvg-name="Cadiz vs Sporting Gijon" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/H1vdTrUUqJBeUW1HfbW0nQ_48x48.png" group-title="live bola SR [tes vip]",Sepak Bola - Copa del Rey LIVE - Cadiz vs Sporting Gijon [Copa del Rey] (18-12 01:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://play.ilauubu.com/live/S0001_79546211.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Shamal vs Shabab Al-Ahli Dubai" tvg-logo="https://www.flashscore.com/res/image/data/8bLdbfHG-461qD4Pa.png" group-title="live bola SR [tes vip]",Sepak Bola - Super Cup UAE / Qatar LIVE - Shamal vs Shabab Al-Ahli Dubai [Super Cup UAE / Qatar] (17-12 23:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pull.rmacdr.cn/sport/202_6166530_1.m3u8?txSecret=305bd265f73cc8e401a13447935d4e22&txTime=6B24B0E8
+#EXTINF:-1 tvg-id="" tvg-name="Al Hilal Riyadh vs Abha" tvg-logo="https://static.flashscore.com/res/image/data/8YrWgbEG-joUWHZ1t.png" group-title="live bola SR [tes vip]",Sepak Bola - Saudi Arabia Pro League LIVE - Al Hilal Riyadh vs Abha [Saudi Arabia Pro League] (17-12 23:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://play.ilauubu.com/live/S0001_73094247.m3u8
