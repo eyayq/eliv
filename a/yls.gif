@@ -1,5 +1,15 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202733d41419ee183f574bbef1b157e952e.png" group-title="live yls [vip tes]",Football Xelaju MC vs CSD Municipal [18 Dec 2026 04:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168803_1.m3u8?auth_key=1797634794-0-0-cfef5c7c6cfe3e6bee8eb121ef0e2ac4
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202733d41419ee183f574bbef1b157e952e.png" group-title="live yls [vip tes]",Football Xelaju MC vs CSD Municipal [svr2] [18 Dec 2026 04:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6168803_1.flv?auth_key=1797634794-0-0-f84f9fe23b15cbcde672dcb879383f78
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Georgia College (W) vs Jacksonville St Women [18 Dec 2026 04:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -43,39 +53,39 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786360_1.flv?auth_key=179763
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Flamengo vs Amil [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_2.m3u8?auth_key=1797635054-0-0-3840e5b3df6a7404f029de1d8c186008
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_2.m3u8?auth_key=1797635294-0-0-e7afee3f9a7f1f495dfe083c4aa81df7
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Flamengo vs Amil [svr2] [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_2.flv?auth_key=1797635054-0-0-497bd0f6e00378b397774d9be0b1075f
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_2.flv?auth_key=1797635294-0-0-4294b5235df55262a17c788b66fc4dc5
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Flamengo vs Amil [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_1.m3u8?auth_key=1797635054-0-0-0e94e8080c55be69e9a8cf74b70ea5e1
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_1.m3u8?auth_key=1797635294-0-0-f6bd7964e956c9ef37365dd80f951316
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Flamengo vs Amil [svr2] [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_1.flv?auth_key=1797635054-0-0-73749b2af4545ae4ea7a2f55b4089363
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786361_1.flv?auth_key=1797635294-0-0-e6e3c390fb3fd1add8792bf5a46cb6ee
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Botafogo vs Corinthians [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_2.m3u8?auth_key=1797635054-0-0-9c05f3e348eb666ef968af391e5946d7
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_2.m3u8?auth_key=1797635294-0-0-2b8de9b40d751cd2c83330c7ce06fcd9
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Botafogo vs Corinthians [svr2] [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_2.flv?auth_key=1797635054-0-0-16dbf999a2c2f1eecbc25fc3581c63d9
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_2.flv?auth_key=1797635294-0-0-a87948bdf21d924abdfe0601e3ef20f4
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Botafogo vs Corinthians [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_1.m3u8?auth_key=1797635054-0-0-d0f6cb7f10832575853908957ac27f71
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_1.m3u8?auth_key=1797635294-0-0-7eec469bbf6f609577111790d02c609a
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png" group-title="live yls [vip tes]",Basketball Botafogo vs Corinthians [svr2] [18 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_1.flv?auth_key=1797635054-0-0-8dc7cf2bc9101b7eb7a6ca8dec1b5b77
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786362_1.flv?auth_key=1797635294-0-0-f47740abc5e217bd11969c4b1b30fe35
