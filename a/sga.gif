@@ -111,6 +111,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=58f012e185077362d903a2d8a7ab5fed:4ae5a01952dbd8431d97dd39106241db
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Monaco vs Lincoln Red Imps | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Monaco vs Lincoln Red Imps | 18-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=58f012e185077362d903a2d8a7ab5fed:4ae5a01952dbd8431d97dd39106241db
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | AS Monaco vs Lincoln Red Imps [Français] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | AS Monaco vs Lincoln Red Imps [Français] | 18-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -184,6 +192,38 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1
 #KODIPROP:inputstream.adaptive.license_key=b9ace79c97ff7f242a620941644720be:42e9b65379ad14a56208007cdaa2b71d
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1/63bc36d71e754c539d7edd9d9023980b/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Braga vs Egnatia [HD] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Braga vs Egnatia [HD] | 18-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Braga vs Egnatia [HD] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Braga vs Egnatia [HD] | 18-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Braga vs Egnatia [Português] [HD] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Braga vs Egnatia [Português] [HD] | 18-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Braga vs Egnatia | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Braga vs Egnatia | 18-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Braga vs Egnatia [Português] | 18-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Braga vs Egnatia [Português] | 18-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
