@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 11:35:19 WIB 17-12-2026
+# ⏰ Latest Updated: 11:37:14 WIB 17-12-2026
 # 🔄 Total Channels: 902
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:35:19 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:37:14 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/TPCq2T9p-480.jpg" group-title="LIVE EVENT",16:35 WIB Victorina Himeji vs Gunma GreenwingsVollyBre | Gvision TV
@@ -38,7 +38,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | WILLOW - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -144,9 +144,9 @@ https://live05.wecile.app/live/41943555.m3u8
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/261520ec471d97c80855e6fb3eb03aea.png!w80" group-title="Live Event: ColaTV",18:00 WIB AS Roma U19 vs Bach tangLeffe Youth | ColaTV | Gvision TV
 https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/2428a8c17b5a31163b54cb9502998bbf.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 18:35 WIB Fujian Xunxing vs Beijing Konggu | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/2428a8c17b5a31163b54cb9502998bbf.png!w80" group-title="Live Event: ColaTV",18:35 WIB Fujian Xunxing vs Beijing Konggu | ColaTV | Gvision TV
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/5689743705f1852f10597c559323f04a.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 18:35 WIB Guangdong Southern Tigers vs Zhejiang Chouzhou | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/5689743705f1852f10597c559323f04a.png!w80" group-title="Live Event: ColaTV",18:35 WIB Guangdong Southern Tigers vs Zhejiang Chouzhou | ColaTV | Gvision TV
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:00 WIB Dewa United FC vs Adhyaksa FC Banten | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
