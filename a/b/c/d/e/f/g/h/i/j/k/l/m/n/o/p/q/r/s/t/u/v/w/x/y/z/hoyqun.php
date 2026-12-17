@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE farisali9
-https://pull-hls-f16-sg01.tiktokcdn.com/stage/stream-1850007919081553989_hd/index.m3u8?expire=1798682487&sign=4f971c01b2375829be35f2f0e063f610
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE rajia_official
+https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444080823871996797_hd/index.m3u8?expire=1798682585&sign=88863b10d639ba5a44f16a50868c523b
