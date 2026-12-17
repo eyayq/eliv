@@ -1,20 +1,14 @@
 #EXTM3U
-# ⏰ Latest Updated: 22:03:05 WIB 17-12-2026
-# 🔄 Total Channels: 998
+# ⏰ Latest Updated: 22:04:42 WIB 17-12-2026
+# 🔄 Total Channels: 992
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:03:05 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:04:42 WIB 17-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/h6AliNEKO1E9/thumbnails/1797158798030.jpeg" group-title="LIVE EVENT",02:00 WIB SLIEDRECHT Sport vs Megabox Group VALLEFOGLIA - 8th Finals CEV Challenge CupVollyBre | Gvision TV
-https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/h6AliNEKO1E9/2026/12/17/18_14_33/index.m3u8
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/a4DoDCyy-480.jpg" group-title="LIVE EVENT",02:30 WIB Sir Sicoma Monini Perugia - Jakarta Bhayangkara - Men's Club World CupVollyBre | Gvision TV
-https://hugh.cdn.rumble.cloud/live/fi1x0ov/live-hls/l7lg-yqo2/chunklist_i0_DVR.m3u8
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/qhEHBagVGak/hq720.jpg" group-title="LIVE EVENT",02:30 WIB Numia Vero Volley MILANO vs Fenerbahce Medicana ISTANBUL - CEV Champions League VolleyVollyBre | Gvision TV
-https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/0M7AjcL9TgCw/2026/12/17/18_49_12/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1417124112871403522/MXBNNSDu_400x400.jpg" group-title="LIVE EVENT",03:00 WIB UEFA Conference League Simulcast | UEFA Conference League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -452,12 +446,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-#EXTINF:-1 tvg-logo="https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/h6AliNEKO1E9/thumbnails/1797158798030.jpeg" group-title="Live Event: VollyBre",02:00 WIB SLIEDRECHT Sport (NED) vs Megabox Group VALLEFOGLIA (ITA) - 8th Finals CEV Challenge CupVollyBre | Gvision TV
-https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/689878f986603c8064b82351/h6AliNEKO1E9/2026/12/17/18_14_33/index.m3u8
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/a4DoDCyy-480.jpg" group-title="Live Event: VollyBre",02:30 WIB Sir Sicoma Monini Perugia (ITA) - Jakarta Bhayangkara (INA) - Men's Club World CupVollyBre | Gvision TV
-https://hugh.cdn.rumble.cloud/live/fi1x0ov/live-hls/l7lg-yqo2/chunklist_i0_DVR.m3u8
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/qhEHBagVGak/hq720.jpg" group-title="Live Event: VollyBre",02:30 WIB Numia Vero Volley MILANO (ITA) vs Fenerbahce Medicana ISTANBUL (TUR) - CEV Champions League VolleyVollyBre | Gvision TV
-https://d10btucg50kagt.cloudfront.net/6666c6d0c7e10e0ee0be55f5/684ad0046b24126facf6347e/0M7AjcL9TgCw/2026/12/17/18_49_12/index.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Live Event: Fawa",03:45 WIB Benfica vs Tondela | Portugal Cup | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
