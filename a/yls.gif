@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201defaea542b155bab6bafc6906c13357b.jpeg" group-title="live yls [vip tes]",Basketball Hapoel Migdal Haemek vs Maccabi Raanana [18 Dec 2026 17:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5835417_1.m3u8?auth_key=1797683574-0-0-c52f914266ad9880e84ec3afe8c910c4
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201defaea542b155bab6bafc6906c13357b.jpeg" group-title="live yls [vip tes]",Basketball Hapoel Migdal Haemek vs Maccabi Raanana [svr2] [18 Dec 2026 17:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5835417_1.flv?auth_key=1797683574-0-0-ac24374d8f3de40ac372efddf3436a64
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2011fd82d3ea6fc5802552bfdbe3772c467.png" group-title="live yls [vip tes]",Basketball SeaHorses vs Magic [18 Dec 2026 17:35] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -23,22 +13,22 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5786372_1.flv?auth_key=179768
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20262ba0272f842bed1cefd0c10fb49706a.png" group-title="live yls [vip tes]",Football Quy Nhon United vs Xuan Thien Phu Tho [18 Dec 2026 18:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5786271_1.m3u8?auth_key=1797683675-0-0-974fd4ac5404ae2ce1494008039d20a4
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5786271_1.m3u8?auth_key=1797683875-0-0-ae3969dc98bad847872b7ff2117e4ae9
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20262ba0272f842bed1cefd0c10fb49706a.png" group-title="live yls [vip tes]",Football Quy Nhon United vs Xuan Thien Phu Tho [svr2] [18 Dec 2026 18:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5786271_1.flv?auth_key=1797683675-0-0-922b70a04b7dc8da92bc53814fbcd185
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5786271_1.flv?auth_key=1797683875-0-0-0665d104f04b0d17a1dc261a393b133b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202e5f7c4caf0b3efe3aafea80ac520c4e5.png" group-title="live yls [vip tes]",Football Fuling Yide vs Nan'an [18 Dec 2026 18:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6169652_1.m3u8?auth_key=1797683675-0-0-13c17e21d4a26ce1c41f7ddcd94ce321
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6169652_1.m3u8?auth_key=1797683875-0-0-d79115be92ad23cc4b04d11d7c6a40b1
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202e5f7c4caf0b3efe3aafea80ac520c4e5.png" group-title="live yls [vip tes]",Football Fuling Yide vs Nan'an [svr2] [18 Dec 2026 18:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6169652_1.flv?auth_key=1797683675-0-0-cb2970afe66c0799bca2fe361866cdd2
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6169652_1.flv?auth_key=1797683875-0-0-8679a022c504d3d0e053676b53205972
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2019c127040816fced7ab847cec6e785ade.png" group-title="live yls [vip tes]",Basketball Hapoel Holon vs Maccabi Ashdod [18 Dec 2026 18:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -103,12 +93,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036440_1.flv?auth_key=179768
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ba293cca45329835d62030bae060e901.png" group-title="live yls [vip tes]",Football Chadormalu SC vs Paykan [18 Dec 2026 18:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036442_1.m3u8?auth_key=1797683675-0-0-4560bca7d28f4753371338c0acee8b6f
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036442_1.m3u8?auth_key=1797683875-0-0-cbc2c9c10528bb3c1413a201267b58f8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ba293cca45329835d62030bae060e901.png" group-title="live yls [vip tes]",Football Chadormalu SC vs Paykan [svr2] [18 Dec 2026 18:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036442_1.flv?auth_key=1797683675-0-0-57bd3349fcfdb407677b176d5bee9b1f
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036442_1.flv?auth_key=1797683875-0-0-fb0fdb2492a576eec81145ec3b99908e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201857f9f5537541aee9790a97340d52446.png" group-title="live yls [vip tes]",Basketball Xiamen (w) vs Guangxi Jinhai Women [18 Dec 2026 18:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -123,12 +113,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6009161_1.flv?auth_key=179768
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201857f9f5537541aee9790a97340d52446.png" group-title="live yls [vip tes]",Basketball Shanghai Baoshan Women vs Sichuan Jinqiang Women's [18 Dec 2026 18:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6009162_1.m3u8?auth_key=1797683694-0-0-3f2e0ad2c72c6820567af74c1f728dd1
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6009162_1.m3u8?auth_key=1797683894-0-0-45026f04d4d3569bd8d6f35a186b9719
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201857f9f5537541aee9790a97340d52446.png" group-title="live yls [vip tes]",Basketball Shanghai Baoshan Women vs Sichuan Jinqiang Women's [svr2] [18 Dec 2026 18:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6009162_1.flv?auth_key=1797683694-0-0-cc49d0b62520f5835890a375e5c433db
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6009162_1.flv?auth_key=1797683894-0-0-5df4ad685e99682132d7846991774e87
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201857f9f5537541aee9790a97340d52446.png" group-title="live yls [vip tes]",Basketball Wuhan Shengfan Women vs Shandong Hi-Speed Women [18 Dec 2026 18:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -183,12 +173,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5827481_1.flv?auth_key=179768
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20193fe122369a42d9a2c77d0dab277219a.png" group-title="live yls [vip tes]",Basketball Nanjing Monkey Kings vs Shanghai Jiushi Sharks [18 Dec 2026 18:35] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5827482_1.m3u8?auth_key=1797683694-0-0-3fcef9dcbee9e774be9a9160ebcc91e8
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5827482_1.m3u8?auth_key=1797683894-0-0-5f8e24c9aceef7acec57c8c1c8695116
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20193fe122369a42d9a2c77d0dab277219a.png" group-title="live yls [vip tes]",Basketball Nanjing Monkey Kings vs Shanghai Jiushi Sharks [svr2] [18 Dec 2026 18:35] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5827482_1.flv?auth_key=1797683694-0-0-f11f6accce965c6815b130c8c3bca9f4
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5827482_1.flv?auth_key=1797683894-0-0-12424eac0d69b2bad354028bf211c0da
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20193fe122369a42d9a2c77d0dab277219a.png" group-title="live yls [vip tes]",Basketball Shanxi Loongs Fenjiu vs Jilin Northeast Tigers [18 Dec 2026 18:35] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -263,12 +253,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6059987_1.flv?auth_key=179768
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20115261b426b75f5a1c5ae5625847e8b96.png" group-title="live yls [vip tes]",Basketball Hubei Cultural Tourism vs Jiaozuo [18 Dec 2026 19:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6059988_1.m3u8?auth_key=1797683694-0-0-e99cf85d8abe1db34297f04f6f449c86
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6059988_1.m3u8?auth_key=1797683894-0-0-0738a7e4c223f4feff495fe6909f1b97
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20115261b426b75f5a1c5ae5625847e8b96.png" group-title="live yls [vip tes]",Basketball Hubei Cultural Tourism vs Jiaozuo [svr2] [18 Dec 2026 19:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6059988_1.flv?auth_key=1797683694-0-0-6894e8f034a399f65b404850b9dbb3c2
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6059988_1.flv?auth_key=1797683894-0-0-f4c10a4a0ccabe9223d83e77838a366e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c0717422b948c06403d53960fda3ef38.png" group-title="live yls [vip tes]",Football The Cong-Viettel vs Hoang Anh Gia Lai [18 Dec 2026 19:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
