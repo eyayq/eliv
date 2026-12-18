@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 22:23:24 WIB 18-12-2026
-# 🔄 Total Channels: 906
+# ⏰ Latest Updated: 22:25:04 WIB 18-12-2026
+# 🔄 Total Channels: 902
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:23:24 WIB 18-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [22:25:04 WIB 18-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="LIVE EVENT",02:30 WIB Bayern Munchen vs Werder Bremen | German Bundesliga | Server 1 | FAWA | Gvision TV
@@ -43,16 +43,6 @@ http://193.47.62.52/hls/J555AAQQQQX.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://hdl3.zrcpv.com/6cf6e5bd52f04b5db8f63e0a40c3aaed/%2BpiplQveUpV2x8kuM49ts2B42nIAjxVjO7v9CNZCjIxSEmhehKAk%2BeuEjbCtjm7I6vKVYFzik4gGmHeK%2FB0PH1H18uOPUAT9MYphlHCmbnU%3D.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/8/image" group-title="LIVE EVENT",03:00 WIB West Bromwich Albion vs Sheffield United | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a4e0df31305a1121c180cfa558514c01:7c2219e3538fa6169689da09bebd589f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omurr1ipxk/out/v1/87e88e0d916e4216a5e1bfd70e31f4b4/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/8/image" group-title="LIVE EVENT",03:00 WIB West Bromwich Albion vs Sheffield United | Football | beIN ENGLISH - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 #EXTINF:-1 tvg-logo="http://gvisiontv2.channell.my.id/event/event14/prime.php?yhjhs=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9TL2xlLXRhcmdldC1pbWFnZXMtcHJvZC9hbXpuMS5kdi5ndGkuYTY1NzI2OTQtNGNlNi00MGIzLTgwODgtOWY1OWJhMTg4YmE1LzQvQk9YQVJULTE2WDkvZW4tVVMuX1VSMTkyMC0xMDgwX0NMcyU3QzE5MjAtMTA4MCU3Qy9HL2J1bmRsZS9Cb3R0b21SaWdodENhcmRHcmFkaWVudDE2eDkucG5nLS9HLzAxL2RpZ2l0YWwvdmlkZW8vbWVyY2gvc3Vicy9iZW5lZml0LWlkL2EtZi9mcmVld2l0aGFkcy9sb2dvcy9jaGFubmVscy1sb2dvLXdoaXRlLnBuZyU3QzAtMC0xOTIwLTEwODArMC0wLTE5MjAtMTA4MCsxNTc4LTg0Ny0yNjMtMTU2X2t2MDUzNDk4ZjYyZDIxODAzZmZjYmYyOGRhMjM0Y2ZlOWZfU1g2MjRfRk1wbmdfLnBuZw" group-title="Live Event: Prime Sports",Rockstar Energy Open  | Prime Sports | Gvision TV
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -71,16 +61,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/8/image" group-title="Live Event: CFY",03:00 WIB West Bromwich Albion vs Sheffield United | Football | PARAMOUNT+ - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a4e0df31305a1121c180cfa558514c01:7c2219e3538fa6169689da09bebd589f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/omurr1ipxk/out/v1/87e88e0d916e4216a5e1bfd70e31f4b4/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/8/image" group-title="Live Event: CFY",03:00 WIB West Bromwich Albion vs Sheffield United | Football | beIN ENGLISH - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Live Event: Fawa",03:15 WIB Academica vs AFS | Portugal Liga 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
