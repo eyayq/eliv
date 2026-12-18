@@ -3,6 +3,10 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304521-6&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/ea6392002ad65bbc805c272aaf026c7d.png!w80",tvg-name="Perth vs Brisbane Bandits vs Perth",Baseball - Perth vs Brisbane Bandits vs Perth [18:00 18/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304508-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/422336d5e0b00e970d1f315073aba8a5.png!w80",tvg-name="NLEX Road Warriors vs TNT Tropang Giga vs NLEX Road Warriors",Basketball - NLEX Road Warriors vs TNT Tropang Giga vs NLEX Road Warriors [18:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -11,10 +15,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304450-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307424-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/ea6392002ad65bbc805c272aaf026c7d.png!w80",tvg-name="Perth vs Brisbane Bandits vs Perth",Baseball - Perth vs Brisbane Bandits vs Perth [18:00 18/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304508-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Satria VC Mojokerto vs Squad 180 vs Putra: Satria VC Mojokerto",Volleyball - Putra: Satria VC Mojokerto vs Squad 180 vs Putra: Satria VC Mojokerto [18:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -106,15 +106,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-623743&ch=9
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/469c39c2f637a646a46a55d1d1459ebc.png",tvg-name="IDN D2: Semen Padang vs PSGC Ciamis",Football - IDN D2: Semen Padang vs PSGC Ciamis [19:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-617313&ch=2
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-406865&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/469c39c2f637a646a46a55d1d1459ebc.png",tvg-name="IDN D2: Semen Padang vs PSGC Ciamis",Football - IDN D2: Semen Padang vs PSGC Ciamis [19:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-617313&ch=3
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-406865&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/469c39c2f637a646a46a55d1d1459ebc.png",tvg-name="IDN D2: Semen Padang vs PSGC Ciamis",Football - IDN D2: Semen Padang vs PSGC Ciamis [19:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-617313&ch=4
+https://exsample.d-n-s.name/proxy.php?id=soco-406865&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/661ce5117532048652f4c4464c6448bb.png!w80",tvg-name="Fujian PutianXingfa vs Guizhou Raptors vs Fujian PutianXingfa",Basketball - Fujian PutianXingfa vs Guizhou Raptors vs Fujian PutianXingfa [19:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
