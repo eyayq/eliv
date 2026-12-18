@@ -47,7 +47,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -55,14 +55,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [HD] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [HD] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -71,7 +63,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Deutsch] [HD] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Deutsch] [HD] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Deutsch] [HD] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Deutsch] [HD] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -79,15 +71,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Deutsch] [HD] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Deutsch] [HD] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -95,15 +79,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -111,15 +87,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] [HD] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -127,15 +95,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Deutsch] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Deutsch] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Deutsch] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Deutsch] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,15 +103,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Deutsch] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Deutsch] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,15 +111,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 1 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 1 | 19-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] | 19-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,14 +119,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 2 | 19-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Frosinone vs Lazio [Italiano] | Video 2 | 19-12-2026 00:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Ottawa Senators vs Chicago Blackhawks [HD] | 19-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Ottawa Senators vs Chicago Blackhawks [HD] | 19-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -479,3 +415,67 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/koprhg6aah/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
 https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen [HD] | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen [HD] | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen [Deutsch] [HD] | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen [Deutsch] [HD] | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen [HD] | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen [HD] | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen [HD] | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen [HD] | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen [Deutsch] [HD] | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen [Deutsch] [HD] | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Bayern Munich vs Werder Bremen [Deutsch] | 19-12-2026 02:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Bayern Munich vs Werder Bremen [Deutsch] | 19-12-2026 02:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
