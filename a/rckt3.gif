@@ -3,14 +3,14 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2304521-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Satria VC Mojokerto vs Squad 180 vs Putra: Satria VC Mojokerto",Volleyball - Putra: Satria VC Mojokerto vs Squad 180 vs Putra: Satria VC Mojokerto [18:00 18/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307654-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Ba Dinh vs Tsunami.Jr vs Ba Dinh",Basketball - Ba Dinh vs Tsunami.Jr vs Ba Dinh [18:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307424-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Satria VC Mojokerto vs Squad 180 vs Putra: Satria VC Mojokerto",Volleyball - Putra: Satria VC Mojokerto vs Squad 180 vs Putra: Satria VC Mojokerto [18:00 18/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307654-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Youth Border Guard vs Vinh Long vs Youth Border Guard",Volleyball - Youth Border Guard vs Vinh Long vs Youth Border Guard [19:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -39,10 +39,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-dubba-al-husun-vs-clb-al-arabi-lu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-dubba-al-husun-vs-clb-al-arabi-luc-1945-ngay-18-12-2026-8lk2di30j4ztz73&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Ben Mboy United VC vs Bimantara Muda Bali Jaya vs Putra: Ben Mboy United VC",Volleyball - Putra: Ben Mboy United VC vs Bimantara Muda Bali Jaya vs Putra: Ben Mboy United VC [20:00 18/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307655-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261214/f8ea5e272e709ee071bedc9c644ada1c.png",tvg-name="MAS SL: Star City vs DPMM FC",Football - MAS SL: Star City vs DPMM FC [20:00 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -119,6 +115,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4541090-1&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307425-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Putra: Ben Mboy United VC vs Bimantara Muda Bali Jaya vs Putra: Ben Mboy United VC",Volleyball - Putra: Ben Mboy United VC vs Bimantara Muda Bali Jaya vs Putra: Ben Mboy United VC [20:00 18/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307655-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/ee8fb54119902959e7f4e873ac16a9df.jpg",tvg-name="KUW D1: Al Qadisiya SC vs Al-Sahel",Football - KUW D1: Al Qadisiya SC vs Al-Sahel [21:25 18/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
