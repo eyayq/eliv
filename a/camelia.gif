@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FC Barcelona vs Real Sociedad - La Liga [UPC] (2-0) 03:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/c88eb303b56b45b088944ed95dc3d443.png" group-title="live camelia vip [tes]",FC Barcelona vs Real Sociedad - La Liga [UPC] (2-0) 03:00 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551405_3glrw7hn5o7nqdy.m3u8?txSecret=88868868701fc6cadcc12201f5f501c8&txTime=6B26F49A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France [FT] (0-3) 03:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/22950ed1ccbbee91cffe4791cfa27901.png" group-title="live camelia vip [tes]",Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France [FT] (0-3) 03:00 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568362_y39mp1hd519emoj.m3u8?txSecret=b17868313669582209d6c2b138669f52&txTime=6B26F49A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568362_y39mp1hd519emoj.m3u8?txSecret=a53c77b2d1655983770d29bd7182aa87&txTime=6B26F4F8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Barcelona vs Real Sociedad - La Liga [UPC] (2-0) 03:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/c88eb303b56b45b088944ed95dc3d443.png" group-title="live camelia vip [tes]",FC Barcelona vs Real Sociedad - La Liga [UPC] (2-0) 03:00 WIB 20-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12551405_3glrw7hn5o7nqdy.m3u8?txSecret=a4c8278f2469e0be08ea37b8510df1bd&txTime=6B26F4F8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
