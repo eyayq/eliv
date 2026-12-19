@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Birmingham City vs West Ham United - English Football League Championship [LIVE] (0-0) 19:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/028b628544b64ba8a37e771161c90b9a.png" group-title="live camelia vip [tes]",Birmingham City vs West Ham United - English Football League Championship [LIVE] (0-0) 19:30 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568361_6ypq3nhvozw3md7.m3u8?txSecret=b38cb4a44fe80476965da05a0287b6ef&txTime=6B267FFB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Brentford vs Newcastle United - Premier League [LIVE] (1-0) 19:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/f8798c222324463e80a40f1179a0e2b0.png" group-title="live camelia vip [tes]",Brentford vs Newcastle United - Premier League [LIVE] (1-0) 19:30 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_n54qllhny699qvy.m3u8?txSecret=3ba6dff1046b4ed27f79ca60309b44be&txTime=6B267FFC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568347_n54qllhny699qvy.m3u8?txSecret=4af90cca35394f9d1595597bcaed2443&txTime=6B268056&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Birmingham City vs West Ham United - English Football League Championship [LIVE] (0-0) 19:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/028b628544b64ba8a37e771161c90b9a.png" group-title="live camelia vip [tes]",Birmingham City vs West Ham United - English Football League Championship [LIVE] (0-0) 19:30 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568361_6ypq3nhvozw3md7.m3u8?txSecret=678bc88beaa15830d7d74bee65c7ac56&txTime=6B268056&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
