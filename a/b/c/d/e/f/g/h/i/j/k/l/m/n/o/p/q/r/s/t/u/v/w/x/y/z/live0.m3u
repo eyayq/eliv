@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 20:12:48 WIB 19-12-2026
+# ⏰ Latest Updated: 20:14:27 WIB 19-12-2026
 # 🔄 Total Channels: 941
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:12:48 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:14:27 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FtSr5Mb.jpg" group-title="LIVE EVENT",00:30 WIB Liverpool vs Tottenham Hotspur
@@ -199,6 +199,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2817/image" group-title="Live Event: CFY",03:00 WIB FC Barcelona vs Real Sociedad | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565677_gqzm.m3u8?auth_key=1797713743-0-0-5928901e559be8aa567354aed0fcad88&token=70e09814ec7a53a7&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2542/image" group-title="Live Event: CFY",02:30 WIB VfL Bochum 1848 vs 1. FC Magdeburg | Football | SKY BUNDESLIGA - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -356,8 +358,6 @@ https://live05.wecile.app/live/97885009.m3u8
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/51e1cbc15a7ae90e176b1c1dfb096928.png!w80" group-title="Live Event: ColaTV",02:30 WIB VfL Bochum vs CLB Magdeburg | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ff35a6067c000b629b84e648d8a2d2de.png!w80" group-title="Live Event: ColaTV",01:00 WIB Alverca vs Gil Vicente | ColaTV | Gvision TV
-https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/181ee8709b75f543a1cf4c943ae3304b.png!w80" group-title="Live Event: ColaTV",03:00 WIB Utrecht vs SC Heerenveen | ColaTV | Gvision TV
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 03:30 WIB Arouca vs Casa Pia AC | ColaTV | Gvision TV
