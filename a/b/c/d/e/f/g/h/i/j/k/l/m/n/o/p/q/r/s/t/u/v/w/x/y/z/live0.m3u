@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 17:23:23 WIB 19-12-2026
-# 🔄 Total Channels: 971
+# ⏰ Latest Updated: 17:25:04 WIB 19-12-2026
+# 🔄 Total Channels: 969
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:23:23 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:25:04 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg" group-title="LIVE EVENT",21:30 WIB Bayer Leverkusen vs Eintracht Frankfurt
@@ -226,16 +226,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4whddcpkzi/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ca673684a6cf022badea139dd06cb39:c4ff094857fdd0e31909166d3999a41f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1/f005cc588ed74556a9aa483a19f8140e/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2828/image" group-title="Live Event: CFY",22:15 WIB Valencia vs Espanyol | Football | DAZN SPORTS - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8997ffb35323070a67a4105602bf0999:57f7ea00c2516a7cc4566e60b247ea9c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uclcfutj1d/out/v1/80e3fd80416e455bb466614273fba87f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2828/image" group-title="Live Event: CFY",22:15 WIB Valencia vs Espanyol | Football | ESPN DEPORTES - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/56027/image" group-title="Live Event: CFY",23:00 WIB Al-Qadsiah vs Al-Ahli | Football | DAZN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -468,10 +458,14 @@ http://193.47.62.59/hls/J444QQQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/I333AAA.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3b54543c1a584e2e9948d655142996d3.png!w80" group-title="Live Event: ColaTV",22:15 WIB Valencia CF vs CLB Espanyol | ColaTV | Gvision TV
-https://live05.wecile.app/live/07428422.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:30 WIB Liverpool vs Cau lac bo Tottenham Hotspur | ColaTV | Gvision TV
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/643ef4101b017dc1495dbd9e9d5cce28.png!w80" group-title="Live Event: ColaTV",00:00 WIB AC Milan vs Calcio Como | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/26a59fe5653a96ba72f4f1e4e08b6d4b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:30 WIB RB Leipzig vs Borussia Dortmund | ColaTV | Gvision TV
+https://live05.wecile.app/live/07428422.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:30 WIB Osasuna vs Cau lac bo bong da Villarreal | ColaTV | Gvision TV
+https://live05.wecile.app/live/78905744.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c25f0689a67120aa381d434bbc896050.png!w80" group-title="Live Event: ColaTV",23:00 WIB Galatasaray vs Alanyaspor | ColaTV | Gvision TV
 https://live05.wecile.app/live/14707124.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/57b4c68789a8bedcb43174f5f4eb164a.png!w80" group-title="Live Event: ColaTV",22:30 WIB Excelsior vs AZ Alkmaar | ColaTV | Gvision TV
@@ -480,10 +474,6 @@ https://live05.wecile.app/live/41943555.m3u8
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7abec8197855c562a3581fc277bae45e.png!w80" group-title="Live Event: ColaTV",00:00 WIB Cau lac bo dua xe Phap vs Le Havre | ColaTV | Gvision TV
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:30 WIB Liverpool vs Cau lac bo Tottenham Hotspur | ColaTV | Gvision TV
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:30 WIB Osasuna vs Cau lac bo bong da Villarreal | ColaTV | Gvision TV
-https://live05.wecile.app/live/78905744.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e888ca542d892600d3b2818d1c40e22.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:30 WIB Burgos CF vs CLB Girona | ColaTV | Gvision TV
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/622951cb622289cb656f2a1a05edcb13.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:45 WIB Fortuna Sittard vs Sparta Rotterdam | ColaTV | Gvision TV
