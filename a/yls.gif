@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Texas A&M-Corpus Christi vs Lamar [20 Dec 2026 04:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963614_1.m3u8?auth_key=1797810234-0-0-495b863f4fdf29f8822be9f7641aae51
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Texas A&M-Corpus Christi vs Lamar [svr2] [20 Dec 2026 04:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963614_1.flv?auth_key=1797810234-0-0-5916641a595f47d985c61922b66384e8
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball UNC Asheville vs Morehead State [20 Dec 2026 04:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963615_1.m3u8?auth_key=1797810414-0-0-d5408a3a5bf4ce0afd3c2c1bb55a5a45
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball UNC Asheville vs Morehead State [svr2] [20 Dec 2026 04:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963615_1.flv?auth_key=1797810414-0-0-8f9bd598443f77014a273ba365785f8e
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2013527833765486b6f3eddb5f29a82d1a6.png" group-title="live yls [vip tes]",Basketball Larranaga vs Bigua [20 Dec 2026 05:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -33,12 +13,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6161085_1.flv?auth_key=179781
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20298bcc752fc713ac498f55fb7dd51bf20.png" group-title="live yls [vip tes]",Football SV Sporting vs SV La Fama [20 Dec 2026 05:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5942554_1.m3u8?auth_key=1797810295-0-0-38f856d23926f508b7a57e8883db19c3
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5942554_1.m3u8?auth_key=1797810555-0-0-0f85fc11dc00b4c2044464a13ad53c8a
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20298bcc752fc713ac498f55fb7dd51bf20.png" group-title="live yls [vip tes]",Football SV Sporting vs SV La Fama [svr2] [20 Dec 2026 05:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5942554_1.flv?auth_key=1797810295-0-0-c602e1cd682f6698f0dc31b9a3ea3d6a
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5942554_1.flv?auth_key=1797810555-0-0-9b8f6ba3116f685fa09abe8b8be99c44
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f1cae4e1f30d10d4ac6cb50aee2aa41b.png" group-title="live yls [vip tes]",Football River Plate vs Belgrano [20 Dec 2026 05:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -53,12 +33,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6166149_1.flv?auth_key=179781
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Purdue University vs Colorado [20 Dec 2026 05:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963533_1.m3u8?auth_key=1797810294-0-0-4d5e44d15493ffe2d37b3158e2defdbe
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963533_1.m3u8?auth_key=1797810574-0-0-ed31d5d0cae37a8291cfcba56b1765b4
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Purdue University vs Colorado [svr2] [20 Dec 2026 05:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963533_1.flv?auth_key=1797810294-0-0-684d7d08019f4d007d71f66af7640157
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963533_1.flv?auth_key=1797810574-0-0-afe74f79228f6a04e5ba831e008668a6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20251d8bf129b6acc1f95e0fb6f15fbb523.png" group-title="live yls [vip tes]",Football Deportiva Once Caldas vs America de Cali [20 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -93,19 +73,19 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5793606_1.flv?auth_key=179781
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Samford vs Wofford [20 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963571_1.m3u8?auth_key=1797810294-0-0-5f8322969e4d4bcb362079534f3b1929
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963571_1.m3u8?auth_key=1797810574-0-0-d7eb8e976bdb5fcc50ed3830872913e1
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Samford vs Wofford [svr2] [20 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963571_1.flv?auth_key=1797810294-0-0-9f75ad603fe60e06e33d9e7f989ad398
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963571_1.flv?auth_key=1797810574-0-0-abe514241eeff56c3c1b5d8450a9bc26
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Duke Women vs Texas Women [20 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6182910_1.m3u8?auth_key=1797810294-0-0-6d1bd7315c884c1d67324a8f08e967a2
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6182910_1.m3u8?auth_key=1797810574-0-0-9b81ea2bbe4186b160bd89b0ec9e17b6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Duke Women vs Texas Women [svr2] [20 Dec 2026 06:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6182910_1.flv?auth_key=1797810294-0-0-f07f2d1a3430a199dfa292f63eb6f26b
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6182910_1.flv?auth_key=1797810574-0-0-57319bad7d164d8beadbd50ed919b9e9
