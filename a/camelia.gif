@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Liverpool vs Tottenham Hotspur - Premier League [FT] (1-1) 00:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/b3df4496e857030cbd50532969bad9a6.png" group-title="live camelia vip [tes]",Liverpool vs Tottenham Hotspur - Premier League [FT] (1-1) 00:30 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_jw2r09hkdv7orz8.m3u8?txSecret=a7ff98a97bf0f710edb4413f29796c20&txTime=6B26D31F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="CA Osasuna vs Villarreal CF - La Liga [FT] (1-3) 00:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png" group-title="live camelia vip [tes]",CA Osasuna vs Villarreal CF - La Liga [FT] (1-3) 00:30 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568361_x7lm7phjepzvm2w.m3u8?txSecret=4af8f0ebfb87a0f458595a7f87a70cc6&txTime=6B26D31F&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568361_x7lm7phjepzvm2w.m3u8?txSecret=1ab96c06922571d707bf959658fcbc01&txTime=6B26D384&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Liverpool vs Tottenham Hotspur - Premier League [FT] (1-1) 00:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/b3df4496e857030cbd50532969bad9a6.png" group-title="live camelia vip [tes]",Liverpool vs Tottenham Hotspur - Premier League [FT] (1-1) 00:30 WIB 20-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568347_jw2r09hkdv7orz8.m3u8?txSecret=675c7d696cbe9c1f3efb97e36d96a2fc&txTime=6B26D384&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
