@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France [FT] (0-4) 03:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/22950ed1ccbbee91cffe4791cfa27901.png" group-title="live camelia vip [tes]",Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France [FT] (0-4) 03:00 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568362_y39mp1hd519emoj.m3u8?txSecret=092ae5de7069e1a3458612943a5d378a&txTime=6B26FB9B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="FC Barcelona vs Real Sociedad - La Liga [FT] (3-0) 03:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/c88eb303b56b45b088944ed95dc3d443.png" group-title="live camelia vip [tes]",FC Barcelona vs Real Sociedad - La Liga [FT] (3-0) 03:00 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551405_3glrw7hn5o7nqdy.m3u8?txSecret=217be175b5a5a273ef0e68b995e54a9d&txTime=6B26FB9B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551405_3glrw7hn5o7nqdy.m3u8?txSecret=ea29a6a5006033faace161218f53e5b8&txTime=6B26FBF5&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France [FT] (0-4) 03:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/22950ed1ccbbee91cffe4791cfa27901.png" group-title="live camelia vip [tes]",Saint-Pierre Milizac vs Paris Saint Germain - Coupe de France [FT] (0-4) 03:00 WIB 20-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568362_y39mp1hd519emoj.m3u8?txSecret=729fe293c59cf6b688f794d5365858e1&txTime=6B26FBF5&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
