@@ -1,8 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="AC Milan vs Como" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live nobabeer [vip tes]",LIVE AC Milan vs Como | Italy Serie A
+#EXTINF:-1 tvg-id="28" tvg-name="AC Milan vs Como" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live nobabeer [vip tes]",LIVE AC Milan vs Como [Server 1] | Italy Serie A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://hwyypull.ncctrials.com/live/stream-505931_lhd.m3u8?auth_key=1797703031-0-0-d75c2e340daff4524b9746418187a4c6
+#EXTINF:-1 tvg-id="28" tvg-name="AC Milan vs Como" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/VoKsJ6RitaHGhsM62e6AXQ_48x48.png" group-title="live nobabeer [vip tes]",LIVE AC Milan vs Como [Server 2] | Italy Serie A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/hd-en-1-4549235.m3u8?txSecret=8758a865b9e07e66ca3b5f028ccd362c&txTime=6B280919
 #EXTINF:-1 tvg-id="28" tvg-name="Valencia vs RCD Espanyol" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/QPbjvDwI_0Wuu4tCS2O6uw_48x48.png" group-title="live nobabeer [vip tes]",LIVE Valencia vs RCD Espanyol | Spain Primera LaLiga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
@@ -31,3 +35,15 @@ https://pul-tenm.gkykp.com/live/sd-1-4658724.m3u8?txSecret=ceafd25fe089e782fb87d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4594766.m3u8?txSecret=da51e88a42c80eb19296e0c3e96e1e69&txTime=6B2800A8
+#EXTINF:-1 tvg-id="28" tvg-name="Grasshoppers vs Luzern" tvg-logo="https://static.flashscore.com/res/image/data/nsgjQveM-WdBesfPo.png" group-title="live nobabeer [vip tes]",LIVE Grasshoppers vs Luzern | Swiss Super League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4556734.m3u8?txSecret=26c247921287346e63e179645010b239&txTime=6B280919
+#EXTINF:-1 tvg-id="28" tvg-name="Lausanne vs St. Gallen" tvg-logo="https://www.flashscore.com/res/image/data/jkX1qHEa-4OOWD4pH.png" group-title="live nobabeer [vip tes]",LIVE Lausanne vs St. Gallen | Swiss Super League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4556735.m3u8?txSecret=47011ea06f380260a7e977885af47312&txTime=6B280919
+#EXTINF:-1 tvg-id="28" tvg-name="HNK Rijeka vs Slaven Belupo" tvg-logo="https://www.flashscore.co.id/res/image/data/tnwEgSTH-WU0uuGKO.png" group-title="live nobabeer [vip tes]",LIVE HNK Rijeka vs Slaven Belupo | Croatia Prva HNL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4552997.m3u8?txSecret=b28a7a046b0a649c5c66800ba83403ed&txTime=6B280919
