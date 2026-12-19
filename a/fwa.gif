@@ -279,6 +279,11 @@ http://193.47.62.59/hls/I333AAAQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.59/hls/I333AAAQ.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Florida Panthers vs Calgary Flames",Florida Panthers vs Calgary Flames - 02/12/2026 01:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1718534c-9a84-4a3e-80ab-21a97434e6b2/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Snooker Scottish Open",Snooker Scottish Open - 02/12/2026 02:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
