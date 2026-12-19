@@ -249,6 +249,11 @@ http://193.47.62.59/hls/J000AAAAAQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="AS Roma vs Juventus --- CH 3",AS Roma vs Juventus --- CH 3 - 02/12/2026 02:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://pullal-ibo.njyg56.com/live/sd-6Mwe5jbDXdxHNyjtLW.m3u8?auth_key=1798054537-0-0-2dd8b5a21c80fa272195e52257c1f495
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Charleroi vs Genk",Charleroi vs Genk - 02/12/2026 02:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
@@ -273,6 +278,11 @@ http://193.47.62.59/hls/J000AA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565677_gqzm.m3u8?auth_key=1797713743-0-0-5928901e559be8aa567354aed0fcad88&token=70e09814ec7a53a7&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="FC Barcelona vs Real Sociedad --- CH 3",FC Barcelona vs Real Sociedad --- CH 3 - 02/12/2026 03:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://pullal-ibo.njyg56.com/live/sd-6MweaGyxBAdSmzxHKC.m3u8?auth_key=1798055471-0-0-3f76ba6b8926446ef4d8d6b5bccd1e01
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Milizac vs PSG",Milizac vs PSG - 02/12/2026 03:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
