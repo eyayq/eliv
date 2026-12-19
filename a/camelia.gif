@@ -1,96 +1,96 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Brisbane Roar vs Western Sydney Wanderers FC - Australia A-League [FT] (0-3) 13:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/1963b39a28bc14ed984423858194208e.png" group-title="live camelia vip [tes]",Brisbane Roar vs Western Sydney Wanderers FC - Australia A-League [FT] (0-3) 13:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarNMX86yCmftsjV.m3u8?txSecret=8a62f5a31c54b4b6ab83d6b170b0ff2f&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Kashima Antlers vs Tokyo Verdy - Japanese J1 League [FT] (2-1) 13:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="live camelia vip [tes]",Kashima Antlers vs Tokyo Verdy - Japanese J1 League [FT] (2-1) 13:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8P6HCtvGrjqMy.m3u8?txSecret=2e34101442117e5cc7d0e2235c22d99a&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Vissel Kobe vs Yokohama F. Marinos - Japanese J1 League [FT] (2-1) 13:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/d85cce27ab583e5b3cead155f02b098a.png" group-title="live camelia vip [tes]",Vissel Kobe vs Yokohama F. Marinos - Japanese J1 League [FT] (2-1) 13:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8P7HT8UzFXQ7y.m3u8?txSecret=9b4bfff8c695c83cd3f2a0ca693e131e&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwdq8P7HT8UzFXQ7y.m3u8?txSecret=cbb5c9515a0f6618d62ea816daf01885&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="FC Tokyo U21 vs Nagoya Grampus U21 - J.League U-21 [FT] (5-0) 13:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/1d25d5f98ba543b591fd5d561ef5448a.png" group-title="live camelia vip [tes]",FC Tokyo U21 vs Nagoya Grampus U21 - J.League U-21 [FT] (5-0) 13:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk4S4vZc4rZZ8pNB.m3u8?txSecret=9b67cb2e5c2cafb61c5421ebcfed7cfc&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk4S4vZc4rZZ8pNB.m3u8?txSecret=4630913b5c6991010ab307eed9085d25&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Brisbane Roar vs Western Sydney Wanderers FC - Australia A-League [FT] (0-3) 13:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/1963b39a28bc14ed984423858194208e.png" group-title="live camelia vip [tes]",Brisbane Roar vs Western Sydney Wanderers FC - Australia A-League [FT] (0-3) 13:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwarNMX86yCmftsjV.m3u8?txSecret=327c1ee508cc037723d6c56117c56e5c&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Kashima Antlers vs Tokyo Verdy - Japanese J1 League [FT] (2-1) 13:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="live camelia vip [tes]",Kashima Antlers vs Tokyo Verdy - Japanese J1 League [FT] (2-1) 13:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq8P6HCtvGrjqMy.m3u8?txSecret=b6dd2fcef141c9af1aa875e75bba7b23&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Aba Prefecture Team vs Liangshan Team - Sichuan City Football League [FT] (0-1) 13:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/19aabd2fe2c166001b0be17eabd958cf.png" group-title="live camelia vip [tes]",Aba Prefecture Team vs Liangshan Team - Sichuan City Football League [FT] (0-1) 13:30 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjof26xzJ2qtgYym.m3u8?txSecret=2bd5c8a1153efcd29874ab733c73e26c&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjof26xzJ2qtgYym.m3u8?txSecret=365a1e6c19eda72d9b1d655ce2cc1f71&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Ganzi Team vs Ziyang Team - Sichuan City Football League [FT] (0-1) 13:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/853cf63bfcc20d600b30101a412a36df.png" group-title="live camelia vip [tes]",Ganzi Team vs Ziyang Team - Sichuan City Football League [FT] (0-1) 13:30 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjof27oTTd1WKgAT.m3u8?txSecret=3ac3cc4a4cef8ba84ab4e6c3492e9d0f&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjof27oTTd1WKgAT.m3u8?txSecret=c8a001052a822ce081837d4b9aa5a5ac&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Eastern SC vs Lee Man - Chinese Hong Kong Premier League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/9f0f544c0746d8090d6908ee8b45cf93.png" group-title="live camelia vip [tes]",Eastern SC vs Lee Man - Chinese Hong Kong Premier League [UPC] (0-0) 14:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiZdYxXm6um9gp5d.m3u8?txSecret=d1d0fc14f9f5437f72f76fdd401d598d&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Kawasaki Frontale vs Kashiwa Reysol - Japanese J1 League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/937795c0851c1e794e96a5cb660fcd59.png" group-title="live camelia vip [tes]",Kawasaki Frontale vs Kashiwa Reysol - Japanese J1 League [UPC] (0-0) 14:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8NLdFjFL6exqm.m3u8?txSecret=e1372aeadefa72c738f0f3abf94cbe49&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sunny Bank Athletic Club Taipei Women vs Hualien Women - Chinese Taiwan Mulan Football League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/4eb153846eef1e315c0ed95fd7cf0edf.png" group-title="live camelia vip [tes]",Sunny Bank Athletic Club Taipei Women vs Hualien Women - Chinese Taiwan Mulan Football League [UPC] (0-0) 14:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK7gLcF2TCXFNZV.m3u8?txSecret=2a14722fb115c7a9a6d56a6d9e813fb1&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Liangjiang vs Jiangjin Yunchen New Energy - Chongqing City Football Super League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/4d7955b9c4249fc985a8b8fd8dfceb3b.png" group-title="live camelia vip [tes]",Liangjiang vs Jiangjin Yunchen New Energy - Chongqing City Football Super League [UPC] (0-0) 14:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjp3t2oVVZgAsiD5.m3u8?txSecret=39ed87dfc583800e770c446193f90cf5&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiZdYxXm6um9gp5d.m3u8?txSecret=ec5bc024ec853d28a87652c1311b42e9&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Gamba Osaka vs Machida Zelvia - Japanese J1 League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/91008a96b5de8c75376d17057f89890e.png" group-title="live camelia vip [tes]",Gamba Osaka vs Machida Zelvia - Japanese J1 League [UPC] (0-0) 14:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8NLdBLHb918Xy.m3u8?txSecret=f4e5bff25353561748e2cef338c19989&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwdq8NLdBLHb918Xy.m3u8?txSecret=2092448d76a84ddd80c81a0161d01e25&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Haikou Team vs Lingao Team - Hainan Football City League [LIVE] (1-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/be73c34925c1e499f4dcca297539f55f.png" group-title="live camelia vip [tes]",Haikou Team vs Lingao Team - Hainan Football City League [LIVE] (1-0) 14:30 WIB 19-12-2026
+#EXTINF:0,tvg-name="Kawasaki Frontale vs Kashiwa Reysol - Japanese J1 League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/937795c0851c1e794e96a5cb660fcd59.png" group-title="live camelia vip [tes]",Kawasaki Frontale vs Kashiwa Reysol - Japanese J1 League [UPC] (0-0) 14:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiJkzCmBjyiBR.m3u8?txSecret=c414349ce8a70b38b7b360f720dab610&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwdq8NLdFjFL6exqm.m3u8?txSecret=710a0ab4d993ca4f703859391c0b729e&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Sansha Team vs Wanning Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/109a3fa582893a0b5756b83136eda7c2.png" group-title="live camelia vip [tes]",Sansha Team vs Wanning Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026
+#EXTINF:0,tvg-name="Sunny Bank Athletic Club Taipei Women vs Hualien Women - Chinese Taiwan Mulan Football League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/4eb153846eef1e315c0ed95fd7cf0edf.png" group-title="live camelia vip [tes]",Sunny Bank Athletic Club Taipei Women vs Hualien Women - Chinese Taiwan Mulan Football League [UPC] (0-0) 14:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiJkeRSMRYToM.m3u8?txSecret=455e89c1e0368f9a587d55aa64924a0a&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjK7gLcF2TCXFNZV.m3u8?txSecret=e9e9a5b96d82fd359a279cb4605cba63&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Changjiang Team vs Ledong Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/e34ed56f9094e6847e2fc8510fe2b7da.png" group-title="live camelia vip [tes]",Changjiang Team vs Ledong Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026
+#EXTINF:0,tvg-name="Liangjiang vs Jiangjin Yunchen New Energy - Chongqing City Football Super League [UPC] (0-0) 14:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/4d7955b9c4249fc985a8b8fd8dfceb3b.png" group-title="live camelia vip [tes]",Liangjiang vs Jiangjin Yunchen New Energy - Chongqing City Football Super League [UPC] (0-0) 14:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiJbFLGWSfBm1.m3u8?txSecret=591c6316277b202ca274c866ccf02860&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sanya Team vs Lingshui Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/1436580fe8badc238d82288060f0eb9a.png" group-title="live camelia vip [tes]",Sanya Team vs Lingshui Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjKLiJm8zgffHNo1.m3u8?txSecret=ea14a437ea0508dc077c06a8c9a8b9cc&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjp3t2oVVZgAsiD5.m3u8?txSecret=13057cb202a181e578afd946dc889757&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Taichung Blue Whale Women vs Kaohsiung Attackers Women - Chinese Taiwan Mulan Football League [LIVE] (1-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/8db3bf45c485cacf4f4709fd26a79f74.png" group-title="live camelia vip [tes]",Taichung Blue Whale Women vs Kaohsiung Attackers Women - Chinese Taiwan Mulan Football League [LIVE] (1-0) 14:30 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK7gLcS1rYvNxKy.m3u8?txSecret=67b823e5137eaaa0053668e31e32a16b&txTime=6B263A2A&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjK7gLcS1rYvNxKy.m3u8?txSecret=c7a997657a0f11e0999b43ef738c4f49&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Sanya Team vs Lingshui Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/1436580fe8badc238d82288060f0eb9a.png" group-title="live camelia vip [tes]",Sanya Team vs Lingshui Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjKLiJm8zgffHNo1.m3u8?txSecret=ca35151b4698b714e3fb1d23228b0702&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Sansha Team vs Wanning Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/109a3fa582893a0b5756b83136eda7c2.png" group-title="live camelia vip [tes]",Sansha Team vs Wanning Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjKLiJkeRSMRYToM.m3u8?txSecret=317122e5448bec770c7fbc397c563fd2&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Changjiang Team vs Ledong Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/e34ed56f9094e6847e2fc8510fe2b7da.png" group-title="live camelia vip [tes]",Changjiang Team vs Ledong Team - Hainan Football City League [LIVE] (0-0) 14:30 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjKLiJbFLGWSfBm1.m3u8?txSecret=b0067740bd547e9b6161caee5eb490ff&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Haikou Team vs Lingao Team - Hainan Football City League [LIVE] (1-0) 14:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/be73c34925c1e499f4dcca297539f55f.png" group-title="live camelia vip [tes]",Haikou Team vs Lingao Team - Hainan Football City League [LIVE] (1-0) 14:30 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjKLiJkzCmBjyiBR.m3u8?txSecret=961cc0415797845700c8c34ec97f5907&txTime=6B263A87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
