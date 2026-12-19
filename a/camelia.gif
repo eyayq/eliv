@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Brentford vs Newcastle United - Premier League [LIVE] (1-0) 19:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/f8798c222324463e80a40f1179a0e2b0.png" group-title="live camelia vip [tes]",Brentford vs Newcastle United - Premier League [LIVE] (1-0) 19:30 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_n54qllhny699qvy.m3u8?txSecret=8fb2317b71b1cd7f42903c0e7d8a0569&txTime=6B2680B2&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Birmingham City vs West Ham United - English Football League Championship [LIVE] (0-0) 19:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/028b628544b64ba8a37e771161c90b9a.png" group-title="live camelia vip [tes]",Birmingham City vs West Ham United - English Football League Championship [LIVE] (0-0) 19:30 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568361_6ypq3nhvozw3md7.m3u8?txSecret=80beae594e480694999a5d045b0c2ac2&txTime=6B2680B2&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568361_6ypq3nhvozw3md7.m3u8?txSecret=48f470a1359d8e1571198ab4dc83963b&txTime=6B268113&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Brentford vs Newcastle United - Premier League [LIVE] (1-0) 19:30 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/f8798c222324463e80a40f1179a0e2b0.png" group-title="live camelia vip [tes]",Brentford vs Newcastle United - Premier League [LIVE] (1-0) 19:30 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568347_n54qllhny699qvy.m3u8?txSecret=1e00b65ff63bc5eb8726e5f15c6fb4bb&txTime=6B268113&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
