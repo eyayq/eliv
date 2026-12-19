@@ -135,7 +135,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,22 +143,14 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 2 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | 19-12-2026 19:30 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -173,9 +165,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Español] [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Español] [HD] | 19-12-2026 19:30 WIB
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,7 +175,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -191,7 +191,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Français] [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Français] [HD] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Español] [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Español] [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -199,7 +207,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Italiano] [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Italiano] [HD] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Español] [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Español] [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -207,7 +223,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Português] [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Português] [HD] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Français] [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Français] [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -215,7 +239,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Français] [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Français] [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Italiano] [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Italiano] [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -223,7 +255,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Italiano] [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Italiano] [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Português] [HD] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Português] [HD] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -231,7 +271,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Español] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Español] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Português] [HD] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Português] [HD] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -239,7 +287,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -247,7 +303,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Français] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Français] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Español] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Español] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -255,7 +319,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Italiano] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Italiano] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Español] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Español] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -263,7 +335,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Português] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Português] | 19-12-2026 19:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Deutsch] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Deutsch] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Français] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Français] | Video 1 | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -271,6 +351,46 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Français] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Français] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Italiano] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Italiano] | Video 1 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Italiano] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Italiano] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Português] | Video 1 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Português] | Video 1 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brentford vs Newcastle United [Português] | Video 2 | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brentford vs Newcastle United [Português] | Video 2 | 19-12-2026 19:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Birmingham City vs West Ham United [HD] | 19-12-2026 19:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Birmingham City vs West Ham United [HD] | 19-12-2026 19:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
@@ -351,30 +471,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=2554a8fb71a7015a9adee1ca88ab91e5:4e817d476c113bcd5ab73a37cd4ea50b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1/76a3834081f14930aeb20b871b3fed36/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa W vs London City Lionesses W [HD] | 19-12-2026 19:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa W vs London City Lionesses W [HD] | 19-12-2026 19:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa W vs London City Lionesses W [HD] | 19-12-2026 19:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa W vs London City Lionesses W [HD] | 19-12-2026 19:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Aston Villa W vs London City Lionesses W | 19-12-2026 19:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Aston Villa W vs London City Lionesses W | 19-12-2026 19:45 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion W vs Chelsea W [HD] | 19-12-2026 19:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion W vs Chelsea W [HD] | 19-12-2026 19:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -407,7 +503,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -415,7 +511,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [HD] | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [HD] | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -423,7 +527,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [HD] | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [HD] | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -431,7 +543,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [HD] | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -439,7 +559,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] [HD] | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -447,7 +575,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -455,7 +591,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] | 19-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] | Video 1 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] | Video 1 | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -463,6 +607,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sevilla vs Racing Santander [Español] | Video 2 | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sevilla vs Racing Santander [Español] | Video 2 | 19-12-2026 20:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
 #EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 19-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 19-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
