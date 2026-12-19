@@ -503,6 +503,14 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1bd76a1b3102d3f45ba63296a5cc2157:feaec7b9cf25831bf65bdfe83d593b57
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecitwvfxjf/out/v1/f54d9392fd4543b28aa60016e2b725aa/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Wrexham vs Queens Park Rangers [HD] | 19-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Wrexham vs Queens Park Rangers [HD] | 19-12-2026 22:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1bd76a1b3102d3f45ba63296a5cc2157:feaec7b9cf25831bf65bdfe83d593b57
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecitwvfxjf/out/v1/f54d9392fd4543b28aa60016e2b725aa/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Wrexham vs Queens Park Rangers | 19-12-2026 22:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Wrexham vs Queens Park Rangers | 19-12-2026 22:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -575,7 +583,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol [Español] [HD] | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol [Español] [HD] | 19-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol [Español] [HD] | Video 1 | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol [Español] [HD] | Video 1 | 19-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -583,6 +591,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol [Español] [HD] | Video 2 | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol [Español] [HD] | Video 2 | 19-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol [HD] | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol [HD] | 19-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -615,7 +631,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol | 19-12-2026 22:15 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol | Video 1 | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol | Video 1 | 19-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -623,6 +639,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol | Video 2 | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol | Video 2 | 19-12-2026 22:15 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Valencia vs Espanyol | 19-12-2026 22:15 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Valencia vs Espanyol | 19-12-2026 22:15 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -767,7 +791,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | 19-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 1 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 1 | 19-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -775,7 +799,15 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | 19-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 2 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 2 | 19-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 1 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 1 | 19-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -783,7 +815,15 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | 19-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 2 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 2 | 19-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 1 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 1 | 19-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -791,7 +831,15 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed | 19-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 2 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed [HD] | Video 2 | 19-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed | Video 1 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed | Video 1 | 19-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -799,7 +847,15 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
-#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed | 19-12-2026 23:30 WIB
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed | Video 2 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed | Video 2 | 19-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed | Video 1 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed | Video 1 | 19-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -807,3 +863,171 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
+#EXTINF:-1 tvg-id="rugby" tvg-name="Dash | LIVE | Sharks vs Bulls Delayed | Video 2 | 19-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/rugby.webp" group-title="Rugby [vip tes]",Dash | LIVE | Sharks vs Bulls Delayed | Video 2 | 19-12-2026 23:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Boston Bruins [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Boston Bruins [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [Italiano] [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [Italiano] [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [Italiano] [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [Italiano] [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [Italiano] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [Italiano] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | AC Milan vs Como [Italiano] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | AC Milan vs Como [Italiano] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee [Español] [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee [Español] [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | UPCOMING | 11 Iowa vs 6 Tennessee [Español] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | UPCOMING | 11 Iowa vs 6 Tennessee [Español] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | UPCOMING | Syracuse vs Providence [HD] | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | UPCOMING | Syracuse vs Providence [HD] | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | UPCOMING | Syracuse vs Providence | 20-12-2026 00:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | UPCOMING | Syracuse vs Providence | 20-12-2026 00:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
