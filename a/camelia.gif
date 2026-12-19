@@ -1,42 +1,54 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Kyoto Sanga vs Fagiano Okayama - Japanese J1 League [UPC] (1-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/7d6fa50ea67cde7d66612a8189897ba5.png" group-title="live camelia vip [tes]",Kyoto Sanga vs Fagiano Okayama - Japanese J1 League [UPC] (1-0) 11:00 WIB 19-12-2026
+#EXTINF:0,tvg-name="Yokohama SCC vs Maruyasu Okazaki - Japanese Football League [UPC] (1-2) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/ea53743f7d56c2bdff6b594fa6d0d833.png" group-title="live camelia vip [tes]",Yokohama SCC vs Maruyasu Okazaki - Japanese Football League [UPC] (1-2) 11:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8P6xANtz41w3d.m3u8?txSecret=78a89ef56e54cd9f2e49696cea021ab7&txTime=6B2611A0&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="JEF United Ichihara Chiba vs Cerezo Osaka - Japanese J1 League [UPC] (0-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/9ce2dfe0c36e6a9774eaecf9731375b6.png" group-title="live camelia vip [tes]",JEF United Ichihara Chiba vs Cerezo Osaka - Japanese J1 League [UPC] (0-0) 11:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwdq8P77nex3uri1M.m3u8?txSecret=f26e739daeadd2773fb2435484974f45&txTime=6B2611A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Verspah Oita vs Veertien Mie - Japanese Football League [UPC] (0-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/778a55c75fcc204d5bb048507d47b94d.png" group-title="live camelia vip [tes]",Verspah Oita vs Veertien Mie - Japanese Football League [UPC] (0-0) 11:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfQmoAZYRyy.m3u8?txSecret=3ba577efcb92a87e7761c9132062f937&txTime=6B2611A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="VONDS Ichihara vs Honda FC - Japanese Football League [UPC] (1-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/a14e04b8e08256f34fcfcdb837fbb97d.png" group-title="live camelia vip [tes]",VONDS Ichihara vs Honda FC - Japanese Football League [UPC] (1-0) 11:00 WIB 19-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfSyH33NM8s.m3u8?txSecret=48f1e27783b409e639a3759e7c381e76&txTime=6B2611A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfNaKJ5iWq5.m3u8?txSecret=4995bd4648b6d529eabfb95d6326d1de&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Yokogawa Musashino FC vs J-Lease FC - Japanese Football League [UPC] (0-1) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/e2473e30597b13682634eee883fc7799.png" group-title="live camelia vip [tes]",Yokogawa Musashino FC vs J-Lease FC - Japanese Football League [UPC] (0-1) 11:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfVAkuXCGHm.m3u8?txSecret=b468febd38b747be0773d94baf347473&txTime=6B2611A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfVAkuXCGHm.m3u8?txSecret=f532b7d36f381448a63309a1201f589c&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Kyoto Sanga vs Fagiano Okayama - Japanese J1 League [UPC] (1-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/7d6fa50ea67cde7d66612a8189897ba5.png" group-title="live camelia vip [tes]",Kyoto Sanga vs Fagiano Okayama - Japanese J1 League [UPC] (1-0) 11:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq8P6xANtz41w3d.m3u8?txSecret=ea56dbd3534cd4bfe24d3f3fa99f851d&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Verspah Oita vs Veertien Mie - Japanese Football League [FT] (0-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/778a55c75fcc204d5bb048507d47b94d.png" group-title="live camelia vip [tes]",Verspah Oita vs Veertien Mie - Japanese Football League [FT] (0-0) 11:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfQmoAZYRyy.m3u8?txSecret=3d607754436470f58bc1282cd7b74a20&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Wellington Phoenix vs Auckland FC - Australia A-League [UPC] (1-2) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/bd2e5251a95a8006067d443d020d64e8.png" group-title="live camelia vip [tes]",Wellington Phoenix vs Auckland FC - Australia A-League [UPC] (1-2) 11:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MwarNMX8djvxPTht3.m3u8?txSecret=756437c7f56c9b561c73db34bab3c5f2&txTime=6B2611A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MwarNMX8djvxPTht3.m3u8?txSecret=276701edefa9bdcda4334aa8e6c515f4&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
-#EXTINF:0,tvg-name="Yokohama SCC vs Maruyasu Okazaki - Japanese Football League [UPC] (1-2) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/ea53743f7d56c2bdff6b594fa6d0d833.png" group-title="live camelia vip [tes]",Yokohama SCC vs Maruyasu Okazaki - Japanese Football League [UPC] (1-2) 11:00 WIB 19-12-2026
+#EXTINF:0,tvg-name="JEF United Ichihara Chiba vs Cerezo Osaka - Japanese J1 League [UPC] (0-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/9ce2dfe0c36e6a9774eaecf9731375b6.png" group-title="live camelia vip [tes]",JEF United Ichihara Chiba vs Cerezo Osaka - Japanese J1 League [UPC] (0-0) 11:00 WIB 19-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfNaKJ5iWq5.m3u8?txSecret=d4a407a660795aae3fbfe487ee22413c&txTime=6B2611A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwdq8P77nex3uri1M.m3u8?txSecret=3040c83c8a197f1233561b6a2fe82f85&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="VONDS Ichihara vs Honda FC - Japanese Football League [FT] (1-0) 11:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/a14e04b8e08256f34fcfcdb837fbb97d.png" group-title="live camelia vip [tes]",VONDS Ichihara vs Honda FC - Japanese Football League [FT] (1-0) 11:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfSyH33NM8s.m3u8?txSecret=15e7b00f096e7f81adaafb92b7bc4c41&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Jubilo Iwata U21 vs Gamba Osaka U21 - J.League U-21 [LIVE] (0-0) 12:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/27aaabb391cd428c95b1a7129e22c8a3.png" group-title="live camelia vip [tes]",Jubilo Iwata U21 vs Gamba Osaka U21 - J.League U-21 [LIVE] (0-0) 12:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxk4S4vZVUQx7f4uV.m3u8?txSecret=476e924b682b70132c75985542e6d5c5&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Nagoya Grampus vs Sanfrecce Hiroshima - Japanese J1 League [LIVE] (0-0) 12:00 WIB 19-12-2026" tvg-logo="https://img.thesports.com/football/team/32aa68e1fa3d62dad572d19b21a09353.png" group-title="live camelia vip [tes]",Nagoya Grampus vs Sanfrecce Hiroshima - Japanese J1 League [LIVE] (0-0) 12:00 WIB 19-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mwdq8NLnzbk1PyVGB.m3u8?txSecret=541b24848e1ba73d385cbc0baec4dd67&txTime=6B2611F9&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
