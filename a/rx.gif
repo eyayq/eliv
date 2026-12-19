@@ -37,7 +37,7 @@ https://admin2.formaturamaxi.com.br/golazo.m3u8
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Birmingham City vs West Ham",Birmingham City vs West Ham - 19/12/2026 11:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/foot.m3u8
+https://admin2.formaturamaxi.com.br/beinhk.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Millwall vs Charlton Athletic",Millwall vs Charlton Athletic - 19/12/2026 11:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -132,7 +132,7 @@ https://admin2.formaturamaxi.com.br/golazo.m3u8
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Southampton vs Blackburn Rovers",Southampton vs Blackburn Rovers - 19/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/foot.m3u8
+https://admin2.formaturamaxi.com.br/beinhk.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Valencia vs Espanyol",Valencia vs Espanyol - 19/12/2026 14:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -222,7 +222,7 @@ https://admin2.formaturamaxi.com.br/golazo.m3u8
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Roma vs Juventus",Roma vs Juventus - 19/12/2026 18:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
-https://admin2.formaturamaxi.com.br/foot.m3u8
+https://admin2.formaturamaxi.com.br/beinhk.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Barcelona vs Real Sociedad",Barcelona vs Real Sociedad - 19/12/2026 19:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -239,10 +239,25 @@ https://admin2.formaturamaxi.com.br/beines.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/ncaa2.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Boise State vs Texas",Boise State vs Texas - 19/12/2026 19:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/ncaa2alt.m3u8
+
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Utah Mammoth vs Edmonton Oilers",Utah Mammoth vs Edmonton Oilers - 19/12/2026 19:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/nhl3.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="South Dakota vs South Dakota State",South Dakota vs South Dakota State - 19/12/2026 20:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/ncaa.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="South Dakota vs South Dakota State",South Dakota vs South Dakota State - 19/12/2026 20:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin.formaturamaxi.com.br/ncaa.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/NFL_50th_anniversary_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Seattle Seahawks vs Philadelphia Eagles",Seattle Seahawks vs Philadelphia Eagles - 19/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -298,6 +313,11 @@ https://admin2.formaturamaxi.com.br/nhl7.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su
 https://admin2.formaturamaxi.com.br/ncaa2.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Texas Tech vs Miami",Texas Tech vs Miami - 19/12/2026 23:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.su
+https://admin2.formaturamaxi.com.br/ncaa2alt.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Basketball_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Chicago Bulls vs Dallas Mavericks",Chicago Bulls vs Dallas Mavericks - 20/12/2026 00:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
