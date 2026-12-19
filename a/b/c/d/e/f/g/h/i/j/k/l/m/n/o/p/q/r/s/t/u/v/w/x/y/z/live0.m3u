@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 14:32:11 WIB 19-12-2026
-# 🔄 Total Channels: 999
+# ⏰ Latest Updated: 14:33:42 WIB 19-12-2026
+# 🔄 Total Channels: 1003
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [14:32:11 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [14:33:42 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE EVENT",19:30 WIB Brentford vs Newcastle United | English Premier League | Server 2 | FAWA | Gvision TV
@@ -307,6 +307,31 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | SKY CRICKET - AQ | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2600/image" group-title="Live Event: CFY",21:30 WIB FC Augsburg vs SC Paderborn 07 | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=26995032dc518c9534a44c8971aec678:2015bd5aed76031873527604723f1539
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fz0ggr31fm/out/v1/8d8a55a7719d457ea593bc8367e19195/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2681/image" group-title="Live Event: CFY",21:30 WIB Bayer 04 Leverkusen vs Eintracht Frankfurt | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=24f600f83db2e7d3d13bc2bfb15e6237:4c0489113fa0725b56482a83c600e9c5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0faazbynrr/out/v1/2eab3d82ee7345a4bddc8bd84e938c03/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2681/image" group-title="Live Event: CFY",21:30 WIB Bayer 04 Leverkusen vs Eintracht Frankfurt | Football | SKY SPORT DE - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2598/image" group-title="Live Event: CFY",21:30 WIB SV 07 Elversberg vs Hamburger SV | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e4a6348a983c911d7184f1e71316e60:2c73e50407f40d7e609bf6b55c9b7d74
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wxjeam5dbi/out/v1/bab059d1fd5e453bb8e2ba840df64c1b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2556/image" group-title="Live Event: CFY",21:30 WIB 1. FSV Mainz 05 vs 1. FC Koln | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/50/image" group-title="Live Event: CFY",19:30 WIB Brentford vs Newcastle United | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558664_gqzm.m3u8?auth_key=1797687018-0-0-cd2d9ac1b0cca84a4a4e1164120dbe23&token=86d59a73586a6957&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2793/image" group-title="Live Event: CFY",21:00 WIB Sassuolo vs Parma | Football | PARAMOUNT+ - AQ | Gvision TV
@@ -564,8 +589,6 @@ http://193.47.62.59/hls/OGGG.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.59/hls/LEEEQQQAAAQQ.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/60f1c7788be3148a370dbf59f914abfe.png!w80" group-title="Live Event: ColaTV",19:30 WIB Brentford vs Newcastle United | ColaTV | Gvision TV
-https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d20ed1da4f299cc3ef0e1e9eb06eced1.png!w80" group-title="Live Event: ColaTV",20:00 WIB Sevilla FC vs CLB Racing Santander | ColaTV | Gvision TV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/616bf242a532f72e970648f2ead423cf.png!w80" group-title="Live Event: ColaTV",21:00 WIB U.S. Sassuolo Calcio vs CLB Parma | ColaTV | Gvision TV
@@ -578,18 +601,18 @@ https://live05.wecile.app/live/16226575.m3u8
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/20f905fb0975e88482cf157ad9da4874.png!w80" group-title="Live Event: ColaTV",21:30 WIB CLB Elversberg vs Hamburger SV | ColaTV | Gvision TV
 https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2acb7fc9250a5b52c5e6248039d25d2e.png!w80" group-title="Live Event: ColaTV",19:30 WIB Birmingham City vs West Ham United | ColaTV | Gvision TV
-https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f0d939fe86baa9686d9f9f1aa34bc191.png!w80" group-title="Live Event: ColaTV",20:00 WIB Basaksehir vs Erzurum BB | ColaTV | Gvision TV
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/240b30d333c97d293752ab7afd77ccd6.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Bournemouth vs Coventry | ColaTV | Gvision TV
 https://live05.wecile.app/live/78905744.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1d7680c902207ad6cc3a40bc5125bdf5.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Leeds United vs Fulham | ColaTV | Gvision TV
-https://live05.wecile.app/live/14830711.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c4a6528a2ee147b99c9885ef24385a4e.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Manchester City vs Hull City | ColaTV | Gvision TV
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/86e6dba4cdc98b1dda1d25ea7d9eebfe.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Norwich City vs Wolves | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Southampton vs Blackburn Rovers | ColaTV | Gvision TV
 https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1d7680c902207ad6cc3a40bc5125bdf5.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Leeds United vs Fulham | ColaTV | Gvision TV
+https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
