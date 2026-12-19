@@ -655,7 +655,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -663,7 +663,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -671,7 +679,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -679,7 +695,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [HD] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -687,7 +711,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -695,7 +727,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] [HD] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -703,7 +743,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -711,7 +759,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -719,7 +775,15 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | 20-12-2026 00:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 1 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 1 | 20-12-2026 00:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -727,6 +791,14 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 2 | 20-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | RB Leipzig vs Borussia Dortmund [Deutsch] | Video 2 | 20-12-2026 00:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7b7b49619c41468b987ab1c06eb9d20:d64701f503e5df5f426d1492ab18d644
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/jjjbihmddg/out/v1/865072c6e39d46c588843fa828cfd232/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Florida Panthers vs Calgary Flames [HD] | 20-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Florida Panthers vs Calgary Flames [HD] | 20-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
