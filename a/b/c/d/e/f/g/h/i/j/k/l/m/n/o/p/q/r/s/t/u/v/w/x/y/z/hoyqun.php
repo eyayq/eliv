@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE morskaya_zvezdochka
-https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444098138026804093_hd/index.m3u8?expire=1798928343&sign=e7eba31dcdf6340cbe72fab32927380a
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE k2kk23k
+https://pull-hls-f16-sg01.tiktokcdn.com/game/stream-2138253672036171860_hd/index.m3u8?expire=1798928438&sign=152f25d05c8da6d50ecf1de676621a64
