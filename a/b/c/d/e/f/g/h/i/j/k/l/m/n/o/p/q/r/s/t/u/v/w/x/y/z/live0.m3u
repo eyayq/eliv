@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 14:33:42 WIB 19-12-2026
-# 🔄 Total Channels: 1003
+# ⏰ Latest Updated: 14:36:56 WIB 19-12-2026
+# 🔄 Total Channels: 997
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [14:33:42 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [14:36:56 WIB 19-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE EVENT",19:30 WIB Brentford vs Newcastle United | English Premier League | Server 2 | FAWA | Gvision TV
@@ -109,6 +109,31 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gz0ljcbmw/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2600/image" group-title="LIVE EVENT",21:30 WIB FC Augsburg vs SC Paderborn 07 | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=26995032dc518c9534a44c8971aec678:2015bd5aed76031873527604723f1539
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fz0ggr31fm/out/v1/8d8a55a7719d457ea593bc8367e19195/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2681/image" group-title="LIVE EVENT",21:30 WIB Bayer 04 Leverkusen vs Eintracht Frankfurt | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=24f600f83db2e7d3d13bc2bfb15e6237:4c0489113fa0725b56482a83c600e9c5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0faazbynrr/out/v1/2eab3d82ee7345a4bddc8bd84e938c03/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2681/image" group-title="LIVE EVENT",21:30 WIB Bayer 04 Leverkusen vs Eintracht Frankfurt | Football | SKY SPORT DE - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2598/image" group-title="LIVE EVENT",21:30 WIB SV 07 Elversberg vs Hamburger SV | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e4a6348a983c911d7184f1e71316e60:2c73e50407f40d7e609bf6b55c9b7d74
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wxjeam5dbi/out/v1/bab059d1fd5e453bb8e2ba840df64c1b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2556/image" group-title="LIVE EVENT",21:30 WIB 1. FSV Mainz 05 vs 1. FC Koln | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd
 #EXTINF:-1 tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg" group-title="LIVE EVENT",21:30 WIB Bayer Leverkusen vs Eintracht Frankfurt
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -591,28 +616,6 @@ http://193.47.62.59/hls/OGGG.m3u8
 http://193.47.62.59/hls/LEEEQQQAAAQQ.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d20ed1da4f299cc3ef0e1e9eb06eced1.png!w80" group-title="Live Event: ColaTV",20:00 WIB Sevilla FC vs CLB Racing Santander | ColaTV | Gvision TV
 https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/616bf242a532f72e970648f2ead423cf.png!w80" group-title="Live Event: ColaTV",21:00 WIB U.S. Sassuolo Calcio vs CLB Parma | ColaTV | Gvision TV
-https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/903089d338485f6c68fbc5da690a0628.png!w80" group-title="Live Event: ColaTV",21:30 WIB 1. FSV Mainz 05 vs 1. FC Koln | ColaTV | Gvision TV
-https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d3205f3ddca07dc01c822ea0de24a0e7.png!w80" group-title="Live Event: ColaTV",21:30 WIB Bayer 04 Leverkusen vs Eintracht Frankfurt | ColaTV | Gvision TV
-https://live05.wecile.app/live/16226575.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/db4411a3c4ce1d0f092f5b9d1df08664.png!w80" group-title="Live Event: ColaTV",21:30 WIB FC Augsburg vs Paderborn | ColaTV | Gvision TV
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/20f905fb0975e88482cf157ad9da4874.png!w80" group-title="Live Event: ColaTV",21:30 WIB CLB Elversberg vs Hamburger SV | ColaTV | Gvision TV
-https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f0d939fe86baa9686d9f9f1aa34bc191.png!w80" group-title="Live Event: ColaTV",20:00 WIB Basaksehir vs Erzurum BB | ColaTV | Gvision TV
-https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/240b30d333c97d293752ab7afd77ccd6.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Bournemouth vs Coventry | ColaTV | Gvision TV
-https://live05.wecile.app/live/78905744.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c4a6528a2ee147b99c9885ef24385a4e.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Manchester City vs Hull City | ColaTV | Gvision TV
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/86e6dba4cdc98b1dda1d25ea7d9eebfe.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Norwich City vs Wolves | ColaTV | Gvision TV
-https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Southampton vs Blackburn Rovers | ColaTV | Gvision TV
-https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1d7680c902207ad6cc3a40bc5125bdf5.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Leeds United vs Fulham | ColaTV | Gvision TV
-https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
