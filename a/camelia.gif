@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Deportivo Madryn vs Colon de Santa Fe - ARG Primera Nacional [FT] (3-2) 03:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/e360a21ac8b1197a7108e1c8129d707b.png" group-title="live camelia vip [tes]",Deportivo Madryn vs Colon de Santa Fe - ARG Primera Nacional [FT] (3-2) 03:30 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjomaKvM11mrixsy.m3u8?txSecret=0b7a9432474c67e04848d19da3989eff&txTime=6B270501&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="FC Arouca vs Casa Pia AC - Primeira Liga [FT] (1-1) 03:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/04de5924a46acce3fb629534c4e039be.png" group-title="live camelia vip [tes]",FC Arouca vs Casa Pia AC - Primeira Liga [FT] (1-1) 03:30 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweLB36YMivVGjov7.m3u8?txSecret=c382f0082b8c4f25e3ac9cef56666fe1&txTime=6B270501&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MweLB36YMivVGjov7.m3u8?txSecret=f8a5ca46810bccf7a38861724ee7b7de&txTime=6B270563&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Deportivo Madryn vs Colon de Santa Fe - ARG Primera Nacional [FT] (3-2) 03:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/e360a21ac8b1197a7108e1c8129d707b.png" group-title="live camelia vip [tes]",Deportivo Madryn vs Colon de Santa Fe - ARG Primera Nacional [FT] (3-2) 03:30 WIB 20-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjomaKvM11mrixsy.m3u8?txSecret=50450dd778a03683230f665237391740&txTime=6B270563&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
