@@ -135,7 +135,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [Español] [HD] | Video 1 | 19-12-2026 09:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [Español] [HD] | Video 1 | 19-12-2026 09:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [Español] [HD] | 19-12-2026 09:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [Español] [HD] | 19-12-2026 09:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,14 +143,6 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [Español] [HD] | Video 2 | 19-12-2026 09:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [Español] [HD] | Video 2 | 19-12-2026 09:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [HD] | 19-12-2026 09:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | MLS Final: Vancouver Whitecaps vs New England Revolution [HD] | 19-12-2026 09:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -247,14 +239,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x3mdbqwj7h/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bfeb645527a388251933c6b230d6b230:07c1f3fe82c8a96be96bfb1ef8ca0976
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x3mdbqwj7h/out/v1/073d0701fc014bd8837cdf2c6ec42f23/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Wellington Phoenix vs Auckland FC | 19-12-2026 11:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Wellington Phoenix vs Auckland FC | 19-12-2026 11:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Wellington Phoenix vs Auckland FC [HD] | 19-12-2026 11:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Wellington Phoenix vs Auckland FC [HD] | 19-12-2026 11:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
