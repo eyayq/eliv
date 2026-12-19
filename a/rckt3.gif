@@ -3,6 +3,14 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308499-6&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",tvg-name="UCSB vs Weber State vs UCSB",Basketball - UCSB vs Weber State vs UCSB [09:00 19/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2305200-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/c1eac283713d1020964c6efbafc25b84.png!w80",tvg-name="Montana vs Pepperdine University vs Montana",Basketball - Montana vs Pepperdine University vs Montana [09:00 19/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2305201-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/636b2e39905ddea2f52395dc65235356.png!w80",tvg-name="Portland State Women vs Seattle Women vs Portland State Women",Basketball - Portland State Women vs Seattle Women vs Portland State Women [09:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -47,22 +55,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912009&ch=8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308248-3&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/9f03151bf3dc96d084033426923378ec.png",tvg-name="USA MLS: Vancouver Whitecaps vs New England Revolution",Football - USA MLS: Vancouver Whitecaps vs New England Revolution [09:00 19/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912041&ch=6
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/9f03151bf3dc96d084033426923378ec.png",tvg-name="USA MLS: Vancouver Whitecaps vs New England Revolution",Football - USA MLS: Vancouver Whitecaps vs New England Revolution [09:00 19/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912041&ch=7
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/9f03151bf3dc96d084033426923378ec.png",tvg-name="USA MLS: Vancouver Whitecaps vs New England Revolution",Football - USA MLS: Vancouver Whitecaps vs New England Revolution [09:00 19/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-9912041&ch=8
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/9f03151bf3dc96d084033426923378ec.png",tvg-name="USA MLS: Vancouver Whitecaps vs New England Revolution",Football - USA MLS: Vancouver Whitecaps vs New England Revolution [09:00 19/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912041&ch=9
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",tvg-name="St. Mary's College (CA) vs Iona vs St. Mary's College (CA)",Basketball - St. Mary's College (CA) vs Iona vs St. Mary's College (CA) [10:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -86,19 +78,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4532616-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/34bc27d975fc76a551068ab92525ba20.png",tvg-name="AUS D1: Wellington Phoenix vs Auckland FC",Football - AUS D1: Wellington Phoenix vs Auckland FC [11:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-622240&ch=6
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912141&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/34bc27d975fc76a551068ab92525ba20.png",tvg-name="AUS D1: Wellington Phoenix vs Auckland FC",Football - AUS D1: Wellington Phoenix vs Auckland FC [11:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-622240&ch=7
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912141&ch=7
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/34bc27d975fc76a551068ab92525ba20.png",tvg-name="AUS D1: Wellington Phoenix vs Auckland FC",Football - AUS D1: Wellington Phoenix vs Auckland FC [11:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-622240&ch=8
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/f0e5fff088b29c1f2cbfe0d2410cf53c.png",tvg-name="JPN D1: Kyoto Sanga vs Fagiano Okayama",Football - JPN D1: Kyoto Sanga vs Fagiano Okayama [11:00 19/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-991140&ch=3
+https://exsample.d-n-s.name/proxy.php?id=soco-9912141&ch=8
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/f0e5fff088b29c1f2cbfe0d2410cf53c.png",tvg-name="JPN D1: Kyoto Sanga vs Fagiano Okayama",Football - JPN D1: Kyoto Sanga vs Fagiano Okayama [11:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -106,7 +94,11 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-991140&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/f0e5fff088b29c1f2cbfe0d2410cf53c.png",tvg-name="JPN D1: Kyoto Sanga vs Fagiano Okayama",Football - JPN D1: Kyoto Sanga vs Fagiano Okayama [11:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-991140&ch=5
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-991140&ch=5
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/f0e5fff088b29c1f2cbfe0d2410cf53c.png",tvg-name="JPN D1: Kyoto Sanga vs Fagiano Okayama",Football - JPN D1: Kyoto Sanga vs Fagiano Okayama [11:00 19/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-991140&ch=6
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261215/d6f30a58641e6716d44b0b20f57bbde5.png",tvg-name="JPN D1: JEF United Ichihara Chiba vs Cerezo Osaka",Football - JPN D1: JEF United Ichihara Chiba vs Cerezo Osaka [11:00 19/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
