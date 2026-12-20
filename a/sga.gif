@@ -767,7 +767,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jgpmchud1x/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller [Español] [HD] | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller [Español] [HD] | 21-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller [Español] [HD] | Video 1 | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller [Español] [HD] | Video 1 | 21-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -775,7 +775,15 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller | 21-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller [Español] [HD] | Video 2 | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller [Español] [HD] | Video 2 | 21-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=96618e4a6be297c3b5bbcdeec366eca8:530cef5663b61a6c106ce5b45dfe95c8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jgpmchud1x/out/v1/c3c9d258905845a9b2cf5d432cb13b3a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller | Video 1 | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller | Video 1 | 21-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -783,7 +791,15 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller [Español] | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller [Español] | 21-12-2026 03:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller | Video 2 | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller | Video 2 | 21-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=96618e4a6be297c3b5bbcdeec366eca8:530cef5663b61a6c106ce5b45dfe95c8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jgpmchud1x/out/v1/c3c9d258905845a9b2cf5d432cb13b3a/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller [Español] | Video 1 | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller [Español] | Video 1 | 21-12-2026 03:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -791,6 +807,14 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Lens vs Reipertswiller [Español] | Video 2 | 21-12-2026 03:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Lens vs Reipertswiller [Español] | Video 2 | 21-12-2026 03:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=96618e4a6be297c3b5bbcdeec366eca8:530cef5663b61a6c106ce5b45dfe95c8
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jgpmchud1x/out/v1/c3c9d258905845a9b2cf5d432cb13b3a/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska [HD] | 21-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska [HD] | 21-12-2026 04:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -863,91 +887,99 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rtjcojuiot/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e97a8b3638c26cb54e790ee786a90371:358e65e207adfcc5c6c2affb43df9b45
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rtjcojuiot/out/v1/af8cf69494ea4986a864dd35a8824baa/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Las Vegas Raiders vs Denver Broncos [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Las Vegas Raiders vs Denver Broncos | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Rams vs Dallas Cowboys [HD] | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | UPCOMING | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Los Angeles Rams vs Dallas Cowboys | 21-12-2026 04:25 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
