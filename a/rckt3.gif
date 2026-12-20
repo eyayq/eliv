@@ -99,18 +99,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309088-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309768-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/1cab7a0673c377a1c7660478a7200ea6.png",tvg-name="GER D2: Hannover 96 vs 1. FC Kaiserslautern",Football - GER D2: Hannover 96 vs 1. FC Kaiserslautern [19:30 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-620084&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/1cab7a0673c377a1c7660478a7200ea6.png",tvg-name="GER D2: Hannover 96 vs 1. FC Kaiserslautern",Football - GER D2: Hannover 96 vs 1. FC Kaiserslautern [19:30 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-620084&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/1cab7a0673c377a1c7660478a7200ea6.png",tvg-name="GER D2: Hannover 96 vs 1. FC Kaiserslautern",Football - GER D2: Hannover 96 vs 1. FC Kaiserslautern [19:30 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-620084&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/c746b8fb22d3d1958d80abf5544f41f4.png",tvg-name="GER D2: SV Darmstadt 98 vs SpVgg Greuther Fürth",Football - GER D2: SV Darmstadt 98 vs SpVgg Greuther Fürth [19:30 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -123,6 +111,18 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-406865&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=soco-406865&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/1cab7a0673c377a1c7660478a7200ea6.png",tvg-name="GER D2: Hannover 96 vs 1. FC Kaiserslautern",Football - GER D2: Hannover 96 vs 1. FC Kaiserslautern [19:30 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-620084&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/1cab7a0673c377a1c7660478a7200ea6.png",tvg-name="GER D2: Hannover 96 vs 1. FC Kaiserslautern",Football - GER D2: Hannover 96 vs 1. FC Kaiserslautern [19:30 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-620084&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261216/1cab7a0673c377a1c7660478a7200ea6.png",tvg-name="GER D2: Hannover 96 vs 1. FC Kaiserslautern",Football - GER D2: Hannover 96 vs 1. FC Kaiserslautern [19:30 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-620084&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/65ee743f20fa7db286fdeda4d33c6980.png!w80",tvg-name="Heidenheimer vs Braunschweig",Football - Heidenheimer vs Braunschweig [19:30 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
