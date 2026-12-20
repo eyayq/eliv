@@ -103,22 +103,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7zhgzm6df/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cef3cbe910c01d3326646b6226da92f0:51e4443c79c178ec892cbbedb21bd23b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5p6gao9byf/out/v1/ea5e5b868c2743f282ec3fa694ab47fc/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | West Ham United W vs Birmingham City W [HD] | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | West Ham United W vs Birmingham City W [HD] | 20-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=cef3cbe910c01d3326646b6226da92f0:51e4443c79c178ec892cbbedb21bd23b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5p6gao9byf/out/v1/ea5e5b868c2743f282ec3fa694ab47fc/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | West Ham United W vs Birmingham City W | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | West Ham United W vs Birmingham City W | 20-12-2026 21:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=cef3cbe910c01d3326646b6226da92f0:51e4443c79c178ec892cbbedb21bd23b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5p6gao9byf/out/v1/ea5e5b868c2743f282ec3fa694ab47fc/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [HD] | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [HD] | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -189,8 +173,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Español] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Español] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -205,8 +189,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Deutsch] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Deutsch] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -221,8 +205,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Italiano] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Italiano] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -237,8 +221,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Português] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Português] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -253,8 +237,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -269,8 +253,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -285,8 +269,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Español] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Español] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -301,8 +285,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Deutsch] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Deutsch] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -317,8 +301,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Italiano] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Italiano] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -333,8 +317,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Português] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Brighton & Hove Albion vs Ipswich Town [Português] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -349,8 +333,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vhv4amhg5r/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Nottingham Forest vs Everton [HD] | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Nottingham Forest vs Everton [HD] | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -485,8 +469,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -501,8 +485,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -517,8 +501,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [Deutsch] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [Deutsch] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -533,8 +517,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [Français] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [Français] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -549,8 +533,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [Italiano] [HD] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [Italiano] [HD] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -565,8 +549,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -581,8 +565,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -597,8 +581,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [Deutsch] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [Deutsch] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -613,8 +597,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [Français] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [Français] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -629,8 +613,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Sunderland vs Crystal Palace [Italiano] | Video 1 | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Sunderland vs Crystal Palace [Italiano] | Video 1 | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -645,8 +629,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/thissjbc8g/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Torino vs Cagliari [HD] | 20-12-2026 21:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Torino vs Cagliari [HD] | 20-12-2026 21:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -935,59 +919,59 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [HD] | 20-12-2026 22:45 WIB
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [HD] | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] [HD] | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Dutch] [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Dutch] [HD] | 20-12-2026 22:45 WIB
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Dutch] [HD] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Dutch] [HD] | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam | 20-12-2026 22:45 WIB
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] | 20-12-2026 22:45 WIB
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Deutsch] | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Dutch] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Go Ahead Eagles vs Ajax Amsterdam [Dutch] | 20-12-2026 22:45 WIB
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Dutch] | 20-12-2026 22:45 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Go Ahead Eagles vs Ajax Amsterdam [Dutch] | 20-12-2026 22:45 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
