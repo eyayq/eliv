@@ -71,10 +71,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306617-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308492-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Salt Lake W vs Austin W vs Salt Lake W",Volleyball - Salt Lake W vs Austin W vs Salt Lake W [09:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307169-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/25ce5d2d3f23211f8c2189af81abaea9.png",tvg-name="Denver Nuggets vs LA Lakers",Basketball - Denver Nuggets vs LA Lakers [09:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -119,3 +115,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912091&ch=9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308994-3&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Salt Lake W vs Austin W vs Salt Lake W",Volleyball - Salt Lake W vs Austin W vs Salt Lake W [09:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307169-13&ch=0
