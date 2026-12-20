@@ -309,10 +309,15 @@ http://193.47.62.50/hls/VYYYAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/VYYYAAAAQQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="GA Eagles vs Ajax",GA Eagles vs Ajax - 01/12/2026 22:45
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="GA Eagles vs Ajax --- CH 1",GA Eagles vs Ajax --- CH 1 - 01/12/2026 22:45
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/VYYYAAAAQQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="GA Eagles vs Ajax --- CH 2",GA Eagles vs Ajax --- CH 2 - 01/12/2026 22:45
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4552294_gqzm.m3u8?auth_key=1797784505-0-0-8e5702f09269df1afc40689c4b76b387&token=dbcdcc1a82ca56d0&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Wiliete vs Nouadhibou",Wiliete vs Nouadhibou - 01/12/2026 23:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
