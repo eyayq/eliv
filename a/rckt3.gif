@@ -11,6 +11,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308979-6&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307793-9&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament",Tennis - 2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament [09:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308994-3&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/5d0ccbef32e1f413752a6a8ac482f2df.png!w80",tvg-name="Sydney Blue Sox vs Adelaide Giants vs Sydney Blue Sox",Baseball - Sydney Blue Sox vs Adelaide Giants vs Sydney Blue Sox [09:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306759-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/25ce5d2d3f23211f8c2189af81abaea9.png",tvg-name="Denver Nuggets vs LA Lakers",Basketball - Denver Nuggets vs LA Lakers [09:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -27,14 +35,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=6857202889275199296&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=6857202889275199296&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament",Tennis - 2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament [09:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308994-3&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/5d0ccbef32e1f413752a6a8ac482f2df.png!w80",tvg-name="Sydney Blue Sox vs Adelaide Giants vs Sydney Blue Sox",Baseball - Sydney Blue Sox vs Adelaide Giants vs Sydney Blue Sox [09:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306759-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/c6bf2c7bfc6b4ef4b8d69075db949976.png!w80",tvg-name="Kawasaki Frontale U21 vs Vissel Kobe U21 vs Kawasaki Frontale U21",Football - Kawasaki Frontale U21 vs Vissel Kobe U21 vs Kawasaki Frontale U21 [10:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -51,22 +51,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306917-11&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306626-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.php?id=soco-9912115&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/09d6732e74cc8f4ece8cfac78a4ef777.png!w80",tvg-name="Okinawa SV vs Criacao Shinjuku vs Okinawa SV",Football - Okinawa SV vs Criacao Shinjuku vs Okinawa SV [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -83,31 +67,31 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483429-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306761-4&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/2JDmp9lC-EPYuAxOf.png",tvg-name="Black Rams vs Kobe Steel vs Black Rams",Rugby - Black Rams vs Kobe Steel vs Black Rams [11:00 20/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307808-8&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/n9pXdO7k-nuKJ7qCF.png",tvg-name="Shizuoka Blue Revs vs Mitsubishi Dynaboars vs Shizuoka Blue Revs",Rugby - Shizuoka Blue Revs vs Mitsubishi Dynaboars vs Shizuoka Blue Revs [11:00 20/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307809-8&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Shinshu Matsumoto Tridents vs Osaka Sakai vs Shinshu Matsumoto Tridents",Volleyball - Shinshu Matsumoto Tridents vs Osaka Sakai vs Shinshu Matsumoto Tridents [11:05 20/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307170-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e7a688ab4e81f68dd01955c15cde57f4.png!w80",tvg-name="Voreas Hokkaido vs Hokkaido Yellow Stars vs Voreas Hokkaido",Volleyball - Voreas Hokkaido vs Hokkaido Yellow Stars vs Voreas Hokkaido [11:05 20/12/26]
+https://exsample.d-n-s.name/proxy.php?id=soco-9912115&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307171-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/36c10a4e1bc7d9a17ab47df2d74661a5.png!w80",tvg-name="Denso Airybees Women vs Kurobe Aqua Fairies Women vs Denso Airybees Women",Volleyball - Denso Airybees Women vs Kurobe Aqua Fairies Women vs Denso Airybees Women [11:05 20/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",tvg-name="Anyang KGC vs Incheon",Basketball - Anyang KGC vs Incheon [12:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307172-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/30a8757bc201fed57fcb779c30bb14db.png!w80",tvg-name="Hisamitsu Springs Women vs Ageo Women vs Hisamitsu Springs Women",Volleyball - Hisamitsu Springs Women vs Ageo Women vs Hisamitsu Springs Women [11:05 20/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-anyang-kgc-vs-incheon-luc-1200-ngay-20-12-2026-edq0esdr4j4aekx&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",tvg-name="Anyang KGC vs Incheon",Basketball - Anyang KGC vs Incheon [12:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307173-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80",tvg-name="Toray Arrows Women vs PFU Blue Cats Women vs Toray Arrows Women",Volleyball - Toray Arrows Women vs PFU Blue Cats Women vs Toray Arrows Women [11:05 20/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-anyang-kgc-vs-incheon-luc-1200-ngay-20-12-2026-edq0esdr4j4aekx&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",tvg-name="Anyang KGC vs Incheon",Basketball - Anyang KGC vs Incheon [12:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307174-13&ch=0
+https://exsample.d-n-s.name/proxy.php?id=cola-anyang-kgc-vs-incheon-luc-1200-ngay-20-12-2026-edq0esdr4j4aekx&ch=2
