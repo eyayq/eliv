@@ -214,6 +214,21 @@ http://193.47.62.50/hls/YFFFA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/YFFF.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Sunderland vs Crystal Palace --- CH 2",Sunderland vs Crystal Palace --- CH 2 - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558685_gqzm.m3u8?auth_key=1797778681-0-0-3cc2f29bfe26b9dbb8c9a357f06168f0&token=7e0c796360b096ee&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Nottingham Forest vs Everton --- CH 2",Nottingham Forest vs Everton --- CH 2 - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558825_gqzm.m3u8?auth_key=1797778682-0-0-29c1266eca448241f2f09bf67ff2f975&token=6c2e17aa4f7f08cf&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Brighton vs Ipswich Town --- CH 2",Brighton vs Ipswich Town --- CH 2 - 01/12/2026 21:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558672_gqzm.m3u8?auth_key=1797778684-0-0-66c80a3b0e3ddb7f13b8553bfcc4d8b7&token=aeb7d6541611696c&device=4&platform=rrty
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Venezia vs Monza --- CH 1",Venezia vs Monza --- CH 1 - 01/12/2026 21:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
