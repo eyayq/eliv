@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 17:34:48 WIB 20-12-2026
-# 🔄 Total Channels: 976
+# ⏰ Latest Updated: 17:38:08 WIB 20-12-2026
+# 🔄 Total Channels: 988
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:34:48 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:38:08 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="LIVE EVENT",22:15 WIB Celta de Vigo vs Atletico Madrid
@@ -84,6 +84,30 @@ http://193.47.62.50/hls/L777AAAAQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/L777AAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="LIVE EVENT",00:30 WIB Deportivo Alaves vs Elche | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=87421dac5e17c4701bcf60296fff3f11:2c8899a5846205797283c1522bf1756f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wzxdquqw8q/out/v1/0fdf9c41f5954580a21d7d76aca1a47b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="LIVE EVENT",00:30 WIB Deportivo Alaves vs Elche | Football | PREMIER SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="LIVE EVENT",00:30 WIB Deportivo Alaves vs Elche | Football | beIN ENGLISH - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="LIVE EVENT",00:30 WIB Deportivo Alaves vs Elche | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565673_gqzm.m3u8?auth_key=1797790705-0-0-b6baf77e52192d80a86bbceab0ba6b3e&token=7a44014b31c9035d&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2859/image" group-title="LIVE EVENT",00:30 WIB Getafe vs Levante UD | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=015dac71f3817e7e445071faad038960:5184ddbfc739729fdba05f0021d17aef
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ttgmdqzif/out/v1/417e6ea294ad4fcd906456f0eb95d298/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2859/image" group-title="LIVE EVENT",00:30 WIB Getafe vs Levante UD | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565678_gqzm.m3u8?auth_key=1797790705-0-0-f033f544588ac95906bd349a24761f5d&token=23185a50d812b4e3&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="LIVE EVENT",00:30 WIB Deportivo Alaves vs Elche
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -237,6 +261,30 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2713/image" group-title="Live Event: CFY",00:00 WIB Genoa vs Udinese | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549223_gqzm.m3u8?auth_key=1797788841-0-0-87622036bf0fc5ed6e65f6814aabf468&token=473ee709292b0ad5&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="Live Event: CFY",00:30 WIB Deportivo Alaves vs Elche | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=87421dac5e17c4701bcf60296fff3f11:2c8899a5846205797283c1522bf1756f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wzxdquqw8q/out/v1/0fdf9c41f5954580a21d7d76aca1a47b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="Live Event: CFY",00:30 WIB Deportivo Alaves vs Elche | Football | PREMIER SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="Live Event: CFY",00:30 WIB Deportivo Alaves vs Elche | Football | beIN ENGLISH - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2885/image" group-title="Live Event: CFY",00:30 WIB Deportivo Alaves vs Elche | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565673_gqzm.m3u8?auth_key=1797790705-0-0-b6baf77e52192d80a86bbceab0ba6b3e&token=7a44014b31c9035d&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2859/image" group-title="Live Event: CFY",00:30 WIB Getafe vs Levante UD | Football | DAZN SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=015dac71f3817e7e445071faad038960:5184ddbfc739729fdba05f0021d17aef
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ttgmdqzif/out/v1/417e6ea294ad4fcd906456f0eb95d298/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2859/image" group-title="Live Event: CFY",00:30 WIB Getafe vs Levante UD | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565678_gqzm.m3u8?auth_key=1797790705-0-0-f033f544588ac95906bd349a24761f5d&token=23185a50d812b4e3&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/23400/image" group-title="Live Event: CFY",23:00 WIB Al-Nassr vs Al-Kholood | Football | FOX DEPORTES - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -271,7 +319,7 @@ http://193.47.62.50/hls/L777AAAAQQQQA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Live Event: Fawa",00:30 WIB Royale Union SG vs Club Brugge | Belgium Pro League | Server 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4558969_gqzm.m3u8?auth_key=1797791197-0-0-3d4db8d9c6cf20299e6e019ba51f64d5&token=425b121c54bbace8&device=4&platform=rrty
+https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWFnSZZQwi62.m3u8?auth_key=1798133537-0-0-19dccce1d1f5aed7bd426b984f909203
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/507081100246519808/ZWpIsC8C_400x400.png" group-title="Live Event: Fawa",00:30 WIB Aris vs AEK Athens | Greece Super League | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -279,7 +327,7 @@ http://193.47.62.50/hls/L777AAAAQQQX.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/507081100246519808/ZWpIsC8C_400x400.png" group-title="Live Event: Fawa",00:30 WIB Aris vs AEK Athens | Greece Super League | Server 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4590659_gqzm.m3u8?auth_key=1797791075-0-0-a4fd41c3bab824e6a8fabcb45de31ff0&token=7effa23ffa9ebe5d&device=4&platform=rrty
+https://pullal-ibo.njyg56.com/live/sd-6MwarNPkFS4U5Lrhze.m3u8?auth_key=1798133537-0-0-631cf9b157bda35d2d46ed30d2f7c846
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Live Event: Fawa",00:30 WIB Getafe vs Levante | Spanish La Liga | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -311,7 +359,7 @@ http://193.47.62.50/hls/L777AAAAQQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Live Event: Fawa",00:00 WIB AEL Limassol vs APOEL | Cyprus League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.50/hls/L777AAA.m3u8
+http://193.47.62.50/hls/L777AAAX.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Live Event: Fawa",00:00 WIB Genoa vs Udinese | Italy Serie A | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
