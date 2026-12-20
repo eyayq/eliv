@@ -7,7 +7,7 @@
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Fiorentina vs Bologna [HD] | 20-12-2026 18:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Fiorentina vs Bologna [HD] | 20-12-2026 18:30 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Fiorentina vs Bologna [HD] | Video 1 | 20-12-2026 18:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Fiorentina vs Bologna [HD] | Video 1 | 20-12-2026 18:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -15,6 +15,14 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Fiorentina vs Bologna [HD] | Video 2 | 20-12-2026 18:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Fiorentina vs Bologna [HD] | Video 2 | 20-12-2026 18:30 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Fiorentina vs Bologna [Italiano] [HD] | 20-12-2026 18:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Fiorentina vs Bologna [Italiano] [HD] | 20-12-2026 18:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
@@ -191,147 +199,147 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Chicago Blackhawks vs Ottawa Senators [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Chicago Blackhawks vs Ottawa Senators | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF [Español] [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF [Español] [HD] | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF [Español] [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF [Español] [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | UPCOMING | Rayo Vallecano vs Malaga CF [Español] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | UPCOMING | Rayo Vallecano vs Malaga CF [Español] | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Rayo Vallecano vs Malaga CF [Español] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Rayo Vallecano vs Malaga CF [Español] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Home Nations Series Scottish Open [Español] [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Home Nations Series Scottish Open [Español] [HD] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [Español] [HD] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [Español] [HD] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Home Nations Series Scottish Open | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Home Nations Series Scottish Open | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="others" tvg-name="Dash | UPCOMING | Snooker Home Nations Series Scottish Open [Español] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | UPCOMING | Snooker Home Nations Series Scottish Open [Español] | 20-12-2026 20:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+#EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [Español] | 20-12-2026 20:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [Español] | 20-12-2026 20:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
