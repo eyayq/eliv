@@ -239,22 +239,6 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vildtmto9c/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f82539514ff4da3474b4d7a4a1d7fad1:0b66d9391aadbd9b5d223ee4fd507ede
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1/c8a0316fab7d40aab625e207cfd325ad/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | Video 1 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | Video 1 | 21-12-2026 01:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f82539514ff4da3474b4d7a4a1d7fad1:0b66d9391aadbd9b5d223ee4fd507ede
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1/c8a0316fab7d40aab625e207cfd325ad/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | Video 2 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | Video 2 | 21-12-2026 01:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -279,7 +263,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f82539514ff4da3474b4d7a4a1d7fad1:0b66d9391aadbd9b5d223ee4fd507ede
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1/c8a0316fab7d40aab625e207cfd325ad/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 1 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 1 | 21-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins [HD] | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -287,15 +271,7 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f82539514ff4da3474b4d7a4a1d7fad1:0b66d9391aadbd9b5d223ee4fd507ede
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1/c8a0316fab7d40aab625e207cfd325ad/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 2 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 2 | 21-12-2026 01:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 1 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 1 | 21-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -303,14 +279,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f82539514ff4da3474b4d7a4a1d7fad1:0b66d9391aadbd9b5d223ee4fd507ede
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1/c8a0316fab7d40aab625e207cfd325ad/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 2 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins | Video 2 | 21-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Green Bay Packers vs Miami Dolphins | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Green Bay Packers vs Miami Dolphins | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f82539514ff4da3474b4d7a4a1d7fad1:0b66d9391aadbd9b5d223ee4fd507ede
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/z11awrg7sg/out/v1/c8a0316fab7d40aab625e207cfd325ad/cenc.mpd
 #EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Houston Texans vs Jacksonville Jaguars [HD] | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Houston Texans vs Jacksonville Jaguars [HD] | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -655,7 +631,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ahhop66npg/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -663,15 +639,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [HD] | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [HD] | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [HD] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [HD] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -679,15 +647,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [HD] | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [HD] | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -695,15 +655,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] [HD] | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] [HD] | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] [HD] | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] [HD] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] [HD] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -711,15 +663,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] [HD] | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] [HD] | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -727,15 +671,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -743,15 +679,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Deutsch] | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] | Video 1 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] | Video 1 | 21-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -759,14 +687,6 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] | Video 2 | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | PSV Eindhoven vs PEC Zwolle [Dutch] | Video 2 | 21-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 #EXTINF:-1 tvg-id="others" tvg-name="Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 21-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/other-sports.webp" group-title="Others [vip tes]",Dash | LIVE | Snooker Home Nations Series Scottish Open [HD] | 21-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
