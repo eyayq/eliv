@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 11:33:00 WIB 20-12-2026
-# 🔄 Total Channels: 917
+# ⏰ Latest Updated: 11:34:39 WIB 20-12-2026
+# 🔄 Total Channels: 916
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:33:00 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:34:39 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="LIVE EVENT",15:30 WIB FC Bhayangkara vs Borneo | Indonesia Liga 1 | FAWA | Gvision TV
@@ -92,20 +92,21 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | EUROSPORT HD | Gvision TV
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Hobart Hurricanes | Cricket | WILLOW - AQ | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2693/image" group-title="Live Event: CFY",18:30 WIB Fiorentina vs Bologna | Football | DAZN SPORTS - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Hobart Hurricanes | Cricket | WILLOW - ALT | Gvision TV
+#KODIPROP:inputstream.adaptive.license_key=fb54afce2687321a0cffce117f6875aa:0339cf127f1c641e8e443ce8a6166bc9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2693/image" group-title="Live Event: CFY",18:30 WIB Fiorentina vs Bologna | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Hobart Hurricanes | Cricket | TEN SPORTS HD | Gvision TV
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Hobart Hurricanes | Cricket | PTV SPORTS HD | Gvision TV
-https://live.msnetworks.net/ptv-sports/master.m3u8
+#KODIPROP:inputstream.adaptive.license_key=b6a51c0eb8d232c389e0d0203a6e824e:160845f30a0ec9a22783af4c29a23bd5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hu9gzlqs5c/out/v1/538f800302b74e4ba240eeddfde37b02/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2693/image" group-title="Live Event: CFY",18:30 WIB Fiorentina vs Bologna | Football | DAZN ITALIA - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=757f057521f8d57618901e9a0fc6b690:be84795f84f644fea42b8e73129c73b2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1/486fac5f44c540d0abe26d71687186e4/cenc.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Live Event: Fawa",18:30 WIB Fiorentina vs Bologna | Italy Serie A | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
