@@ -11,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308979-6&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307793-9&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament",Tennis - 2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament [09:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308994-3&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/25ce5d2d3f23211f8c2189af81abaea9.png",tvg-name="Denver Nuggets vs LA Lakers",Basketball - Denver Nuggets vs LA Lakers [09:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -27,10 +31,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=6857202889275199296&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=6857202889275199296&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament",Tennis - 2026 National Outstanding Racket Tennis Tournament vs Final vs 2026 National Outstanding Racket Tennis Tournament [09:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308994-3&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/5d0ccbef32e1f413752a6a8ac482f2df.png!w80",tvg-name="Sydney Blue Sox vs Adelaide Giants vs Sydney Blue Sox",Baseball - Sydney Blue Sox vs Adelaide Giants vs Sydney Blue Sox [09:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -51,6 +51,18 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306917-11&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306626-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/09d6732e74cc8f4ece8cfac78a4ef777.png!w80",tvg-name="Okinawa SV vs Criacao Shinjuku vs Okinawa SV",Football - Okinawa SV vs Criacao Shinjuku vs Okinawa SV [11:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483280-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/b49cc3f6e7e8cf4400978ffcd64698fe.jpg!w80",tvg-name="FC Tiamo Hirakata vs Reinmeer Aomori FC vs FC Tiamo Hirakata",Football - FC Tiamo Hirakata vs Reinmeer Aomori FC vs FC Tiamo Hirakata [11:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483333-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/c3193d175a6db6a5a47226ca5bb30719.png!w80",tvg-name="Minebea Mitsumi FC vs Briobecca Urayasu vs Minebea Mitsumi FC",Football - Minebea Mitsumi FC vs Briobecca Urayasu vs Minebea Mitsumi FC [11:00 20/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483429-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261218/6031d14ce4e317883d281ca88fc72566.png",tvg-name="NBL: Illawarra Hawks vs Melbourne United",Basketball - NBL: Illawarra Hawks vs Melbourne United [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -67,18 +79,6 @@ https://exsample.d-n-s.name/proxy.php?id=soco-9912115&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912115&ch=4
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/09d6732e74cc8f4ece8cfac78a4ef777.png!w80",tvg-name="Okinawa SV vs Criacao Shinjuku vs Okinawa SV",Football - Okinawa SV vs Criacao Shinjuku vs Okinawa SV [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483280-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/b49cc3f6e7e8cf4400978ffcd64698fe.jpg!w80",tvg-name="FC Tiamo Hirakata vs Reinmeer Aomori FC vs FC Tiamo Hirakata",Football - FC Tiamo Hirakata vs Reinmeer Aomori FC vs FC Tiamo Hirakata [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483333-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/c3193d175a6db6a5a47226ca5bb30719.png!w80",tvg-name="Minebea Mitsumi FC vs Briobecca Urayasu vs Minebea Mitsumi FC",Football - Minebea Mitsumi FC vs Briobecca Urayasu vs Minebea Mitsumi FC [11:00 20/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4483429-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/ea6392002ad65bbc805c272aaf026c7d.png!w80",tvg-name="Perth vs Brisbane Bandits vs Perth",Baseball - Perth vs Brisbane Bandits vs Perth [11:00 20/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
