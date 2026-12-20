@@ -93,8 +93,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Arsenal vs Manchester United [HD] | Video 1 | 20-12-2026 23:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | Arsenal vs Manchester United [HD] | Video 1 | 20-12-2026 23:30 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -839,7 +839,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/eaz9gz6kem/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bd48aeffcf7364d962cb3b294698c1a8:5f9e1a01c498ae3ecc2591df99aa4046
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zyib1qhpph/out/v1/55f4be44648a4715a2af5c8ac3fc748e/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs Cleveland Browns [HD] | Video 1 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs Cleveland Browns [HD] | Video 1 | 21-12-2026 01:00 WIB
+#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs Cleveland Browns [HD] | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs Cleveland Browns [HD] | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -847,14 +847,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zyib1qhpph/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bd48aeffcf7364d962cb3b294698c1a8:5f9e1a01c498ae3ecc2591df99aa4046
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zyib1qhpph/out/v1/55f4be44648a4715a2af5c8ac3fc748e/cenc.mpd
-#EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs Cleveland Browns [HD] | Video 2 | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs Cleveland Browns [HD] | Video 2 | 21-12-2026 01:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
 #EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | New York Giants vs Cleveland Browns [HD] | 21-12-2026 01:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | New York Giants vs Cleveland Browns [HD] | 21-12-2026 01:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
