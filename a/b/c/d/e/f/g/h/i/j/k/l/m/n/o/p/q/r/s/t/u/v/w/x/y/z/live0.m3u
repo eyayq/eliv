@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 15:51:40 WIB 20-12-2026
-# 🔄 Total Channels: 982
+# ⏰ Latest Updated: 15:55:01 WIB 20-12-2026
+# 🔄 Total Channels: 983
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:51:40 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:55:01 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="LIVE EVENT",20:00 WIB Rayo Vallecano vs Malaga
@@ -263,6 +263,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2979/image" group-title="Live Event: CFY",22:45 WIB Go Ahead Eagles vs AFC Ajax | Football | D SPORTS - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/pO8bXBML-480.jpg" group-title="Live Event: VollyBre",20:30 WIB SOLVED Al Ahly Cairo VS Foolad Sirjan Iranian - THIRD PLACE IN WORLD CLUBSVollyBre | Gvision TV
 https://hugh.cdn.rumble.cloud/live/fi1x0ov/live-hls/1zdo-rv9v/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/-qhYDVZxq4U/hq720.jpg" group-title="Live Event: VollyBre",21:00 WIB PINHEIROS X LONDRINA - WOMEN'S VOLEI SUPERLEAGUEVollyBre | Gvision TV
@@ -493,12 +498,12 @@ https://live05.wecile.app/live/78905744.m3u8
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80" group-title="Live Event: ColaTV",20:45 WIB Olympique Lyonnais vs CLB Nancy | ColaTV | Gvision TV
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83a982f8219a768e7cd29d1ac765b199.png!w80" group-title="Live Event: ColaTV",20:45 WIB Paris FC vs Sochaux | ColaTV | Gvision TV
-https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6508946c9a5fe22a8784b905b25e8c79.png!w80" group-title="Live Event: ColaTV",21:30 WIB SC Freiburg vs VfB Stuttgart | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png!w80" group-title="Live Event: ColaTV",21:30 WIB Rangers vs CLB Hearts | ColaTV | Gvision TV
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acc42732b97d91016e37952666003417.png!w80" group-title="Live Event: ColaTV",22:45 WIB Go Ahead Eagles vs Cau lac bo AFC Ajax | ColaTV | Gvision TV
+https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:00 WIB Al-Nassr vs Al Kholood | ColaTV | Gvision TV
 https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83ba0474d144e49f060789cfa904e226.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:00 WIB Besiktas JK vs Rizespor | ColaTV | Gvision TV
