@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 17:13:20 WIB 20-12-2026
-# 🔄 Total Channels: 969
+# ⏰ Latest Updated: 17:14:50 WIB 20-12-2026
+# 🔄 Total Channels: 972
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:13:20 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [17:14:50 WIB 20-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="LIVE EVENT",22:15 WIB Celta de Vigo vs Atletico Madrid
@@ -41,6 +41,18 @@ http://193.47.62.50/hls/L777AAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://pullal-ibo.njyg56.com/live/sd-6Mwe5jbEYDyAvgxhUa.m3u8?auth_key=1798131068-0-0-38124edee37f527cc349cb7aa6ed3c7b
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2713/image" group-title="LIVE EVENT",00:00 WIB Genoa vs Udinese | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=44807c3d2fe083c01b930f6c85657ddc:be15c8eef0bc85fbb507f9740755920c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2713/image" group-title="LIVE EVENT",00:00 WIB Genoa vs Udinese | Football | DAZN ITALIA - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/2713/image" group-title="LIVE EVENT",00:00 WIB Genoa vs Udinese | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549223_gqzm.m3u8?auth_key=1797788841-0-0-87622036bf0fc5ed6e65f6814aabf468&token=473ee709292b0ad5&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDteETwkjsHbZAkUTcWQ9xllXRdZXGjxf51ayFX3RCTA&s=10" group-title="LIVE EVENT",00:00 WIB Genoa vs Udinese
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
