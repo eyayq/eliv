@@ -234,7 +234,17 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4557666_gqzm.m3u8?auth_key=1797779429-0-
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/RPPPAAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Manchester Utd W vs Tottenham W",Manchester Utd W vs Tottenham W - 01/12/2026 21:30
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Freiburg vs Stuttgart --- CH 2",Freiburg vs Stuttgart --- CH 2 - 01/12/2026 21:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566294_gqzm.m3u8?auth_key=1797779553-0-0-8d7933e87b4082bd144786b198fb0d36&token=a177f36c86daa66d&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Manchester Utd W vs Tottenham W --- CH 1",Manchester Utd W vs Tottenham W --- CH 1 - 01/12/2026 21:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc
 http://193.47.62.50/hls/RPPPAAAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2120910559587532800/MRTwVYqD.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Manchester Utd W vs Tottenham W --- CH 2",Manchester Utd W vs Tottenham W --- CH 2 - 01/12/2026 21:30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4603759_gqzm.m3u8?auth_key=1797779553-0-0-10b5b3fbbaf8a0f91ca40fc13c60c0e0&token=c94ea0b7537c3ac1&device=4&platform=rrty
