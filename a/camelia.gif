@@ -1,36 +1,30 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Brighton & Hove Albion vs Ipswich Town - Premier League [FT] (4-0) 21:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="live camelia vip [tes]",Brighton & Hove Albion vs Ipswich Town - Premier League [FT] (4-0) 21:00 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551406_k82rekhgd4njrep.m3u8?txSecret=2ad9da31790fe65078895c054f9945eb&txTime=6B27FB94&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Sunderland vs Crystal Palace - Premier League [FT] (1-2) 21:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/9b111ad58ebc40b6bbcc47414b204d87.png" group-title="live camelia vip [tes]",Sunderland vs Crystal Palace - Premier League [FT] (1-2) 21:00 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568347_vjxm8gheo63pr6o.m3u8?txSecret=bb1ea13430b4b0becbcc5375e6fb02b5&txTime=6B27FB94&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Nottingham Forest vs Everton - Premier League [FT] (2-1) 21:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/8f05da8e406345e0a12aa11ea8ce6506.png" group-title="live camelia vip [tes]",Nottingham Forest vs Everton - Premier League [FT] (2-1) 21:00 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551407_l5ergph4j6dor8k.m3u8?txSecret=267868ffcbb2cac498dfd1396e386ba2&txTime=6B27FB94&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551407_l5ergph4j6dor8k.m3u8?txSecret=e815befa91f5d6e5a75a51847b1e809f&txTime=6B27FBF8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Sunderland vs Crystal Palace - Premier League [FT] (2-2) 21:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/9b111ad58ebc40b6bbcc47414b204d87.png" group-title="live camelia vip [tes]",Sunderland vs Crystal Palace - Premier League [FT] (2-2) 21:00 WIB 20-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12568347_vjxm8gheo63pr6o.m3u8?txSecret=82292ebcdee946590eb4fa473c68bb03&txTime=6B27FBF8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Rangers F.C. vs Heart of Midlothian F.C. - Scottish Premiership [FT] (4-0) 21:30 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="live camelia vip [tes]",Rangers F.C. vs Heart of Midlothian F.C. - Scottish Premiership [FT] (4-0) 21:30 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568361_l5ergph4j7k6r8k.m3u8?txSecret=83e8aa68bb8c9996129cdaa6de95d848&txTime=6B27FB94&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568361_l5ergph4j7k6r8k.m3u8?txSecret=c19c96347ce652f397c3e4f84858dc23&txTime=6B27FBF8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="RC Celta de Vigo vs Atletico Madrid - La Liga [LIVE] (0-0) 22:15 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/4cae02e963f046f381c25a5d16039d0b.png" group-title="live camelia vip [tes]",RC Celta de Vigo vs Atletico Madrid - La Liga [LIVE] (0-0) 22:15 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551405_6ypq3nhvo137md7.m3u8?txSecret=8fd822cb35d09452d0fd7602cd5a8946&txTime=6B27FB94&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12551405_6ypq3nhvo137md7.m3u8?txSecret=33bcdc146470d75ecb74814645342b2a&txTime=6B27FBF8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Go Ahead Eagles vs AFC Ajax - Netherlands Eredivisie [LIVE] (0-0) 22:45 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/acc42732b97d91016e37952666003417.png" group-title="live camelia vip [tes]",Go Ahead Eagles vs AFC Ajax - Netherlands Eredivisie [LIVE] (0-0) 22:45 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568348_8yomo4h1j5zwq0j.m3u8?txSecret=094e223de35ba52decfd2efce3992741&txTime=6B27FB94&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568348_8yomo4h1j5zwq0j.m3u8?txSecret=deb4a87a2389d0f444a20c312da23a56&txTime=6B27FBF8&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
