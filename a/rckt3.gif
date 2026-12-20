@@ -67,10 +67,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=1347707773559128984&ch=8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=1347707773559128984&ch=9
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Greensboro Gargoyles vs South Carolina Stingrays vs Greensboro Gargoyles",Hockey - Greensboro Gargoyles vs South Carolina Stingrays vs Greensboro Gargoyles [03:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308108-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/a3eefa7581c9b5e0d087de76c9b82857.png",tvg-name="Brooklyn Nets vs Washington Wizards",Basketball - Brooklyn Nets vs Washington Wizards [03:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -143,6 +139,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4434007-1&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4434007-1&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Greensboro Gargoyles vs South Carolina Stingrays vs Greensboro Gargoyles",Hockey - Greensboro Gargoyles vs South Carolina Stingrays vs Greensboro Gargoyles [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308108-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/8fU8U6Sq-OpcETHH3.png",tvg-name="Bordeaux Begles vs Section Paloise vs Bordeaux Begles",Rugby - Bordeaux Begles vs Section Paloise vs Bordeaux Begles [03:05 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -195,6 +195,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-991140&ch=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=3506524766511550272&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/0311d168587be37d9e60734b2fd5e027.png!w80",tvg-name="Northern Colorado vs Regis University (colorado) vs Northern Colorado",Basketball - Northern Colorado vs Regis University (colorado) vs Northern Colorado [04:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307938-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/15f68defb46e4832bf4d82557cb593b0.png!w80",tvg-name="Howard Women vs Loyola Marymount (W) vs Howard Women",Basketball - Howard Women vs Loyola Marymount (W) vs Howard Women [04:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -203,3 +207,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309949-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309950-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",tvg-name="Arizona Cardinals vs New York Jets vs Arizona Cardinals",NFL - Arizona Cardinals vs New York Jets vs Arizona Cardinals [04:05 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308631-9&ch=0
