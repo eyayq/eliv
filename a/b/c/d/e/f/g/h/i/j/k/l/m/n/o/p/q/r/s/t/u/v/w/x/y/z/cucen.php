@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [22.57 WIB 20/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [22.58 WIB 20/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1557525" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[LIVE 21:00 WIB 20/12/26] Nottingham Forest vs Everton",[LIVE 21:00 WIB 20/12/26] Nottingham Forest vs Everton (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -11,16 +11,6 @@ https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557526" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[LIVE 21:00 WIB 20/12/26] Sunderland vs Crystal Palace",[LIVE 21:00 WIB 20/12/26] Sunderland vs Crystal Palace (HD1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1557526" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[LIVE 21:00 WIB 20/12/26] Sunderland vs Crystal Palace",[LIVE 21:00 WIB 20/12/26] Sunderland vs Crystal Palace (HD2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-#EXTVLCOPT:http-origin=https://live.chuoichien.tv
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
 #EXTINF:-1 tvg-id="1575260" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[LIVE 21:30 WIB 20/12/26] SC Freiburg vs VfB Stuttgart",[LIVE 21:30 WIB 20/12/26] SC Freiburg vs VfB Stuttgart (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -41,42 +31,52 @@ https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1658605" tvg-logo="https://media.chuoichientv.net/media/20251115_120117_e66e5887.png" group-title="[UPCOMING 0j 2m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood",[UPCOMING 0j 2m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood (HD1)
+#EXTINF:-1 tvg-id="1658605" tvg-logo="https://media.chuoichientv.net/media/20251115_120117_e66e5887.png" group-title="[UPCOMING 0j 1m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood",[UPCOMING 0j 1m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1658605" tvg-logo="https://media.chuoichientv.net/media/20251115_120117_e66e5887.png" group-title="[UPCOMING 0j 2m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood",[UPCOMING 0j 2m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood (HD2)
+#EXTINF:-1 tvg-id="1658605" tvg-logo="https://media.chuoichientv.net/media/20251115_120117_e66e5887.png" group-title="[UPCOMING 0j 1m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood",[UPCOMING 0j 1m 23:00 WIB 20/12/26] Al-Nassr vs Al Kholood (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD1)
+#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD2)
+#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD1)
+#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 32m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD2)
+#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1575263" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 2j 32m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach",[UPCOMING 2j 32m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach (HD1)
+#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+#EXTINF:-1 tvg-id="1557517" tvg-logo="https://media.chuoichientv.net/media/20251115_112438_ee162444.png" group-title="[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United",[UPCOMING 0j 31m 23:30 WIB 20/12/26] Arsenal vs Manchester United (HD2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+#EXTVLCOPT:http-origin=https://live.chuoichien.tv
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
+#EXTINF:-1 tvg-id="1575263" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 2j 31m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach",[UPCOMING 2j 31m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1575263" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 2j 32m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach",[UPCOMING 2j 32m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach (HD2)
+#EXTINF:-1 tvg-id="1575263" tvg-logo="https://media.chuoichientv.net/media/20251115_113433_41008525.png" group-title="[UPCOMING 2j 31m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach",[UPCOMING 2j 31m 01:30 WIB 21/12/26] FC Schalke 04 vs Borussia Mönchengladbach (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
