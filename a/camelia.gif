@@ -1,24 +1,24 @@
 #EXTM3U
-#EXTINF:0,tvg-name="FC Tiamo Hirakata vs Reinmeer Aomori FC - Japanese Football League [FT] (1-0) 11:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/b49cc3f6e7e8cf4400978ffcd64698fe.jpg" group-title="live camelia vip [tes]",FC Tiamo Hirakata vs Reinmeer Aomori FC - Japanese Football League [FT] (1-0) 11:00 WIB 20-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfZZieUr6bZ.m3u8?txSecret=aea0480fde9aae2185e70d3017159225&txTime=6B276A98&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Minebea Mitsumi FC vs Briobecca Urayasu - Japanese Football League [FT] (3-2) 11:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/c3193d175a6db6a5a47226ca5bb30719.png" group-title="live camelia vip [tes]",Minebea Mitsumi FC vs Briobecca Urayasu - Japanese Football League [FT] (3-2) 11:00 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfdxgPSVvuM.m3u8?txSecret=7028c73ce6e1e700c6ac400e964a20db&txTime=6B276A98&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfdxgPSVvuM.m3u8?txSecret=5ab5225b127ac15216b1dde15a99969d&txTime=6B276AFC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="FC Tiamo Hirakata vs Reinmeer Aomori FC - Japanese Football League [FT] (1-1) 11:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/b49cc3f6e7e8cf4400978ffcd64698fe.jpg" group-title="live camelia vip [tes]",FC Tiamo Hirakata vs Reinmeer Aomori FC - Japanese Football League [FT] (1-1) 11:00 WIB 20-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfZZieUr6bZ.m3u8?txSecret=6635b94c770f4eac4a8a247652aa8926&txTime=6B276AFC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Okinawa SV vs Criacao Shinjuku - Japanese Football League [FT] (1-2) 11:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/09d6732e74cc8f4ece8cfac78a4ef777.png" group-title="live camelia vip [tes]",Okinawa SV vs Criacao Shinjuku - Japanese Football League [FT] (1-2) 11:00 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfXNEn12BSf.m3u8?txSecret=105320cd1c58bb6110ce8037aea2dc1a&txTime=6B276A98&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfXNEn12BSf.m3u8?txSecret=2d8ea9ab5cd2c7c3c87f0778f4ac4c61&txTime=6B276AFC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Azul Claro Numazu vs Iwate Grulla Morioka - Japanese Football League [LIVE] (0-0) 12:00 WIB 20-12-2026" tvg-logo="https://img.thesports.com/football/team/93f986d33eb450bfbee18b2c72ab2fc9.png" group-title="live camelia vip [tes]",Azul Claro Numazu vs Iwate Grulla Morioka - Japanese Football League [LIVE] (0-0) 12:00 WIB 20-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfbmCWxg1kT.m3u8?txSecret=35eac107186485ae1bc179de8020d313&txTime=6B276A98&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxj4gBWfbmCWxg1kT.m3u8?txSecret=ec1016d04af1b075b67a2c7c9f1ae43c&txTime=6B276AFC&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
