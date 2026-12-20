@@ -1,24 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80",tvg-name="Estrela vs Maritimo",Football - Estrela vs Maritimo [01:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-estrela-vs-maritimo-luc-0100-ngay-21-12-2026-ndkz6i34o6daxq3&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80",tvg-name="Estrela vs Maritimo",Football - Estrela vs Maritimo [01:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-estrela-vs-maritimo-luc-0100-ngay-21-12-2026-ndkz6i34o6daxq3&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80",tvg-name="Estrela vs Maritimo",Football - Estrela vs Maritimo [01:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.php?id=cola-estrela-vs-maritimo-luc-0100-ngay-21-12-2026-ndkz6i34o6daxq3&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/6c541e174967477ebbb991cbf9589864.png!w80",tvg-name="Iowa Wolves vs Westchester Knicks vs Iowa Wolves",Basketball - Iowa Wolves vs Westchester Knicks vs Iowa Wolves [01:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308532-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e3fbc10cc7f94c0d873b4f5bb1d5833e.png!w80",tvg-name="Monza vs Lube Civitanova vs Monza",Volleyball - Monza vs Lube Civitanova vs Monza [01:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308197-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",tvg-name="Carolina Panthers vs Cincinnati Bengals vs Carolina Panthers",NFL - Carolina Panthers vs Cincinnati Bengals vs Carolina Panthers [01:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -63,6 +43,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308629-9&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308630-9&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/6c541e174967477ebbb991cbf9589864.png!w80",tvg-name="Iowa Wolves vs Westchester Knicks vs Iowa Wolves",Basketball - Iowa Wolves vs Westchester Knicks vs Iowa Wolves [01:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308532-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e3fbc10cc7f94c0d873b4f5bb1d5833e.png!w80",tvg-name="Monza vs Lube Civitanova vs Monza",Volleyball - Monza vs Lube Civitanova vs Monza [01:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308197-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/286.png",tvg-name="Boston Bruins vs Philadelphia Flyers vs Boston Bruins",Hockey - Boston Bruins vs Philadelphia Flyers vs Boston Bruins [01:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -195,15 +183,87 @@ https://exsample.d-n-s.name/proxy.m3u8?id=1347707773559128984&ch=8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=1347707773559128984&ch=9
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=729437971350536592&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=729437971350536592&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=729437971350536592&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=729437971350536592&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=729437971350536592&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=729437971350536592&ch=5
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/10/16/460e02f6cae0665b66af8f0f44fb9488.jpg",tvg-name="Deportivo La Coruna vs Real Madrid",Football - Deportivo La Coruna vs Real Madrid [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=729437971350536592&ch=6
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/4dac691b7806f24483bb32b8891126b4.jpg",tvg-name="Lens vs Reipertswiller",Football - Lens vs Reipertswiller [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=3850542511525619760&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/4dac691b7806f24483bb32b8891126b4.jpg",tvg-name="Lens vs Reipertswiller",Football - Lens vs Reipertswiller [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=3850542511525619760&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/04/08/4dac691b7806f24483bb32b8891126b4.jpg",tvg-name="Lens vs Reipertswiller",Football - Lens vs Reipertswiller [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=3850542511525619760&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/c3e2545a21ca2efcc0cc1058ec9178f7.png!w80",tvg-name="Castellon vs Granada CF vs Castellon",Football - Castellon vs Granada CF vs Castellon [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4434007-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/c3e2545a21ca2efcc0cc1058ec9178f7.png!w80",tvg-name="Castellon vs Granada CF vs Castellon",Football - Castellon vs Granada CF vs Castellon [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4434007-1&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/c3e2545a21ca2efcc0cc1058ec9178f7.png!w80",tvg-name="Castellon vs Granada CF vs Castellon",Football - Castellon vs Granada CF vs Castellon [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4434007-1&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/a3eefa7581c9b5e0d087de76c9b82857.png",tvg-name="Brooklyn Nets vs Washington Wizards",Basketball - Brooklyn Nets vs Washington Wizards [03:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=47760252691009344&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/a3eefa7581c9b5e0d087de76c9b82857.png",tvg-name="Brooklyn Nets vs Washington Wizards",Basketball - Brooklyn Nets vs Washington Wizards [03:00 21/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Middle Tennessee State vs University of Tennessee Southern vs Middle Tennessee State",Basketball - Middle Tennessee State vs University of Tennessee Southern vs Middle Tennessee State [03:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=47760252691009344&ch=1
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2306654-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",tvg-name="Virginia vs UConn Huskies vs Virginia",Basketball - Virginia vs UConn Huskies vs Virginia [03:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2307930-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/af9d288e67004550a1762ae437d69083.png!w80",tvg-name="Cincinnati Women vs TCU Women vs Cincinnati Women",Basketball - Cincinnati Women vs TCU Women vs Cincinnati Women [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309937-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Greensboro Gargoyles vs South Carolina Stingrays vs Greensboro Gargoyles",Hockey - Greensboro Gargoyles vs South Carolina Stingrays vs Greensboro Gargoyles [03:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308108-11&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",tvg-name="Santa Clara vs Vitoria Guimaraes",Football - Santa Clara vs Vitoria Guimaraes [03:30 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",tvg-name="Santa Clara vs Vitoria Guimaraes",Football - Santa Clara vs Vitoria Guimaraes [03:30 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",tvg-name="Santa Clara vs Vitoria Guimaraes",Football - Santa Clara vs Vitoria Guimaraes [03:30 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=cola-santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko&ch=2
