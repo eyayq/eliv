@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball NTUA vs I-Shou University [21 Dec 2026 16:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063875_1.m3u8?auth_key=1797935754-0-0-67998cff13e451213932e079f90b21ec
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball NTUA vs I-Shou University [svr2] [21 Dec 2026 16:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063875_1.flv?auth_key=1797935754-0-0-1408b513f7a1131332266b1cb4e3d262
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball UCH vs University of Taipei [21 Dec 2026 16:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063877_1.m3u8?auth_key=1797935754-0-0-dcd37f359ced7b45e853d5da0a2b6f33
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball UCH vs University of Taipei [svr2] [21 Dec 2026 16:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6063877_1.flv?auth_key=1797935754-0-0-bd3946681807d90f5978918a51407dc9
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b027b633e380647657fc07d16ec42bbc.png" group-title="live yls [vip tes]",Football Chinland FC vs Shan United [21 Dec 2026 16:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -33,12 +13,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_5797102_1.flv?auth_key=179793
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2023276c4bdebd681034dd8cfc17918d065.png" group-title="live yls [vip tes]",Football FC Bengaluru United vs Chanmari FC [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5928200_1.m3u8?auth_key=1797935814-0-0-0315beb2db4063714144f4b055c2ac77
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5928200_1.m3u8?auth_key=1797936014-0-0-735fc3a5e6710cb1b6efeff3fdd67970
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2023276c4bdebd681034dd8cfc17918d065.png" group-title="live yls [vip tes]",Football FC Bengaluru United vs Chanmari FC [svr2] [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5928200_1.flv?auth_key=1797935814-0-0-7235ac67e39016e0c1567c5240eede22
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5928200_1.flv?auth_key=1797936014-0-0-e832283748d254bca58e51d02e7daa8d
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201d6200c99eea8111321648bafe1b98601.png" group-title="live yls [vip tes]",Basketball KCC Egis vs Changwon LG Sakers [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -63,32 +43,32 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5797180_1.flv?auth_key=179793
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201d6200c99eea8111321648bafe1b98601.png" group-title="live yls [vip tes]",Basketball KCC Egis vs Changwon LG Sakers [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5797180_1.m3u8?auth_key=1797935814-0-0-539be5fc4058d360d905e34d0b9c48ab
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5797180_1.m3u8?auth_key=1797936014-0-0-3c165bcf79c4f7d602d31e5592fb7ade
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201d6200c99eea8111321648bafe1b98601.png" group-title="live yls [vip tes]",Basketball KCC Egis vs Changwon LG Sakers [svr2] [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5797180_1.flv?auth_key=1797935814-0-0-e9d1576d936ab378086f40c8975643ca
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5797180_1.flv?auth_key=1797936014-0-0-3e0b6c83a5c931b37b60784d9c3b1763
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a5197b49e1df3d776bbd5c8df04919c0.png" group-title="live yls [vip tes]",Basketball Bucheon Keb Hanabank vs Sinhan Bank S-Birds [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5883311_1.m3u8?auth_key=1797935814-0-0-7f93e6427927016143791b02561c01b9
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5883311_1.m3u8?auth_key=1797936034-0-0-e7f25d31d99edbcaf53a07b220a343ef
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a5197b49e1df3d776bbd5c8df04919c0.png" group-title="live yls [vip tes]",Basketball Bucheon Keb Hanabank vs Sinhan Bank S-Birds [svr2] [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5883311_1.flv?auth_key=1797935814-0-0-6793d2c5f1132ce162ed71d286b09116
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5883311_1.flv?auth_key=1797936034-0-0-0f2246bf62eae2aac702b2fef0cf97e9
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Breakers vs Highlanders [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187937_1.m3u8?auth_key=1797935814-0-0-a3ea35d178a01d4067e1037c0ae3e290
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187937_1.m3u8?auth_key=1797936034-0-0-7e664a4603d55d5482145bf9f26754b5
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Breakers vs Highlanders [svr2] [21 Dec 2026 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187937_1.flv?auth_key=1797935814-0-0-45ac97144cf5cca396358ff0c2bd429a
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187937_1.flv?auth_key=1797936034-0-0-8f9929541a7221656580beb5fee70389
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20133e318d0897682f122a9b4013e74d51d.png" group-title="live yls [vip tes]",Basketball Shinagawa City BC vs Viatin Mie [21 Dec 2026 17:05] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
