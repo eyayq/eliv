@@ -2,75 +2,99 @@
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.m3u8?auth_key=1797893160-0-0-83a2d8e889caf6a854661d51101d5056
+http://pullal-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.m3u8?auth_key=1797893280-0-0-07949fcf7469147ec246cd177d9496a4
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.flv?auth_key=1797892860-0-0-0b82ddb6c1848295acdd54cc94d9ee7a
+http://pullalra-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.flv?auth_key=1797892980-0-0-20e34f852810d59b0adbbe5f3fb2ff5b
+#EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_5796796_1/playlist.m3u8?wsSecret=83f46d37114f04c16de28de62eeba6fc&wsABSTime=6B29ACA0
+#EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_5796796_1.flv?wsSecret=91f5493556ab92208a53ac75bfa54617&wsABSTime=6B29AB74
+#EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Michigan VS Detroit Mercy University [2026-12-22 04:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Michigan VS Detroit Mercy University [2026-12-22 04:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5963714_1/playlist.m3u8?wsSecret=b90c1d059f6673c5f816c21094e99816&wsABSTime=6B29ACA0
+#EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Michigan VS Detroit Mercy University [2026-12-22 04:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Michigan VS Detroit Mercy University [2026-12-22 04:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5963714_1.flv?wsSecret=192f3a100e69c0326d307ff7727f221e&wsABSTime=6B29AB74
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.m3u8?auth_key=1797893160-0-0-8f15c3880e932916e6fce85a12d1ed20
+http://pullal-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.m3u8?auth_key=1797893280-0-0-c42546b0a10ccaf85e7cbad4c5bedaf8
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.flv?auth_key=1797892860-0-0-736dfef79eb41c84528bb1e82843dbe9
+http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.flv?auth_key=1797892980-0-0-33e2d17b33014418a343739b6dc5389b
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6189007_1/playlist.m3u8?wsSecret=82c612a846ac6ff864ac13096706dac9&wsABSTime=6B29AC28
+https://pullws-tob.yiom1.com/sport/201_6189007_1/playlist.m3u8?wsSecret=53a7a53c3d84150f5bc116fd03a30d61&wsABSTime=6B29ACA0
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6189007_1.flv?wsSecret=db1b2bffcdc8242c4ec4a4b5f65ef3ac&wsABSTime=6B29AAFC
+https://pullws-ac.yiom1.com/sport/201_6189007_1.flv?wsSecret=f2ba3df1138a694a8ee368f560970315&wsABSTime=6B29AB74
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs2t3hGtJcW3Pn9t.m3u8?auth_key=1797893160-0-0-37d56e2d34182d05cf3f4f89b5262a8e
+http://pullal-ac.njyg56.com/live/sd-6wXs2t3hGtJcW3Pn9t.m3u8?auth_key=1797893280-0-0-ab07e57cfaad7196d4ee56c815f0ecb7
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs2t3hGtJcW3Pn9t.flv?auth_key=1797892860-0-0-d0fe0532d93f28bb9f2a4241b2d666f5
+http://pullalra-ac.njyg56.com/live/sd-6wXs2t3hGtJcW3Pn9t.flv?auth_key=1797892980-0-0-38e02ce310bfc3d4772ac6e9bca7c79d
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5963716_1/playlist.m3u8?wsSecret=c3eeba1cf71fc0eb029cf08acaf8a6b9&wsABSTime=6B29AC28
+https://pullws-tob.yiom1.com/sport/201_5963716_1/playlist.m3u8?wsSecret=2670ae49e96e154e770fb693526692cf&wsABSTime=6B29ACA0
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Vanderbilt VS Wisc Milwaukee [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5963716_1.flv?wsSecret=a08104fc7654fc43e4d2c36101fa78ba&wsABSTime=6B29AAFC
+https://pullws-ac.yiom1.com/sport/201_5963716_1.flv?wsSecret=835bac14d144cca93aedb4c4ee622504&wsABSTime=6B29AB74
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs2ptbuZckVuBgQ6.m3u8?auth_key=1797893160-0-0-7613f34d1d1e88085316ed34d629685c
+http://pullal-ac.njyg56.com/live/sd-6wXs2ptbuZckVuBgQ6.m3u8?auth_key=1797893280-0-0-b732625ae56bb94c30c17e71a384987d
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs2ptbuZckVuBgQ6.flv?auth_key=1797892860-0-0-108be9fa43a590eb47e4c8125adeb925
+http://pullalra-ac.njyg56.com/live/sd-6wXs2ptbuZckVuBgQ6.flv?auth_key=1797892980-0-0-1fc90a4e050efcf76fa40e5e03700781
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5963696_1/playlist.m3u8?wsSecret=b8ad80a2de33c137fee64c79547a563e&wsABSTime=6B29AC28
+https://pullws-tob.yiom1.com/sport/201_5963696_1/playlist.m3u8?wsSecret=0ad9189f3714978bc07fff0e79493088&wsABSTime=6B29ACA0
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Western Illinois VS East-West University [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5963696_1.flv?wsSecret=ebf2ad18994b4d491e98886762b17e0b&wsABSTime=6B29AAFC
+https://pullws-ac.yiom1.com/sport/201_5963696_1.flv?wsSecret=86093671b0a3214f6258b5a8d3a11a3f&wsABSTime=6B29AB74
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mr9RmiMDmDEbqF5Jn.m3u8?auth_key=1797893160-0-0-59b7efe4ed878c78f6f7a99487feb94a
+http://pullal-ac.njyg56.com/live/sd-6Mr9RmiMDmDEbqF5Jn.m3u8?auth_key=1797893280-0-0-422a76d28d9bc96814e775d0a3e02cdb
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiMDmDEbqF5Jn.flv?auth_key=1797892860-0-0-63b3d860b7ed53dc33188fe7851d7750
+http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiMDmDEbqF5Jn.flv?auth_key=1797892980-0-0-5164b08a6324fc0d02f441a65d9ee6a1
+#EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6189004_1/playlist.m3u8?wsSecret=72ade8ce200c73e00727dbeeb68a5fad&wsABSTime=6B29ACA0
+#EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Long Beach State Women VS Northern Arizona Women [2026-12-22 05:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6189004_1.flv?wsSecret=ffc197d3f9b82e98b856bc4818577ced&wsABSTime=6B29AB74
 #EXTINF:-1 tvg-id="" tvg-name="Jamaica Premier League Chapelton VS Montego Bay Utd [2026-12-22 05:05] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/05ba2cb24e8bfdac9f10193b0972261a.png" group-title="live eleventh [vip tes]",Sepak Bola Jamaica Premier League Chapelton VS Montego Bay Utd [2026-12-22 05:05] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6173358_2/playlist.m3u8?wsSecret=773e2e431ccf1531383ad9cab405bc84&wsABSTime=6B29AC28
+https://pullws-tob.yiom1.com/sport/202_6173358_2/playlist.m3u8?wsSecret=e47db32b9876332ed751403b354a7c8d&wsABSTime=6B29ACA0
 #EXTINF:-1 tvg-id="" tvg-name="Jamaica Premier League Chapelton VS Montego Bay Utd [2026-12-22 05:05] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/05ba2cb24e8bfdac9f10193b0972261a.png" group-title="live eleventh [vip tes]",Sepak Bola Jamaica Premier League Chapelton VS Montego Bay Utd [2026-12-22 05:05] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6173358_2.flv?wsSecret=09c685a1667008a68cf4eaf9d8ffa2b6&wsABSTime=6B29AAFC
+https://pullws-ac.yiom1.com/sport/202_6173358_2.flv?wsSecret=fed14c009bd688c440e3687f7ea37a4d&wsABSTime=6B29AB74
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
