@@ -1,172 +1,156 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/e8d38514cbb040848b373ab571a0f11c.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweaASVNyhcpgxKCS.m3u8?auth_key=1797889620-0-0-550ab4e8641a51b897db3583bf7ba77d
-#EXTINF:-1 tvg-id="" tvg-name="Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/e8d38514cbb040848b373ab571a0f11c.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweaASVNyhcpgxKCS.flv?auth_key=1797889320-0-0-036bc91338bc9d8ce9fb10d9f7a55da5
-#EXTINF:-1 tvg-id="" tvg-name="Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/e8d38514cbb040848b373ab571a0f11c.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5796781_3/playlist.m3u8?wsSecret=e0c5c5d1df7673c60e1aad17436f3730&wsABSTime=6B299E54
-#EXTINF:-1 tvg-id="" tvg-name="Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/e8d38514cbb040848b373ab571a0f11c.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5796781_3.flv?wsSecret=55ee2393f731b46572325e48eb44e998&wsABSTime=6B299D28
-#EXTINF:-1 tvg-id="" tvg-name="Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/e8d38514cbb040848b373ab571a0f11c.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5796781_1/playlist.m3u8?wsSecret=405bdccf46b332534eca87b10b5fd8da&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/202_5796781_1/playlist.m3u8?wsSecret=db6482e19a9e279b40cd8db5b735afe5&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/e8d38514cbb040848b373ab571a0f11c.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish Segunda Division Celta Vigo B VS Eldense [2026-12-22 02:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5796781_1.flv?wsSecret=9e2f571d6365d2fbc61037092bac8142&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/202_5796781_1.flv?wsSecret=99b90b7e2e63a1acda3a507a697d425d&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1797889620-0-0-f9384b9133acd9506a61db883de6b6ee
+http://pullal-ac.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1797889740-0-0-31c303cccd5c36c4a8f8534e233531c7
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.flv?auth_key=1797889320-0-0-9e0ab9fc8e01bbe038011fe75fad7b22
+http://pullalra-ac.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.flv?auth_key=1797889440-0-0-7d8ed4c068e85ae69aa018d3db2d4d4c
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5789147_4/playlist.m3u8?wsSecret=e43de6b8df338872831aab17fa687c6e&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/202_5789147_2/playlist.m3u8?wsSecret=9bcaa44866338496ec428b0311229121&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5789147_4.flv?wsSecret=0555751aea67a3a90d9534e6f4d70b81&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/202_5789147_2.flv?wsSecret=61d13fc95c4fde25f3dafd62a1b3cd5c&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5789147_1/playlist.m3u8?wsSecret=d2da5199d5d69e90d229a86415a4526d&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/202_5789147_4/playlist.m3u8?wsSecret=8cda28cd326a6accecd05a6862b32abc&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5789147_1.flv?wsSecret=b41f67ed35736c83d5cc905233d18717&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/202_5789147_4.flv?wsSecret=982a58f5d9fecc2d74d6490a283eb4e2&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5789147_3/playlist.m3u8?wsSecret=52fc9a97f0a8a8b2c53d9fd924dcd3ea&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/202_5789147_1/playlist.m3u8?wsSecret=38e4b5a155dba9f46e2dd6852c384d98&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5789147_3.flv?wsSecret=673f3e6ad5f229b68afef54671286f97&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/202_5789147_1.flv?wsSecret=9c519d48dbed6ea2f52d5bcf4a6b55c5&wsABSTime=6B299DA0
+#EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_5789147_3/playlist.m3u8?wsSecret=0238ca2c69356fcf8187f3a79e7125f1&wsABSTime=6B299ECC
+#EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_5789147_3.flv?wsSecret=66f94b6f124ab3e0761e7bb72f4c2392&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/hd-en-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1797889620-0-0-662baf3e474db5e1afc4aab59fa495b4
+http://pullal-ac.njyg56.com/live/hd-en-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1797889740-0-0-92c1c17b01a1771922181a49f4b1fd23
 #EXTINF:-1 tvg-id="" tvg-name="English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e498984443da45129524c96731153e82.png" group-title="live eleventh [vip tes]",Sepak Bola English Premier League Chelsea VS Aston Villa [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/hd-en-6MwdqQiHdu9fWWuGtE.flv?auth_key=1797889320-0-0-e940f9bd15d93636181ce13baf92da4d
+http://pullalra-ac.njyg56.com/live/hd-en-6MwdqQiHdu9fWWuGtE.flv?auth_key=1797889440-0-0-ff365b6fb3eba2ba5ff60ba2bec87c10
 #EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweaGyxB8RxuX8NAJ.m3u8?auth_key=1797889620-0-0-c2c45ac429a37fa1af1d9a92c0cb1187
+http://pullal-ac.njyg56.com/live/sd-6MweaGyxB8RxuX8NAJ.m3u8?auth_key=1797889740-0-0-7b9df6be19fab560fed6b46b227aeaa6
 #EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweaGyxB8RxuX8NAJ.flv?auth_key=1797889320-0-0-a33aa8f2f2cece4ce16d1a1cf61d1874
+http://pullalra-ac.njyg56.com/live/sd-6MweaGyxB8RxuX8NAJ.flv?auth_key=1797889440-0-0-d3c082e49a315c5ead6a266bca869bac
 #EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5793229_1/playlist.m3u8?wsSecret=eba84f742e2076edf39b0c9e90ac70e2&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/202_5793229_2/playlist.m3u8?wsSecret=0799f37c7bb63a53ecf8151a5cd83a9b&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5793229_1.flv?wsSecret=2b6b12601c03da258cdb981d22d54e0d&wsABSTime=6B299D28
-#EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5793229_2/playlist.m3u8?wsSecret=23cc38d98ed7f1263ba744e054db568e&wsABSTime=6B299E54
-#EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5793229_2.flv?wsSecret=1a80169b41d09acf0abe45caba9b93c0&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/202_5793229_2.flv?wsSecret=34a6b07fec5550a8fe99c9117293269a&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/hd-en-6MweaGyxB8RxuX8NAJ.m3u8?auth_key=1797889620-0-0-487b5c1633aee86f7acab36a341648e4
+http://pullal-ac.njyg56.com/live/hd-en-6MweaGyxB8RxuX8NAJ.m3u8?auth_key=1797889740-0-0-39330156b2bf31ad2b2b4537b50d00a6
 #EXTINF:-1 tvg-id="" tvg-name="Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="live eleventh [vip tes]",Sepak Bola Spanish La Liga Athletic Club VS Real Betis [2026-12-22 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/hd-en-6MweaGyxB8RxuX8NAJ.flv?auth_key=1797889320-0-0-12e8f67a6a3f325c039091413d4ab2cf
+http://pullalra-ac.njyg56.com/live/hd-en-6MweaGyxB8RxuX8NAJ.flv?auth_key=1797889440-0-0-72ece6cf8fb3e500cf93fd0c3303d536
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs2t88ByJWXKBqwU.m3u8?auth_key=1797889620-0-0-41e37e1b83c857a3c70b25bd3bcf8773
+http://pullal-ac.njyg56.com/live/sd-6wXs2t88ByJWXKBqwU.m3u8?auth_key=1797889740-0-0-8eb76065671c9dc4d7d4765cd4394dc5
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs2t88ByJWXKBqwU.flv?auth_key=1797889320-0-0-648772446735296facbd9fb2035f8521
+http://pullalra-ac.njyg56.com/live/sd-6wXs2t88ByJWXKBqwU.flv?auth_key=1797889440-0-0-9e10641af7d94c6f78c2529833867889
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5974914_1/playlist.m3u8?wsSecret=412507652bdbd143d803cad2717296cf&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/201_5974914_1/playlist.m3u8?wsSecret=05e4ac77fc3d28601067bc606024f342&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Baylor VS Ozarks(Ark.) [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5974914_1.flv?wsSecret=8fae13291e2d7f19547f78c0d2bddbdd&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/201_5974914_1.flv?wsSecret=7dcaea4a4791aeeb6be2a4223aa42fa4&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs2prPHkipBxo5W6.m3u8?auth_key=1797889620-0-0-ad5baa83f7f4d228f5b30891d289cf43
+http://pullal-ac.njyg56.com/live/sd-6wXs2prPHkipBxo5W6.m3u8?auth_key=1797889740-0-0-4d75e414c57887a5f385e1f05645d0a5
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs2prPHkipBxo5W6.flv?auth_key=1797889320-0-0-7487b3564d7518d0ce1f3fec71845059
+http://pullalra-ac.njyg56.com/live/sd-6wXs2prPHkipBxo5W6.flv?auth_key=1797889440-0-0-181863213380ae5aa7a038d6892ee4fa
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5963711_1/playlist.m3u8?wsSecret=13b5a19efec43e8e7ccb043bfc13a2ec&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/201_5963711_1/playlist.m3u8?wsSecret=d21332e575c6e009d8dc0363692d6fbe&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Olahraga National Collegiate Athletic Association Missouri State VS Illinois-Chicago [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5963711_1.flv?wsSecret=13b4792ebdbe8c54065d99612b82d904&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/201_5963711_1.flv?wsSecret=1753ce1207c39f8ce3737abfee3ae65c&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mr9RmiN4LyGNtMwxA.m3u8?auth_key=1797889620-0-0-80bf00781bada3e088e2cf6e70999879
+http://pullal-ac.njyg56.com/live/sd-6Mr9RmiN4LyGNtMwxA.m3u8?auth_key=1797889740-0-0-35d7e3b645343434ed7836cf99db8ffe
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiN4LyGNtMwxA.flv?auth_key=1797889320-0-0-2dd78b420d7e64e41bdf22a2dfa71852
+http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiN4LyGNtMwxA.flv?auth_key=1797889440-0-0-72917fa1f7aed7a38ac2180377ae0a14
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6188400_1/playlist.m3u8?wsSecret=279a8ac417fb8c551d42df9094a45243&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/201_6188400_1/playlist.m3u8?wsSecret=b71615f045b2e1a165e03617df1b9aaa&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Utah Women VS Arizona State Women [2026-12-22 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6188400_1.flv?wsSecret=0f7d27cf65790719ae8b651010a69378&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/201_6188400_1.flv?wsSecret=4c1d51fc1daf72e0c0e55ef96269ce51&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.m3u8?auth_key=1797889620-0-0-69527b64ef5864867a14b72fe16260fa
+http://pullal-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.m3u8?auth_key=1797889740-0-0-779053bc4bc27c164ce5c89790ed9a62
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.flv?auth_key=1797889320-0-0-8c6f9bd7a7bac0065ff8d5302623d372
+http://pullalra-ac.njyg56.com/live/sd-6MweLB35hfNT6n9Wgn.flv?auth_key=1797889440-0-0-f9463e190164af30bc58a7defa66fd72
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5796796_1/playlist.m3u8?wsSecret=9673c24632e30003d62b15748c354c73&wsABSTime=6B299E54
+https://pullws-tob.yiom1.com/sport/202_5796796_1/playlist.m3u8?wsSecret=699cc539f56586985e3f1959be00ee97&wsABSTime=6B299ECC
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga FC Famalicao VS FC Porto [2026-12-22 03:45] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5796796_1.flv?wsSecret=dd5405a988e0e5144c862f6df049ec2a&wsABSTime=6B299D28
+https://pullws-ac.yiom1.com/sport/202_5796796_1.flv?wsSecret=d9f710a2fc424abfeaaf020d6ae5420a&wsABSTime=6B299DA0
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.m3u8?auth_key=1797889620-0-0-f2c9ded3786d7f439432c7052eb7db06
+http://pullal-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.m3u8?auth_key=1797889740-0-0-992280a0bef25beaec0215dd849ee359
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9230d94d03d941c0ce813e0a600bf99b.png" group-title="live eleventh [vip tes]",Olahraga Women's National Collegiate Athletic Association Santa Clara Women VS Montana State Women [2026-12-22 04:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.flv?auth_key=1797889320-0-0-e40c245e408d8db7e9665c8d4defb0f7
+http://pullalra-ac.njyg56.com/live/sd-6Mr9RmiME2bbhC2VP4.flv?auth_key=1797889440-0-0-6b2e6c3accd68692363311c61d6ffe24
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
