@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="CSD Municipal vs Xelaju MC - Guatemala Liga Nacional [UPC] (1-0) 07:00 WIB 21-12-2026" tvg-logo="https://img.thesports.com/football/team/314911335094cf9787d5791c85fdf676.png" group-title="live camelia vip [tes]",CSD Municipal vs Xelaju MC - Guatemala Liga Nacional [UPC] (1-0) 07:00 WIB 21-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjp3rYfRUMhRWPjV.m3u8?txSecret=46b8422a0a9094c6f1f573ce79864f9b&txTime=6B287D91&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Bubali SC vs SV River Plate - Aruba Division Di Honor [FT] (4-0) 07:00 WIB 21-12-2026" tvg-logo="https://img.thesports.com/football/team/87fd46bde6b10f373b0fde7ae1cb3ba8.png" group-title="live camelia vip [tes]",Bubali SC vs SV River Plate - Aruba Division Di Honor [FT] (4-0) 07:00 WIB 21-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxk3yu3sPWW12Posu.m3u8?txSecret=c00ce18603297d81d74d61f76b6547c3&txTime=6B287D91&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxk3yu3sPWW12Posu.m3u8?txSecret=db2c3d09a42dbdf56e41f94796361678&txTime=6B287E51&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="CSD Municipal vs Xelaju MC - Guatemala Liga Nacional [UPC] (1-0) 07:00 WIB 21-12-2026" tvg-logo="https://img.thesports.com/football/team/314911335094cf9787d5791c85fdf676.png" group-title="live camelia vip [tes]",CSD Municipal vs Xelaju MC - Guatemala Liga Nacional [UPC] (1-0) 07:00 WIB 21-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjp3rYfRUMhRWPjV.m3u8?txSecret=04d2f0990066b960a6deb882c9fdcf7d&txTime=6B287E51&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
