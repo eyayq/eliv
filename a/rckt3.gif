@@ -23,6 +23,18 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308119-11&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308120-11&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/8d9a74b7cb93b9f4125097ffbe0d9d2b.png",tvg-name="NBA: Miami Heat vs Sacramento Kings",Basketball - NBA: Miami Heat vs Sacramento Kings [06:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912106&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/8d9a74b7cb93b9f4125097ffbe0d9d2b.png",tvg-name="NBA: Miami Heat vs Sacramento Kings",Basketball - NBA: Miami Heat vs Sacramento Kings [06:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912106&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/8d9a74b7cb93b9f4125097ffbe0d9d2b.png",tvg-name="NBA: Miami Heat vs Sacramento Kings",Basketball - NBA: Miami Heat vs Sacramento Kings [06:00 21/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=soco-9912106&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/f381c1ca15d12be0df79b210cb758fbd.png",tvg-name="NBA: Cleveland Cavaliers vs Utah Jazz",Basketball - NBA: Cleveland Cavaliers vs Utah Jazz [06:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -35,18 +47,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=soco-9912112&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=soco-9912112&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/8d9a74b7cb93b9f4125097ffbe0d9d2b.png",tvg-name="NBA: Miami Heat vs Sacramento Kings",Basketball - NBA: Miami Heat vs Sacramento Kings [06:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-356042&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/8d9a74b7cb93b9f4125097ffbe0d9d2b.png",tvg-name="NBA: Miami Heat vs Sacramento Kings",Basketball - NBA: Miami Heat vs Sacramento Kings [06:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=soco-356042&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://sta.vnres.co/file/common/20261219/8d9a74b7cb93b9f4125097ffbe0d9d2b.png",tvg-name="NBA: Miami Heat vs Sacramento Kings",Basketball - NBA: Miami Heat vs Sacramento Kings [06:00 21/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.php?id=soco-356042&ch=4
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f5a8edf8b84f2ee56df9d74d7131fff2.png!w80",tvg-name="Texas Legends vs Delaware Blue Coats vs Texas Legends",Basketball - Texas Legends vs Delaware Blue Coats vs Texas Legends [06:00 21/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
