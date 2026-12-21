@@ -71,30 +71,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska [HD] | 21-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska [HD] | 21-12-2026 04:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska [HD] | 21-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska [HD] | 21-12-2026 04:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
-#EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska | 21-12-2026 04:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | Fairleigh Dickinson vs 21 Nebraska | 21-12-2026 04:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a118488d72535aeb6e37a5f8d8385aa1:106fb592d59527199e573788abaf0386
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/765t4yddzv/765t4yddzv/cenc.mpd
 #EXTINF:-1 tvg-id="nfl" tvg-name="Dash | LIVE | Arizona Cardinals vs New York Jets [HD] | 21-12-2026 04:05 WIB" tvg-logo="https://static.vipbox.ga/img/home/nfl.webp" group-title="NFL [vip tes]",Dash | LIVE | Arizona Cardinals vs New York Jets [HD] | 21-12-2026 04:05 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -335,99 +311,99 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ad3k1rwizx/ad3k1rwizx/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5ccae3fdbf79157c4a438a5263c94812:9908e8b015143a42e1ce5eca13839c97
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ad3k1rwizx/ad3k1rwizx/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Edmonton Oilers vs Anaheim Ducks [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Edmonton Oilers vs Anaheim Ducks | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New Jersey Devils vs Nashville Predators [HD] | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | UPCOMING | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | UPCOMING | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New Jersey Devils vs Nashville Predators | 21-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
-https://bhns.bhns.workers.dev/?url=https://0.now1.tv/CC///CC.php
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
