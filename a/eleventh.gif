@@ -1,92 +1,132 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Super League Yugra Surgut VS Rusichi Kursk [2026-12-21 21:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/462b0842efb74297b0b73b60e157796b.png" group-title="live eleventh [vip tes]",Olahraga Basketball Super League Yugra Surgut VS Rusichi Kursk [2026-12-21 21:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrYd5KPi7PqhL1QS.m3u8?auth_key=1797870240-0-0-01cc36dbd98408aecee771be66d25897
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Super League Yugra Surgut VS Rusichi Kursk [2026-12-21 21:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/462b0842efb74297b0b73b60e157796b.png" group-title="live eleventh [vip tes]",Olahraga Basketball Super League Yugra Surgut VS Rusichi Kursk [2026-12-21 21:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrYd5KPi7PqhL1QS.flv?auth_key=1797869940-0-0-25168269aed326e2239872158aa8938f
 #EXTINF:-1 tvg-id="" tvg-name="Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/1fcb605c9015aac54002b10826efbf00.png" group-title="live eleventh [vip tes]",Olahraga Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsnJwY4nhnwZpSeA.m3u8?auth_key=1797870240-0-0-ff1c0b75f55ba5905c1f52bafd9bd1dd
+http://pullal-ac.njyg56.com/live/sd-6wXsnJwY4nhnwZpSeA.m3u8?auth_key=1797870301-0-0-7d3789a58ab642ceeb1378206128b4f8
 #EXTINF:-1 tvg-id="" tvg-name="Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/1fcb605c9015aac54002b10826efbf00.png" group-title="live eleventh [vip tes]",Olahraga Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsnJwY4nhnwZpSeA.flv?auth_key=1797869940-0-0-80867a7cb00a00e447706172ed3efc8b
+http://pullalra-ac.njyg56.com/live/sd-6wXsnJwY4nhnwZpSeA.flv?auth_key=1797870001-0-0-2136452bd974e285bf17815b3ab32cf4
+#EXTINF:-1 tvg-id="" tvg-name="Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/1fcb605c9015aac54002b10826efbf00.png" group-title="live eleventh [vip tes]",Olahraga Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6187524_1/playlist.m3u8?wsSecret=5680cf79acc06f85dde0dfe1e4d97e1d&wsABSTime=6B2952DD
+#EXTINF:-1 tvg-id="" tvg-name="Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/1fcb605c9015aac54002b10826efbf00.png" group-title="live eleventh [vip tes]",Olahraga Georgia A League Wings Tbilisi VS BC Tskaltubo [2026-12-21 21:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6187524_1.flv?wsSecret=a54a0fe900c8913567651a21afa3428f&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MwarmCj9J1FoEnLxE.m3u8?auth_key=1797870240-0-0-2769d3d47e5939ca35ee88b43be46caa
+http://pullal-ac.njyg56.com/live/sd-6MwarmCj9J1FoEnLxE.m3u8?auth_key=1797870301-0-0-813904e9b767206b84c0c0a2f4d2aafa
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MwarmCj9J1FoEnLxE.flv?auth_key=1797869940-0-0-bda373757b7fdf7cfc272e0f42132865
+http://pullalra-ac.njyg56.com/live/sd-6MwarmCj9J1FoEnLxE.flv?auth_key=1797870001-0-0-01f732c854fcaa806099ff6784d32d57
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5615478_1/playlist.m3u8?wsSecret=fcd4871d9efd9aefd2e4db9f813b9b45&wsABSTime=6B2952A0
+https://pullws-tob.yiom1.com/sport/202_5615478_1/playlist.m3u8?wsSecret=ebbc36eccf21085081b53cbf27027153&wsABSTime=6B2952DD
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5615478_1.flv?wsSecret=5975804b8056b4e30f6b9f0a58fa435f&wsABSTime=6B295174
+https://pullws-ac.yiom1.com/sport/202_5615478_1.flv?wsSecret=f69ac79c5e609ed5deed7c296caa3107&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5615478_2/playlist.m3u8?wsSecret=b6d722f218bd2d062d4a42f83d42f6e0&wsABSTime=6B2952A0
+https://pullws-tob.yiom1.com/sport/202_5615478_2/playlist.m3u8?wsSecret=5970d21b0348e9688ba65ca2f3e8ff3a&wsABSTime=6B2952DD
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5615478_2.flv?wsSecret=83fea5ea4f7350322bf600291fe6a85b&wsABSTime=6B295174
+https://pullws-ac.yiom1.com/sport/202_5615478_2.flv?wsSecret=6f0220c6a9656bb967f019e1bf1f1d2d&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/hd-en-6MwarmCj9J1FoEnLxE.m3u8?auth_key=1797870240-0-0-ac7a51c32febe74c06e7c1ebc03b9bb4
+http://pullal-ac.njyg56.com/live/hd-en-6MwarmCj9J1FoEnLxE.m3u8?auth_key=1797870301-0-0-392b7cd97bd0f047afecedb36ba041f6
 #EXTINF:-1 tvg-id="" tvg-name="Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Pro Saudi Al Riyadh VS Al Hilal [2026-12-21 21:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/hd-en-6MwarmCj9J1FoEnLxE.flv?auth_key=1797869940-0-0-0aa497ad61e47a112b041f98ac0750bb
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/fcf917c0b80ecf8ee42acd4dcd9f5c27.png" group-title="live eleventh [vip tes]",Olahraga Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsnNFURWe1roNDZG.m3u8?auth_key=1797870240-0-0-bfd963cf6e5ee5669e707f4931e32ebe
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/fcf917c0b80ecf8ee42acd4dcd9f5c27.png" group-title="live eleventh [vip tes]",Olahraga Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsnNFURWe1roNDZG.flv?auth_key=1797869940-0-0-7efcfede4a7e871776e4ba7fc2d79578
+http://pullalra-ac.njyg56.com/live/hd-en-6MwarmCj9J1FoEnLxE.flv?auth_key=1797870001-0-0-6f320d6adcb6c5d06ab114210e6eb520
 #EXTINF:-1 tvg-id="" tvg-name="Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/265353ec00fe8d691519d76125bae8b4.png" group-title="live eleventh [vip tes]",Olahraga Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsnNEkSTc3NnjgFY.m3u8?auth_key=1797870240-0-0-40f51e339c55657e35fca2217e329ec7
+http://pullal-ac.njyg56.com/live/sd-6wXsnNEkSTc3NnjgFY.m3u8?auth_key=1797870301-0-0-11b09d4a524b558d54b00f263c6ad91e
 #EXTINF:-1 tvg-id="" tvg-name="Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/265353ec00fe8d691519d76125bae8b4.png" group-title="live eleventh [vip tes]",Olahraga Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsnNEkSTc3NnjgFY.flv?auth_key=1797869940-0-0-330097f2a77752b25f562e3e9d65c471
+http://pullalra-ac.njyg56.com/live/sd-6wXsnNEkSTc3NnjgFY.flv?auth_key=1797870001-0-0-945bb030a72289921ce38d7792064870
+#EXTINF:-1 tvg-id="" tvg-name="Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/265353ec00fe8d691519d76125bae8b4.png" group-title="live eleventh [vip tes]",Olahraga Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6174846_1/playlist.m3u8?wsSecret=fb4ea7a8f8e557a9d082801ac0e278f2&wsABSTime=6B2952DD
+#EXTINF:-1 tvg-id="" tvg-name="Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/265353ec00fe8d691519d76125bae8b4.png" group-title="live eleventh [vip tes]",Olahraga Saudi Arabia Premier League Al Salam VS Al Ittihad Saudi Arabia [2026-12-21 22:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6174846_1.flv?wsSecret=3f98f99d9d0fad4e2560352fdcbc0d45&wsABSTime=6B2951B1
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/fcf917c0b80ecf8ee42acd4dcd9f5c27.png" group-title="live eleventh [vip tes]",Olahraga Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXsnNFURWe1roNDZG.m3u8?auth_key=1797870301-0-0-a81236e06881a3a58da154370972a1a2
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/fcf917c0b80ecf8ee42acd4dcd9f5c27.png" group-title="live eleventh [vip tes]",Olahraga Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXsnNFURWe1roNDZG.flv?auth_key=1797870001-0-0-3abb499b31805c872e6164730a7bf748
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/fcf917c0b80ecf8ee42acd4dcd9f5c27.png" group-title="live eleventh [vip tes]",Olahraga Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6176274_1/playlist.m3u8?wsSecret=ad8724b83aa7171aad02e988d67b5031&wsABSTime=6B2952DD
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/fcf917c0b80ecf8ee42acd4dcd9f5c27.png" group-title="live eleventh [vip tes]",Olahraga Turkish Basketball League Women Emlak Konut Gelisim Women VS Fenerbahce Gelisim Women [2026-12-21 22:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6176274_1.flv?wsSecret=52001acb531257f0d7d91447fd959618&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/5f098f01256954487d1679301006a20b.png" group-title="live eleventh [vip tes]",Olahraga Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrYLmcLrwq8Zgeop.m3u8?auth_key=1797870240-0-0-aecada843b6b831cd863e9f290042b7f
+http://pullal-ac.njyg56.com/live/sd-6wXrYLmcLrwq8Zgeop.m3u8?auth_key=1797870301-0-0-ad705672ffef362d2118951b3bd17b38
 #EXTINF:-1 tvg-id="" tvg-name="Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/5f098f01256954487d1679301006a20b.png" group-title="live eleventh [vip tes]",Olahraga Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrYLmcLrwq8Zgeop.flv?auth_key=1797869940-0-0-4e4c7bd1b434efc249bf05b98a6241d0
+http://pullalra-ac.njyg56.com/live/sd-6wXrYLmcLrwq8Zgeop.flv?auth_key=1797870001-0-0-d543cbc26f2c1727094cdd795d7aa6a2
+#EXTINF:-1 tvg-id="" tvg-name="Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/5f098f01256954487d1679301006a20b.png" group-title="live eleventh [vip tes]",Olahraga Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5807632_1/playlist.m3u8?wsSecret=7e4d74c8318185d937cbc6bd54d9fb05&wsABSTime=6B2952DD
+#EXTINF:-1 tvg-id="" tvg-name="Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/5f098f01256954487d1679301006a20b.png" group-title="live eleventh [vip tes]",Olahraga Adriatic Women's Basketball League Montana 2003 (W) VS Rilski Sportist (W) [2026-12-21 22:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5807632_1.flv?wsSecret=91a5bf3121cf52d2a6259688b9126b6e&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxjoVHLgxnrMMhcez.m3u8?auth_key=1797870240-0-0-8203e5d3e4326539d7c8f66f1b6aa227
+http://pullal-ac.njyg56.com/live/sd-6MxjoVHLgxnrMMhcez.m3u8?auth_key=1797870301-0-0-3d44e2a4891cfc29f4f2290a76090601
 #EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxjoVHLgxnrMMhcez.flv?auth_key=1797869940-0-0-c17db6c80c6c72e9aa854e9ce3b94481
+http://pullalra-ac.njyg56.com/live/sd-6MxjoVHLgxnrMMhcez.flv?auth_key=1797870001-0-0-7ff4ad8b73e456ba3142595d4846d594
+#EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_6100567_1/playlist.m3u8?wsSecret=d3149e650cf0ec222642ceaad0b5f83c&wsABSTime=6B2952DD
+#EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Ittifaq VS Al Khaldiya [2026-12-21 23:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_6100567_1.flv?wsSecret=814263dcb63f3c87fdc22a35eecbee0a&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxjoVHLgUDc37xhfL.m3u8?auth_key=1797870240-0-0-cc67e27996d72639afd84132e63406b0
+http://pullal-ac.njyg56.com/live/sd-6MxjoVHLgUDc37xhfL.m3u8?auth_key=1797870301-0-0-ef4145fbe69c7a6f95b2cbb78120a5a3
 #EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxjoVHLgUDc37xhfL.flv?auth_key=1797869940-0-0-438e95378ab8917c0b9ab7e413a56cf8
+http://pullalra-ac.njyg56.com/live/sd-6MxjoVHLgUDc37xhfL.flv?auth_key=1797870001-0-0-1e70443e4f6ef143a487292fba66b1f4
+#EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_6100566_1/playlist.m3u8?wsSecret=1fde12b15045053adc8b4cc4347cae92&wsABSTime=6B2952DD
+#EXTINF:-1 tvg-id="" tvg-name="Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg" group-title="live eleventh [vip tes]",Sepak Bola Bahrain King's Cup Al-Muharraq VS Al-Ahli(Manama) [2026-12-21 23:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_6100566_1.flv?wsSecret=25656cda6ea17084a8ec784f37e53c12&wsABSTime=6B2951B1
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
