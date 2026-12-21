@@ -1,2789 +1,2789 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [10:22:31 WIB]👰🏻
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP1 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP1 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28108/1080/WvrVTBA3u9dtXGjMg8zq6ZKYwSHP4Ckn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP2 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP2 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28109/1080/drqgMGUYR5mKu9W3y6SwXDensZxCJhPk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP3 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP3 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28110/1080/WmBMXxGc2JZCe5Vs9SA4whEYafq6vdjp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP4 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP4 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28111/1080/EF2VHvhQgTMtWwseBd8rakcUDpq9zbuP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP5 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP5 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28112/1080/H9j4XKP7Bap2kD8VmQASRNTYCwzyuvg3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP6 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP6 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28113/1080/4KEp9Fk86HTDbPxtXjCUsYvn3f7AgWhR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP7 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP7 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28114/1080/9bGjeYUAmZzSP5HRaBrdJ2xTcg46hnqC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP8 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP8 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28115/1080/nzt5f9qskX6FpxaZNwRC7VPeBh2UmcTg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP9 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP9 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28116/1080/E3WfCsjhM5pkVqvT9aGcDJuZnwXN4gYQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP10 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP10 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28117/1080/zq3sU2AXexYChVZByF5cmaMkRbQPnp8t_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP11 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP11 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28118/1080/XkctxFzP8U9B2R5SQeyZjnbT3h6NDuAr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP12 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP12 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28119/1080/EHFeZMzGJ24duYcgwnrt3jmsCTWDSaxy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP13 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP13 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28120/1080/4qbhRuPFZA3cDETpan6vJekwBY7WKxQX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP14 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP14 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28121/1080/p9QzjZewtKGuTDCFEag7YPqyhS8Xnvs3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP15 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP15 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28122/1080/hEUBVt8NAp4a6bmXqJTzjsMyvkfWRn5F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP16 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP16 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28123/1080/3caPuSHFm7xDgMdt5bAWB8TfKYj4wVv2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP17 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP17 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28124/1080/pBjxDSmFPtRMWXgAhnwb2Z3EscKYv47Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP18 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP18 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28125/1080/UjFQrswe28zkyYhxSv46KEb7RHNmXuCc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP19 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP19 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28126/1080/kQfjErdqPRCBmGTceHKg5NyU8AS4DJ97_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP20 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP20 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28127/1080/GbkJmX295vsKuSNd3wUVZRFzWpjgcAra_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP21 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP21 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28128/1080/6pxC39sf8KHcyTQDAwd4R5kEZmPUFnuM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP22 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP22 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28129/1080/F4T7VzXdDmRktP9bApQfqGES8ywUNCrg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP23 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP23 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28130/1080/p9TGnhz43YBeSKAvgHuQ5qwsEkNDMVFW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP24 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP24 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28131/1080/VxajTNSe9sKHDp2hRwnyb4M5XB8tEg6v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP25 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP25 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28132/1080/BGqAe32XNP5SDfJM6Ct9rEmv48ZHyYzW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP26 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP26 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28133/1080/BVF4wgTAuhqxmPcUzfWaYDt2XC6JHbG5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP27 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP27 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28134/1080/QygzTuB3fMr7Xxa5cmKwFbYtpCVDN6E2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP28 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP28 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28135/1080/CGPpYKs7UzkxT4XaANBQ6yDRcutSwWMb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP29 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP29 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28136/1080/xtDsheyaVE3uCTUzXmFb52nAWG7P9dKH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP30 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP30 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28137/1080/53sMfGjgwKJ4CbEx9Za2phVv76nzRUQy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP31 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP31 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28138/1080/5TEY8guhdDjFt37N4vHrWcpJ6k2mBAZa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP32 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP32 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28139/1080/kB5YEjaZbwXxryvpCPtRQm9fT7HSMqu8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP33 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP33 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28140/1080/XGn3PASgcQN8TFdues9yprU7mWRKbZ5t_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP34 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP34 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28141/1080/QxMfeNBRVTwX7vum43ZdAJSbjsacnz2g_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP35 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP35 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28142/1080/46KhdzveDxZmpnGcwTQ8k5HybAag7MPU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP36 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP36 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28143/1080/gvGsqbz8Thktx3VPEXNQ4dfJHKj7DpZn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP37 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP37 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28144/1080/bdZEsmr8F4x5zupkhTKVJWYS6HwjMDnQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP38 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP38 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28145/1080/R3UGC4feg5aAqsPvhYz2nMT7Qdj9yZ6H_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP39 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP39 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28146/1080/ZV2EmzFX9uncvNyaxCgkMSGeTt3qp4wU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP40 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP40 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28147/1080/gxTwECa3MWzDBpXVb4mGYJ6ukrN2HeSF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP41 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP41 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28148/1080/UvQ6EkXybN8G7jdCxerKcW5DnwfPpM4q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP42 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP42 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28149/1080/Pdyeq8rJuwsY3SQBFhtbHaj64RUfmcDG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP43 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP43 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28150/1080/w3r4VaH8JcUvm5p9hAkunydKRsY2fjgF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP44 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP44 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28151/1080/bFxasHkhYcr6MKTzyDJu95jXCQUmWNtq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP45 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP45 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28152/1080/vVnsGzJb63rxEScHPwqy8hCedWmX4pQg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP46 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP46 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28153/1080/Tz4euQYbZJE8CchyNGsKPjmrnADkVfSX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP47 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP47 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28154/1080/TVnRz9bPJZk6MHgSYKftw2qNmhpuvGXU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP48 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP48 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28155/1080/429ANE7eP83ZXJDGzYfVxsmuhdcUkvtw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP49 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP49 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28156/1080/TA7w6U3f5Qbz4YRpvHVrmSBeh9nykEZc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP50 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP50 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28157/1080/vGrnYAzksWPbR4eEgJ5Maquc3m9HBDQ2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP51 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP51 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28158/1080/YEV9zKrUvt6ZucRQhkxMFsTCNjn2qdyA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP52 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP52 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28159/1080/NbHV7sKMyRpwv5exZS4kTjWn6ug8BqAF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP53 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP53 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28160/1080/rq6AcyeXYkpJSDaGwN8TjvCFRnhd2zZP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP54 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP54 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28161/1080/RSjZghUaEeqcMBJP64Dt857XpsVWCxb9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP55 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP55 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28162/1080/tE5GAUv4PjXu7hgDsrmWSMeRHq3pTxFQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP56 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP56 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28163/1080/2Rr3WApBxykmHNhju4GqVETS6svYefDb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP57 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP57 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28164/1080/32c7ebJwrTX6zHQxhvsDkUjAtZp59Cmn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP58 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP58 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28165/1080/YVCtbMywhkP8BmUAEJD3SZHWjRGda9uF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP59 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP59 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28166/1080/PwUQenbG3uVc7fDKJdExkBsNTvmhyp5r_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP60 [10:20:52 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/03a1fa589bd6485fa366efed01e23337-1783767796407.jpg" group-title="👰🏻Rekindling the Past👰🏻",👰🏻Rekindling the Past EP60 [10:22:22 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_634_28167/1080/GeQhAksbj9muDTNd2RMqFZ5Uyvcp4Vwf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP1 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP1 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24640/1080/5V4MhDXAcwCjWvPN8q6fepU32GEZmsTF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP2 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP2 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24641/1080/HjCSeXMh8NWqTYpuPs9gk74GFDZtxn3E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP3 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP3 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24642/1080/TuEgNrqS2RPv73a9AyJFpGUYZVfC4Bze_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP4 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP4 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24643/1080/8ebpGaMgqJE9X3RKHmzf7h6WZTcdyCrS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP5 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP5 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24644/1080/NJdk4yx6RBjpa8WnQvXuSV3srAKC29eP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP6 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP6 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24645/1080/HtGjzPu2gawBnTApSYr5xWKmhZvydkFb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP7 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP7 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24646/1080/eVSxbcapU4MW9G3uZAXdsR57wnrQvCjJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP8 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP8 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24647/1080/3uMHZTmwCYx46eQ95WrAgvBDfbEGVNjk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP9 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP9 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24648/1080/kqCwMXHtN8KWaVDejxE493BhZfsm7bJP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP10 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP10 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24649/1080/tZGvPDyHRxA6r753wUQWJCjEmf2quVhp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP11 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP11 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24650/1080/NM7twTC39KhysZDp6vg8c5xaUeJqfHdF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP12 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP12 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24651/1080/QKWzbVDEPtFpvTBmXcekj3y52qfsgdYw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP13 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP13 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24652/1080/ZgPMuJt8ycnh4bCdEkN7aYsUwzA9ep5D_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP14 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP14 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24653/1080/ypK53tGTsEuRAq6JSCZHwga8eh4QnzWD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP15 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP15 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24654/1080/sNkWDzSgrKC9B3mMQEcj5Y6ATptbH4av_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP16 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP16 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24655/1080/zv8PaNSphUZxHG3dJenutmEs5wyYKFbQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP17 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP17 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24656/1080/asQeH6rBkxSGzw9MJtDEgAn7uvdZhPWj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP18 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP18 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24657/1080/nXJqgskpBKazCYdZu4PmyMhD5cSTG83U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP19 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP19 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24658/1080/f8t5ZUHgyMqJxcahPv3BASNXDsCn7wWK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP20 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP20 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24659/1080/56NWmKk3nHcEVMvCAFBjrt8R7Sg4PJf2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP21 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP21 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24660/1080/KanfEy6WsYjX7kc5VFbCGgpr48mwuAZe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP22 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP22 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24661/1080/m9awPHt6RYMbDX3UCVkyqxdNvusQK2cn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP23 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP23 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24662/1080/xKQdgjMv7bpVtehkRFH2y396Bs5TUnzS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP24 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP24 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24663/1080/cN6xPwpVMUTJ4CXzby5keSHm9gFdrn8u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP25 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP25 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24664/1080/3AT8Bcxn45k2E9ShHarMv7Dsmy6KdJwp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP26 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP26 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24665/1080/gS5UDeVw4hRWqBF7XcPtMfN2jsauGmY8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP27 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP27 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24666/1080/SE3t2eqrMZJWTD56gRpuxfFk8h4GBNwX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP28 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP28 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24667/1080/j4HpX5r36KsMDgfFvaudknGwcWySJt8x_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP29 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP29 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24668/1080/7Q4Prt6JfdhbV39WMgY2D5umwNczZ8GE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP30 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP30 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24669/1080/h92HeydxqZSfnzr8P6GumX3QjEWBAcNw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP31 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP31 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24670/1080/CfmDkeEs7GTn6hSp4KdNzYBvQJR8gxjt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP32 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP32 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24671/1080/nfzwxDpRCQ4XWcbGrFdvTyVZjK3UtePg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP33 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP33 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24672/1080/aTUFAXpJ4zVhPHM5u7jB3RZ9qeQKtcC8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP34 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP34 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24673/1080/wxGKMcSmTQfCntvbh7udjErVANq68PX2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP35 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP35 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24674/1080/EtbvQWHBXe9g2CRnm5zTrqVu8UJk3PMN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP36 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP36 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24675/1080/FzSQdgyXkx3rCHu4MG7twDaVU9neJZE6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP37 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP37 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24676/1080/MRCYVtHAxcSX8hnZyWFDk2PK9gjQba35_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP38 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP38 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24677/1080/fu3qC8X9eMBhHKQtDGJdvySz4rg5VZs6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP39 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP39 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24678/1080/s6VqPBu92WKdA8kScmvn3wHbQfEGeFDX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP40 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP40 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24679/1080/BcDhzQdqKTR4n8PHkXfpY52taSyuEC63_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP41 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP41 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24680/1080/UdPy7WSmneCKz8NM3ghXQj2fHEBaA5TV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP42 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP42 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24681/1080/MdVb6eXtHNPZUuWvJE7zFfaQK2Yh53T9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP43 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP43 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24682/1080/KFbQrgtBUx65zwZGkdDpaWNhXPf29eys_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP44 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP44 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24683/1080/HjTcRZEGfWmQPk3p8Vtybu5Ysn2XUger_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP45 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP45 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24684/1080/YSevJH8EUza3btBncVZpPg9R75XTAF6h_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP46 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP46 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24685/1080/pKMQXxjnRNUwPTGSzf8VWb5vJmqr2YaE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP47 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP47 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24686/1080/XvCsdzkKVfxRhBEcTpU6WJZAD52MmnGg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP48 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP48 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24687/1080/ZfuprcEtmndK9N34QMJ2seYFzXkUBAHG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP49 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP49 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24688/1080/JAwHngZ4WkRxjy5XeTsP9qUCafMb7h6t_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP50 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP50 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24689/1080/wnuAZWNk2xS3D5bHfajJQTzmMF94yp6c_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP51 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP51 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24690/1080/zd4n5DF8t3QYfWuX7qsKUwryp2EN9RxB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP52 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP52 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24691/1080/Ku9aJUEjv7A5q3SXT42HmZDwNdpgYPct_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP53 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP53 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24692/1080/SBVPN8uzZc7RnYjqTGbf63dmsayWetwv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP54 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP54 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24693/1080/jUvJcpHTVwFn9z7eZ3MdBC42Xurtg6k8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP55 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP55 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24694/1080/YZVAQTCSzk3nwmNGE2H4yjeupB57RtJr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP56 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP56 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24695/1080/ShbNyGsDmHcYA4n3jT2FURdgJMxXrkC9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP57 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP57 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24696/1080/mWMXDqrKyAJGgz2fa38FBP7Vscj46unx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP58 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP58 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24697/1080/YSDJQn3ruHGm4XKjT5hRvZypUsbxFWe2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP59 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP59 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24698/1080/UfEXzRFCQe8y5nmMdYTt3vjsc6KwDJpG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP60 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP60 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24699/1080/kCVwPtveHhmyK9FZN8z6fcSnd5EW7gQA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP61 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP61 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24700/1080/q7hCaVXRez4fjbsyU5EMKrNW8FxgHPDn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP62 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP62 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24701/1080/7jAPY9xV4qzGXN5CMfer6WabcQvZtDU3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP63 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP63 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24702/1080/n4h8KVpSse5BW3AzdPuXZfGwktRajQJT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP64 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP64 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24703/1080/H4Pp6CEvTzKwMfA8cD2dtxJngS7Nk5ye_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP65 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP65 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24704/1080/PZxbY2a5v6AW8rHMUV4R3QnK9GSetqzm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP66 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP66 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24705/1080/VEsSQXT3fGUqBv67hYmJH4ncPr2Kz8uj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP67 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP67 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24706/1080/P5SzTmd7sKwFgfqkx89WRY23apBeUQrG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP68 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP68 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24707/1080/qaN7CFWBKrwDe2RzJTxnEbfdXMjP8GUv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP69 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP69 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24708/1080/GdAxQcqvW3EhUXZeMkfnbFu2RywKrTpH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP70 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP70 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24709/1080/sTahePtN74vjufWMqKRbV8UgzAJSG6ny_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP71 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP71 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24710/1080/tKRxDH3QjGAX2cFEyVJsbuZqCw4kUYag_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP72 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP72 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24711/1080/xK6RtzUEXsBrnA5pvVSCZc7yg8GDwjdk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP73 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/e1c189192feb455ab94c32a08f398554-1783767785371.jpg" group-title="👰🏻Wrong love and truth👰🏻",👰🏻Wrong love and truth EP73 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_547_24712/1080/mJR7spYuxg2a9eWGvTy8jM4UEqFzAPDc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP1 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP1 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24983/1080/EMRbrnzWBPptu5Q6Tved8cK72qfZ3FYj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP2 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP2 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24984/1080/APFW4Sm3b2HjRrxVcDGQXC5wNykUButs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP3 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP3 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24985/1080/xbdNXMPjpnGehwBE974CuzHQskZ52qyS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP4 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP4 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24986/1080/R9n3N6UVgbAFK5td2XMDyhTqCfJHSQsB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP5 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP5 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24987/1080/DGyJvHeUnwXZKRpcbgA6B2zNVfPQtxS8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP6 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP6 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24988/1080/deEhUM7RQ8WmZgGqpuYc9F3JwvaXr5yS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP7 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP7 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24989/1080/Z4dQtuPaqReHf8sFBjphUzDbkYXAn6rE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP8 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP8 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24990/1080/Z4P8cfubTdtNKezXBMGSrxWgEjFnh7yY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP9 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP9 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24991/1080/8tz63qPpZCuHdaRFrWyTVvEc2ANef5h9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP10 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP10 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24992/1080/8CJGZK42hrteEkjVuUbRYczBXs7fpHTN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP11 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP11 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24993/1080/w9tWKj4GVZAmdM2xFvT8ebSgPDBHsUJX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP12 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP12 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24994/1080/Whbn3zvqAjVkgSERsxT9dKcmQ6e8F4r2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP13 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP13 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24995/1080/pDWvHtXNRaf8usEKQmTz9erA645BFV3U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP14 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP14 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24996/1080/3saJVbe9PtBnhyfM6TFz4WcYrGEpK7Cm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP15 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP15 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24997/1080/WUtcQAGdX542jRVa3C9yzSNYZhkFxspD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP16 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP16 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24998/1080/Wuz8GC3egSrnDy7MYBKPEhwjtda49xHA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP17 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP17 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_24999/1080/FNCDsaG6XTRZphHYgVctdjrzABu5fSk7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP18 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP18 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25000/1080/DtWNE2gABP4cmueKyQhx7dHswG83TFUR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP19 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP19 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25001/1080/s9xPp8Qrk6DbTu5ayBXKGnjA72hWRz3Y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP20 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP20 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25002/1080/eRkJYbZqjx5CuV3M7ENKnmvW6sD2cpHB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP21 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP21 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25003/1080/N6ZXThCvEPcr9wFsBbDRySVmzdYHjAKg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP22 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP22 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25004/1080/6CTRgM5kZPhcsjbNuqy2HBx3XmaYUn7V_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP23 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP23 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25005/1080/TDSJMjtywcun5Fvd9VE6r8hxqHfKkzBQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP24 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP24 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25006/1080/KAtrq5fEuBnbyN9XkFD2jPmQSxcHdpvC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP25 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP25 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25007/1080/JsbavBpNEHURMkGhPW6QnTVgwXZF4c8q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP26 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP26 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25008/1080/7URfqnJ6EeMhmNP3yDukCw2jVTczBgS8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP27 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP27 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25009/1080/6wetpz5yFrXJDHVBfWAhkQN7jgcPsEqu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP28 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP28 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25010/1080/QP8wZMTn5Gc29KDCz6URhauFxfXbdgWS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP29 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP29 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25011/1080/D8wkQFZA5T3tHGmB4SuzanXKhCcpbPNY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP30 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP30 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25012/1080/Q8asVPx9SAcdYumEMNeJgTkCb2ZfGFhH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP31 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP31 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25013/1080/jgXfbzaEx27ZG8WdK6cweMYnAFyQDNR5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP32 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP32 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25014/1080/pAj4h3cgDqQrkTCesuEMn8d6ywPv5UBm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP33 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP33 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25015/1080/Pk8qcN3D9geSMhdAaJ2ByEXUtnQz7wYf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP34 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP34 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25016/1080/PcUCER24kNnJtv7DeuAXpd8gqWhbm3f9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP35 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP35 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25017/1080/J5CgBSVRbzxFTAW3pvyjkn9UrhedPNZ8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP36 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP36 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25018/1080/KhdqCXHMFUgQt5nrWD8TR2yGS9Bcx3N6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP37 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP37 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25019/1080/eZYGFgnJcyEaCx6HtVSjuXKAmbzPQMw7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP38 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP38 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25020/1080/pTEXWz9eYqdJ2FSrZNcVPAjb5R34Gg7U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP39 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP39 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25021/1080/wzXFqcA49EVBtDuHjmGPTxKM5fYsb68J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP40 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP40 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25022/1080/DUmJbyafS6TGB7tPFxd4XjqvWZk8uzAQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP41 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP41 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25023/1080/4q6gFjcZpuCUwGAXHDsEhSTn2e5BxN7f_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP42 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP42 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25024/1080/xcnNdWsgUypMBYDJG3Fbt6wqhjHPCfr2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP43 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP43 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25025/1080/7nv35JmKTjgNrpQEZVwusWdMSUDcx2ka_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP44 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP44 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25026/1080/w9SHq8eDJ4kUVtKzCdmB2aMyruPcXYn6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP45 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP45 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25027/1080/beHtfGyAmQEZjs64qCY7XgVrRTvnhcBN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP46 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6e20ab3b9da74e308e0a6716081dd9b7-1783767772622.jpg" group-title="👰🏻Phoenix's Reign👰🏻",👰🏻Phoenix's Reign EP46 [10:22:23 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_09/ffmpeg_556_25028/1080/nvRp5rt4EKZbFVBQTcXJDyMkj9qsSA8Y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP1 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP1 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24744/1080/hmcuG4gwfUB8vAJkxQEVqezFY9WZSM3a_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP2 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP2 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24745/1080/ruT2GQHBgEK7dmVPYcWSC9D4UNR8Z5hk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP3 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP3 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24746/1080/xVuzehFd7cytpJAmYaCkZMGUgXqDNf2j_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP4 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP4 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24747/1080/SkqsxuCyhmUZbQK8aTDBdE3zt9r6X2wf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP5 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP5 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24748/1080/cSKfJ5BPzYR6wZ3enhsWCMxtmgQ4kTVF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP6 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP6 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24749/1080/3x8vHKmV6q7NFQDyArGzwRceXUEMgTWZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP7 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP7 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24750/1080/AQEVSKxFHUz3gYcD5p7rWZbmP68j9dXR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP8 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP8 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24751/1080/U7rDtpx5VzYTR29ukJQH3qBenfXbgd8S_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP9 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP9 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24752/1080/CZxD4sv3eBaKUSAMJRGg8kXjh6qQnPYd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP10 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP10 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24753/1080/Tqvg586BGeyzXuKprctxQFEsf2mWhbVZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP11 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP11 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24754/1080/hEZGYWuBpe3xfM2cqDA8C7k6mRjXQbJn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP12 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP12 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24755/1080/J6fxZUVvAqcDSjHw4KFGBQupm5WnyNXb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP13 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP13 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24756/1080/CcpETbyfJFYXRsNVv7GjQAaw54tPdkgK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP14 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP14 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24757/1080/8HjzMVhPkusb4JWxTpEdUBrDZK5tfAYn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP15 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP15 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24758/1080/AH6GrUWgXfMBkneKmaJZbSRu2VTvtE9c_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP16 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP16 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24759/1080/G5NQ2wS7HmzCMbP6hWsrnv94ueDjVktF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP17 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP17 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24760/1080/muEpDSWdeA95ZzhR6CGqgkbwy7NKxVXc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP18 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP18 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24761/1080/sQGp2fjY3dF6MJCBmzWVcba7RurhXqxA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP19 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP19 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24762/1080/Yn68xrNAvcuVKkHD23bdQZysP7WMUSTz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP20 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP20 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24763/1080/g7rsqkUv2MAxNzKpnE48uXTjW5Bcby6V_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP21 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP21 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24764/1080/GgFQUme6K5DPd9RfVy2EwqZpjBMcaCxA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP22 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP22 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24765/1080/q7cHx8M6nPm4JkftrDANCBgQeYvj9KRs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP23 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP23 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24766/1080/e7HTZQWwdjMvfSsBkcaz38AX4Ju9Ypmq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP24 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP24 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24767/1080/k8XYDTqzca3Njfrb2Vd4Jxs9CRQPA7yS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP25 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP25 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24768/1080/gHCWs3B2MbkRSvTQu5FxJEn4arDyAqhV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP26 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP26 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24769/1080/uvEnSVB483kcqAPy9XmwHt6gj7QdU5Fa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP27 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP27 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24770/1080/bXcA5reCnQtGKkuq6JvDx9MaTZUHfPF7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP28 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP28 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24771/1080/BDTEZPK2u4Czm3qS7ya5rAe6ghNJVd9v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP29 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP29 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24772/1080/VQuasmCzK2jE9bv3qeAxpMTthN5ySnGc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP30 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP30 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24773/1080/QfTZyYkm3V52XGrFcR8Hhpbg6wuP7t4E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP31 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP31 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24774/1080/rSCJgAmqUNGeBncV7bjfkK3Qd49z8M26_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP32 [10:20:53 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/7d6bc05671f7470e9062ec2452b582a7-1783767763126.jpg" group-title="👰🏻Herbal Scented Fate👰🏻",👰🏻Herbal Scented Fate EP32 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_549_24775/1080/XsCP6ucF5M8p9EaewRSdJqfUGVAHjz2K_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP1 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP1 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26971/1080/rN9fDjpFzWEBMkAUJ7geHhtnaG6ZvP28_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP2 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP2 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26972/1080/Mm6rStG4V9hcngAfqXByK8YkJNEHdCbD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP3 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP3 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26973/1080/YCQJhs7SAqF6UrcB3KZbR9XHTNgGMdjE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP4 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP4 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26974/1080/2DATu3jBeWhyEdq8HnGaQSm9NVwCJrUP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP5 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP5 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26975/1080/b8J3VfxZH9YgaKepBhdq2SuEPjcvUtRz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP6 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP6 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26976/1080/DV6Xx2jwZ9GCEeNJRc7gq43fMQnBpYFr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP7 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP7 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26977/1080/ceDwgQ3Ez94YGAJxNf7SH8BZVPhdmsqC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP8 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP8 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26978/1080/d587FHX9EqbAStrGjMaKYkQcRex6Ds4J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP9 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP9 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26979/1080/Dwj3zPa984QGkpxENc6sZeqWBJfhn5VF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP10 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP10 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26980/1080/j4g9WPNupmfvtHwk2c5QRSDhMa7FAyGd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP11 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP11 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26981/1080/jmvQqzW3MUDBX5uPdeK8YfVg97ctpHGb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP12 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP12 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26982/1080/yENpUJxVqcMXKek9mnbWCTQ7vS2rudFh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP13 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP13 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26983/1080/B8XNKreZu946MptGbJAyPsDUHvnfh7jk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP14 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP14 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26984/1080/zMPAra3BGkjN7bcuTDdRKy5qvX9sY6JV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP15 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP15 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26985/1080/k2qsMpwDXd7PexS9KbVhgBfWUrZayuAG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP16 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP16 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26986/1080/kE9qt3KwFdafJvzBPu4RDrn7x25yTCXH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP17 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP17 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26987/1080/zX47fQg2uv5hREtVxZaB3k8WM6YJAKsG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP18 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP18 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26988/1080/k6UeMDgGQ2PEu9AaZCH3WqXs4dwBrJNv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP19 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP19 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26989/1080/Z4GNFEuC9szAfSqmeP3Xn2cvW7kURxbQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP20 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP20 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26990/1080/txqegTWGNbUB8uk6a3CRsyw2SrvYJcDF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP21 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP21 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26991/1080/wQ9P2X36Fat4ueDx7mVUTng8BfkAKzqR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP22 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP22 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26992/1080/tMuUZqs5KrHShAPJV39EQFxk8mvnGj6N_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP23 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP23 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26993/1080/pmvVHzxME6Q3KZXrqTSDBnGR294wsPd7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP24 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP24 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26994/1080/dXmCMhgGPV3Y9exq7jAkNTFsuQUn8y4J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP25 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP25 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26995/1080/DJWvZAgk3mreEuqc8XVbQN4M5BtdKYnG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP26 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP26 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26996/1080/ergjAwp6T3KyWMG9znVxv5bYN2DPCfBa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP27 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP27 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26997/1080/R34jSFuHeMcZrEvKfbqaBG7QkNJtsn8T_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP28 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP28 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26998/1080/2FnPbH9DMed8q6SptmkYsf5hwjBAyQxW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP29 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP29 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_26999/1080/BG3EVKCNazuqQbZP8Hmhr4AjJvyU65Y7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP30 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/670580ce3c324f7091f97dccae626c09-1783767754861.jpg" group-title="👰🏻Love Like the Wind👰🏻",👰🏻Love Like the Wind EP30 [10:22:24 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_607_27000/1080/YkSQV2xjDPRbfN9dqcgrumvsUE8FhCG5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP1 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP1 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26487/1080/sAdfrNtmTgJeV3M8ukpjnGHZwBYW95Ca_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP2 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP2 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26488/1080/XMEzYbUmyfkaHxAT75J69GDCstK2VPpc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP3 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP3 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26489/1080/PEez5pSgqcGw97KAWrQa2uxNVvJbhU4F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP4 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP4 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26490/1080/tEPAX2FCmsfwrpVTKJMNg5keRcZ8Uubq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP5 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP5 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26491/1080/CQeREX7scnGdpat3MZmJV5kqSh26UwHK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP6 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP6 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26492/1080/Q2PaVzgANfU5nJdvb6FsycMrE4w97h3j_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP7 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP7 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26493/1080/3rzRjWHM47fZaCpdhvPSGxmVNFeA6YnD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP8 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP8 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26494/1080/gTRvcbHxF62YGmKaykEjMPB58QrNCuzs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP9 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP9 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26495/1080/7R5apQnV2HCKcTGteYAuWxz4qm9rgbSM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP10 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP10 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26496/1080/MDNfp7mj6uFxWTBbRt8yqvzUk3AerCcd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP11 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP11 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26497/1080/5bspdByvAXT7P9HeYWwVc3ktJmRG4rFQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP12 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP12 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26498/1080/q9sp6WMvtaNSecKbJXuDB45CrTVgU8QF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP13 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP13 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26499/1080/GYH6gNfdZ3XCTmFEpbqxJzhSy52Kjvuc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP14 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP14 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26500/1080/6RrP5Y4NEpuyAxtdnQkXWjZwabzs78Jc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP15 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP15 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26501/1080/rg2JTH47XtfNh5SevVCUxWFPdABDYR6E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP16 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP16 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26502/1080/pA3PZHBYvjkKx2E4VbTG65FWreRmdXzu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP17 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP17 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26503/1080/szUBVXmhHQDWvJafFcy2k6NrAbjgpKS4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP18 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP18 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26504/1080/ZdMzHVnkKTcWXvjw4RQBCUmhDPetSaEG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP19 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP19 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26505/1080/B93qwmRpEWKnPMhrH5kZt7YbCcuNg4Je_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP20 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP20 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26506/1080/yVDF8vxau7Y53AfPKpqUzbcteG4skEW9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP21 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP21 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26507/1080/YmtXeS6w5BHP2sCrM9Gb4ugNUdvaJjAT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP22 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP22 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26508/1080/vANSTtJnpzHdmZFMEhBKW8xPg5yauDV3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP23 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP23 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26509/1080/qyXYVAbFWJzGDwtpQ9HmagRUN7KPvhf2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP24 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP24 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26510/1080/NfxdXS7FDRsK5Pw2VqGETQrAv8YWJtnm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP25 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP25 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26511/1080/MdVGEc9Xz2pQaZBfnKtY3gHjWUkT5S6A_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP26 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP26 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26512/1080/CeXxN5WPugQFUjsnYk3TvzdrJyDtfmaw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP27 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP27 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26513/1080/Qf6xeyEZGUjKRPBnvudhC85c7AWX9YMw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP28 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP28 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26514/1080/hVsUBF8mZyjWM3GJXunHNA6vzrk7xDKa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP29 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP29 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26515/1080/Xe9JpTdWVA5hEjCfkx3uPFQ4BwrM6nNg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP30 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP30 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26516/1080/6VkJrvuCjeWgwmE8Dc5MztUbnqG2XQSx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP31 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP31 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26517/1080/WDnP8zQdmAXE5GJj3fM6aKk4TwsgCqFx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP32 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP32 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26518/1080/edaMhT3znKfZ9FGjr42BRxmSkqHJEU6Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP33 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP33 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26519/1080/Mmtfz3He5ZQDARbps6VJWUqTxC4cunKv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP34 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP34 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26520/1080/7QrpTURskde5FPfy4bxJ8HK2X3DjqcZ6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP35 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/a181101a56b5452088dbf6571f6921ea-1783767746872.jpg" group-title="👰🏻Drunken Desire👰🏻",👰🏻Drunken Desire EP35 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_596_26521/1080/veBdD6ahgy739kRTm54bYPzNS2fZwcKH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP1 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP1 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27587/1080/nE3tcgxDBJ7WwvNz4AfCeRb5pGkPymrd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP2 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP2 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27588/1080/FmuyAeNa6UC2RE7sncbjh84tXYxH3r5P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP3 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP3 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27589/1080/MdXUY6RptGuBmJZEADe7QVk2vCb4g5Kw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP4 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP4 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27590/1080/UWQvycKGeXCDj7rMsg3SbJ4TPEwR2d6k_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP5 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP5 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27591/1080/8m5FUzxvS2NYG7R6qfyVgdjCMEXeDkPc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP6 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP6 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27592/1080/K2FfeWq6pAJvmB5UQhdwRTsn9YSZaM7c_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP7 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP7 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27593/1080/9jREYs723rd8GfJaUy5TgFHQbk4vtnZe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP8 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP8 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27594/1080/sGDZWJ2h8dtmgncMN9Q6qzRK5TvwHFfe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP9 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP9 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_31/ffmpeg_621_27595/1080/C6VSEJ27pnRY5MKvgePcxDZkwyh3FQfs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP10 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP10 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43788/1080/6UAw75ZpCbSXte8TKjmag2GdY4NBhcrD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP11 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP11 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43789/1080/BPdnU2bamZMT4kVzSgR3eDQqCFAjvr7X_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP12 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP12 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43790/1080/k4WmbPMJZ8uKcrTfYQUgdpSzFAtHV5XB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP13 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP13 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43791/1080/r6M2qevUHXVZjfAmQzx9bCs85pFaDNT7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP14 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP14 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43792/1080/TzkdKFfutZNcRE9Yjq8GSehxU7J3svpy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP15 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP15 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43793/1080/3JuGz4jkBptR6NXna5xd8ymQbfTA2sPK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP16 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP16 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43794/1080/A7NhkbVUSxqJgeTtvEX6ms2H4QCDMRGB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP17 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP17 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43795/1080/mYgHBTt8p9z4N62hyXn5SCGVjsAfaZEk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP18 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP18 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43796/1080/tg9PCzxWdAe5uqm8vM3ETyNwp7Qr2GXa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP19 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP19 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43797/1080/KerUNSjZQC8thku5pTJ2MzvX7HcWgsAF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP20 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP20 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43798/1080/jHC5sJgVDTcyfQFRxh3UNAS2bEraPuek_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP21 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP21 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43799/1080/CUSPRQEKydwpMNhukWYZngtzJ768bvGB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP22 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP22 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43800/1080/x8k7VMR6GyQ2CNvZWzfce4apUY3sEJhX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP23 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP23 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43801/1080/7vznjQDE5kT24Atf8dgKB3uyZP9SJUFa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP24 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP24 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43802/1080/dkrW3p78NbC6tY2GcHs4PKhVxUnEDqBJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP25 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP25 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43803/1080/BJbw78YWPtXqaVfRQxMZS9duE4Gv3g5s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP26 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP26 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43804/1080/yqF6cnDfQh7e9PSBbCT34YgKmkuz8jMp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP27 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP27 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43805/1080/uC7Mp4cTVPt5zksUx2EWnyFJKmq6ADvb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP28 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP28 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43806/1080/ZTuVC7a4dbmejry2vAURBqQtWzPF3Kg8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP29 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP29 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43807/1080/YfN3gwDCa42b6ytXKFuPQBWcSR97rjkV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP30 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP30 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43808/1080/9aPvyRcWESAzVGtnKfdMZ2pQU3YFjXBk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP31 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP31 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43809/1080/V9ZMX4CQRGby8eaqx6SU7gfpszFhDnWd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP32 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP32 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43810/1080/PmdScYhKy5azunjWXxB3bDTAfr9V24NG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP33 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP33 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43811/1080/ZcnRQqey3xMa8GXudHsStfYK9CwhDzAm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP34 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP34 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43812/1080/ky8RwnYWbTBc73Z4C2N6mqurSHdFsPpt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP35 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP35 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43813/1080/dEb6kCqB8FWK7juPH4NrZRYtDJnc5hMw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP36 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP36 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43814/1080/6gmeDzAVvbu3y4Nafr5UKW2dqhT8tPw7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP37 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/28e3888888634f779250f18772503a7a-1783767738483.jpg" group-title="👰🏻Elegance Reborn👰🏻",👰🏻Elegance Reborn EP37 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_06_21/ffmpeg_621_43815/1080/rznTaspwxXRHmA9q2yVgKQeWd3tEfSUC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP1 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP1 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28198/1080/xbGPpDmwWh4CBdRkZrATteN5K2yQFnHX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP2 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP2 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28199/1080/9xVPw3zNTpmH4cYXnCM2jKURZEqr6Ja5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP3 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP3 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28200/1080/CXtEuZd6zawhK2MnfD87WxsVTYSQqPRj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP4 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP4 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28201/1080/EZJy3NUTxnMjYdcaqQphvs8De2gFGwC5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP5 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP5 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28202/1080/2vmVfzRhBcneDFHbwqg6y4YP3ukZ9px8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP6 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP6 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28203/1080/hCRGzxnXaf8Qte2HbENYkpScsuTKdDrZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP7 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP7 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28204/1080/hYS7TvJFck9QbGxNjsCp2gqy3eBREz4w_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP8 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP8 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28205/1080/zXnpCKuH4g9xGm27JeUd6cjrTqQwBhZ8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP9 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP9 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28206/1080/SbgNMPK6yv2UpzcCf4ksh8xVZeR7jtXm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP10 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP10 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28207/1080/M6vDBcAugrdaQzx84UPK3ZHEpf9w2kG7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP11 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP11 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28208/1080/AtkGHZRMXrSFmPCQN9cdBDx3Vqwnzuva_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP12 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP12 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28209/1080/r2FpMkH7R3CcfyG5taAbdUQezNBxY8g9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP13 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP13 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28210/1080/rqt2TZQxWKAGD6zscjUhueY9wNFBmnyf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP14 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP14 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28211/1080/HPZCSRdU7crXjsn9gqh5tfmEGYND8Tva_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP15 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP15 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28212/1080/hMVZjFPzdykaSJnH6xmw32uKQqgvbA8Y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP16 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP16 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28213/1080/qD2sKe87uPYWkwRQvhNaUCTMV6GXmHEB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP17 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP17 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28214/1080/s95QWrVxePR8dqHNk3SMEnDgC2v7JcpY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP18 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP18 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28215/1080/XQqAuMRzVvpeKPr59chnJ6jfZmdC4Db2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP19 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP19 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28216/1080/rKVeWSQbC3qpPuRg5ZUz6T4jJxG2sFf9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP20 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP20 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28217/1080/wPdMJ9X3uqzQ2SjCcFgYmAZsWEt45b8H_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP21 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP21 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28218/1080/FuZGSyUcHdQafJY375pbqBhKX2wjWz69_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP22 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP22 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28219/1080/dAJHfDFgQcWMVNRap7eCGqXsn9YtSU8z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP23 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP23 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28220/1080/kcuPpBKqY35rnsCbF8fNw9medMXR7JHT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP24 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP24 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28221/1080/q7KmehWxyrF6YCJ39XU5BtPs2TM4VbEp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP25 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP25 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28222/1080/ZHtruKpQkhTNWcqP3D6aev45RJ2z9bwF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP26 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP26 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28223/1080/VQwuyfGMNWdK9qz2aR4HD6bCpA3UZ5km_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP27 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP27 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28224/1080/VnkTNmZMvrKJA58S2QgBPzXGehYWdj3U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP28 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP28 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28225/1080/3Ds7yGrcgda9Yv6bSp8QK4BeFUZwhEmM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP29 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP29 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28226/1080/n8C6m7SKQ9awXPYAzkB4yGqJHuTpsxv5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP30 [10:20:54 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/9b9f6c6730f04ed18c5c1d855139723b-1783767731190.jpg" group-title="👰🏻Life Without You👰🏻",👰🏻Life Without You EP30 [10:22:25 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_636_28227/1080/2En8Cm7jKcXJ3rUbvRNqFe9ThYwP5DAW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP1 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP1 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27936/1080/RxcHBe5s7qnbwFm26KrkWZDYfUAQtJ3v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP2 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP2 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27937/1080/rtwvhTpdV6Fec5ZHR8Kj7k9BMaXnSyAs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP3 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP3 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27938/1080/3GeBrCubvdPYZkS6WnQsFXKNAzhpft8D_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP4 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP4 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27939/1080/SJG53AfbcQeHwXDy7tYhrqMm2kPZnRU4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP5 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP5 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27940/1080/XWCeh624YEGtQBAHgqdR3vznjVmP7Nky_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP6 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP6 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27941/1080/vXAwrG3N8W5KTq9MyZQuSEabtk4cdCDP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP7 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP7 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27942/1080/ZnSE7fDv4PtM2xdp8g6aQGRAyCHekTwX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP8 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP8 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27943/1080/M8ptke65PfqayDNzxCZ4dsmwrEhcTgvR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP9 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP9 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27944/1080/3TguZzEGwAKUWVpxHFYNCcJMbknr489d_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP10 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP10 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27945/1080/KHdQ8UtSGpBaxRDmc6bkgPvMeqVZhuy5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP11 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP11 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27926/1080/E2jBqvCsJ8PcXuTwz9UFGrnyD6fWSgNZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP12 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP12 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27927/1080/kxGYRXAV5MzH4pwSh8TgjdcFQWeZN6qC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP13 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP13 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27928/1080/kGTKtuDj95Fsbf6vSqxAZ284Vc3JpBnU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP14 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP14 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27929/1080/grQb4SC3XN7MUH2pTqRaFzDkBP8fncEA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP15 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP15 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27930/1080/bGAc27mhUyW6kDgpur9SvB4Xz85HVT3n_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP16 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP16 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27931/1080/FUWVpzJ2mbaDMGg6f4ScTQrKHdqj7nts_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP17 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP17 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27932/1080/zvNyGWcDFK7Rxaqs4f683Updkg5XBCVn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP18 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP18 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27933/1080/8yudDBm5GPkM6RY7jpKcqSg4NHTzQChE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP19 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP19 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27934/1080/z9mpHKvg6ndFuWM8sYcSEyN3ZUAj7BGa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP20 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP20 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27935/1080/RyABaY6sTft5KNnzMpeb8rUGQXmxvEH4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP21 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP21 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27946/1080/f5uCaUdWpgxBPb3j692QVznMSkG4rDvc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP22 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP22 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27947/1080/HzCn5KyMpdaUBPesbqG7fXtDTAZ2hrvF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP23 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP23 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27948/1080/rEXefQBDdYJq65SyUHNGWuchZkjT784P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP24 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP24 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27949/1080/ZsJdHqbNaK9hCjEW5xRBPAr4w2zQpkmX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP25 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP25 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27950/1080/hemJG43SKyZHnPr2AjQ6tpwEfbFvXaW8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP26 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP26 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27951/1080/MraCw3SkdfqRDXm8yYZEVK5vUb9sQjpG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP27 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP27 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27952/1080/VMkYuECQGxszH4WUrw7RXFAjev3Jyh2Z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP28 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP28 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27953/1080/ZSpMBjquVxaDYCE86yPKbwr3fdU7n5eG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP29 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP29 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27954/1080/6yfENHG7SwF5XVxQhTC8dbZcvMAarzB9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP30 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP30 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27955/1080/xC4Nre3nQHPUVgmK2Mbpf8FREjGWc76a_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP31 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP31 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27956/1080/vJFwfPzNBM9kgetAbdUupjq4sKaERYSC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP32 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP32 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27957/1080/Ts2UKRWnSc3b8qA6CkgNVXFpuh4YBQdv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP33 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP33 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27958/1080/Xf6suR3rqdpkCTJS7tGEhg2eDYFwUWP9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP34 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP34 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27959/1080/dYu2F8DqrKAZHthGv4yjmpzT7CfbSXWJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP35 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP35 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27960/1080/JpmyhsnjzKZVSuva6rgtWkU4BRbQx2NE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP36 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP36 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27961/1080/CenjgHkbX9YQmJyr24GTNsMDFZwW3Btu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP37 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP37 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27962/1080/PZdpJUC3rhQxyKejkuzTN54RVam9gFnS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP38 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP38 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27963/1080/TvsVRJt4d8eNQcxkZSzaG3bY2U5fr7HM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP39 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP39 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27964/1080/HA38R6cnYVU7FNZQv5GuqstdEyXpCKPk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP40 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP40 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27965/1080/ER9kt2gHqu7FMDYxUm5jV4Thfe8cPCbz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP41 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP41 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27976/1080/9XfZF38S5bqtyJjKRHzVmBxDrn2eascU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP42 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP42 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27977/1080/qwc7dPn4VWYmypN9TSr2t3KaXAUMR6bj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP43 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP43 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27978/1080/QedErjHc7AXKV3bUwtSNJmq2GgTZ4xhC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP44 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP44 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27979/1080/rfDxtyZbkaedCS2N6GThRU4AWVPQBJ5X_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP45 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP45 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27980/1080/XEdQKrMc9aNFgfWSh862JGtmzx3RqP4p_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP46 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP46 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27981/1080/XA3uzhdnQCY69a5sDjRFcGVUwv4bPKgq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP47 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP47 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27982/1080/5Na9f7gUMXkbpyt3Rh2BjQTFWdPcZ8zE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP48 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP48 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27983/1080/bBsqr6V3hE5pMn497vaJPdg8XUkteR2D_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP49 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP49 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27984/1080/4Dw8bB35F7GKSRAZajvfYyxEVCQczUs9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP50 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP50 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27985/1080/JmRHnvbVYxk4ZNf5g86w9D7dtFrcP2WG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP51 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP51 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27966/1080/S4KgePVnRQ5mbWCcyt8Epd2vw6AfrxFz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP52 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP52 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27967/1080/adrDbwYMjQJcFhk7KXC84u36WAZUBpg2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP53 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP53 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27968/1080/WuPCFUYT35kxe8hVZmQBjdRg6HcypNzG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP54 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP54 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27969/1080/dyZBkXm9tqhMvFjR2bTS87YrCPuU3Wws_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP55 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP55 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27970/1080/sJUCumbrYHQ42FNeta7PEMhXd9Gn8fcA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP56 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP56 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27971/1080/dWCwU4VFHZg2RfbrDxTP3vy5NjJhKu7B_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP57 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP57 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27972/1080/SK2vCqhfkrmc6W4JgFUasT7VXPZE5Dwx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP58 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP58 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27973/1080/kuQ97haG4TyzVcmAUn5sFYrCZSKbBDNE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP59 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP59 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27974/1080/BabGjUHZTWhQdPk2S4nYDwM3exCRV57y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP60 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP60 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27975/1080/JdHRxp5aytGeV6f3BZuUjcqn7gQh49XM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP61 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP61 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27986/1080/qZP5ztASfe4mgaFcyRUVkx89GMn2WCET_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP62 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP62 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27987/1080/WjXn2vGqQeuBxASdcC96TkgRsf4D5Kw3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP63 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP63 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27988/1080/WxZUtQwNj4Tcuyzm8hg3HBFSKA769sqY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP64 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP64 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27989/1080/vCr3P8E6XbahU5DRkuzVpxeTmSgGYHQq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP65 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP65 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27990/1080/wDHEMKdzCYbQn4cgJh3rVkUyGBRefFqW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP66 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP66 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27991/1080/NEJSz7QcF8gqhye35vsaB4KPbGVwxZMn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP67 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP67 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27992/1080/rW4Gx9AmzKwYjVDQJBaSMbgkT8n6XfyN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP68 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP68 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27993/1080/RhwKbFAZVW8skQGfB7eJy93XcNxnpYdS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP69 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP69 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27994/1080/YGs6nc3UVfeFmxTJH9WBKdw7bNqtyvCE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP70 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP70 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27995/1080/5xpU4nRcwNV2t3WeTKjhvQ7uGPXMd9Fq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP71 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP71 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27996/1080/X6v2cJAgtGwymeVBuqpTn7zfHPQYrUh8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP72 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP72 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27997/1080/RhTSX8KUefVY67WdJZ3wQMHtcsvuPyrj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP73 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP73 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27998/1080/QsUDGVtSecaZjEgx4ypKJM5bWYknRPAH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP74 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP74 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_27999/1080/YQ6Ghd2pN4DX5CrVMHfSRJZjF8zP37wv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP75 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP75 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28000/1080/mZb9nYqNfs7a6Xyk3ASWCJEV24QdFhez_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP76 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP76 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28001/1080/UHVSTQ4CYGZcmxqsbykReKfd9uDX8hJj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP77 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP77 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28002/1080/f4wqXE3k6gVNbxKQ8GeTnaJCWDHtp2zM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP78 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP78 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28003/1080/4E5K9sG8qPAJTcSDjgWma3vUQ6MZewbC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP79 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP79 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28004/1080/ug2enKskmCYvhM5BEZNWApcda79JFzQ4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP80 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP80 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28005/1080/eWHVQDgvP4jzd2Fw6ZtBM3NGncxEm789_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP81 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP81 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28006/1080/mH4NYDC9k65nUZJEqtrX7cVvGARhKzge_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP82 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP82 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28007/1080/Ce7GNMWAnuE548maf9UySkTbRdVg6cpQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP83 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP83 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28008/1080/9KrdknDFv4tj76b5ymMEVNzpTHC8XPJG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP84 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP84 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28009/1080/WBqmuAkyH29CXRSMrtc6jaYT375E8hJx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP85 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP85 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28010/1080/pMQxufPeAJGTtrs2mjUbqn8K5dDgW6XB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP86 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP86 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28011/1080/GRMVQtw3mqDNPSgsTnUAKpavEZu65dJz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP87 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP87 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28012/1080/TeGdwu6tpYrZDPVX8f5xvchnQW7ysN2J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP88 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP88 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28013/1080/vtErexJjVCMkyWaq5mFgBGZYz2Qn3A6f_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP89 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP89 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28014/1080/65QzaKZSbghGqCfcPeMm9dYxHFrp4jUu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP90 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP90 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28015/1080/sTNX8UKd7Yqeu2JjFcgkBb5y9fRCGDEQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP91 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP91 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28016/1080/xTgm69NQkVP8XYEuh2Rfd4GKtbZCvaJ7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP92 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP92 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28017/1080/9JvxdwNq687XC42zYkjcBERZbP3feaSM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP93 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP93 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28018/1080/fsUxtQJHvprZN5gM42WYXq7ySTjbKFdm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP94 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP94 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28019/1080/exnE2dwGzCZR8VSbXKg7HuPQpaB9Mhmf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP95 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP95 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28020/1080/vzQK46PSU78VYHFBkn5f9pxXcuqDGCWA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP96 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP96 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28021/1080/G8m6QEPqayrVD5KcekJTYjfxNFuhXz4w_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP97 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP97 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28022/1080/7g49dPpJxsvtzAZC3m8YabBk5uVTRc2K_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP98 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP98 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28023/1080/pATUwg5cDPa2jCHJusmzFRdyNvVbkBq9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP99 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP99 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28024/1080/FnMdbEYRKvZpC8Xmt7ArkB6WgGxSsyNc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP100 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP100 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28025/1080/YKg7ePh4pyfsG6nCJQtTzxMVDB85ASXF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP101 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP101 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28026/1080/Qn2fR3a5myUN6vTkjZXCFcJA4MWHxDG7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP102 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP102 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28027/1080/xq8Ca6RrNXYdcGQKsjpyzF7wWnD42Ttg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP103 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/fc54146cf9054f03bc38437e929eb6b4-1783767722681.jpg" group-title="👰🏻Enchanted Drunken Night👰🏻",👰🏻Enchanted Drunken Night EP103 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_06/ffmpeg_632_28028/1080/6PbBf3hJU8YymEjvVgXCcQGzwe4MsDnW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP1 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP1 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24953/1080/qunUVgwXJvk9Wbfh2prydGQFZSc7C5B4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP2 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP2 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24954/1080/agEsdUqJNynVKBMzQA7tFhHTf5WuSvwZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP3 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP3 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24955/1080/5KapxJQywsdnFgm2NAt9HZceDPzGYS8X_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP4 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP4 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24956/1080/CdpgASuarzqEFUKm7yN9wcxGR84eTVk2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP5 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP5 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24957/1080/x2qA65QXVzsMGaDuHwWgTycpvRjYtkrS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP6 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP6 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24958/1080/AphmtUq9Vw6WR8PrHXKcEx5zZnTNaBQd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP7 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP7 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24959/1080/gsNVuzyUQxkAHBWbejKnPtX6faqYrEGm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP8 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP8 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24960/1080/n8P2pXTmWqUvcwd9zfuC6JFb3KExRSD4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP9 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP9 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24961/1080/b8n4pNfdqEwX5FzGxVh3UDcSMK2ykRZs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP10 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP10 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24962/1080/3uyVSPsfwmXNxF2UTrAcvQpMYdnGKq8h_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP11 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP11 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24963/1080/GwD4Q5pJt6NPeq2W3MhHSAuan9sCrxVT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP12 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP12 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24964/1080/w7UDKghHmcrW2znRQFstxVdNCqS9A5eJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP13 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP13 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24965/1080/zMjCSeKb8yWgJuQN56cU9A3PGnqrxtw2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP14 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP14 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24966/1080/pWB7KSU9hGrw8un4Ax6cvzR5PFdbYQj2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP15 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP15 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24967/1080/kVvzw4y5K72qQXmPacGCAejWbNJxEMDH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP16 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP16 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24968/1080/36mBu5rWcstjdTXA7vyaN8RGxVDHpnJ2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP17 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP17 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24969/1080/vP8CW7xdDzytVhSgqHu5ew43FTU69BJE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP18 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP18 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24970/1080/jhUz8F7ZrsqXncPMHCgGbuvmEkfTQxdK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP19 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP19 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24971/1080/cXkFRhrBM9dA5zynPtN2xYaUqQuH6eKG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP20 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP20 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24972/1080/EFxvufk6J7RZyXKTs4AaGdUVbQCrWzS3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP21 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP21 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24973/1080/jg4bnt3YzsZHV6xA7SrEwJm9vNcDy8dF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP22 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP22 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24974/1080/bhgrw84GXWQscABu5pmyJRnx6eKDES93_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP23 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP23 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24975/1080/vXADhFKnVY8Qdjt6s27Cmay45HZWSkTR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP24 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP24 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24976/1080/b8BFuHgVxM6GqXfvP5UkSRYKmZc9jTJa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP25 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP25 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24977/1080/Qs3hgGNSMYjzA45uKtcHbndyJV6ZB7WX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP26 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP26 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24978/1080/DQxYAPJq7mfBFNjMnTuVykKca4ZURhE2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP27 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP27 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24979/1080/mAv2YEspWH3SUX9Jun4Q8hDMKaTgf6qF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP28 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP28 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24980/1080/fAyQpebrkqGghcam75RVuYNT3DCJnZEw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP29 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP29 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24981/1080/6XTzfcMeyRrSGx8gJkWEp4QbaKNV9vhj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP30 [10:20:55 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6a098c8224c54a5bac88b4479f42117a-1783767706979.jpg" group-title="👰🏻Return to Youth👰🏻",👰🏻Return to Youth EP30 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_555_24982/1080/YFk5ze3W8XUyDECwa4RjtsZT9qdgQnfm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP1 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP1 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26647/1080/8y6nTtK5jwzNhdW7eAJPBUxMGqkEVC4Z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP2 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP2 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26648/1080/nmDbHz2hW7paSykTvj8efCqXVBdx39Kg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP3 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP3 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26649/1080/CAqvXWHejGKQ4ruybP2RFE3zgf7JVTUw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP4 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP4 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26650/1080/XRc6jNmpnkW3hu92FVGHfs5Kz7ZyQAxe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP5 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP5 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26651/1080/xDt4E3T8PJURBjyA2hFXzs9SeMKvraqm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP6 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP6 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26652/1080/5nV67Aw4NfxrX9UkGsJRgKTpctHDbz2v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP7 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP7 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26653/1080/KAHrRXtvFjDwpE5nBJq9ScW8heTafGZy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP8 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP8 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26654/1080/qFuQnbkM9R8EJzcNr37ZHYpKPhWa5gUB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP9 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP9 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26655/1080/hktdZ4FwxvXnKSj3TAyYqGDQ5cPbHE9W_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP10 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP10 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26656/1080/Wyd5bBY9C4KPkRJwTrQuDUfcFqg7Sn6p_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP11 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP11 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26657/1080/VghAWT5Czpb8Pt9k4jmnRScDvBdE6NYX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP12 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP12 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26658/1080/Sh3AqF2HTuvmwW9rcXe47E6sKDB5PzRf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP13 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP13 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26659/1080/KcFTCtsuM3bUzqRNAfjmBJpZyVeQrPWx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP14 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP14 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26660/1080/ApJm63kKM7DCF2TSXn8YfE4zdxPHcUsh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP15 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP15 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26661/1080/NqkwFV7J8rKdh6gnH3DTP9GzfyCUE2tW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP16 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP16 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26662/1080/gbYt2aMfhHD9rUkjKZsnQmNeWSxpXJ5u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP17 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP17 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26663/1080/ktxme74dQbZHMy3qPAsW68BpFUjgzVGT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP18 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP18 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26664/1080/BXh6cmTnYMZge9SjqDuG8RHb5PWxts7w_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP19 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP19 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26665/1080/3GyS6vrnM89hz7BxbsRudtaCKgw4cWNp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP20 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP20 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26666/1080/5ZBtUSejp2wYd7KuzvTgENncM8C69PQD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP21 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP21 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26667/1080/GA4ETnPsZMaKegmVN3bxU5QkuJ6SyY7B_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP22 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP22 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26668/1080/CPk3AMxDqWQ7XGhmyKVRTz6b5aeZwUHn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP23 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP23 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26669/1080/YBJMCzvGV9tPukj4pKhxHg78EmAND3FX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP24 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP24 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26670/1080/5jTAqyPZBXYQJvte6fWMkg9pRbEwaVux_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP25 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP25 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26671/1080/wMcXGahp459JTSCjtePKFR3dYuqV6bAk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP26 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP26 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26672/1080/q7hwjXBpMUYkrG5bs6PCAgRWtxHm9fnN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP27 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP27 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26673/1080/kPpbHBJUTQx7DS8sEacCA5KXq6h4RZtW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP28 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP28 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26674/1080/kTpmDj8H9zBd2Ws7SYaJNrRywQghVb6E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP29 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP29 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26675/1080/cjYsFR3KnJa7GSb8ZPmrVwBe2ptkHMDE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP30 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/6599bb134af040a785288ea238eb7f69-1783767699224.jpg" group-title="👰🏻Hidden Healer👰🏻",👰🏻Hidden Healer EP30 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_24/ffmpeg_600_26676/1080/FATZH8EJthxNz4qjVSCQ5wycud2XBrs3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP1 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP1 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28788/1080/YP8dQzvXZeawBrFyWhpmSE973HjVGNfg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP2 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP2 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28789/1080/n6GrayktZwUPmqQpDMgh7dNJujBv2Xe9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP3 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP3 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28790/1080/dKG8QwYXzMnZvc4frbu6gUPW2Aehms79_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP4 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP4 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28791/1080/DZuacqzFy42bwpn6ERG8v5kPYJWVxsrt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP5 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP5 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28792/1080/zu26CwVkYdUc8GPaysJAHZt7nxFEjgfm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP6 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP6 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28793/1080/AhXy7GTWavw8FmBrVs34MupDEzfYngCN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP7 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP7 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28794/1080/YbEeWJG6MvRmpctxHuUs5r2CqZdkjT7F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP8 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP8 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28795/1080/gVxUMncrsh8ZDHBXPqYa9bT6p35JCf2S_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP9 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP9 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28796/1080/Azw4Wk87Sxs9vKbNDFq5UhEtRBfXyHTZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP10 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP10 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28797/1080/B3XDeHKTCbvVEpQYj2rm9R5Nf4StGAMW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP11 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP11 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28798/1080/rxzR6U2XYh4GeW9ZpFDMcSuPkQTVAJnj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP12 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP12 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28799/1080/M3FbnZxUyPs7BcuWQrpKXVYEmNjq86Tt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP13 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP13 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28800/1080/B8WEfazmR79jgp62xnCAcTsvYVehtwQk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP14 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP14 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28801/1080/3BFzjkScVwWrP7EmegUyxMKTuNZQbh8f_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP15 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP15 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28802/1080/8FUntqw2vAYshrH9cJBRyENxepGzZW7b_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP16 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP16 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28803/1080/XzkYdsJZDW2rau8xNBwRVeFK6GCSfvEb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP17 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP17 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28804/1080/CdYZqBFt6Xyw5GW9xENmV4Ra8Sg3hsu7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP18 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP18 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28805/1080/k2zrpKgwqfYshF86n5HAEvW9ZN4jubCx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP19 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP19 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28806/1080/SF4uTjwRJEHUBdzCGZDQvYtcf6e3qsNx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP20 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP20 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28807/1080/q4FKvJ6xE3YMCVHe2QDhtfrjuAUXgPs7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP21 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP21 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28808/1080/xTs74w9VA3ygYP6cSJ2REChFWNzfqj8Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP22 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP22 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28809/1080/Z3KjnEWBRDsdFStrw9H8eCTNm4Ax726b_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP23 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP23 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28810/1080/dn7WwDyxB96jmbqXYgecME4v2zJfutVG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP24 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP24 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28811/1080/9j5gQXWkVcEA4ZbreFDt6xpTSYd8BMP2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP25 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP25 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28812/1080/Gbd7eAq82SMYs5U3JzaZBFyp6Q9n4hkX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP26 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP26 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28813/1080/YMAZWJySGKR2nT6w8XtHuxzNqUfaVvpe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP27 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP27 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28814/1080/2pSFMQCH5UYyuZP9fR74Et3NkXcbWnVr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP28 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP28 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28815/1080/zXkCf2UsMKVgw86TYD7QNAtdqnbZE45x_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP29 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP29 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28816/1080/puW96XDbvGYArHqEgyf5kKJZdaVjTUM8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP30 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP30 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28817/1080/PxnbArceFhdCpZD6w3BT2HfujMSyENXG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP31 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP31 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28818/1080/6MC2rkvsFJdnAaGZ79BETQXefNP35gUH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP32 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP32 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28819/1080/g7QntHvkCPX8m9fYEjS5GVJsUcpq634z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP33 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP33 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28820/1080/CvfdQHMpWhNYn8zV2kjZBEFTgu4wqXAJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP34 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP34 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28821/1080/teWUZVhbwrgAMGzBdE3DmvH2T7Xacj9F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP35 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP35 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28822/1080/6mF4VBKSXwk2HhtG8njDvdyJMpqae5cN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP36 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP36 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28823/1080/xB86Td3DYZhCpKbwWRM97U5yaFnstVkQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP37 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP37 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28824/1080/jywKpJMT3Q2Wq8t9YRcDmPFuzZ4ESHCd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP38 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP38 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28825/1080/wKZhMz5CdYWtgn8jcrPJmHp4q3EafvuG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP39 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP39 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28826/1080/8ft54QzdEDJFPAvqnVkeX3BHNjURWb2r_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP40 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP40 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28827/1080/UYyK3FupfBPcdeWXaj45RrACzqH7NmVx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP41 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP41 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28828/1080/JHzjG8ME5eXvUTu6Sax32NDsgpP4bcwK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP42 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP42 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28829/1080/TkP2axvHEt7S6duMr8gGAwVhqbYjUnFs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP43 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP43 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28830/1080/QktrD2gRpMf87SenB39wKj4HTPANqmsh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP44 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP44 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28831/1080/fQ9A7nBrPTjyHKvpdWk8wxSCJNFgGham_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP45 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP45 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28832/1080/Ntuvjz74bUqMHTm2DcEFQWVJg6B3wSGC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP46 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP46 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28833/1080/kHA9ZBsKQTtnyCcXNFf6Ybrx7Wu8SwDE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP47 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP47 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28834/1080/eGcKDE89NHuvZgaqsfdCt6TVjQXxFSJn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP48 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP48 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28835/1080/ZdAFa7PEpwxUkV5GC3YNfhvc8gKzTHbq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP49 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP49 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28836/1080/qkrwUvE6menXWZRM2C4ujgVdHAh5TfKS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP50 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP50 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28837/1080/7H9yNfTVgamdbuj3krY4Jq5ewnSBREcC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP51 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP51 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28838/1080/KEHzgQaVeYUjfAtsBT237XrJRp8knMZh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP52 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP52 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28839/1080/s3RwnSu7QcqKfCkrhZ58DgAFYUVx9ydH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP53 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP53 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28840/1080/qBxMUG7ksVf46NwnpPzgtF2Z8C3hvrJu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP54 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP54 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28841/1080/GZ6dbeYvBfK2S5AQ3ExVWDwmyq7Xu8Fk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP55 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP55 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28842/1080/gmuCeSAz3rFfJ29Njbt74dhxMwakqDGV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP56 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP56 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28843/1080/dWEvZhRYnG8bPkJmVB5D732pNsjryS4M_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP57 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP57 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28844/1080/khRpzY9W4PDUq3K2gXeNyTHVmxFCQd8v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP58 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP58 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28845/1080/5AHvRwc9ySfdsqbZ3TXuW4k6mFNP82te_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP59 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP59 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28846/1080/ytpM2u8KhcE7GBrjf6ZJVNUCgq4HeYPd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP60 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP60 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28847/1080/aMrSXmVBs7fUFdjJgbA2Pc9k3xeNR6nH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP61 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP61 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28848/1080/zXywYbAQ7KjRGFPqSVUJ4Z6u39t2vMgW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP62 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP62 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28849/1080/vdT6nBY4aK8xXhPZu5sJpMAwHDykmteR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP63 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP63 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28850/1080/n8xP3VjXBhTutSWHeAvYfqy4pCrm5Ncs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP64 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP64 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28851/1080/hyDbVTcMa9PnpFxWQHwXU2ZCfYdeqmvz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP65 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP65 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28852/1080/bWZM8tHBpGyNcKhuCfdwxsvSzD9TP4n5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP66 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/5e40cb1383e94fd0bc0960b60448f110-1783767691068.jpg" group-title="👰🏻Toxic Love Reborn👰🏻",👰🏻Toxic Love Reborn EP66 [10:22:26 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_01_18/ffmpeg_608_28853/1080/aDT2q8Xus6FtyMkVmUP3NCfBxWcZ9nv5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP1 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP1 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25097/1080/cuwgDUHqVQfmy4b5eC9GvJrXSaFzB3Kj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP2 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP2 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25098/1080/mrV6aczC4Twgt5MFRKdHBQsWuZXe8EN3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP3 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP3 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25099/1080/6v9yHAPJSGepdcfTtKaw4bgU5RE37m8n_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP4 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP4 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25100/1080/u6ZsbYMegfXr7QhDUV5Nyj3PFxJmAGpE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP5 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP5 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25101/1080/jf3N7MC5muVvTGkZWKBPSHaEptQxUA8c_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP6 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP6 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25102/1080/qvXMj4Sek23GurhNtW79PHDdB5VZwRfp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP7 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP7 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25103/1080/zYESt79HghPVbXRxTrUn2yKf5qpWNaDu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP8 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP8 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25104/1080/wuxbWhPdYXyE7JaRHtje94pG2ZUzv3gs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP9 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP9 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25105/1080/zJRWeMCEPtbgaU8HpXhyVQ4ANYjZxB2G_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP10 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP10 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25106/1080/TgCtbQXj84zJeq9vDrEYwdsBF7A3ScaM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP11 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP11 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25107/1080/Ntfv64X7SMHhcGRs9FWDQwgZVyUrBuPe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP12 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP12 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25108/1080/jbArq5sQvydZP8gUHMDnWtY6cCGThEkV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP13 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP13 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25109/1080/WMkgTXrj6ut7scFDVAUhKfdN9EbmZH4q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP14 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP14 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25110/1080/3GAdSvbtK9pfDUNeaycWZjkRqgMEn5Fh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP15 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP15 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25111/1080/6VGg8RHunsKkwx5PejMEq4y7D2pcCmWA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP16 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP16 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25112/1080/RZqmd4bJYD7wxtNGs6P9jWeKvgHfSX3Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP17 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP17 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25113/1080/bAEqFx6r8gKW3TZJt2wafnPU5Qz7HXpM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP18 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP18 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25114/1080/y5jYA9VRhJqu3aQ7FXxHrEDeCbfW8Bnz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP19 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP19 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25115/1080/T4vdB78ckaUx9nAYDHfbF2hXweMq35Rr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP20 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP20 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25116/1080/DvXPNZwe5zdbHxcFrUBjTs8mknVgyCf9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP21 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP21 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25117/1080/mEMsrfQ36FwyvJpt2GqYu7aHPVx9Ag5T_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP22 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP22 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25118/1080/YM7s3dvKQmrnZCBgjh4FpxUE5NAbcaHW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP23 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP23 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25119/1080/8APrHmath3sKBkD6pX5Z7MQqR4cugzbe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP24 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP24 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25120/1080/XnkM6NBDsvU9cgYHFG2JmtydAqhW8eTr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP25 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP25 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25121/1080/SPB3szDHyFRntphauwqgW2XbAfdce69Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP26 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP26 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25122/1080/zKRJ3euUcXTg9CxEGSnZtkwdNfsVWprq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP27 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP27 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25123/1080/4G8PNQKZmzn7Wke6trdvYhAjgabpMuBH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP28 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP28 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25124/1080/mEng95WPsAd3VSUeYkHByDhbrC7QMaf6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP29 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP29 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25125/1080/fPSdZgehNyKvk85z29uWJpVnjEBFR3rA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP30 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP30 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25126/1080/PKWpdE9rw4RfcFxa3m7AHB52TXtYzesg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP31 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP31 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25127/1080/gzqJvwNuTYbAXeP9Vxmk4pd2sBHFMRGZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP32 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP32 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25128/1080/TXj3HkAEDCgsyUxqVh9mzdrPvMZSB25f_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP33 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP33 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25129/1080/EDJk8FRnMG4SWx93QbcAC2aqUvzrTgHV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP34 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP34 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25130/1080/ZBjzqJCm9WpaPxgUSFwMe8DvtYb2rhyX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP35 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP35 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25131/1080/GS62QrkbHDM8UFJBANfwtgVhKR3Y7yZn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP36 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP36 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25132/1080/F4HpwKb8Cz9AryeYVZ3ndMRsBmjvqEt6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP37 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP37 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25133/1080/8JHkUD62rRx45hEjYZbQWA9BwNKmuqvT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP38 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP38 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25134/1080/ncjFW8GA2r6yXVtqdQumRa9C5KkZJb3h_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP39 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP39 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25135/1080/Xr4SGuyC6QgmV5Wtw7fxj9nvpR3YcZeD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP40 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP40 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25136/1080/TbU7nzcrmakvBEqS4j9GFMh2d8wXx5PZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP41 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP41 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25137/1080/BAraz4qUjSd52tZ8cJEMw6Xy3uQ7TWnk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP42 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP42 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25138/1080/Tct528YUeHQyJqXAj3SnhEFRGV9dDpg7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP43 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP43 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25139/1080/BcQ5Pe7ku4XTFMrjUCqgWGNV3YEy8vzD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP44 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP44 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25140/1080/QSpUd7PN5HEuARfkmVcJeT62xFqXavZ3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP45 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP45 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25141/1080/SEA6XYrmtudPpZC8RybjveKaMhUnNsHQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP46 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP46 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25142/1080/9unzW6pdhDVBM5YPEvjZwTcQHXJ3eRUk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP47 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP47 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25143/1080/cGxvUD98WXTnCMHKrBAamV4JdSe735hq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP48 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP48 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25144/1080/akG7cHruh8P3vFntYZmp9XU6KNsDReqb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP49 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP49 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25145/1080/WsFxnMAKgd9hPSCmk26Du4yef5wEaBTp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP50 [10:20:56 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/926a0a9bf8d34ea6ab8a33b4d4419015-1783767679483.jpg" group-title="👰🏻Empress Through Time👰🏻",👰🏻Empress Through Time EP50 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_10/ffmpeg_559_25146/1080/krDqNGbxuyHEawX4dRfvcK7W6Uh8FP3J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP1 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP1 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25702/1080/cRm8Q2qwYjaPgMzdXbCZ9DhHSVKnu6pN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP2 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP2 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25703/1080/9FwasejVcR8ZTdvQ6ktKpGgDmBrfPCWA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP3 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP3 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25704/1080/n5z74TyeMgmtsrZBkFGx2Dw8qXNYRpWE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP4 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP4 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25705/1080/gDXfKctdsPxBAZpS46HQquhyJM9VbY3a_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP5 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP5 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25706/1080/C4bSDmBAPk7Hdf3uvTYKrEsRnzMxc68q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP6 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP6 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25707/1080/89NwfcsAkPRGFnQqhXp62MgjEt7JUmVB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP7 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP7 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25708/1080/be5VDBCQr7dJhkKTZqN2xfnFAmY46PUu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP8 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP8 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25709/1080/PW27JvAxgpYVafS5Z84n6FEkGeKd9Uqt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP9 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP9 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25710/1080/BM9zPKb3Ane6JkZ8SDEamrQXhVcyWwjH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP10 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP10 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25711/1080/PDQbVdy5MwnmF6SBgEvrJANpX9tx2sz8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP11 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP11 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25712/1080/RN6a2M7TGdpcQytAe8ksbBZqgUhwDEvm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP12 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP12 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25713/1080/YNKnpyJXx6SVguFfzPvhB4ZRMTAwU2ea_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP13 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP13 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25714/1080/scf5QReGzn9yX4HZNxgPt6Sa78kqYJmh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP14 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP14 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25715/1080/TeV9NPbMBYDZjt6RvH2cu74Fr5pdswSE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP15 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP15 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25716/1080/59ReM8cguUWYQFnAtkspd6SZmaxvrbP4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP16 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP16 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25717/1080/KDzt3MPxaWTSs4qVGEg7mJrwdC6YRvZ2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP17 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP17 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25718/1080/R3Ev4TydKxwpn7aHMQqfNVePtUJDFCc6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP18 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP18 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25719/1080/X8Wp4SwCZbumA6tEchNQ73R2JBTgUYvK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP19 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP19 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25720/1080/WZQScBNr2Jasbzd3pt9HgD7yAufeVqw6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP20 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP20 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25721/1080/7zCKxmJkhqnjaWU5M24cbFNTrp8sSvyd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP21 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP21 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25722/1080/XN3e5Qx9AgjGpFqJrwRcuVZtCbs2f6aU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP22 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP22 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25723/1080/z92esF4kYPxtbnmQURwXVBy5hp3DGcH7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP23 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP23 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25724/1080/eFyq6Jf7XnYNCa4uKVpGm85ZvT9DhtcH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP24 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP24 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25725/1080/gxnDWJh37Ms9eHKTtd4Umzk6bPVqCXcy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP25 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP25 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25726/1080/CHcQWeZFEu7VBhaXrzUpdNnKP8wq5tj3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP26 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP26 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25727/1080/qaMf9TQEGNt5uU7nPRKmBsCdeyY6Fk3z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP27 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP27 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25728/1080/j87RBnyMvcU5FuCfNZKgtSm9hQe6TDzH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP28 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP28 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25729/1080/jWFJACPk5rbSKDnzEGXUsV627Hp9ahwM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP29 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP29 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25730/1080/yazKVpFQ3Ak7SwtHZmxGhPjcn2EgeR9X_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP30 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP30 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25731/1080/Ub7nNrpjkxDTfKqdeytvMHECWXacF9w4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP31 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP31 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25732/1080/SykgMvpw7Gc5dCuPR3Q4bVKE6NBtT2Xf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP32 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP32 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25733/1080/945VGXSNZTBKfYEuArJbdcjgwhtyaDPs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP33 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP33 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25734/1080/kuQsdwr9FZ6CBfyJeHRz8xhtA2npVTM4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP34 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP34 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25735/1080/xTtAGJhjQy5F3CKar7EuXpcNzBVHs4db_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP35 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP35 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25736/1080/u4tAdZE7DfvyUTemaFshRBwbJpKq6jkG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP36 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP36 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25737/1080/xcA2b9UXSG7nsD6rtWkMPuYmFyJVgRKH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP37 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP37 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25738/1080/BFWRuh6QbtH5pdAzKJ3MUmsXYVwCTxaZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP38 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP38 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25739/1080/rEVjzdgDKa4GMms3fHvtFPSCwcA6kT82_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP39 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP39 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25740/1080/s76MJzSKwjWdG5UvyX4beV2ax38qBYFh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP40 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP40 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25741/1080/mZCYeNbxXwurW3k2BP7y6RJUAKfjFcVh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP41 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP41 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25742/1080/qDTHzXWSj92cQ4thRmKedG78fYCPkUBa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP42 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP42 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25743/1080/R7z4t5Zg2KpWb9dwcny8MaxfN3PEvjmB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP43 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP43 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25744/1080/Dpkh2SV7HtPzdmUE9rcAnCXsNFKJZauy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP44 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP44 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25745/1080/Z4McR9QKk8DuzGrgpFqAmyWfEYHbxNvP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP45 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP45 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25746/1080/dtQ6zDvaKuMnTw5NbSB8Jk249Pqr7c3H_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP46 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP46 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25747/1080/aNrSCZgwbe9U3FmHDycdvPQ5KGfJA7sh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP47 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP47 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25748/1080/SQeEN5RmMYA3tzu2hCqKydw4Zbakp7cg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP48 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP48 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25749/1080/9UHfds5qpGFVCEyJ62ra4WwgXRP7n3jB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP49 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/f4e5f9aebe5140bab197575722b907fe-1783767669388.jpg" group-title="👰🏻Seductive Mercy👰🏻",👰🏻Seductive Mercy EP49 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_14/ffmpeg_574_25750/1080/zhXH6K9xJqvUWEG8aAgsCMTDNZ2Vm53Y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP1 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP1 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24842/1080/2wRuhTvM6Qz4gHS7ksdn9FKceatJYVX8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP2 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP2 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24843/1080/NGBQgywn8xSjzXP2a6kTEReWJdDvcpAt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP3 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP3 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24844/1080/THzDg6pC2jXKqcVPSAUamdG4yY385M7J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP4 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP4 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24845/1080/Rq8dPyDYtUs9hXuCKFjHwBQeVapGcA5x_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP5 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP5 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24846/1080/Pvt4DqMJ3ZuYByh5b9TQ8NkU7KApeSmj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP6 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP6 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24847/1080/YBGUCjfhVAF6wynKX74cveaTktMx5sJR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP7 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP7 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24848/1080/NuWce3HVSjFqYzKpx4QdBmyZwvGJRahr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP8 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP8 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24849/1080/2TyJVwNjpXkFeumDZ86vSC7bfhPd3UGt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP9 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP9 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24850/1080/n9YPQJafDe2d7HsKhjmg8T3xr6Z4Xckv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP10 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP10 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24851/1080/MQ84x3wPU9dNKX25GCcDgWvYtnFB7eJR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP11 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP11 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24852/1080/ZyjTe6MRfAKEBpD275dFSmzU4nQbxk8s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP12 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP12 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24853/1080/f9t8Z6qP2FpRxmVe4DBHdNwA3vhKUS5X_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP13 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP13 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24854/1080/stJVfZHW5pDAw4RgzyBCMFcrK9PmG68a_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP14 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP14 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24855/1080/cy5QdUFaSBRwWZCmYtAgvq2JsT73b8uH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP15 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP15 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24856/1080/tgrBuMhU7scxAkbRVyEazmXvWeTC9J26_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP16 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP16 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24857/1080/tuJnNR6YGC3cxhSWgvazwV9MpXT2Bm8Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP17 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP17 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24858/1080/FXJ2PQjkYvBnHN8qr9f6gh473RyTwEsu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP18 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP18 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24859/1080/w8E9u2hRKTtkMn6Gxs3mc4HdXQvejJqN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP19 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP19 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24860/1080/g8Z4H3xcyuRYqkpBjdAJDeK2FMmwEWV6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP20 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP20 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24861/1080/ZM3cDH5dJyUFBhAG2XrSpwK86QnPCqVx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP21 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP21 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24862/1080/V7rMzAxUXDBaCFd3G4mYJK6vPHyuwTQf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP22 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP22 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24863/1080/rkb3ASRTPt8mZp5MN4q9KWzXVQunvD6H_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP23 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP23 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24864/1080/endBjhmQAqa7DFZSPKME6VcJkx4Rrwbf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP24 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP24 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24865/1080/Mca8kj5vDZVY2eUNzJb6ydB3WHsK4QGn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP25 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP25 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24866/1080/GWvQMEtK6jmRsnHZh8UqS2TPyJ5DkzCN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP26 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP26 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24867/1080/KRw3DcMpyq89HCUaYsgfxjXJvPkBm7VZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP27 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP27 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24868/1080/MrkSnwDNHXbzg8Fh27teEauTKpcm5GZJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP28 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP28 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24869/1080/wMVmHGZn79Wsfg8cAJktpS3BDrEYqNTR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP29 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP29 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24870/1080/5uhTEnRBCeH74DjYvGwcZ6Uy8XsFp2tq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP30 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP30 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24871/1080/gF8zXrcs3aKRnb9VwWmqyYTADBCQ6eNM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP31 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP31 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24872/1080/A69nwD7bzSKWcqgxXGChNumMRsP5kaUf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP32 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP32 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24873/1080/GuWvAF9BmCTMjNeDzcw7Jf6S54hbXpPE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP33 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP33 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24874/1080/D8KEQJSfY39R6VbjpxhzFTwtZyemUkCM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP34 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP34 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24875/1080/AMQDwkagZSv9ymqeNbKWB2c6hTV3XGp7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP35 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP35 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24876/1080/GxaX3CvzedYB7bN8p2Q5jcEgnDwZkPJr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP36 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP36 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24877/1080/HjexZptbnF3q97rmP6NdU4cJEzGDSTCv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP37 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP37 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24878/1080/yYv9J7CUnRhjbaHtQgdSuXxZs8FwEmNM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP38 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP38 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24879/1080/tCMYx9NWKT4Z6XVhk27fjbzBceRQva85_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP39 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP39 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24880/1080/9qDtRznCmUcMs5wu2P3jHVyWhk6XeBxA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP40 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP40 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24881/1080/9MgWSBm8EKPpRtshHyzrc64ZFa3TAd2v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP41 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP41 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24882/1080/uFYRjG2d8CrEK3qWDJV5Ssawtmf4pQHZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP42 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP42 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24883/1080/yx9R5QntEpu3bw7MkYfhDHJjaUPW8Kzm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP43 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP43 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24884/1080/V9wGT8WMNS4bHnaZ5gQKxY6dFsPXukJe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP44 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP44 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24885/1080/6SCWPYmtBz4feRsUcnAxHDb5wQvg7Xyd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP45 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP45 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24886/1080/g245hJPYQnyvbBKHMe8DdVAGCptjcU63_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP46 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP46 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24887/1080/SWwFbq5kAz6TnJGMPHaEQKB2rcydujV8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP47 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2cf26f0cc3604c9db4ffc7341b68dc06-1783767659706.jpg" group-title="👰🏻Swap of Fate👰🏻",👰🏻Swap of Fate EP47 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_06/ffmpeg_551_24888/1080/PUgD6yu9hrNF7xCMvHdwkZVe8TS5bBAJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP1 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP1 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_30/ffmpeg_593_27462/1080/ct2v5ACJ7gVsM8EuTeZah3rRxyWUBpjm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP2 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP2 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_30/ffmpeg_593_27463/1080/UmQPFA2DBZdCqNr3WcjtMh9gSwKy7nVb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP3 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP3 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26397/1080/DxBbQ8rdef4tETMAmg25p3yVqwc6PCvz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP4 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP4 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26398/1080/7QNmujcX83qfYJKGs6PbBhFTCyMa29Zv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP5 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP5 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26399/1080/JzSjkR6xTyHaeUVYbAGpsP9t5w7WgC4u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP6 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP6 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26400/1080/jMynf8WADPY5BhExZqGgeTv7S9cuR42r_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP7 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP7 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26401/1080/SCb7uMrKJxWf9U6Vk2G8ADe4gtvznHTm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP8 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP8 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26402/1080/XpztjArKgWvbNyZJCShd7kH2mMTQewfR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP9 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP9 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26403/1080/6prBQ9EYab5s3kDPv8KzGAcMxVeuNHwt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP10 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP10 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26404/1080/NpmsRM9x6E8cbf4tVXwduqjF3DarTyW7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP11 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP11 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26405/1080/X7b2ptwKFQmvS4ceGZ9xrAECTyRu5Ynd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP12 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP12 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26406/1080/JQeSBd3wA2YGxVNKkP7nuC5tWRfrEvh8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP13 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP13 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_30/ffmpeg_593_27487/1080/xeyRTb5YnAjfUmdagMEpv6FK3hzPD9wS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP14 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP14 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26408/1080/AkPEGrDMHd4Fa9zVTWc8g7x3bw6Um2uf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP15 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP15 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26409/1080/GqaZ9AxyHSVXmjvKt3nsRghre4PN7cBW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP16 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP16 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26420/1080/NSe8qyZwTCM4gBa2znrXvDEdVWxubk5s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP17 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP17 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26421/1080/k64UptWXr3JnYBwxEsQc2Sha58yduvHM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP18 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP18 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26422/1080/yfFx3PjpXNanU7cEsJZmRYk8DHduAg6z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP19 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP19 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26423/1080/udZnv92Msh4KFTBSYbxEcq78HwQDj6Pz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP20 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP20 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26424/1080/RU2PDqmyeYZF9tASCkhTgXsNKnG7p4MV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP21 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP21 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26435/1080/bZg3u9Jdsq75AjVTMzyWf6eCSc8NUwXr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP22 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP22 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26436/1080/w8SQ7DGAKChfrzycVjseXHMRFamE96qb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP23 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP23 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26437/1080/nHBq93b4K58hD6wsuexY7JRmXrAvMCcW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP24 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP24 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26438/1080/WzTrARJscHfubDxB4UkMwaP8vdhn6CKj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP25 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP25 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26439/1080/HKpcygQY9VUsCe63jA7qErRadXmFhvZx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP26 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP26 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26451/1080/wAsgHJKYTk5cZmd9tf8VC3vXMS6Enjre_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP27 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP27 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26452/1080/rCvunzEDfKsd3SQVtcH85U6ZXqWha2gY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP28 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP28 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26453/1080/MafCJBxuHm7kAz2qdpSeZ4hR86t9F3jv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP29 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP29 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26454/1080/YxU8uDKmSg4QMrqGhp7tPZ9eFRk3Hc6J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP30 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP30 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26455/1080/65Sq3zgWRVfpeFAyCBvcDnP8NrTJZ9bj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP31 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/40cc9c947d754af99d10384f572e1ba5-1783767650318.jpg" group-title="👰🏻Love in the Trap👰🏻",👰🏻Love in the Trap EP31 [10:22:27 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_20/ffmpeg_593_26456/1080/XSBgHzkFbNdVYxn4A9fUrGajsTRu58hP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP1 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP1 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24559/1080/EBhzJr2HbRD4TNQ89kSmcuKW53AeXvCa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP2 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP2 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24560/1080/jdp6UHCBysPugcKSNWzkJhm8eTfV4vnw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP3 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP3 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24561/1080/H4VyxCqjbMurmhUAt3fvQwnEX6c5kKg2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP4 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP4 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24562/1080/q2zERj5m7CDhBsPN6uQ9dpckfTW4y8Ja_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP5 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP5 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24563/1080/qX5mRSjQ8YK49cvGBDVyA6FbdWnhTPxE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP6 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP6 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24564/1080/6rRMsYBWzT43Va2hqfygFX5cNvmPUQ9u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP7 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP7 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24565/1080/Jfma7SscTGDBHF9KQhkX8qCgdAuVzYeW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP8 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP8 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24566/1080/RThkabUuV8BdYpMAXrfmsNxSFjJWEZKg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP9 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP9 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24567/1080/ApzE3WhZQGvxTNJw5Vcn67XqMS9deFDR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP10 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP10 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24568/1080/t3SYVuc4KWnUMrAX59QkNEjRhxbzmq6w_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP11 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP11 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24569/1080/pYQz5RqksM7WSC8ZA4JyNhnKbP6EwaTt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP12 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP12 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24570/1080/TVgMf6hsbBHct7WqUKrSkGdvAjF9D3ea_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP13 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP13 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24571/1080/TGWfhrvaVpwxSDHK9XF8MyqACjU6dYBc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP14 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP14 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24572/1080/aSW3GcXuKm2VDAqjfB7pPnM98eHtzbRJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP15 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP15 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24573/1080/yxENk8vuY9BQXHD3Wc6aMCgTPRptj5h4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP16 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP16 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24574/1080/TxNcp6nJdb4jFZyr58PQ2SqvgWBXtuAC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP17 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP17 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24575/1080/7xaFenEz8hpHXZMPy3vgU9GKYWrjBtc4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP18 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP18 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24576/1080/smqWJMAg4VEfzDPabScvGdQwtR63h82k_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP19 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP19 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24577/1080/H73qA5DpgdWuVJUYB94ZfrbnXT2zteNj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP20 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP20 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24578/1080/R4vuKYd8JrmNZjenCPcQkFD7EWh2GywX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP21 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP21 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24579/1080/rZgb8CW3aTB9GsvYcMumnJEzDt5pAQHU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP22 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP22 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24580/1080/Xrf4sHSkdp6mWAtR7xPZVwN2zJEKhuFg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP23 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP23 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24581/1080/uyYNtKnrU8BSj52wQbvkdRPZfeAmzFHx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP24 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP24 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24582/1080/rZKqxbXAjmDG9wUzyhJT3PkMnQu7FYVS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP25 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP25 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24583/1080/xDMspYUH6NRZecnKB8jh4FEWwv25TbuG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP26 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP26 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24584/1080/ERJMc8WkVPetbAXv3aTNw4QyjCUB7Kg9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP27 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP27 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24585/1080/FPkge5qn7fXbutmvxpG6sDCQRHE2zaBc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP28 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP28 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24586/1080/hrJ7FYcWRqQaebCTHfUkPnt2Ms4NV3yE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP29 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP29 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24587/1080/URrvEGm56scX7bkKYqNCDTjJaHg4ZAdF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP30 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP30 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24588/1080/VHdmBpUEWn9vGXKMz4h3etT57CkDuRZA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP31 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP31 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24589/1080/gcV4TmPrFBydN28jnUXkGCuhJ7Z3fpzv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP32 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP32 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24590/1080/GuEBb9CwpSFtUKkq6n3eV7rgPsf5zhYc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP33 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP33 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24591/1080/N2rYxhyFKvWnuUCE4SRtHzcDAeqgd6TM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP34 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP34 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24592/1080/DzBmj8SvA2NkaZrcxPuRK43WCG97p5qw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP35 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP35 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24593/1080/GtpWHdnDxcQ5jbP2VSrmaKBRyk79uFYT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP36 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP36 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24594/1080/yXACdDwFU5JVpg2sq4EcPuSe6Tn8jQkN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP37 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP37 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24595/1080/sXf2m4xUeBrRGAtVyhTv95PW73FbkDnd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP38 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP38 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24596/1080/UfgvBmuGM7P9hjr32VsXqQE8KSzxnD4T_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP39 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP39 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24597/1080/8umN2KrbZ45WwQsGXC6cf7R9vaBgTVSH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP40 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP40 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24598/1080/MJUgyfFVetc6BGnWbKHS4aDd8Q9rwYh2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP41 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP41 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24599/1080/EpdZ34nsAVGyPQDuSWvkmtYjxarHXMB6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP42 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP42 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24600/1080/cUVZFPWJBhHYzeRj9xC4rvkGASm3M6Nd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP43 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP43 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24601/1080/ybCmMeFvzQ9VnxDW6tBZ8RNcjXU4TJp3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP44 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP44 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24602/1080/aZnfkpAE7ePFBHxMW6DTJutbC34gX9yj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP45 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP45 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24603/1080/zBG9xnJheZDUHvabwf3gykK2pFSYPtsm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP46 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP46 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24604/1080/hnp8ANDYJyw5gU4vfWcSx3EPuGzRQK9j_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP47 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP47 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24605/1080/8SF3MQmewZsRxVKpnbt79G6adujkCrzX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP48 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP48 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24606/1080/tJ6kPwExSRngCuXNZ4FdVpTz8GBs57Wc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP49 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP49 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24607/1080/rv8ZYtgFJGp7EWQUsjwPfVcAS2uThHdC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP50 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP50 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24608/1080/x5tmDMBaphQckVWsU6uZgzRreJj4vyK2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP51 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP51 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24609/1080/xYkAZF4PRCrUhds5nE98GDWzXTgVebKu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP52 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP52 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24610/1080/4egsXQDkATY6GPqwRnNhz5ZWVFJrfamK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP53 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP53 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24611/1080/QcwgqZUCJ2Hand5MGSrmvtsXTFfby9Au_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP54 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP54 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24612/1080/hyQembAZGKWYNSu637wCMTHaxtDRU9qB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP55 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP55 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24613/1080/4HdrXpDRw7MFESN2TYhvkJnxt6GACaej_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP56 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP56 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24614/1080/zs5y4r27YJMaKdcfwBUjRWeXvxbu9CTE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP57 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP57 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24615/1080/JDeyN6uYZUwAMHX3FRWtsqCv7a4PmjQk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP58 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP58 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24616/1080/sxvXkW7JHDKqj2feEaGVP3gyYc9MBw8z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP59 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP59 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24617/1080/8nvShMZpfx5kG4HVXD6wC7Pdt2WbmuaQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP60 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP60 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24618/1080/Nnvjh2F983UEVuJygsq54BKxezSmwdkT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP61 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP61 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24619/1080/VuCAgm3TvKajkbYzpF2HwE46fPqyeBZR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP62 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP62 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24620/1080/rJ49G5YngxjB3eEhUaSMvbuDqzfQk6XC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP63 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP63 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24621/1080/2Kpzd5GAVxWbtPYHBQ9Uaqe6nFSREwJ3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP64 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP64 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24622/1080/DrsuB7ajWHkcXev4ZTz9YmMGPdw53Qnt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP65 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP65 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24623/1080/whvPVz2EZdUeJxRtGXnaBCgsbTj8rMQ7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP66 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP66 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24624/1080/C3829jpnGdXyekT6Ub4Sg7EtQfFRuPKc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP67 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP67 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24625/1080/g9sNnjJd8xhfmGvpVMkDcXzAYQHCWbe4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP68 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP68 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24626/1080/Uun2Dt3rf5B4EWjV6XhGZ9yJdbSsMvTR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP69 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP69 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24627/1080/EGagNXVf4sjPtx2WCQcYD9bhvRr3mkS7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP70 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP70 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24628/1080/StmKYv9fDEeJgbkxP5yCAd2MhnNZwsWj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP71 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP71 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24629/1080/EUygTb2Vzjfm5Y6Wqvs7ZrQda9KewPNB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP72 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP72 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24630/1080/xDkMusEwc4CmnSrT9tzK6Fp5Zed73QHh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP73 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP73 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24631/1080/H8R6MAabwzEUuN3Tkx7Dp5vPjY2ec4BZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP74 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP74 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24632/1080/PkATEHucFNSdMgX9Yy4VDUzhtbwWmreR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP75 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP75 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24633/1080/QsVYFd5wWtH9nkmuaTDcGhvSRe7BZ62x_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP76 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP76 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24634/1080/bGHuh3wWPDragscKTvXZjF7ntBSex6Af_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP77 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP77 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24635/1080/2xQnaDv9Ep3zTZjWC5HFMw4GXUmbYrNh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP78 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP78 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24636/1080/6UNfzP5RbDty2e78hJ9wSAgvmdxE3CqW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP79 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP79 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24637/1080/9z5xtPA4JEFcbjK8nBs27aCgdwWQ63YR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP80 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP80 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24638/1080/uHUT2ZfzBgdE3CvmGPpq9XaK4VQrSsnR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP81 [10:20:57 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/73b9814b9bf24dc59e489831f4be177d-1783767641920.jpg" group-title="👰🏻Panpan's Hard Return👰🏻",👰🏻Panpan's Hard Return EP81 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_05/ffmpeg_546_24639/1080/Y8sZM3zgRG5rJfK9FPuhqetVmEWk6yH7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP1 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP1 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27134/1080/X4GBmjf6FDAysdeQJRkPuCghpSYUbTE5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP2 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP2 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27135/1080/VU8Dz4BhcrGNdPjHKfvZ92MSeE6AFtyq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP3 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP3 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27136/1080/hbPSDTjvwFzanesCf62By73X5AgWRQMu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP4 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP4 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27137/1080/aME96BZfeQRdNYvtWXSD87pb3zuqV5Cj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP5 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP5 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27138/1080/Vt4kQ6wqUmFJGWcbhzy75BYERxaADg3P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP6 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP6 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27139/1080/BpPNxqUQGVth4ysHmw5M7DFKZnfjegru_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP7 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP7 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27140/1080/ba6xeGW7UHZ53FjV4tDgszfASdQKNYME_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP8 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP8 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27141/1080/UnWPqBH6ae2rzmEhGZtsCxfuy98w4YR3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP9 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP9 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27142/1080/FKgc2Z4fde5RYjpwC97Jha8SHMBQTUmq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP10 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP10 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27143/1080/TadYxzVrUuvBJZ8cnHG9XypRPtSkNqeb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP11 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP11 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27144/1080/emjxRnbhBsT9q6yKXZM5zSYAGEFcQ37w_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP12 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP12 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27145/1080/vRZEXAGQrmkx2uBH3ewNd5j7FhY4cnSg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP13 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP13 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27146/1080/rQFSTpjwMKhGafYsCNb5mxA6UJ3WyBR8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP14 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP14 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27147/1080/gwurtasWZbed5KzGQMj7qCH6YJv4NkcD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP15 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP15 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27148/1080/d6aAkUg82p53SQtx7FGeEvPWcqzuZhBR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP16 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP16 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27149/1080/XWMyYTJfe7Bg9AmUjEqz3DaKQZFkcpPH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP17 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP17 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27150/1080/ZPNCHjkqGbUaXV6mYcEJu4vKynTSwz2W_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP18 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP18 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27151/1080/pWAYx2ahnEHjFwBNGXsSfu4UgJRmcVQq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP19 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP19 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27152/1080/geAEbW7SzynJZHfxRPkQ6UwVFpvas5qC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP20 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP20 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27153/1080/FgVk8ZUXr5G6fDeQuCmdvRA7pjHbB4yE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP21 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP21 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27154/1080/VfsE9HCW4RDFcJx7jUdaSXPkyQwgYmu5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP22 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP22 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27155/1080/hrdQTaMyVvDneABz9SqXR4KYmGZ87WJU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP23 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP23 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27156/1080/7wNpsBDntmKkPvWChfgz2VUJjeq5c9SH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP24 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP24 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27157/1080/4RZEPFHWBtTvXyjmwSGbgYrJKeu9Qq3z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP25 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP25 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27158/1080/Gx6aQNPj5fmVqFXpbTe2gChDUtZRuyKr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP26 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP26 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27159/1080/XBAVJQejFPKaWHq5T3t4N2RzGshM86EC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP27 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP27 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27160/1080/9HFZAPxJreyh8SMN23Kv6bfj4RUWmEcw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP28 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP28 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27161/1080/hfJjvKA4e3V7CnkYUySQ5mxPabWXNqZd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP29 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP29 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27162/1080/7UYpFC29sNTeyVZd6QwSkXAjH5vh4fuM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP30 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP30 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27163/1080/4AeW8qdryPhgTDmvtjGb6Xa9UFxKHCnf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP31 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP31 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27164/1080/3At6qXjpNsF4Jdfu2mZMSKBzcVYDGhna_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP32 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP32 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27165/1080/mGUuQDKrXYdStEq3kTfFAsHBN6v9zCRw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP33 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP33 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27166/1080/AmgPfSXQvsM3pUZHJyKY65Cq7R89kVxG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP34 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP34 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27167/1080/R2kDm9KMyHbXTvuYZJnjewCQs4zWqNp6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP35 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP35 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27168/1080/6C78RAcVF3kxmuWtednESKjqP2MNfU5v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP36 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP36 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27169/1080/JNgu53jT7mbC8x9YAZShkFqfnWB2eQ4v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP37 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/81529e0d435c45c59989b3a31bd86bbf-1783767628080.jpg" group-title="👰🏻The Past Like a Dream👰🏻",👰🏻The Past Like a Dream EP37 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_27/ffmpeg_611_27170/1080/dtaZsQhgUjBrbw4Yekq5WnNHFVcM3fy9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP1 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP1 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26563/1080/fhNnKkAtqrzBHMJ3gy9cmupa476dVeGR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP2 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP2 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26564/1080/9k5TQt8p6eyKdWYDfJXwSnZaCRN7gUFB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP3 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP3 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26565/1080/nSWgwf4xNjZkJUt2Qv7X9EaHbdRVrM6y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP4 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP4 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26566/1080/jdkzNJSw5nPr2hCF7HbMc6epRfWBUxgu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP5 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP5 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26567/1080/sBZUmkMWdJAcjfKCHY6ESerNhvTzqF4X_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP6 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP6 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26568/1080/XB5bmhFSsafnWMvQYyT63wJjp97GqV4E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP7 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP7 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26569/1080/r4QGCcUtKRZxmEJ2X6evVfFybTwA5hHB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP8 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP8 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26570/1080/zxPKNS3sHygXjC9VeEWQDFBTA6G4MUwt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP9 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP9 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26571/1080/GD3BmYsPuUK7V4HqJaSMwbTZvcE92yd5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP10 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP10 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26572/1080/Nnvp9gC2BSMKGXQPsYhWjVHDTk8rF7d4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP11 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP11 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26573/1080/U93PCrZMuqRTzVQxkc2aySJDebwBs6X8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP12 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP12 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26574/1080/DWK6V3MYEFAvwUjkn4zxP2QJytfsNu9m_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP13 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP13 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26575/1080/kpTqKUsMgCxBzv3t6en54DdRy9urjwaF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP14 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP14 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26576/1080/DkR7GserEPFXn3UAgz2jKbhJx5pBSd8v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP15 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP15 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26577/1080/YPgKjAvSd5kbewrGtNspFcmh8UBQE3xT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP16 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP16 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26578/1080/HftTY2ezNxSMG6FR9ashBDQZk4nPvdAX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP17 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP17 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26579/1080/wKyM6hqNRJBWkve3HXsc54QSCGAYVnrg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP18 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP18 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26580/1080/fJkKmqCHudecYwsP8B7Z36yxta2VXQjD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP19 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP19 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26581/1080/5Ug7sjYwyA2tZhcRp9JqbkMG4eQ8uxDE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP20 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP20 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26582/1080/9Q3VPBDJtpCzva2F6hRAxuYHqMfgdmWN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP21 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP21 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26583/1080/E93nxurdgVZG75BXKcCmRFjMhJW2Tt8S_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP22 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP22 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26584/1080/yKg94rjRDWwGQ2ePSA5JhEunXBYmF8tx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP23 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP23 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26585/1080/H2yFQb9sgjVYGSt8u7eqha5DRWKvJpTf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP24 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP24 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26586/1080/6nfaWue9gAYrtXPd3bGUDs78vESKJwzN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP25 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP25 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26587/1080/NzH6BqFn3v7hKcXjdp9SyWkabYUg4xm8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP26 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP26 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26588/1080/ezAhUpm8cxuKt3bvZsajSCyHRXDQTMn2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP27 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP27 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26589/1080/tfB2QDhUy8FPJMrkKm4WqGsR7xvdTgCV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP28 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP28 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26590/1080/yjcdKXBA6WNbJrwnuvV9MfPsRD4aFeEp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP29 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP29 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26591/1080/AHxD6KEvG5Qw7Me2yXqWZUpfskTd4c8S_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP30 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP30 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26592/1080/zhMsj8xHQyuKXFdnPc6EYNbeRawJpAtZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP31 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP31 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26593/1080/nQU87ZTJYDXGhWB2uEMPkFg3vqdmr5KV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP32 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP32 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26594/1080/N3T6x24B79HwJKZzhq8PeRcMQYSmdvsg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP33 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP33 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26595/1080/5cQTMRswNeqjx6gJGpP3r9B4YSWmvAC8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP34 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP34 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26596/1080/TMnBAJvtx3GdKPQYp4wEybmRXfSH7a2F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP35 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP35 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26597/1080/MaVx3nNydzCQWADqcK8reh7U6ZpYGsuX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP36 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP36 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26598/1080/xG8nZYtM9hTEqPFpeD7Vd64uQXyvfR3S_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP37 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP37 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26599/1080/4xCPedvFE3cGW5wZKhfXSbJM62tqVUAH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP38 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP38 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26600/1080/Z8mzM3S6stNG54Txc9wBAdWe2aJD7rvK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP39 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP39 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26601/1080/S2YPsEcdCvZTpRUGFfJjAn63WBwke8uN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP40 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP40 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26602/1080/DsfgBFExMj5SGChVzXQA2cKy7t364Z8P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP41 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/38771445b9a048559257fe8e153977ab-1783767619115.jpg" group-title="👰🏻Fractured Fate👰🏻",👰🏻Fractured Fate EP41 [10:22:28 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_23/ffmpeg_598_26603/1080/gvVfB93W8h2kZm7nyQFEDNTaRzSHAsjK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP1 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP1 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25510/1080/6RVKxnhkrSMtTa5cC2evYwXQU4Np3J7Z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP2 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP2 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25511/1080/2yTVtqP4NMZ8aSHukXvJ3bpFx5QnAwEU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP3 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP3 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25512/1080/HjdmgvJBhKtF578fNnQM2px3uTZcEb96_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP4 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP4 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25513/1080/hBVTDAK3c4naJtxRqCzN8kepEZfrmQys_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP5 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP5 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25514/1080/AjMYVGKNX5cQpFs4RHfDrugnJwd8yxm3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP6 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP6 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25515/1080/p5Jzj6MZFPWNaQYUvbDKAGHrSxsdVh9g_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP7 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP7 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25516/1080/cWnDuYtH6kPTXagEy7m9qCeFpsUJAdzG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP8 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP8 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25517/1080/bnF9GuhrNBt3QeXC5kTSP6apY7UcRzyj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP9 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP9 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25518/1080/e5RS6y7hAVsEHquJWDfbtkzZGmXjv3Fg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP10 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP10 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25519/1080/cvdfUKCyYSEh387FRV4X5PjxaeuMNAWT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP11 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP11 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25520/1080/X2xHAehgWUPJkC9dm6nvbpFwrT3czZfs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP12 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP12 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25521/1080/VEGcA8paUCb6wRYx2y5sn4HBfJmXTSNq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP13 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP13 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25522/1080/QRB2fKsVAN5Pc8tFnve7CW39GuDbazkM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP14 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP14 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25523/1080/2AHWK9sV3SC8Y4nBcvRzr6dMyaXmGFUQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP15 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP15 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25524/1080/gSt9bNMBcqeQyHWUzkJrC8s3YGwpxun7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP16 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP16 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25525/1080/g4MAYkF67zV9fPq2awbZByNGDXQsCpUh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP17 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP17 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25526/1080/fD8e9UaqQMbvtZjCmxdFW7XGP6YuwgS5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP18 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP18 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25527/1080/aHWQErXVtx3z5DkNbAyP2jTgGBYqJS7U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP19 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP19 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25528/1080/CdwAzFJ6N4cTmMQGn7yb8PavsWxDjXUh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP20 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP20 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25529/1080/bGCHg5KJ2MapE9vqjtBdsPh6DwxYTSUf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP21 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP21 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25530/1080/ekStnZrJhz2uaR7WQTs8FC6MKP4AfyEj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP22 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP22 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25531/1080/brQ8WEcyfzevZ2Xnxu4YK7VdhmS65qkG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP23 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP23 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25532/1080/uyeTP8GpKZjY59xQnNaMXfC2HRt7skcd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP24 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP24 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25533/1080/2KYP7gXw8VhqB3tRpeGkDxJTW5uysMNE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP25 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP25 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25534/1080/QXYTdq8SGPtDympJkRwe2BcWsUA5bg64_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP26 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP26 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25535/1080/m6BEYNgnQw7sSb4Mf5jrVZck3Ahvd2z8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP27 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP27 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25536/1080/fjvG2CnWQSeMXswAzNPDZum8x9YbdTtR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP28 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP28 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25537/1080/Xp3YJeaZrFkV25tPwuE8gMNATB9fKnCz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP29 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP29 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25538/1080/kZTpxgCfPKzm2vHNcwrFXYGWhbDjRQ5a_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP30 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP30 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25539/1080/u9J6YbNUpGVhwva84RWdncQCFeTAKryB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP31 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP31 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25540/1080/WMkqv8fwtgxEDJUbABcRsF5QjNhGSp6T_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP32 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP32 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25541/1080/7ngeN5FZczWuAsbP98tmKJ6SHYyDpGvX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP33 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP33 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25542/1080/KaGcq3F2kAVxyhU4HdYeRQztjNDXPmJf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP34 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP34 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25543/1080/Ym67jxTRrZQgFAtduECNDzU9aqfJ4H52_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP35 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP35 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25544/1080/Ea7T4JK6ypUDMW2QvRsZrYN5fkcFGPHA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP36 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP36 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25545/1080/ha5sYBcjNUypuWnCVqZdMGD6QE2zkPRJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP37 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP37 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25546/1080/8A4VmhErUcewpby57WTfKnDBH3Sdvk9Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP38 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP38 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25547/1080/GYW4myfa8ck56tXQqSsBgJCMj9dxbRuN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP39 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP39 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25548/1080/UjCwABg8tnqfc759kMSDRzNbyQspG2Xm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP40 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP40 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25549/1080/sYgTPBHeJCkEzSXx3K89cWRDtZMmGwVQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP41 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP41 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25550/1080/J9DVGuYTmzyaqgH5prvbCANQwFSfcBnj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP42 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP42 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25551/1080/dwH4z8brNqsxm5JeUcjyGEMWTgPKX6pu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP43 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/2aeece80fbf14164b7ed7a704651b999-1783767609971.jpg" group-title="👰🏻You are my grand flight👰🏻",👰🏻You are my grand flight EP43 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_12/ffmpeg_568_25552/1080/YWuP3MQdAjCUgEKFs8bnSrz26JpNmXBq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP1 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP1 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24446/1080/f6S3nbtJwsFU4aAcTmZV5xrDphuP7BQv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP2 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP2 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24447/1080/vFw4ycmtDZPbHUxeMfs9AajgGNJSqpE3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP3 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP3 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24448/1080/FTsQyjHSq5cNM9w34mg7EKPDCf2dtkbx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP4 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP4 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24449/1080/g2dATsNYah69VGRjmtfkqDW4JpbnS7Z5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP5 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP5 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24450/1080/y36daNWcepMw9ZUKzGqBEXQ7PDASmC58_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP6 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP6 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24451/1080/z6GXuY8jq7pxWcB5r3ay2Rs4Sb9JtCAg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP7 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP7 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24452/1080/RGUm25b3etZBgPM64KNySaA7wqkWQf8F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP8 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP8 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24453/1080/97vUJwdFEXnBhGDpQry2zM4bjS6TV3xt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP9 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP9 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24454/1080/ztXQ95G4Tb8YfrcMy3CpZ6JAaKnVSEWx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP10 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP10 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24455/1080/Yv4VMkxsEd8cb7nztBHKy9NrTWw5UZRm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP11 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP11 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24456/1080/jSFKv8Jrt7y4fhTkWDs2MwxNVpGeBqbn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP12 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP12 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24457/1080/WzEdMje8Da3ysScR7qXBu4fCQ59x2mhk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP13 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP13 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24458/1080/792GvgJBAtCXMb85FxWPKzQr3wfy4SNY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP14 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP14 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24459/1080/xVe7hMSUurw2JE8TDWZmszf9AYbRFQGn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP15 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP15 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24460/1080/9xqDBEN3WRawTkFAePfhG6dJvMcmX8Zu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP16 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP16 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24461/1080/qtpQwUMdbv2A5DZes4BkTnYWHhz3fVyg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP17 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP17 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24462/1080/vy9tURE5jF6hGQrTWuwmabApdJeXNZYH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP18 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP18 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24463/1080/pcd3rUEGXDqHMQ7wf9BgCm2FVJ8buvkW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP19 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP19 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24464/1080/mBsz7XxSynKRQ4GqFMc6fA5ejTCtNg9J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP20 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP20 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24465/1080/Y9phmVfFxb5c4eKEzkPg6RSJ3an8jsy2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP21 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP21 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24466/1080/JemRradxyUE2Y6K4C7szcXHTwfgnBDFW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP22 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP22 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24467/1080/PMSm28WtZETwUKAsfHgzbhuB4craRyDd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP23 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP23 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24468/1080/dNCA5xTmHD3BUkjZE2wn7heWsSt8gQur_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP24 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP24 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24469/1080/9GDVekYdMx2ZcTrvPWKQgupCsNmqFhA8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP25 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP25 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24470/1080/HjvBXzguU6eKbCV7h4D5nw9pWadE8MFt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP26 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP26 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24471/1080/bc4UHQxRBP9wvaMtFXChkSnrVdz3gTqD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP27 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP27 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24472/1080/Kw72BRkqG6DAVyPcjSNC4TeJpfraF9b8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP28 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP28 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24473/1080/9QrUbRM8xfZmvKqBTX4CFnd56PcjtghE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP29 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP29 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24474/1080/eybVDwTJ9rXnFMkW2vdhfqmBPgHUAKEN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP30 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP30 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24475/1080/kZ6nHps5gBjEQmFAeWRtJV8zDyXbhrwd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP31 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP31 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24476/1080/Eaj6SWB89Pkzt3NuyHgXw5qYVbxKDGFM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP32 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP32 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24477/1080/TfshGpFgY49D3CZac5nWwMKXUPrm6RS7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP33 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP33 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24478/1080/ZSHb9y5BJ6wkX8WeEvcug4QKVdjNqGz2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP34 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP34 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24479/1080/NhtYkwCeXB83DQnuvdpS5R4s9amZH7J2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP35 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP35 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24480/1080/4C6J5uAWxajvhtD8cfgeQ3UmzEZPny2k_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP36 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP36 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24481/1080/9Zjxby2TurBaNM6HwCEgAfnDJpvmKPkd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP37 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP37 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24482/1080/twxsZA2maznu8yjE4gHSUTJedQWcbGfv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP38 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP38 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24483/1080/uz8YXeEKNh7JqjscypAfrb6wCaW5G9gQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP39 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP39 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24484/1080/QqUb8avj6MhByFxJKmZCDH5peTYcW9E2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP40 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP40 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24485/1080/xMN8vhdqGj6WXJrnzVbcUT9KFgHPfS4t_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP41 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP41 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24486/1080/csUZTh2XWYtQ8mgj3KRJVp6A9yB7qPw4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP42 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP42 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24487/1080/KSH6NCBh3tUnvGYDrdVFTxM9WJp7ejEu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP43 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP43 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24488/1080/yanpevEJBcD9N8Rs4WjX3CzFuG7bZ62q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP44 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP44 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24489/1080/5xQRNqKFm2nJVPfBYyDzUTgvcS7kuseb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP45 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP45 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24490/1080/chy5t3NfEK78j92Ae6vPSmRZgwMnFUzr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP46 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP46 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24491/1080/PVeTAv7dhfGZpsbK3kE5qUF8xraQXM4j_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP47 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP47 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24492/1080/hERqUmKW5CQHVZBgvsjbSN4P9u8aTret_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP48 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP48 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24493/1080/RV9C3uc2EhX7T6PfMemBKxY8vqzWHbrN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP49 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP49 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24494/1080/M8atdVp7hzbXvKcTn4EGgHkCDjrsF5Pm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP50 [10:20:58 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/08c0a17491a049758f170bb898afaf5d-1783767600590.jpg" group-title="👰🏻Lucky Consort👰🏻",👰🏻Lucky Consort EP50 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2024_12_03/ffmpeg_543_24495/1080/suecjZr8NG3SAtTUQXnkJwBWvYPpdHKR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP1 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP1 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33729/1080/4dgcPfwp7qyBYtUnaEvjmDAxFhz2JT53_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP2 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP2 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33730/1080/37krwdRqsZEfCWBGPyhXVuY9ejFn5mSM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP3 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP3 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33731/1080/akWEFSzCRMG7h4esXf9TgqmQdVYytvKx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP4 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP4 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33732/1080/9mqtX6nyWAehCBZajdzQUHVp2TbkEDgR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP5 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP5 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33733/1080/NXZvxTAq8Snc9mDshaGpMVJUz6H2urFC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP6 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP6 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33734/1080/UA7tmen984PWhQYqJpZz2fuvxdkBGFrs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP7 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP7 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33735/1080/pKJPh8rGAsRtUHgcybm7f2wTDN6dQZqn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP8 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP8 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33736/1080/bdzxpguTs57RfZCawjGYVmrHqvcyS2te_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP9 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP9 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33737/1080/GBdCVEnrSPqRhvU5gMsp6AzD2Ycyb3ef_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP10 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP10 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33738/1080/e9JhA4U3vZWytrj7GSagRwXKk6nzYP5s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP11 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP11 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33739/1080/cfZRkWSDd2qFgCtuhM7y6VxQBU4AKz8s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP12 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP12 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33740/1080/ZAmw4Mne9yDprxzJsS2kTCKvG5jbu76d_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP13 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP13 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33741/1080/k7eAmM3abpgwvc9UD4u58Jr6VPjZf2xX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP14 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP14 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33742/1080/KJjhNcQmPpnyA6kd45qwrMxDg3CE7bsa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP15 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP15 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33743/1080/2hP5tKmBxMu48eXspCgAkSQYyrZUdEFT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP16 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP16 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33744/1080/Q6vrYPw2pjbedWZAk8aRtVSCxu3JzDKM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP17 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP17 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33745/1080/A9j5uxTMwgBsXcEZkQDC4bN8htqpFaHr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP18 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP18 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33746/1080/uwVSzUhXNkDsb3pB68ECFYGKMardZJH9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP19 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP19 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33747/1080/MTaHuBCwPgN7fXnjEVmZU93xbYWAzStK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP20 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP20 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33748/1080/x5278yBUYW6TPAeS9bMnpsjrq34XvZwC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP21 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP21 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33749/1080/EBmDV4UafsZ57QjgydSnC3YGKhuHXbxJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP22 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP22 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33750/1080/g79jdPN5u4heAMRafx2qCkKYyrBDXtcE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP23 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP23 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33751/1080/EcRzQ8ejhgvNkxm4HVKJnXZUWpa9fAYs_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP24 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP24 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33752/1080/QRtAd7DJ9XYB3SzcPsaFrquVvKNkHe6f_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP25 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP25 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33753/1080/8pcg3SvZRemWYEBGJtArNku6bwPXVyz4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP26 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP26 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33754/1080/GrW9ySZXvAPuwQNqDja4EKt7gpn6hHzM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP27 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP27 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33755/1080/29uVaNzpm7UP3QwXMSJW65CgscynFBr4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP28 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP28 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33756/1080/SxepjrwbW8ZEd2z6hsQFHT7P3YARtgnG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP29 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP29 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33757/1080/EXyNPMd5DnJ8zQaqwBYvjSWFUZ4msKA9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP30 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP30 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33758/1080/eMUbrgCjSTZ9yGHp6AD3t4WXqP2zxuRh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP31 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP31 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33759/1080/xvGwUErhbgsVe2jFQP8Cq7cZdD9tkmuM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP32 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP32 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33760/1080/yqFZXRj3NW489BVzegJn5HxmkGdACf2P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP33 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP33 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33761/1080/JwCpZS4eYKygdnrRAVt2Mcj9kETuNX7F_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP34 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP34 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33762/1080/n5eTUHBjEZbc7m2rqd4yvghY8FCPkX6s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP35 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP35 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33763/1080/ba8hxTtnyfXUCJSQk37ZEgeAPvwurz9Y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP36 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP36 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33764/1080/VWvSrdwz5epB7NhHEqx8XAP6gMZnDs9u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP37 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP37 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33765/1080/9wty6TFpqURASzjHEk8Q5ds2eXxY4GrP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP38 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP38 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33766/1080/sh9mKc4XnHMDGgeaQT83W2RZzUxVNCu6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP39 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP39 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33767/1080/wTZCtqyH8Eb9hsKg67NxXj2Vu3Ud5rvM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP40 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP40 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33768/1080/THpv6cmU2YhxBq5GgDKnSEsPt8XMNW4V_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP41 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP41 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33769/1080/XqG3UwyjQCFbWkVaJZT5RngzdP4BcDEH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP42 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP42 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33770/1080/3k4XsqJvSh6DVxReHz8jZCNFMac5BdY7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP43 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP43 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33771/1080/nsgVu59m8ydPtAWacDxr6kXTHKe4QbNY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP44 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP44 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33772/1080/Eax4gy9f72evzmBRZAwdprjcYF6XDhNb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP45 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP45 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33773/1080/ycsvFd4epENW7xK5t29gH8kCjXbrhuRA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP46 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP46 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33774/1080/xsBewhc4GSQY8Xkn2b6uVvzUZR3m7d9r_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP47 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP47 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33775/1080/CpW59JZhnkfewNrdAagRMVvstP8yDQ2T_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP48 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP48 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33776/1080/4vmjKzxUgc72WsSCMVB39ZnGEwHAXaY5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP49 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP49 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33777/1080/yKqgwXEhuvxDsHVMWJTnRd7BYmeaNGS3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP50 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP50 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33778/1080/YW87tFCcuRTgaKdwDhNHbEQ2V4szjGr3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP51 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP51 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33779/1080/fuhHKbWXyUaJV6TGc7SwNMpxEBdZ9erC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP52 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP52 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33780/1080/5VNbyTHQs6mSYPqpj8hrZ7w9avuAXdMc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP53 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP53 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33781/1080/G6hYsPHeJntcD7wvEWT8VbC5juNQ3yzd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP54 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP54 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33782/1080/dGKeB8F7SzCbjp4a5g2fQsqmNUhTVn3u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP55 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP55 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33783/1080/Gp8sxVUd2a7MRHbkeJQcyzFX4EtKS95P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP56 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP56 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33784/1080/bZdGWjykn4s2Ufw93K7vctqAxQYBHMeD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP57 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP57 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33785/1080/tTxnzsw8dMH96jJKvp4c3EZQNWqRGguf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP58 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP58 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33786/1080/gRTBCF5PEf42MyhKpdmwG8AXSeb6ujsq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP59 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP59 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33787/1080/uNDSe7YHxQ3sW4MkdV58GqFCJKXPhnTB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP60 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP60 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33788/1080/7wEGkCpr4s5TWVaz2xcZJjMDXegQHdYb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP61 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP61 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33789/1080/7bPy5eYBgcUFqpsr846X2ZujwGCD3axR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP62 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP62 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33790/1080/dPsNZTg9WtCVj4AhS2MKmR3pH5YFzDbe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP63 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP63 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33791/1080/v7VnmeWjhMGYwB4CcHrAU6K9sqZNXazd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP64 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP64 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33792/1080/UAtT9Ygfya7w3jGpNVBCJDdsHEQrnxqM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP65 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP65 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33793/1080/nJG7dbhym2zRu35PCsAaNEKpjYUXcMvZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP66 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP66 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33794/1080/xNVp9abTQMnd7sBywjFcWkDrth8vK34q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP67 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP67 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33795/1080/78KSMV92R6Dys4rNqUbtwcBvGYJ35man_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP68 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP68 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33796/1080/7XSjvngsrTHaxychFYA8WtzBMPCVqQ95_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP69 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP69 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33797/1080/stVmECBxH3pjgnabkTP5d7FvNK29hXUQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP70 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP70 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33798/1080/4TvCQ9FNzrSEk35HpeaMtsmcjK2bUZWf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP71 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP71 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33799/1080/SQdUVwsBpD8t4e5PTybuxcnNvfC7gJza_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP72 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP72 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33800/1080/CGt82zdTQasxeN5pEABKZun7jgv3Xkb9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP73 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP73 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33801/1080/kADf4YmZNCRExzqdGFcb5vn2pWTJsUuH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP74 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP74 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33802/1080/fvq5DP7BdE2H4AujbxJnWVkCFpUMGTS3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP75 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP75 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33803/1080/sjepD7EFPg8HmrxbhdBwVTUkuySZ6A54_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP76 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP76 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33804/1080/jTGga6vRAUruXhdxN9Sy2pPqE8CbHs3W_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP77 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP77 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33805/1080/dQpwT4XKNYbkmgqyc72ZzHtExW3SfaJv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP78 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP78 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33806/1080/Mv5DUbAeEt493aPnzpQjyFScVrGq6kRT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP79 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP79 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33807/1080/yKAh6fBjTXYH5cQdprRwD3eU47zm2NqG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP80 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP80 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33808/1080/8BRJ4mvHefwgbuz5ndStEVXA2YTqKraU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP81 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP81 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33809/1080/BACM5XEH4g3P6cWkYRKZhs9ajx2Ff8em_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP82 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP82 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33810/1080/2FrZGJEtQYMzf59wq4xU8VBX76ecKabC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP83 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP83 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33811/1080/F8MbQ5UHkGZSXwExjqWzdyJBe9acn3C4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP84 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP84 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33812/1080/rdcPZFgeAYfkB82q4DK5zV6QaTjt9Cwm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP85 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP85 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33813/1080/thZDuAJ4RcT9enEVCfg5yxbwazdvHPGK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP86 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP86 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33814/1080/JmDqeRFTpE3nxyWMSgvAw64Z9bBdaUX2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP87 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP87 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33815/1080/UaqnR4ZDr6esVTANM9mWuGBPfkHJEt5v_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP88 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP88 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33816/1080/7UQ3DFCrEfe4kyVqGawWpPNx6hjTJAdv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP89 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP89 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33817/1080/Atf7EuydpSz9vrkFU2Rg3ahHXCJwseZ8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP90 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP90 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33818/1080/WyQ7AXwPcuvesZYTC2DRHa8gf64rdK9V_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP91 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/273b415c6756440286b68ba583cd9d4b-1783767590839.jpg" group-title="👰🏻Love Rewritten👰🏻",👰🏻Love Rewritten EP91 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_24/ffmpeg_753_33819/1080/pS7fM9PEFX3GuxeRw2rj84aTZQdsgNAh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP1 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP1 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34370/1080/ZAupfz76K4RCsN3gYjGmPyUcBhF2DSbn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP2 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP2 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34371/1080/WtDwHJeA5rvbmZdGcRXpV79BP3NukYTx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP3 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP3 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34372/1080/7PxcXgFrGds5SubejmEHVJ9a3y8T4RUK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP4 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP4 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34373/1080/ApqVUB473C5tMWExFKn2fm8DbTyrdN6R_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP5 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP5 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34374/1080/sMTue5xDy3kZ8vF4SVbUgwmqCQPr62Hn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP6 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP6 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34375/1080/3hAeqw6pKjJYyv9FHVN7SGmER2PnUC5d_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP7 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP7 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34376/1080/PTpEYxc2fz9mseUFXCkHwJQgbvt876qu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP8 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP8 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34377/1080/HGfvcaC4jKQ3ySYZM9zVbDwsgUBxJ27R_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP9 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP9 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34378/1080/w39hbqcH2rPndWMmuVa8gUCyFEZNX74T_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP10 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP10 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34379/1080/xUdHyZk9mC5eupvFMKjB4abnr7JVwAzq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP11 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP11 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34380/1080/qndJHAEN4cPCUwysbeB7Zzgjktr2xYRf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP12 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP12 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34381/1080/h2AfpWmkSB5QEt3GjRevYgwJcFuDq6nZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP13 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP13 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34382/1080/DuEXfMNT3nKW6VqdZcU5r8aQjz7HypCR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP14 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP14 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34383/1080/Yb4hE9AqKtZjw7nC6Sr2uF5MQefGxcDg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP15 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP15 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34384/1080/3erfjZwzFMQPDU5TNY498nqbRShdsHBa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP16 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP16 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34385/1080/5WGBmEnZjK7UVh2JcatgAy6sQHxzpq3u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP17 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP17 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34386/1080/TNHxzvm2rgVaswytRhdBKE4cAYkFWj9b_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP18 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP18 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34387/1080/yGNjp2PJk5xaM7dFTBZcUV9HeburvQ6z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP19 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP19 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34388/1080/XJTfjkWpRaursx49dgKMPECAB28ZeDFG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP20 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP20 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34389/1080/SfuDn8rym4RZwgacdTUKJvQME5Y63GBe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP21 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP21 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34390/1080/zGg6nhWYrk5tTxQZauC3yVeqmJvAPbEB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP22 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP22 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34391/1080/W2gbnt9hSDXdfYsTevVQZUMyam3Fqzc8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP23 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP23 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34392/1080/wFSxAq3BNeyPJsXT4KtkfaM9cZvDmQCV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP24 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP24 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34393/1080/mXAVdJ7PDs4hEHBtvWKfYncyN2qF6a5z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP25 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP25 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34394/1080/Hy75e9dAc2zjufgKPFYVpmvkX6sWDT4M_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP26 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP26 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34395/1080/HSGzUwc3fMsCe6XTJtQ8agjbuA2F5rPK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP27 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP27 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34396/1080/AtHaGRWurKvcXTMVPznB4j5fE3wbNmDk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP28 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP28 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34397/1080/qaACK3fXw2sgEc4RHVWuYh7mBTzMn9Fb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP29 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP29 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34398/1080/epQmARj8FZtDXUa3f9H2TBSrdJ4cyksK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP30 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP30 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34399/1080/7hqHJCYAe3vDXrQTzEu2aVytRdcKUp9Z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP31 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP31 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34400/1080/vfh7cS8aUJGEp9dgVbqFnPBsNMekWCA2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP32 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP32 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34401/1080/ex4kz9YuQU8fAXCK6yMPhnSaF3VJstgw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP33 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP33 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34402/1080/NRdVDqkUv5MaZxA4wEuS6CrPT2mcJFgH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP34 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP34 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34403/1080/vHw5yAEU4dcWkhMp98tSuxqKeNbXG2zP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP35 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP35 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34404/1080/xtwngy5z7EM9SBcYJUrhWDjZvH436VQ8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP36 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP36 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34405/1080/EdbA8UxpR5zfCtVqSge96Gm7raFN2Wku_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP37 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP37 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34406/1080/Es3kycTwV9nKFYrzZSGCMtpbdX5uAqPv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP38 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP38 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34407/1080/P4kdmSzCVtF62H5gM8Uvqp3Ze7Rb9jnY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP39 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP39 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34408/1080/AQkMzDhnPWutRb47dXy3TBa9cZNpSwYV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP40 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP40 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34409/1080/DwuzJMBPmtvH7jsA6TeFh2CG9gZd53cx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP41 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP41 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34410/1080/S6sgGuDw4TmZJkQ5A28FjKqcMHRarvPV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP42 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP42 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34411/1080/Hywp68kBmRMWPnZJ79KDNYCQbhXG3ETx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP43 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP43 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34412/1080/J9rt3kfQDsaYE7FSAWgbCu2GPNxjZB8n_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP44 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP44 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34413/1080/RwXyCnKeZWMbkSV5NH6pj832sr74qcgJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP45 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP45 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34414/1080/erkMq9wF2ju7tThXgKZ3by5faPs8Snvp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP46 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP46 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34415/1080/SzdeaWUHMCJrD4tbvnfRYxy8VGuK5N3P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP47 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP47 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34416/1080/DJVQRvFMjch7Xmu9aKHrq6AgP8zTECxG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP48 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP48 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34417/1080/RrsnwPCpSYJy3uA5qDm7htd98FxZUVHv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP49 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP49 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34418/1080/9YKFEDdAZuRbtagf3JmjG2nBVhzx4eyH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP50 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP50 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34419/1080/nAbaW2hMkVT4Sg6umwEecN8vpFCJHR5K_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP51 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP51 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34420/1080/dYTeMxXFgZcQAW43P6fqnmVvhzEbBrSK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP52 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP52 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34421/1080/jgfvFEVUJXpRKP8wYqSh93DaZkQBy2rd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP53 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP53 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34422/1080/9FJZ5juGHKTUwBC3NgQDzkPdr2tWcXf7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP54 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP54 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34423/1080/kwCEbKcJyNVmrzuf7Mp9GR8PjQABxn52_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP55 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP55 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34424/1080/8ZQwuA4U9z5Xg26GMpReFnc7VKrxEjtP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP56 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP56 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34425/1080/53KGSv9Q4q2hHgkxunNyJC7pszcdjUDF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP57 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP57 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34426/1080/RTQdBq4hzrys7jbVG823JZUSfMkxawg5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP58 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP58 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34427/1080/VSQKdHJbe6EDUtT5yh2qW9s7PFpwnNaf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP59 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP59 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34428/1080/6t9Y2maEkHhFTN7n4fq3yuvcUjWxs8ZV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP60 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8821df5be9344c6181a4ad53ba41267f-1783767576770.jpg" group-title="👰🏻Through the Storm👰🏻",👰🏻Through the Storm EP60 [10:22:29 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_03_28/ffmpeg_762_34429/1080/4sakCEFBeRuHtPVX3gG5vYM7ZyJ6nhrQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP1 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP1 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30669/1080/5C43ngvjfcGPxtpqZmBhAuJkR2wyEzST_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP2 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP2 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30670/1080/3NVCYhb2Ts7utrGp9AQnEHcgyKdFXZqz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP3 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP3 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30671/1080/3492YpNAE8avVFQkZWznwtymB7hJCUxD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP4 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP4 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30672/1080/Q3hZgGfdqtSbWuKUDzTB79NkAYM4FynX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP5 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP5 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30673/1080/drRWMNAnKmkSYGXyQe5thsZDx3gqpz9C_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP6 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP6 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30674/1080/DyrUE3fgbJpjS7GY5n42XaQw9dRhtveW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP7 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP7 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30675/1080/2kJepVd9gC3BKt7YxjXNs6RSMWHZQm8P_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP8 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP8 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30676/1080/dMyVSwDbmtj7FWqGgZ5CErucTPen32Ap_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP9 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP9 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30677/1080/SNEYARdgkFstnDZQWbGV5c7jfe69rBz3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP10 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP10 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30678/1080/degUwFCVP9WJh3p4XaRDGHuczTj5S7yN_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP11 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP11 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30679/1080/NyxnKRMcwCW6AbBJQdXtFvr7eUZEjVpf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP12 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP12 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30680/1080/vbQe428PJcaD6REgVHmp9rUtdYGu5xBW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP13 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP13 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30681/1080/n3Dru27WhMYcBqvfJPwKpsZENyGXeaVd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP14 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP14 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30682/1080/3StXJGwfHC7Tm8PnBcxhavyzA9FUVkEr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP15 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP15 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30683/1080/4F98xjkMnXthUbEGK7WArPVq3QZYfHud_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP16 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP16 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30684/1080/fuGbcr5sqRCmpF7JkNVnBXMzWwDyAT3j_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP17 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP17 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30685/1080/kFhYE6qm3QDUrTjGa54g8tpN9dfRvVXC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP18 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP18 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30686/1080/PwYyqARxUZ5gBpN8KdHTm9XSk4jcaFft_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP19 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP19 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30687/1080/CWkAsJrvSBy4w3RFGactVzP2KHqugYEX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP20 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP20 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30688/1080/Sta3k8QYcUGF5rA7fjHBMnmETbsxJ4hq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP21 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP21 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30689/1080/dgzpEAQn68yr5CaXhqecF3jSwHJB49Wk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP22 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP22 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30690/1080/aj2qAXvgGFzKmsPQCWph3UNTHEkZunB7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP23 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP23 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30691/1080/ncCBTspZ45xQkbyHjGzVgSh3tq8AvmE7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP24 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP24 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30692/1080/Qf28wnWAmCjMGyXhpe5KRN3PVzbuTcEU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP25 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP25 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30693/1080/EXJnpt7d3DvfWHhcuygYx8GFAsbjKCmV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP26 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP26 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30694/1080/fH7x4MFyATRvPZrEDhd86pjBGSCtmzqg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP27 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP27 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30695/1080/BnMxfqW5AgZFsvJb9zVPujt23GKdTCUh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP28 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP28 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30696/1080/2Yg79afsjyhkWcTGCAwVXBD6pmzrEq4t_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP29 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP29 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30697/1080/QCjs3F2XhBvVgePdkHD4JTzW9N7y8YZf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP30 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP30 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30698/1080/YxzCcTBdNfuU9b2VMjmghQw7JWGne5sF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP31 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP31 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30699/1080/kBzXfupw4WhEaMtZ9x8FemJRrdqg26Ac_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP32 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP32 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30700/1080/PREjvqyY4bKJrWQTSZnmuUaF9XMAd3f7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP33 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP33 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30701/1080/VJDZRFyY6WgQXvmKj4zbus3rNEGxASMH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP34 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP34 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30702/1080/JnFvbVXaskSW3hNp9RTMcGCZu5zjwgYD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP35 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP35 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30703/1080/ajKMfA8QZ2CSJDsTHEcWw6vpmnBhYbyk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP36 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP36 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30704/1080/Jju4yT5QZakr3CHRXhAYUspSxKzDnfdW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP37 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP37 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30705/1080/xbNDZu7SzKncyjHCETeQ84BvAsh59mFg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP38 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP38 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30706/1080/kA6Cmhqug93dbZcEBjQ7HJGxNYUfW4F2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP39 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP39 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30707/1080/mdue8GnRTBUa4vgwNQ6tEsZ3KFAkpzYM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP40 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP40 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30708/1080/M8zpTjd5FN7ht2Ew6cZ3DKbyWCGxqveJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP41 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP41 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30709/1080/Jpu5PUykDM2rEn4WxhsNzAKqdjX8m7TS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP42 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP42 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30710/1080/eY85tBQSg4KuwjFJVxNnvEAX3fWCdR9M_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP43 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP43 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30711/1080/59PRWHaZDmfzMptGucF7bTyehwxSnBdJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP44 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP44 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30712/1080/umdqZ4R8bTpcXawBKhSDsYJH3kM6j2AG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP45 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP45 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30713/1080/S6bKaUHpQMBhek35rj2wWcY9XARNZsJ8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP46 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP46 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30714/1080/5bFpv3tBsHcCkVaKhzrdSX4Ag2YxjRu6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP47 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP47 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30715/1080/sj4GY8ZRx7dwVQnBSkptAbqJC3emzKFf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP48 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP48 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30716/1080/yMTCDk7fBWxhzHuJXgVe3w5UPjK6rtmE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP49 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP49 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30717/1080/cYbZwmjryfN3Bq9En8DgJkTdt2VRuKaz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP50 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP50 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30718/1080/w5c4maGWAEdNyT7kqRzv6ZHnJ3QCUDsj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP51 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP51 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30719/1080/7WNj2FpYSGQgmuZ9xd6XEnzsRCD8c5yk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP52 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP52 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30720/1080/BjSvQpMkeU6ZDJXPmVsG5HCtfdybg2cx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP53 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP53 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30721/1080/3Ju8ESDvYQZaCeXyF4VBhxqHfUg5W6RP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP54 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP54 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30722/1080/PkbUCt9gscAGq7r5dWuhQf6n2Vj8JZ4R_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP55 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP55 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30723/1080/8V52u3mrDQYqnKHMkRj4FwUXvPhfz7Zt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP56 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP56 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30724/1080/ACMBRzpVgZXws5Yu74HfPdvKheaFxbE2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP57 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP57 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30725/1080/FYjGVJb6hKzZcWvufwkRAHmETg3N4DUM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP58 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP58 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30726/1080/VRUbmZr9h5DPyfW6zXqFBYQwu4HjnAgc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP59 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP59 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30727/1080/BbRGCpMPnNusqa6cU5TdSteEm7r2xH4Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP60 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP60 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_24/ffmpeg_688_30728/1080/vA6gp5SmujYNT4HkyrQdahXbqFfVznCP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP61 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP61 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30729/1080/RYFxU9Qp8tHhVAdnszwD7umC5JENWbeg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP62 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP62 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30730/1080/75m94DfnvcMgUWX3JtK6YhECNbAaGxwT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP63 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP63 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30731/1080/Z9reUyR8PX3btaGdsJWQnME2jhHuKDCF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP64 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP64 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30732/1080/b6KqhkPEzeAmHrJRVcQCxZypt87WNw93_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP65 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP65 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30733/1080/tESpXHGNh4ygsC3DkqMRT9YbPevBZzd2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP66 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP66 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30734/1080/ruypv9zDdq5wEf7enFhMV2sbk3AJXZQx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP67 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP67 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30735/1080/sTugUNy6dhfjePMHGQp9FESK8Am3XJvC_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP68 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP68 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30736/1080/M2rcv5Ru8fVx9PQ4wdTHXgC3jB6hJkNF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP69 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP69 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30737/1080/6prg7MDanZ4wmxRYyFQqeXK9CBJVkAth_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP70 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/423234760104402eb23049aa1e106648-1783767565971.jpg" group-title="👰🏻Crocodile tears👰🏻",👰🏻Crocodile tears EP70 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_688_30738/1080/G2smFwfDJ9yE8UreapNb6Xcx45YZSBKk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP1 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP1 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30801/1080/fCpzrKsJqgydeB2vjSE9MxHWwGFtTVcA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP2 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP2 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30802/1080/unJ5aFHdVUq97yTDgev2PczsfbM6AXW4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP3 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP3 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30803/1080/XM8Gf95uTsPQapDtxBZ6ejHSqgN7kbCv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP4 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP4 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30804/1080/CjTRvWZqAf4pzKbdeEQ8HscaB2hr7UgD_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP5 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP5 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30805/1080/85RXnbWv9Ew7QJNcHh6UkFDKSTx4ysqg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP6 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP6 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30806/1080/UWdBam6ATGXEVhpFsgMj7KbR3tqYer4y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP7 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP7 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30807/1080/UFKsnmWQpTAcbvhz49RtBgxj72kq85Sf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP8 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP8 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30808/1080/h3zvrkjEwWUyqTS4gbBJcR6uG7nCQNDK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP9 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP9 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30809/1080/XweKNyPEruAW8Zc7MzpRJnbaqgV5hFxm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP10 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP10 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30810/1080/sth3pZcjQnXEV9MBbv76Nd54um28rxfY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP11 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP11 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30811/1080/ECpGdaUt5VXZhHgzSKf39Jv7cW4mqeMT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP12 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP12 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30812/1080/svar6nZfSdBXqAF8huwWK2QHRJYEbPMx_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP13 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP13 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30813/1080/CzGUpK69ZAk85EDwQTf3Fc4tuqhBrgya_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP14 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP14 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30814/1080/R8FSCBx4bgQrVtmT6jwd7n5pyAHYh2fa_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP15 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP15 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30815/1080/9SRcd4rQPbVmajtEhsfCWxwyA5pne6q2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP16 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP16 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30816/1080/gX6GeU5QNs3wWdx27yKkjTaYbmpARnCr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP17 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP17 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30817/1080/x3DSfj5ymaN9vr4VTZshndgqkPQJBbHM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP18 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP18 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30818/1080/aM57jKP8hSEtNRDWeGTZvqCcHubxp9s2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP19 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP19 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30819/1080/XDme7ACEfkYzqUbxPu8QJSNj6nFHy9Bd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP20 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP20 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30820/1080/cN8swKgYBq2EWUya6Zd59fnF4AVxJRPz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP21 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP21 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30821/1080/qJf54p27jMASHYzsKQkCEmDPvR9dwGBZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP22 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP22 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30822/1080/GzRnhJ8uZpkW5TE3rPedfbcKamg29DCB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP23 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP23 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30823/1080/5Va3jKfkScDQ89zyMExZdF7etNURXpqn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP24 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP24 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30824/1080/vjDhWEuxGV2tYe7ScpTMnJmfg9KraU6H_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP25 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP25 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30825/1080/rGeVhNzDK9Aj4v7pUHQuCxSg2qkZ8MBt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP26 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP26 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30826/1080/8XTKHfRFtrD4vkcVYhbqpMyBnN5GZuE7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP27 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP27 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30827/1080/ust3XgWax56yRbcTFUkwYDBz8E74qJfV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP28 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP28 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30828/1080/rdMqxWKNPsEvJubVht3RAQT976ZDk8cF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP29 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP29 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30829/1080/5ukB9cvmwUVdGZxCaghJ7HeDXF4KQzT6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP30 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP30 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30830/1080/RU6yXjxbnfHzBh5W2rF83Km9dQYNVTvg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP31 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP31 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30831/1080/haQVufC7J86HENFZMqTGKs2ngBdbxW9A_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP32 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP32 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30832/1080/WfUwMv578bhe2GR4jJ9AczKZEDSFQyra_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP33 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP33 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30833/1080/jAPerGfFKzhRWYXaNyCgxubcsS96QBZ2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP34 [10:20:59 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/22a40a57840440f1980fdb18e7c0140c-1783767553013.jpg" group-title="👰🏻The Melody of Second Chances👰🏻",👰🏻The Melody of Second Chances EP34 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_25/ffmpeg_690_30834/1080/aRDnB2VXpjtEKw8rSdUzNWZsTfuM7AvG_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP1 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP1 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29318/1080/ekdvJYKxSaZV4TURh3ngmD8fjtF6AMzX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP2 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP2 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29319/1080/gpuwsKUNqRm786razbQ4hXFkTBx2ydfM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP3 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP3 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29320/1080/rvmMGhBV69zfFq3bPWgEeAU7wSYsd2ZQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP4 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP4 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29321/1080/9db3Jcw5EQACWMpxzUZ6SYqKrsD27GXe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP5 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP5 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29322/1080/fYjdZ9V3aXFEM8gQGKUR7prncwueAHsS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP6 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP6 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29323/1080/K6N9k2qVwzYjrbcfaFy7ZGQTS3dm8MCn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP7 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP7 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29324/1080/PpDzcS2HqMRCsJejkTa5hBNY3rQF9uZf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP8 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP8 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29325/1080/KvbXgRqAB9dEjTMpH6kCaVyxUrFGsS4n_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP9 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP9 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29326/1080/AmZTVCpu4vDW9f5yenkrBs2qXdSgM3tz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP10 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP10 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29327/1080/tbPFXf3dRTKsScae5jJUMgHwv2VNrnZE_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP11 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP11 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29328/1080/xgW4Gm7XSkPfNtVqMA8hFKbHzacQys2J_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP12 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP12 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29329/1080/r9XFkP3gpScQAsGyTtHZu8zMfBdaNxb5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP13 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP13 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29330/1080/M2ufKY4JAH5DtUZQSgWcj8BRhaC6Fyqe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP14 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP14 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29331/1080/dAC7knvpRJDSUyBMWsZbHEzegt9qNxcY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP15 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP15 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29332/1080/7QpVygEZSTkRnwfCNmG9DFbdPW35XJhe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP16 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP16 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29333/1080/YcmQednrhwFMT94kxAJXZ7HBzUqfaN5E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP17 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP17 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29334/1080/KEwCXWF3jDJySPaUvb9eTMBYHmfNd4sr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP18 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP18 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29335/1080/vt6WXxhwf8qSa5y4YPT3npVGbDuQJe9H_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP19 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP19 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29336/1080/Qn8sx43HXJCGf7zDNVbAMkyZYS6r59qR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP20 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP20 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29337/1080/tVX3WpuCkeBZEGgrPmKjYhUw9nTDd845_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP21 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP21 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29338/1080/3M6ayNfXhYpsSRVkce29uEzg4tH5rFJU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP22 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP22 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29339/1080/EwpUf8ZHXRQz4A5eKgkVr6CGvFP7nsBT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP23 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP23 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29340/1080/3TJhjNmfUZ84kbapySYQnxw5CAqtV2zg_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP24 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP24 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29341/1080/QZEvqPxkCzVwfHMyg96RpANJ2cGWDBUK_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP25 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP25 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29342/1080/Jc3Usnwbgx26FXaQDMNA9huZyHE4BGqm_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP26 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP26 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29343/1080/bqKSB4VNAuXefZzF6gQRWHmsycD3x5Cd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP27 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP27 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29344/1080/2ZrcqaukSQb6dGFNxEf7XnUM8v5wsRH3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP28 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP28 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29345/1080/2h7wnpSckZWqjs9tJzuHB5UXgQYDEyFV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP29 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP29 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29346/1080/3DyP4mfjXptYbescWgUJv2ME8udGnN7C_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP30 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP30 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29347/1080/8UYsnq57tcQGuTawBFMgPNhAeSvd2pkV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP31 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/3b2f2954a50a4645b9bf99ea4c06854e-1783767544719.jpg" group-title="👰🏻Master Fishing👰🏻",👰🏻Master Fishing EP31 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_05/ffmpeg_660_29348/1080/a4AQZwdThJGY8bxgN9WvBHPMF2DXpeuq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP1 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP1 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30159/1080/X5tuRAdUBnHQbrhwqCvZGWgzTjPFms9V_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP2 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP2 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30160/1080/vekAC562n9JNXVGFu8hjR74EzZPgQwmU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP3 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP3 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30161/1080/ZWxCUvFbe285zMRTVguwdhBcAktEas4y_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP4 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP4 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30162/1080/e8t6z9wuERA7dXgDSr2QCU5KZaPYHfpy_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP5 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP5 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30163/1080/ut8eXs9FWEjBnH5cmwA2kJQhVdCNSaDr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP6 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP6 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30164/1080/Kw8jt4TZgxBkFcrXJYhEVHS5GubM6Nvn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP7 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP7 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30165/1080/XWseuKp6Mfk7NbnEYSCmyvaRx8VUPJj3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP8 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP8 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30166/1080/NfavtnwQkMTRg9zq5F7YeHAZdJh8jx2D_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP9 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP9 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30167/1080/zVuePXNDM8vhTtHx23GakZ7Q46bYjRq9_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP10 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP10 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30168/1080/WZxXGHuhCve5z3mTnRdBKfrJyEkSP6U7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP11 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP11 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30169/1080/mN9PEGD2BwdUpnkesFRJcfr8CYxKvAtb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP12 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP12 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30170/1080/MPS3c7RA259FqvKkxDzsQH8pUYhWtNru_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP13 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP13 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30171/1080/DKG5S2jsgmRwQ3yC7UBApHnJv4qt8ZrP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP14 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP14 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30172/1080/Jb5PRBcFWXxYuZzdH7j2fAEkCwQy9pra_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP15 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP15 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30173/1080/dfs8DY9eFrvmVBG25znaNtMhuZy3KSHw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP16 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP16 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30174/1080/A547jqRHugVZczpkaeDMnGyv2TxdPJrQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP17 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP17 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30175/1080/QygGMf2svNz74KVTjqxtDenPamF8c3WX_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP18 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP18 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30176/1080/kGeRfMAycwJqXKmzZng3SE2p7VaUtv4D_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP19 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP19 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30177/1080/bY9ukP5eQ6GrznK4cMVTHAqtXmFj3W8Z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP20 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP20 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30178/1080/m53sWpzZeuSNthx7PvY9qra4RbJEQXVf_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP21 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP21 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30179/1080/XJTarCpAjvgMcePRxHQq8d7kbnK59sVZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP22 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP22 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30180/1080/NyjGFvgcVkEa2KCwnrP45BeTdMZ3mhWR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP23 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP23 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30181/1080/2F4YSqUzKw9GPWgCahn3bNZkXdA7trDB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP24 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP24 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30182/1080/yRm4W2QpuVhUe9AafMq8PkJrNgZXHvSY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP25 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP25 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30183/1080/VWbUgPes9R3uGqvZ5d2rcY7JDmNnE4pQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP26 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP26 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30184/1080/u5ceqCpU6zw9h8kFdafgxjH7B4ZsbYyP_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP27 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP27 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30185/1080/FvMdSzGb8qxCBWPyswRfV3EmcD4p6uh2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP28 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP28 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30186/1080/BcTWafgE4JFhmCkt37bZSVyvMed6PXKA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP29 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP29 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30187/1080/gbt4S2jreCKFRnGfZBqEz79yNmUvHdkA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP30 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP30 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30188/1080/jPu4U2NaQFtqf7HgR8CnpMBxeE39wvsW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP31 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP31 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30189/1080/YcCVwFJZeDSR3PW9y5AfrTnms6qEUBjz_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP32 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP32 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30190/1080/sbc4uQTUaGKj2pSdnet3AyW8mXkEz9YJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP33 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP33 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30191/1080/yJbAcnz49ThZNCPF5jR8XfaqQDKmrWse_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP34 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP34 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30192/1080/MYbxc4juKph93sz2XnEBafgAtGZNQwkq_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP35 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP35 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30193/1080/cJKpgWjRfYUvzAx7SFN54nHV9yP8ZEXk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP36 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP36 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30194/1080/qmcnUD8F2NpkWvVgj9MHrB4fTyQwXPst_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP37 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP37 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30195/1080/PxzGjv63DuXsSwYBedN7fnWy9Q84RF5E_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP38 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP38 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30196/1080/wdpjgfY5rbcT4EZAtmPXqQRS7GC2xJDh_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP39 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP39 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30197/1080/2AwYaBhtFSE8JndQrDe3NmCzMRTHcy5s_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP40 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP40 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30198/1080/nBTHpXrmtGZKvWuqbz2QJ6YE3g8ashy5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP41 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP41 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30199/1080/vXkxKRWCnDd3JU7ueP6tNfa9EZphrbY5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP42 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP42 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30200/1080/NZdHbFBukV8A5JQejUpDXTEcKqv49s6z_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP43 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP43 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30201/1080/zB7ZrkgS9vbaRtw6hGyCWcm2NAHXpnfF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP44 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP44 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30202/1080/yYPv6QSEn8g7Ck2sZhdxcaAwpqG4tTF3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP45 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP45 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30203/1080/6QTHr4SpCGF3XYc958MywavAVJkWqhEj_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP46 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP46 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30204/1080/34aq6NAFpmRCxkXnszrV7vfBGcyEQPYJ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP47 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP47 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30205/1080/ft9TVPNbuW2ACjeUGz5qHE4cDvxFsJgY_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP48 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP48 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30206/1080/TMxRQdSq3GmWb2j4UtvPy5DAnY8BXg9w_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP49 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP49 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30207/1080/Ytc7eykxKAVwR4FnX6sDH53fugrUBEMZ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP50 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP50 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30208/1080/MaGqrsbpjKYFBXzUmfVe9SdZT3J8tcCH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP51 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP51 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30209/1080/KTgBqNhkESPQc7n5489VDvxeUwuFZsG3_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP52 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP52 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30210/1080/FEk82HA5W3QUrxY9uJzatqMbNCBRZhvV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP53 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP53 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30211/1080/2mySD7HF9zb6TVkWMrfG3UsNEvCA5pj8_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP54 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP54 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30233/1080/QYNEA4CdMKpHmh85g2JzeGuvfTnqDBwR_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP55 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP55 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30212/1080/HpKsETnMPNXeu7VGzfgY6aWrcvUb3mkB_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP56 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP56 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30213/1080/5B2PQMTmYar36UFxNh8wusdDvWtfE7Vn_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP57 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP57 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30214/1080/UgJ2XSqn6Z9A8rwTyFv7YhNEpHfzMmjV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP58 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP58 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30215/1080/UeuB3aXNA8HWxdh5jn6GbmyksDVFtK94_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP59 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP59 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30216/1080/tHEy9Q6u2KAbYWfDZ7FgJ3sXTPUeVr4C_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP60 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP60 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30217/1080/eMNGwdscjF9p3n8uSR4TvJbtxVgKkU5Q_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP61 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP61 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30218/1080/NTdkhz48Znj3yMaWKcbtvAVsPDCJ2YHU_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP62 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP62 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30219/1080/Ck9VWTcNhv4beSDKpwJAma68yZQjdt7r_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP63 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP63 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30220/1080/sCSURHDwkKMqXPfBjuv62F9G5nVmYatW_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP64 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP64 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30221/1080/rzvMJH8tDSExTU7gXqm6BkKyRWe9nPFV_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP65 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP65 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30222/1080/rj3Tvf8U4HEw9hatBZpyCPGADQxqRmsF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP66 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP66 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30223/1080/9a7TebRtQMJD8NmKsx6CUrdyjGgqA25W_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP67 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP67 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30224/1080/4hxDMResUKGn2cAXmf95YEP6CgbrZ37u_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP68 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP68 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30225/1080/XzkgZh6DUYdGFNHy2RWE9MtPjwc4AKfe_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP69 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP69 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30226/1080/HKDNYqtrk49Z5WSw7nyJmzhvjgU38RFc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP70 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP70 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30227/1080/rcRzSmKd5NYGpw6ykFUMsPxEQj3b2ZVT_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP71 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP71 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30228/1080/b7dTjVrN5hQquSF8WfE9CYvc4AspzXwk_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP72 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP72 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30229/1080/UJmwhDuA5vMH2pSCk3gWsj4PTNFzeyr6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP73 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP73 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30230/1080/d5jTKnFzCsQEfS237Z6wk8xhtrgNGHpv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP74 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP74 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30231/1080/MfFRKWke9EmSHqVjNnAhsZPvy8Dt7rU6_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP75 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/8d9ca1ba875a48dd9d3764c277ed3710-1783767536602.jpg" group-title="👰🏻Fate's Second Chance👰🏻",👰🏻Fate's Second Chance EP75 [10:22:30 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_677_30232/1080/nTEcsNVRtfKDeW6uX8UCSYmq7k9Prxb2_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP1 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP1 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30059/1080/qh39pk5wGe6faYyZDj8sm7NzRvu2rTcA_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP2 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP2 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30060/1080/9xZg7PQNmHRa5cBE8XsTVYz4MbvAFp2U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP3 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP3 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30061/1080/AEwr4kcPs6N5WUauqh7QZ8xYfg3zXjBb_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP4 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP4 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30062/1080/TYsZ9U4ujD5cBxRnKEWe8A2FgJzhpf7G_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP5 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP5 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30063/1080/PXwqDgKnSkzF5Zjb372BcEMxsVNupCUt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP6 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP6 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30064/1080/zhyft2m8uEkKRawTANVJHp5g6ZDnxCBF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP7 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP7 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30065/1080/XGHMVTUye7EW2NfskJ3zYSC8mqPahBZc_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP8 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP8 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30066/1080/PueAT5UyFmSV7ZR4b8KCntYcqr9x6MJw_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP9 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP9 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30067/1080/tmyzkHsMarpRShYXCg34GT7VqNBuwA9U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP10 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP10 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30068/1080/SrgWyRCu9DE3t2VNAX8kdPfxwM6FUQZ7_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP11 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP11 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30069/1080/CJrKv86UpcyaWDsHwMVz5qBujF3m4GPQ_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP12 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP12 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30070/1080/NCSs9Mp2WkxjheZRzn3ugYcT5tbfKVmd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP13 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP13 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30071/1080/xz2nXMS8EsPqh7kGdJ4TDumgbp6ryBCv_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP14 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP14 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30072/1080/yj4H8pD5sQZJk76GKVtdquf3XwPxzSbr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP15 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP15 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30073/1080/Khjmu5dqae68WSCU27FYR3HPNTtXEx9c_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP16 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP16 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30074/1080/xFBDR2C7cJXsf8nyQkMEjuUY96eGWPVr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP17 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP17 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30075/1080/2FUYmhwby7XPCnak6R45qG8WvEBcTj9f_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP18 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP18 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30076/1080/h927BgMaQZWHRGpzFKfvUX6AbtT5Vqsu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP19 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP19 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30077/1080/JcM93FAEW7Z4gbznDVqsvTphxyUrfKQt_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP20 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP20 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30078/1080/AGP6MUg23CE5N7KfqmXR9vcuzrakWDZH_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP21 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP21 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30079/1080/J2zAxwYyXCVhB7WEqZj6gKrekfGusavS_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP22 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP22 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30080/1080/uE5U7YAvqefGQjs2CycTBVWr9d8x6JgM_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP23 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP23 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30081/1080/w5khYeqfEc8HFCgWVmjv9AnNS3ZyDKMp_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP24 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP24 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30082/1080/hKAkUZ95xbr3wjg4JeMSvmYDGfuzTQWd_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP25 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP25 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30083/1080/5CmDA3GkWfajy9tSnTEZp4BeVxsMXq2U_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP26 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP26 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30084/1080/67ZBY4vf2HDhrPCjUtJaw9WXk3spz5gu_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP27 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP27 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30085/1080/FGjApbqsZ9HE2CUehQDTkmdKWfa6rNu4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP28 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP28 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30086/1080/ek6rcBuAbS4dqVUNzM9g7Qm8xT5KGaPF_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP29 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP29 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30087/1080/sxe6QNfhb3zkGYKqWj27dTmSZVrvMup4_1080.m3u8
-#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP30 [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://res.chartdrama.com/51/1d857de02d3b4e71a9f1dee8dc6de389-1783767524106.jpg" group-title="👰🏻The Taste of Revenge on Lantern Night👰🏻",👰🏻The Taste of Revenge on Lantern Night EP30 [10:22:31 WIB]👰🏻
 https://static.vyntagetv.com/videos/2025_02_17/ffmpeg_675_30088/1080/pZbvcer4E3KmyzJ6wGWFtNkCusY8dTD5_1080.m3u8
-#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [10:21:00 WIB]👰🏻
+#EXTINF:-1 tvg-logo="https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php" group-title="👰🏻Support Me 2!👰🏻",👰🏻Support Server Dengan Donasi Agar Tetap Online [10:22:31 WIB]👰🏻
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
