@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202733d41419ee183f574bbef1b157e952e.png" group-title="live yls [vip tes]",Football CSD Municipal vs Xelaju MC [21 Dec 2026 07:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6169307_1.m3u8?auth_key=1797905274-0-0-3c1d03d91e6080118f4f667676b0fb4f
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202733d41419ee183f574bbef1b157e952e.png" group-title="live yls [vip tes]",Football CSD Municipal vs Xelaju MC [svr2] [21 Dec 2026 07:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6169307_1.flv?auth_key=1797905274-0-0-3ebef234830d63ceef2a7258b45b39fa
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball New Orleans Pelicans vs San Antonio Spurs [21 Dec 2026 07:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -113,9 +103,9 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5797188_1.flv?auth_key=179790
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2018b4935e9f948e8437a2f8767ba61ce98.png" group-title="live yls [vip tes]",Basketball Mexico City Capitanes vs Wisconsin Herd [21 Dec 2026 08:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6179375_1.m3u8?auth_key=1797905414-0-0-14d5a7423cc5bc8c71bf2f8335aefada
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6179375_1.m3u8?auth_key=1797905594-0-0-a49f4d5d7ee9614b5546fca3bc65e579
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2018b4935e9f948e8437a2f8767ba61ce98.png" group-title="live yls [vip tes]",Basketball Mexico City Capitanes vs Wisconsin Herd [svr2] [21 Dec 2026 08:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6179375_1.flv?auth_key=1797905414-0-0-16e14b243dd3d962fbf7640dab09b192
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6179375_1.flv?auth_key=1797905594-0-0-3765e2cb2f9ab2bebf0d9a6d910ed146
