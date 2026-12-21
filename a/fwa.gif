@@ -84,10 +84,20 @@ http://193.47.62.55/hls/55GGG.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/ILLLA.m3u8
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Milwaukee Bucks vs Golden State Warriors --- CH 2",Milwaukee Bucks vs Golden State Warriors --- CH 2 - 01/12/2026 05:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://pullal-ibo.njyg56.com/live/sd-6wXrYB2q4QDgaEnF5p.m3u8?auth_key=1798159938-0-0-c6c77f6a19f5a0e1c5a97007c65011bb
+
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Boston Celtics vs Detroit Pistons --- CH 1",Boston Celtics vs Detroit Pistons --- CH 1 - 01/12/2026 05:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/ILLL.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Boston Celtics vs Detroit Pistons --- CH 2",Boston Celtics vs Detroit Pistons --- CH 2 - 01/12/2026 05:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDm7NYjqbyG.m3u8?auth_key=1798159938-0-0-e76cabed14eef2a609936796c90d8f4a
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Colorado Avalanche vs Seattle Kraken",Colorado Avalanche vs Seattle Kraken - 01/12/2026 05:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
