@@ -199,86 +199,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h224/02.m3u8?app_type=web&userid=lite&
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayasd-1.dens.tv/s/s26/01.m3u8?app_type=web&userid=lite&chname=Golden_Eagle_Cartoon
-#EXTINF:-1 group-title="epg even" tvg-name="Live Streaming [06:00 - 08:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Live Streaming [06:00 - 08:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797807600&endtime=1797814800
-#EXTINF:-1 group-title="epg even" tvg-name="Hilang Jejak [08:00 - 08:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Hilang Jejak [08:00 - 08:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797814800&endtime=1797816600
-#EXTINF:-1 group-title="epg even" tvg-name="Podcast Terkuat Di Bumi [08:30 - 09:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcast Terkuat Di Bumi [08:30 - 09:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797816600&endtime=1797818400
-#EXTINF:-1 group-title="epg even" tvg-name="Mora Show by Ruang Cinema [09:00 - 10:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Mora Show by Ruang Cinema [09:00 - 10:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797818400&endtime=1797822000
-#EXTINF:-1 group-title="epg even" tvg-name="Office Hour [10:00 - 11:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Office Hour [10:00 - 11:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797822000&endtime=1797825600
-#EXTINF:-1 group-title="epg even" tvg-name="All Event Liputan [11:00 - 12:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",All Event Liputan [11:00 - 12:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797825600&endtime=1797829200
-#EXTINF:-1 group-title="epg even" tvg-name="Kelam [12:00 - 12:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Kelam [12:00 - 12:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797829200&endtime=1797831000
-#EXTINF:-1 group-title="epg even" tvg-name="Kosan MBG [12:30 - 13:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Kosan MBG [12:30 - 13:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797831000&endtime=1797832800
-#EXTINF:-1 group-title="epg even" tvg-name="100% Warga Konoha [13:00 - 14:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",100% Warga Konoha [13:00 - 14:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797832800&endtime=1797836400
-#EXTINF:-1 group-title="epg even" tvg-name="Open Door Celebrity [14:00 - 15:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Open Door Celebrity [14:00 - 15:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797836400&endtime=1797840000
-#EXTINF:-1 group-title="epg even" tvg-name="Actor On Actor [15:00 - 16:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Actor On Actor [15:00 - 16:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797840000&endtime=1797843600
-#EXTINF:-1 group-title="epg even" tvg-name="Podcastis Season 1 [16:00 - 17:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcastis Season 1 [16:00 - 17:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797843600&endtime=1797847200
-#EXTINF:-1 group-title="epg even" tvg-name="Podcast Curiga [17:00 - 18:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcast Curiga [17:00 - 18:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797847200&endtime=1797850800
-#EXTINF:-1 group-title="epg even" tvg-name="Hilang Jejak [18:00 - 18:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Hilang Jejak [18:00 - 18:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797850800&endtime=1797852600
-#EXTINF:-1 group-title="epg even" tvg-name="Podcast Terkuat Di Bumi [18:30 - 19:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcast Terkuat Di Bumi [18:30 - 19:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797852600&endtime=1797854400
-#EXTINF:-1 group-title="epg even" tvg-name="Peluit Akhir Podcast [19:00 - 20:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Peluit Akhir Podcast [19:00 - 20:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797854400&endtime=1797858000
-#EXTINF:-1 group-title="epg even" tvg-name="100% Warga Konoha [20:00 - 21:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",100% Warga Konoha [20:00 - 21:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797858000&endtime=1797861600
-#EXTINF:-1 group-title="epg even" tvg-name="Gerbang Dimensi [21:00 - 22:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Gerbang Dimensi [21:00 - 22:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797861600&endtime=1797865200
-#EXTINF:-1 group-title="epg even" tvg-name="Open Door Celebrity [22:00 - 23:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Open Door Celebrity [22:00 - 23:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797865200&endtime=1797868800
-#EXTINF:-1 group-title="epg even" tvg-name="Actor On Actor [23:00 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Actor On Actor [23:00 - 23:59]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797868800&endtime=1797872399
 #EXTINF:-1 group-title="epg even" tvg-name="Ramen(in) [06:00 - 06:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg",Ramen(in) [06:00 - 06:30]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -451,210 +371,86 @@ https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s101p&startti
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s101p&starttime=1797868800&endtime=1797872399
-#EXTINF:-1 group-title="epg even" tvg-name="Insight, Ep 29 [00:00 - 01:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Insight, Ep 29 [00:00 - 01:00]
+#EXTINF:-1 group-title="epg even" tvg-name="Live Streaming [06:00 - 08:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Live Streaming [06:00 - 08:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797786000&endtime=1797789600
-#EXTINF:-1 group-title="epg even" tvg-name="Singapore Tonight [01:00 - 01:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Singapore Tonight [01:00 - 01:30]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797807600&endtime=1797814800
+#EXTINF:-1 group-title="epg even" tvg-name="Hilang Jejak [08:00 - 08:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Hilang Jejak [08:00 - 08:30]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797789600&endtime=1797791400
-#EXTINF:-1 group-title="epg even" tvg-name="Talking Point, Ep 30 [01:30 - 02:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Talking Point, Ep 30 [01:30 - 02:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797814800&endtime=1797816600
+#EXTINF:-1 group-title="epg even" tvg-name="Podcast Terkuat Di Bumi [08:30 - 09:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcast Terkuat Di Bumi [08:30 - 09:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797791400&endtime=1797793200
-#EXTINF:-1 group-title="epg even" tvg-name="Japan's Bear Conquest [02:00 - 03:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Japan's Bear Conquest [02:00 - 03:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797816600&endtime=1797818400
+#EXTINF:-1 group-title="epg even" tvg-name="Mora Show by Ruang Cinema [09:00 - 10:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Mora Show by Ruang Cinema [09:00 - 10:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797793200&endtime=1797796800
-#EXTINF:-1 group-title="epg even" tvg-name="Asia Tonight [03:00 - 03:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Tonight [03:00 - 03:30]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797818400&endtime=1797822000
+#EXTINF:-1 group-title="epg even" tvg-name="Office Hour [10:00 - 11:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Office Hour [10:00 - 11:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797796800&endtime=1797798600
-#EXTINF:-1 group-title="epg even" tvg-name="The New Locals S2, Ep 4 [03:30 - 04:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",The New Locals S2, Ep 4 [03:30 - 04:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797822000&endtime=1797825600
+#EXTINF:-1 group-title="epg even" tvg-name="All Event Liputan [11:00 - 12:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",All Event Liputan [11:00 - 12:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797798600&endtime=1797800400
-#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [04:00 - 05:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [04:00 - 05:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797825600&endtime=1797829200
+#EXTINF:-1 group-title="epg even" tvg-name="Kelam [12:00 - 12:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Kelam [12:00 - 12:30]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797800400&endtime=1797804000
-#EXTINF:-1 group-title="epg even" tvg-name="Singapore Tonight [05:00 - 05:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Singapore Tonight [05:00 - 05:30]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797829200&endtime=1797831000
+#EXTINF:-1 group-title="epg even" tvg-name="Kosan MBG [12:30 - 13:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Kosan MBG [12:30 - 13:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797804000&endtime=1797805800
-#EXTINF:-1 group-title="epg even" tvg-name="Talking Point, Ep 30 [05:30 - 06:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Talking Point, Ep 30 [05:30 - 06:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797831000&endtime=1797832800
+#EXTINF:-1 group-title="epg even" tvg-name="100% Warga Konoha [13:00 - 14:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",100% Warga Konoha [13:00 - 14:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797805800&endtime=1797807600
-#EXTINF:-1 group-title="epg even" tvg-name="Asia First [06:00 - 09:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia First [06:00 - 09:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797832800&endtime=1797836400
+#EXTINF:-1 group-title="epg even" tvg-name="Open Door Celebrity [14:00 - 15:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Open Door Celebrity [14:00 - 15:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797807600&endtime=1797818400
-#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [09:00 - 10:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [09:00 - 10:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797836400&endtime=1797840000
+#EXTINF:-1 group-title="epg even" tvg-name="Actor On Actor [15:00 - 16:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Actor On Actor [15:00 - 16:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797818400&endtime=1797822000
-#EXTINF:-1 group-title="epg even" tvg-name="Asia Now [10:00 - 12:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Now [10:00 - 12:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797840000&endtime=1797843600
+#EXTINF:-1 group-title="epg even" tvg-name="Podcastis Season 1 [16:00 - 17:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcastis Season 1 [16:00 - 17:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797822000&endtime=1797829200
-#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [12:00 - 13:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [12:00 - 13:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797843600&endtime=1797847200
+#EXTINF:-1 group-title="epg even" tvg-name="Podcast Curiga [17:00 - 18:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcast Curiga [17:00 - 18:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797829200&endtime=1797832800
-#EXTINF:-1 group-title="epg even" tvg-name="Asia Now [13:00 - 15:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Now [13:00 - 15:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797847200&endtime=1797850800
+#EXTINF:-1 group-title="epg even" tvg-name="Hilang Jejak [18:00 - 18:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Hilang Jejak [18:00 - 18:30]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797832800&endtime=1797840000
-#EXTINF:-1 group-title="epg even" tvg-name="Inside Great ATM Heist, Ep 1 [15:00 - 16:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Great ATM Heist, Ep 1 [15:00 - 16:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797850800&endtime=1797852600
+#EXTINF:-1 group-title="epg even" tvg-name="Podcast Terkuat Di Bumi [18:30 - 19:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Podcast Terkuat Di Bumi [18:30 - 19:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797840000&endtime=1797843600
-#EXTINF:-1 group-title="epg even" tvg-name="Headline News [16:00 - 16:02]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Headline News [16:00 - 16:02]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797852600&endtime=1797854400
+#EXTINF:-1 group-title="epg even" tvg-name="Peluit Akhir Podcast [19:00 - 20:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Peluit Akhir Podcast [19:00 - 20:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797843600&endtime=1797843720
-#EXTINF:-1 group-title="epg even" tvg-name="Insight, Ep 29 [16:02 - 17:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Insight, Ep 29 [16:02 - 17:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797854400&endtime=1797858000
+#EXTINF:-1 group-title="epg even" tvg-name="100% Warga Konoha [20:00 - 21:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",100% Warga Konoha [20:00 - 21:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797843720&endtime=1797847200
-#EXTINF:-1 group-title="epg even" tvg-name="East Asia Tonight [17:00 - 18:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",East Asia Tonight [17:00 - 18:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797858000&endtime=1797861600
+#EXTINF:-1 group-title="epg even" tvg-name="Gerbang Dimensi [21:00 - 22:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Gerbang Dimensi [21:00 - 22:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797847200&endtime=1797850800
-#EXTINF:-1 group-title="epg even" tvg-name="Japan's Bear Conquest [18:00 - 19:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Japan's Bear Conquest [18:00 - 19:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797861600&endtime=1797865200
+#EXTINF:-1 group-title="epg even" tvg-name="Open Door Celebrity [22:00 - 23:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Open Door Celebrity [22:00 - 23:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797850800&endtime=1797854400
-#EXTINF:-1 group-title="epg even" tvg-name="Asia Tonight [19:00 - 20:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Tonight [19:00 - 20:00]
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797865200&endtime=1797868800
+#EXTINF:-1 group-title="epg even" tvg-name="Actor On Actor [23:00 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501370_tvchannels_v1.jpg",Actor On Actor [23:00 - 23:59]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797854400&endtime=1797858000
-#EXTINF:-1 group-title="epg even" tvg-name="Limitless S2, Ep 3 [20:00 - 21:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Limitless S2, Ep 3 [20:00 - 21:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797858000&endtime=1797861600
-#EXTINF:-1 group-title="epg even" tvg-name="Singapore Tonight [21:00 - 22:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Singapore Tonight [21:00 - 22:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797861600&endtime=1797865200
-#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [22:00 - 23:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [22:00 - 23:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797865200&endtime=1797868800
-#EXTINF:-1 group-title="epg even" tvg-name="Headline News [23:00 - 23:03]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Headline News [23:00 - 23:03]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797868800&endtime=1797868980
-#EXTINF:-1 group-title="epg even" tvg-name="East Asia Tonight [23:03 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",East Asia Tonight [23:03 - 23:59]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797868980&endtime=1797872390
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [00:00 - 01:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [00:00 - 01:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797786000&endtime=1797789600
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [01:00 - 01:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [01:00 - 01:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797789600&endtime=1797791400
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [01:30 - 02:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [01:30 - 02:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797791400&endtime=1797793200
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [02:00 - 03:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [02:00 - 03:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797793200&endtime=1797796800
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [03:00 - 04:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [03:00 - 04:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797796800&endtime=1797802200
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [04:30 - 05:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [04:30 - 05:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797802200&endtime=1797805800
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [05:30 - 06:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [05:30 - 06:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797805800&endtime=1797807600
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [06:00 - 06:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [06:00 - 06:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797807600&endtime=1797809400
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [06:30 - 07:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [06:30 - 07:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797809400&endtime=1797811200
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [07:00 - 08:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [07:00 - 08:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797811200&endtime=1797814800
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [08:00 - 09:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [08:00 - 09:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797814800&endtime=1797820200
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [09:30 - 10:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [09:30 - 10:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797820200&endtime=1797822000
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [10:00 - 11:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [10:00 - 11:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797822000&endtime=1797825600
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [11:00 - 11:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [11:00 - 11:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797825600&endtime=1797827400
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [11:30 - 14:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [11:30 - 14:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797827400&endtime=1797836400
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [14:00 - 15:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [14:00 - 15:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797836400&endtime=1797840000
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [15:00 - 16:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [15:00 - 16:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797840000&endtime=1797843600
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [16:00 - 17:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [16:00 - 17:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797843600&endtime=1797847200
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [17:00 - 18:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [17:00 - 18:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797847200&endtime=1797850800
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [18:00 - 18:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [18:00 - 18:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797850800&endtime=1797852600
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [18:30 - 19:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [18:30 - 19:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797852600&endtime=1797854400
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [19:00 - 21:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [19:00 - 21:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797854400&endtime=1797861600
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [21:00 - 22:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [21:00 - 22:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797861600&endtime=1797865200
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [22:00 - 23:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [22:00 - 23:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797865200&endtime=1797868800
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [23:00 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [23:00 - 23:59]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797868800&endtime=1797872390
-#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [23:59 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [23:59 - 23:59]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797872390&endtime=1797872399
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s113&starttime=1797868800&endtime=1797872399
 #EXTINF:-1 group-title="epg even" tvg-name="NHK Newsline [00:00 - 00:10]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg",NHK Newsline [00:00 - 00:10]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -1123,6 +919,210 @@ https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h10&starttime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h10&starttime=1797872390&endtime=1797872399
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [00:00 - 01:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [00:00 - 01:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797786000&endtime=1797789600
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [01:00 - 01:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [01:00 - 01:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797789600&endtime=1797791400
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [01:30 - 02:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [01:30 - 02:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797791400&endtime=1797793200
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [02:00 - 03:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [02:00 - 03:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797793200&endtime=1797796800
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [03:00 - 04:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [03:00 - 04:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797796800&endtime=1797802200
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [04:30 - 05:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [04:30 - 05:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797802200&endtime=1797805800
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [05:30 - 06:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [05:30 - 06:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797805800&endtime=1797807600
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [06:00 - 06:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [06:00 - 06:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797807600&endtime=1797809400
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [06:30 - 07:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [06:30 - 07:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797809400&endtime=1797811200
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [07:00 - 08:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [07:00 - 08:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797811200&endtime=1797814800
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [08:00 - 09:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [08:00 - 09:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797814800&endtime=1797820200
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [09:30 - 10:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [09:30 - 10:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797820200&endtime=1797822000
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [10:00 - 11:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [10:00 - 11:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797822000&endtime=1797825600
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [11:00 - 11:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [11:00 - 11:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797825600&endtime=1797827400
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [11:30 - 14:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [11:30 - 14:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797827400&endtime=1797836400
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [14:00 - 15:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [14:00 - 15:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797836400&endtime=1797840000
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [15:00 - 16:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [15:00 - 16:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797840000&endtime=1797843600
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [16:00 - 17:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [16:00 - 17:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797843600&endtime=1797847200
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [17:00 - 18:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [17:00 - 18:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797847200&endtime=1797850800
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [18:00 - 18:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [18:00 - 18:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797850800&endtime=1797852600
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [18:30 - 19:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [18:30 - 19:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797852600&endtime=1797854400
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [19:00 - 21:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [19:00 - 21:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797854400&endtime=1797861600
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [21:00 - 22:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [21:00 - 22:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797861600&endtime=1797865200
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [22:00 - 23:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [22:00 - 23:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797865200&endtime=1797868800
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [23:00 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [23:00 - 23:59]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797868800&endtime=1797872390
+#EXTINF:-1 group-title="epg even" tvg-name="The Schedule Is Not Available [23:59 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501756_tvchannels_v1.jpg",The Schedule Is Not Available [23:59 - 23:59]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime=1797872390&endtime=1797872399
+#EXTINF:-1 group-title="epg even" tvg-name="Insight, Ep 29 [00:00 - 01:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Insight, Ep 29 [00:00 - 01:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797786000&endtime=1797789600
+#EXTINF:-1 group-title="epg even" tvg-name="Singapore Tonight [01:00 - 01:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Singapore Tonight [01:00 - 01:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797789600&endtime=1797791400
+#EXTINF:-1 group-title="epg even" tvg-name="Talking Point, Ep 30 [01:30 - 02:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Talking Point, Ep 30 [01:30 - 02:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797791400&endtime=1797793200
+#EXTINF:-1 group-title="epg even" tvg-name="Japan's Bear Conquest [02:00 - 03:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Japan's Bear Conquest [02:00 - 03:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797793200&endtime=1797796800
+#EXTINF:-1 group-title="epg even" tvg-name="Asia Tonight [03:00 - 03:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Tonight [03:00 - 03:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797796800&endtime=1797798600
+#EXTINF:-1 group-title="epg even" tvg-name="The New Locals S2, Ep 4 [03:30 - 04:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",The New Locals S2, Ep 4 [03:30 - 04:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797798600&endtime=1797800400
+#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [04:00 - 05:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [04:00 - 05:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797800400&endtime=1797804000
+#EXTINF:-1 group-title="epg even" tvg-name="Singapore Tonight [05:00 - 05:30]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Singapore Tonight [05:00 - 05:30]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797804000&endtime=1797805800
+#EXTINF:-1 group-title="epg even" tvg-name="Talking Point, Ep 30 [05:30 - 06:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Talking Point, Ep 30 [05:30 - 06:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797805800&endtime=1797807600
+#EXTINF:-1 group-title="epg even" tvg-name="Asia First [06:00 - 09:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia First [06:00 - 09:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797807600&endtime=1797818400
+#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [09:00 - 10:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [09:00 - 10:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797818400&endtime=1797822000
+#EXTINF:-1 group-title="epg even" tvg-name="Asia Now [10:00 - 12:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Now [10:00 - 12:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797822000&endtime=1797829200
+#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [12:00 - 13:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [12:00 - 13:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797829200&endtime=1797832800
+#EXTINF:-1 group-title="epg even" tvg-name="Asia Now [13:00 - 15:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Now [13:00 - 15:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797832800&endtime=1797840000
+#EXTINF:-1 group-title="epg even" tvg-name="Inside Great ATM Heist, Ep 1 [15:00 - 16:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Great ATM Heist, Ep 1 [15:00 - 16:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797840000&endtime=1797843600
+#EXTINF:-1 group-title="epg even" tvg-name="Headline News [16:00 - 16:02]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Headline News [16:00 - 16:02]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797843600&endtime=1797843720
+#EXTINF:-1 group-title="epg even" tvg-name="Insight, Ep 29 [16:02 - 17:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Insight, Ep 29 [16:02 - 17:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797843720&endtime=1797847200
+#EXTINF:-1 group-title="epg even" tvg-name="East Asia Tonight [17:00 - 18:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",East Asia Tonight [17:00 - 18:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797847200&endtime=1797850800
+#EXTINF:-1 group-title="epg even" tvg-name="Japan's Bear Conquest [18:00 - 19:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Japan's Bear Conquest [18:00 - 19:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797850800&endtime=1797854400
+#EXTINF:-1 group-title="epg even" tvg-name="Asia Tonight [19:00 - 20:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Asia Tonight [19:00 - 20:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797854400&endtime=1797858000
+#EXTINF:-1 group-title="epg even" tvg-name="Limitless S2, Ep 3 [20:00 - 21:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Limitless S2, Ep 3 [20:00 - 21:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797858000&endtime=1797861600
+#EXTINF:-1 group-title="epg even" tvg-name="Singapore Tonight [21:00 - 22:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Singapore Tonight [21:00 - 22:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797861600&endtime=1797865200
+#EXTINF:-1 group-title="epg even" tvg-name="Inside Out Asia: Super League [22:00 - 23:00]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Inside Out Asia: Super League [22:00 - 23:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797865200&endtime=1797868800
+#EXTINF:-1 group-title="epg even" tvg-name="Headline News [23:00 - 23:03]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",Headline News [23:00 - 23:03]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797868800&endtime=1797868980
+#EXTINF:-1 group-title="epg even" tvg-name="East Asia Tonight [23:03 - 23:59]" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg",East Asia Tonight [23:03 - 23:59]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797868980&endtime=1797872390
 #EXTINF:-1 group-title="Rilis Terbaru & Produksi Original" tvg-name="Dewan Perwakilan Mobile Leegends : Menang Kalah Tetap GEEK FAM Di Hati! No Baloy We Keep It Up!" tvg-logo="https://picture.dens.tv/poster/files/lands/1797491215_land.jpg",Dewan Perwakilan Mobile Leegends : Menang Kalah Tetap GEEK FAM Di Hati! No Baloy We Keep It Up!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -1199,62 +1199,18 @@ https://op-svod.dens.tv/05/MVPOV00001/index5.m3u8?app_type=web&userid=guest&movi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-svod.dens.tv/05/MVNYR00001/index1.m3u8?app_type=web&userid=guest&movieid=9380
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Kosan MBG (Masak Bareng Gen Z) - 6 Episodes" tvg-logo="https://picture.dens.tv/poster/files/lands/1781863833_land.jpg",Kosan MBG (Masak Bareng Gen Z) - 6 Episodes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVMBG00001/index5.m3u8?app_type=web&userid=guest&movieid=10036
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Warga Net (Warnet) (12 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1744874694_land.jpg",Warga Net (Warnet) (12 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVWNT00001/index5.m3u8?app_type=web&userid=guest&movieid=9320
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Makmur Jaya Esports (48 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1758785318_land.jpg",Makmur Jaya Esports (48 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVMJE00001/index5.m3u8?app_type=web&userid=guest&movieid=9286
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Podcast Terkuat Di Bumi (12 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1740718344_land.jpg",Podcast Terkuat Di Bumi (12 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVPTB00001/index5.m3u8?app_type=web&userid=guest&movieid=9166
-#EXTINF:-1 group-title="VOD - Other" tvg-name="100% Warga Konoha (18 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1721285199_land.jpg",100% Warga Konoha (18 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVWKA00001/index5.m3u8?app_type=web&userid=guest&movieid=8541
-#EXTINF:-1 group-title="VOD - Other" tvg-name="The Kitchen Musical Boston (Episode 8) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1676264425_land.jpg",The Kitchen Musical Boston (Episode 8) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVTKM00014/index5.m3u8?app_type=web&userid=guest&movieid=6051
-#EXTINF:-1 group-title="VOD - Other" tvg-name="The Kitchen Musical (13 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1670480002_land.jpg",The Kitchen Musical (13 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVTKM00001/index5.m3u8?app_type=web&userid=guest&movieid=6037
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Monsteur | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552468634_land.jpg",Monsteur | Rated : G
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/02/MVLIM00029/index1.m3u8?app_type=web&userid=guest&movieid=2615
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Blind Date | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1552466944_land.jpg",Blind Date | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/02/MVLIM00014/index1.m3u8?app_type=web&userid=guest&movieid=2613
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Ring Back Tuut | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552470352_land.jpg",Ring Back Tuut | Rated : G
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/02/MVLIM00033/index1.m3u8?app_type=web&userid=guest&movieid=2608
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Bukan Flu Biasa | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552465408_land.jpg",Bukan Flu Biasa | Rated : G
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/02/MVLIM00015/index1.m3u8?app_type=web&userid=guest&movieid=2606
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Basa Basi Pisang Goreng | Rated : PG" tvg-logo="https://picture.dens.tv/poster/files/lands/1552465405_land.jpg",Basa Basi Pisang Goreng | Rated : PG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/02/MVLIM00012/index1.m3u8?app_type=web&userid=guest&movieid=2605
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Mengejar Untung | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552462629_land.jpg",Mengejar Untung | Rated : G
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/02/MVLIM00026/index1.m3u8?app_type=web&userid=guest&movieid=2596
 #EXTINF:-1 group-title="VOD - Drama" tvg-name="Amnesia Romansa (4 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1732506439_land.jpg",Amnesia Romansa (4 Episodes) | Rated : PG-13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-svod.dens.tv/05/MSARM00001/index5.m3u8?app_type=web&userid=guest&movieid=8923
+#EXTINF:-1 group-title="VOD - Drama" tvg-name="The Kitchen Musical Boston (Episode 8) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1676264425_land.jpg",The Kitchen Musical Boston (Episode 8) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVTKM00014/index5.m3u8?app_type=web&userid=guest&movieid=6051
+#EXTINF:-1 group-title="VOD - Drama" tvg-name="The Kitchen Musical (13 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1670480002_land.jpg",The Kitchen Musical (13 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVTKM00001/index5.m3u8?app_type=web&userid=guest&movieid=6037
 #EXTINF:-1 group-title="VOD - Drama" tvg-name="Cenayang Cinta | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552470669_land.jpg",Cenayang Cinta | Rated : G
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -1347,86 +1303,6 @@ https://op-svod.dens.tv/02/MVLIM00032/index1.m3u8?app_type=web&userid=guest&movi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-svod.dens.tv/02/MVLIM00013/index1.m3u8?app_type=web&userid=guest&movieid=2594
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Titiek Puspa: Warisan Abadi Sang Diva" tvg-logo="https://picture.dens.tv/poster/files/lands/1745227539_land.jpg",Titiek Puspa: Warisan Abadi Sang Diva
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVDOP00048/index5.m3u8?app_type=web&userid=guest&movieid=9324
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621011_land.jpg",Lintas Melawai Volume.2 : After Movie
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVLMI00004/index5.m3u8?app_type=web&userid=guest&movieid=9097
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : Hari Ketiga" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621014_land.jpg",Lintas Melawai Volume.2 : Hari Ketiga
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVLMI00003/index5.m3u8?app_type=web&userid=guest&movieid=9096
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : Hari Kedua" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621016_land.jpg",Lintas Melawai Volume.2 : Hari Kedua
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVLMI00002/index5.m3u8?app_type=web&userid=guest&movieid=9095
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : Hari Pertama" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621383_land.jpg",Lintas Melawai Volume.2 : Hari Pertama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVLMI00001/index5.m3u8?app_type=web&userid=guest&movieid=9094
-#EXTINF:-1 group-title="VOD - Other" tvg-name="High School Fest 2024 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1736824068_land.jpg",High School Fest 2024 : After Movie
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVENT00002/index5.m3u8?app_type=web&userid=guest&movieid=9065
-#EXTINF:-1 group-title="VOD - Other" tvg-name="High School Fest 2024" tvg-logo="https://picture.dens.tv/poster/files/lands/1736824067_land.jpg",High School Fest 2024
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVENT00001/index5.m3u8?app_type=web&userid=guest&movieid=9064
-#EXTINF:-1 group-title="VOD - Other" tvg-name="All Performance @ Office Hour! | Rated : PG-13 (108 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1729496436_land.jpg",All Performance @ Office Hour! | Rated : PG-13 (108 Episodes)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVPOH00001/index5.m3u8?app_type=web&userid=guest&movieid=8805
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Office Hour | Rated: PG-13 (36 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1727240562_land.jpg",Office Hour | Rated: PG-13 (36 Episodes)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVOFH00001/index5.m3u8?app_type=web&userid=guest&movieid=8731
-#EXTINF:-1 group-title="VOD - Other" tvg-name="The Sounds Project Vol. 7 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1726824680_land.jpg",The Sounds Project Vol. 7 : After Movie
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVSNP00002/index5.m3u8?app_type=web&userid=guest&movieid=8721
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Sunset Di Kebun" tvg-logo="https://picture.dens.tv/poster/files/lands/1724906855_land.jpg",Sunset Di Kebun
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVSDK00001/index5.m3u8?app_type=web&userid=guest&movieid=8675
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Java Jazz Festival 2024 (4Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1721182988_land.jpg",Java Jazz Festival 2024 (4Episodes)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVJJZ00001/index5.m3u8?app_type=web&userid=guest&movieid=8534
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Jazz Gunung Bromo 2023 (3 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1700540262_land.jpg",Jazz Gunung Bromo 2023 (3 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVJGM00009/index5.m3u8?app_type=web&userid=guest&movieid=7730
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Festival Koplo Indonesia 2023 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1694600268_land.jpg",Festival Koplo Indonesia 2023 : After Movie
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVFKL00003/index1.m3u8?app_type=web&userid=guest&movieid=7264
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Festival Koplo Indonesia 2023 : Day 2" tvg-logo="https://picture.dens.tv/poster/files/lands/1694600267_land.jpg",Festival Koplo Indonesia 2023 : Day 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVFKL00002/index1.m3u8?app_type=web&userid=guest&movieid=7263
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Festival Koplo Indonesia 2023 : Day 1" tvg-logo="https://picture.dens.tv/poster/files/lands/1694600266_land.jpg",Festival Koplo Indonesia 2023 : Day 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVFKL00001/index1.m3u8?app_type=web&userid=guest&movieid=7262
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Java Jazz Festival 2023 (4 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1687416579_land.jpg",Java Jazz Festival 2023 (4 Episodes)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVJGM00004/index1.m3u8?app_type=web&userid=guest&movieid=6789
-#EXTINF:-1 group-title="VOD - Other" tvg-name="The 45th Jazz Goes To Campus" tvg-logo="https://picture.dens.tv/poster/files/lands/1670573622_land.jpg",The 45th Jazz Goes To Campus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVEVC00001/index5.m3u8?app_type=web&userid=guest&movieid=6110
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Jazz Gunung Bromo 2022 (3 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1670301720_land.jpg",Jazz Gunung Bromo 2022 (3 Episodes)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVJGM00001/index5.m3u8?app_type=web&userid=guest&movieid=5726
-#EXTINF:-1 group-title="VOD - Other" tvg-name="BADAILOVECOUSTIC VOL.2 “CINTA, Hidup dan Wanita" tvg-logo="https://picture.dens.tv/poster/files/lands/Thumbnail-VOD-Main-Cover-Badai-Love-Coustic-Live-Full-Show-Landscape (5).jpg",BADAILOVECOUSTIC VOL.2 “CINTA, Hidup dan Wanita
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/BDS0000002/index5.m3u8?app_type=web&userid=guest&movieid=5417
 #EXTINF:-1 group-title="VOD - Other" tvg-name="Live Cooking With Chef Leon : Berbukalah Dengan Yang Viral" tvg-logo="https://picture.dens.tv/poster/files/lands/1742871700_land.jpg",Live Cooking With Chef Leon : Berbukalah Dengan Yang Viral
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -1495,6 +1371,146 @@ https://op-svod.dens.tv/05/MVICS00001/index5.m3u8?app_type=web&userid=guest&movi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-svod.dens.tv/05/MVDFC00013/index1.m3u8?app_type=web&userid=guest&movieid=5415
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Kosan MBG (Masak Bareng Gen Z) - 6 Episodes" tvg-logo="https://picture.dens.tv/poster/files/lands/1781863833_land.jpg",Kosan MBG (Masak Bareng Gen Z) - 6 Episodes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVMBG00001/index5.m3u8?app_type=web&userid=guest&movieid=10036
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Warga Net (Warnet) (12 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1744874694_land.jpg",Warga Net (Warnet) (12 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVWNT00001/index5.m3u8?app_type=web&userid=guest&movieid=9320
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Makmur Jaya Esports (48 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1758785318_land.jpg",Makmur Jaya Esports (48 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVMJE00001/index5.m3u8?app_type=web&userid=guest&movieid=9286
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Podcast Terkuat Di Bumi (12 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1740718344_land.jpg",Podcast Terkuat Di Bumi (12 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVPTB00001/index5.m3u8?app_type=web&userid=guest&movieid=9166
+#EXTINF:-1 group-title="VOD - Other" tvg-name="100% Warga Konoha (18 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1721285199_land.jpg",100% Warga Konoha (18 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVWKA00001/index5.m3u8?app_type=web&userid=guest&movieid=8541
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Monsteur | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552468634_land.jpg",Monsteur | Rated : G
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/02/MVLIM00029/index1.m3u8?app_type=web&userid=guest&movieid=2615
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Blind Date | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1552466944_land.jpg",Blind Date | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/02/MVLIM00014/index1.m3u8?app_type=web&userid=guest&movieid=2613
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Ring Back Tuut | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552470352_land.jpg",Ring Back Tuut | Rated : G
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/02/MVLIM00033/index1.m3u8?app_type=web&userid=guest&movieid=2608
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Bukan Flu Biasa | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552465408_land.jpg",Bukan Flu Biasa | Rated : G
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/02/MVLIM00015/index1.m3u8?app_type=web&userid=guest&movieid=2606
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Basa Basi Pisang Goreng | Rated : PG" tvg-logo="https://picture.dens.tv/poster/files/lands/1552465405_land.jpg",Basa Basi Pisang Goreng | Rated : PG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/02/MVLIM00012/index1.m3u8?app_type=web&userid=guest&movieid=2605
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Mengejar Untung | Rated : G" tvg-logo="https://picture.dens.tv/poster/files/lands/1552462629_land.jpg",Mengejar Untung | Rated : G
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/02/MVLIM00026/index1.m3u8?app_type=web&userid=guest&movieid=2596
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Sinema Hits (18 Episode) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1786510980_land.jpg",Sinema Hits (18 Episode) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVSNH00001/index5.m3u8?app_type=web&userid=guest&movieid=10107
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Java Jazz Festival 2026 (4 Episode)" tvg-logo="https://picture.dens.tv/poster/files/lands/1782463206_land.jpg",Java Jazz Festival 2026 (4 Episode)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVJJZ00005/index5.m3u8?app_type=web&userid=guest&movieid=10047
+#EXTINF:-1 group-title="VOD - Other" tvg-name="DEWAN PERWAKILAN MOBILE LEGENDS (57 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1767163786_land.jpg",DEWAN PERWAKILAN MOBILE LEGENDS (57 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVDPM00001/index5.m3u8?app_type=web&userid=guest&movieid=9888
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Anak Rental (11 Episodes) | Rated :PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1753929703_land.jpg",Anak Rental (11 Episodes) | Rated :PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVARN00001a/index5.m3u8?app_type=web&userid=guest&movieid=9686
+#EXTINF:-1 group-title="VOD - Other" tvg-name="TOP 3 Mobil EV Paling Worth It di IIMS 2025! Hemat, Canggih, dan Harga Miring!" tvg-logo="https://picture.dens.tv/poster/files/lands/1740387863_land.jpg",TOP 3 Mobil EV Paling Worth It di IIMS 2025! Hemat, Canggih, dan Harga Miring!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVIMS00001/index5.m3u8?app_type=web&userid=guest&movieid=9171
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Grand Final CBN Championship Series Season 5" tvg-logo="https://picture.dens.tv/poster/files/lands/1738661370_land.jpg",Grand Final CBN Championship Series Season 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVDSP00011/index5.m3u8?app_type=web&userid=guest&movieid=9102
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621011_land.jpg",Lintas Melawai Volume.2 : After Movie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVLMI00004/index5.m3u8?app_type=web&userid=guest&movieid=9097
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : Hari Ketiga" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621014_land.jpg",Lintas Melawai Volume.2 : Hari Ketiga
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVLMI00003/index5.m3u8?app_type=web&userid=guest&movieid=9096
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : Hari Kedua" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621016_land.jpg",Lintas Melawai Volume.2 : Hari Kedua
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVLMI00002/index5.m3u8?app_type=web&userid=guest&movieid=9095
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Lintas Melawai Volume.2 : Hari Pertama" tvg-logo="https://picture.dens.tv/poster/files/lands/1737621383_land.jpg",Lintas Melawai Volume.2 : Hari Pertama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVLMI00001/index5.m3u8?app_type=web&userid=guest&movieid=9094
+#EXTINF:-1 group-title="VOD - Other" tvg-name="All Performance @ Office Hour! | Rated : PG-13 (108 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1729496436_land.jpg",All Performance @ Office Hour! | Rated : PG-13 (108 Episodes)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVPOH00001/index5.m3u8?app_type=web&userid=guest&movieid=8805
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Office Hour | Rated: PG-13 (36 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1727240562_land.jpg",Office Hour | Rated: PG-13 (36 Episodes)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVOFH00001/index5.m3u8?app_type=web&userid=guest&movieid=8731
+#EXTINF:-1 group-title="VOD - Other" tvg-name="The Sounds Project Vol. 7 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1726824680_land.jpg",The Sounds Project Vol. 7 : After Movie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVSNP00002/index5.m3u8?app_type=web&userid=guest&movieid=8721
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Mora Show by Ruang Sinema (12 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1725608000_land.jpg",Mora Show by Ruang Sinema (12 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVMSW00001/index5.m3u8?app_type=web&userid=guest&movieid=8679
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Sunset Di Kebun" tvg-logo="https://picture.dens.tv/poster/files/lands/1724906855_land.jpg",Sunset Di Kebun
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVSDK00001/index5.m3u8?app_type=web&userid=guest&movieid=8675
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Java Jazz Festival 2024 (4Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1721182988_land.jpg",Java Jazz Festival 2024 (4Episodes)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVJJZ00001/index5.m3u8?app_type=web&userid=guest&movieid=8534
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Jazz Gunung Bromo 2023 (3 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1700540262_land.jpg",Jazz Gunung Bromo 2023 (3 Episodes) | Rated : PG-13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVJGM00009/index5.m3u8?app_type=web&userid=guest&movieid=7730
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Festival Koplo Indonesia 2023 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1694600268_land.jpg",Festival Koplo Indonesia 2023 : After Movie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVFKL00003/index1.m3u8?app_type=web&userid=guest&movieid=7264
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Festival Koplo Indonesia 2023 : Day 2" tvg-logo="https://picture.dens.tv/poster/files/lands/1694600267_land.jpg",Festival Koplo Indonesia 2023 : Day 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVFKL00002/index1.m3u8?app_type=web&userid=guest&movieid=7263
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Festival Koplo Indonesia 2023 : Day 1" tvg-logo="https://picture.dens.tv/poster/files/lands/1694600266_land.jpg",Festival Koplo Indonesia 2023 : Day 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVFKL00001/index1.m3u8?app_type=web&userid=guest&movieid=7262
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Java Jazz Festival 2023 (4 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1687416579_land.jpg",Java Jazz Festival 2023 (4 Episodes)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVJGM00004/index1.m3u8?app_type=web&userid=guest&movieid=6789
+#EXTINF:-1 group-title="VOD - Other" tvg-name="The 45th Jazz Goes To Campus" tvg-logo="https://picture.dens.tv/poster/files/lands/1670573622_land.jpg",The 45th Jazz Goes To Campus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVEVC00001/index5.m3u8?app_type=web&userid=guest&movieid=6110
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Jazz Gunung Bromo 2022 (3 Episodes)" tvg-logo="https://picture.dens.tv/poster/files/lands/1670301720_land.jpg",Jazz Gunung Bromo 2022 (3 Episodes)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/MVJGM00001/index5.m3u8?app_type=web&userid=guest&movieid=5726
+#EXTINF:-1 group-title="VOD - Other" tvg-name="BADAILOVECOUSTIC VOL.2 “CINTA, Hidup dan Wanita" tvg-logo="https://picture.dens.tv/poster/files/lands/Thumbnail-VOD-Main-Cover-Badai-Love-Coustic-Live-Full-Show-Landscape (5).jpg",BADAILOVECOUSTIC VOL.2 “CINTA, Hidup dan Wanita
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-svod.dens.tv/05/BDS0000002/index5.m3u8?app_type=web&userid=guest&movieid=5417
 #EXTINF:-1 group-title="VOD - Cerita Indonesia" tvg-name="Mengapa 17 Agustus 1945 menjadi hari Kemerdekaan Indonesia?" tvg-logo="https://picture.dens.tv/poster/files/lands/Cover2@3x.jpg",Mengapa 17 Agustus 1945 menjadi hari Kemerdekaan Indonesia?
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -1555,34 +1571,18 @@ https://op-svod.dens.tv/05/MVAGS00001/index5.m3u8?app_type=web&userid=guest&movi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-svod.dens.tv/05/MVAGS00002/index5.m3u8?app_type=web&userid=guest&movieid=8590
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Sinema Hits (18 Episode) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1786510980_land.jpg",Sinema Hits (18 Episode) | Rated : PG-13
+#EXTINF:-1 group-title="VOD - Other" tvg-name="Titiek Puspa: Warisan Abadi Sang Diva" tvg-logo="https://picture.dens.tv/poster/files/lands/1745227539_land.jpg",Titiek Puspa: Warisan Abadi Sang Diva
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVSNH00001/index5.m3u8?app_type=web&userid=guest&movieid=10107
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Java Jazz Festival 2026 (4 Episode)" tvg-logo="https://picture.dens.tv/poster/files/lands/1782463206_land.jpg",Java Jazz Festival 2026 (4 Episode)
+https://op-svod.dens.tv/05/MVDOP00048/index5.m3u8?app_type=web&userid=guest&movieid=9324
+#EXTINF:-1 group-title="VOD - Other" tvg-name="High School Fest 2024 : After Movie" tvg-logo="https://picture.dens.tv/poster/files/lands/1736824068_land.jpg",High School Fest 2024 : After Movie
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVJJZ00005/index5.m3u8?app_type=web&userid=guest&movieid=10047
-#EXTINF:-1 group-title="VOD - Other" tvg-name="DEWAN PERWAKILAN MOBILE LEGENDS (57 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1767163786_land.jpg",DEWAN PERWAKILAN MOBILE LEGENDS (57 Episodes) | Rated : PG-13
+https://op-svod.dens.tv/05/MVENT00002/index5.m3u8?app_type=web&userid=guest&movieid=9065
+#EXTINF:-1 group-title="VOD - Other" tvg-name="High School Fest 2024" tvg-logo="https://picture.dens.tv/poster/files/lands/1736824067_land.jpg",High School Fest 2024
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVDPM00001/index5.m3u8?app_type=web&userid=guest&movieid=9888
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Anak Rental (11 Episodes) | Rated :PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1753929703_land.jpg",Anak Rental (11 Episodes) | Rated :PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVARN00001a/index5.m3u8?app_type=web&userid=guest&movieid=9686
-#EXTINF:-1 group-title="VOD - Other" tvg-name="TOP 3 Mobil EV Paling Worth It di IIMS 2025! Hemat, Canggih, dan Harga Miring!" tvg-logo="https://picture.dens.tv/poster/files/lands/1740387863_land.jpg",TOP 3 Mobil EV Paling Worth It di IIMS 2025! Hemat, Canggih, dan Harga Miring!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVIMS00001/index5.m3u8?app_type=web&userid=guest&movieid=9171
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Grand Final CBN Championship Series Season 5" tvg-logo="https://picture.dens.tv/poster/files/lands/1738661370_land.jpg",Grand Final CBN Championship Series Season 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVDSP00011/index5.m3u8?app_type=web&userid=guest&movieid=9102
-#EXTINF:-1 group-title="VOD - Other" tvg-name="Mora Show by Ruang Sinema (12 Episodes) | Rated : PG-13" tvg-logo="https://picture.dens.tv/poster/files/lands/1725608000_land.jpg",Mora Show by Ruang Sinema (12 Episodes) | Rated : PG-13
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-svod.dens.tv/05/MVMSW00001/index5.m3u8?app_type=web&userid=guest&movieid=8679
+https://op-svod.dens.tv/05/MVENT00001/index5.m3u8?app_type=web&userid=guest&movieid=9064
 #EXTINF:-1 group-title="VOD - Other" tvg-name="Josh Holmes (2 Episodes) | Rated  : PG" tvg-logo="https://picture.dens.tv/poster/files/lands/1779436408_land.jpg",Josh Holmes (2 Episodes) | Rated  : PG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
