@@ -59,6 +59,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309193-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309194-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",tvg-name="indiana university indianapolis vs Charleston Southern vs indiana university indianapolis",Basketball - indiana university indianapolis vs Charleston Southern vs indiana university indianapolis [00:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309197-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/a5d056e0c3f55110629f9d5806105bb5.png!w80",tvg-name="Neptunas Klaipeda vs KK Buducnost vs Neptunas Klaipeda",Basketball - Neptunas Klaipeda vs KK Buducnost vs Neptunas Klaipeda [00:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -71,22 +75,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309205-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310713-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/d88f0d4bd2eb8d13400ea09f29f14de2.png!w80",tvg-name="Graz 99ers vs Pustertal vs Graz 99ers",Hockey - Graz 99ers vs Pustertal vs Graz 99ers [00:30 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309444-11&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/231df050d64f1299789c90e6d0049363.png!w80",tvg-name="Brose Bamberg vs DASH Peristeri Athens vs Brose Bamberg",Basketball - Brose Bamberg vs DASH Peristeri Athens vs Brose Bamberg [00:30 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309209-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58627.png",tvg-name="Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese",Basketball - Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese [00:30 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309210-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58627.png",tvg-name="Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese",Basketball - Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese [00:30 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309210-2&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/dff00f1fd4a7dd2feac000b462416867.png!w80",tvg-name="Fenerbahce vs CLB Erzincanspor",Football - Fenerbahce vs CLB Erzincanspor [00:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -103,70 +91,22 @@ https://exsample.d-n-s.name/proxy.php?id=cola-fenerbahce-vs-clb-erzincanspor-luc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-fenerbahce-vs-clb-erzincanspor-luc-0030-ngay-23-12-2026-34kgmigy0onseko&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58625.png",tvg-name="Torrelavega vs Barcelona vs Torrelavega",Torrelavega vs Barcelona vs Torrelavega [01:00 23/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/231df050d64f1299789c90e6d0049363.png!w80",tvg-name="Brose Bamberg vs DASH Peristeri Athens vs Brose Bamberg",Basketball - Brose Bamberg vs DASH Peristeri Athens vs Brose Bamberg [00:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309619-16&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f9a7beccdb7a483396fe40e3c1b3da1c.png!w80",tvg-name="Leganes Women vs CAB Estepona Women vs Leganes Women",Basketball - Leganes Women vs CAB Estepona Women vs Leganes Women [01:00 23/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309209-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58627.png",tvg-name="Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese",Basketball - Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese [00:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309211-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/6e0e3b5ea69e49a990af2dd2d8837bf6.jpg!w80",tvg-name="Gernika Bizkaia Women vs Universidad Pais Vsaco San Sebastian Woman vs Gernika Bizkaia Women",Basketball - Gernika Bizkaia Women vs Universidad Pais Vsaco San Sebastian Woman vs Gernika Bizkaia Women [01:00 23/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309210-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58627.png",tvg-name="Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese",Basketball - Pallacanestro Varese vs UCAM Murcia CB vs Pallacanestro Varese [00:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309212-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Lacturale Araski Women vs Zaragoza Women vs Lacturale Araski Women",Basketball - Lacturale Araski Women vs Zaragoza Women vs Lacturale Araski Women [01:00 23/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309210-2&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/d88f0d4bd2eb8d13400ea09f29f14de2.png!w80",tvg-name="Graz 99ers vs Pustertal vs Graz 99ers",Hockey - Graz 99ers vs Pustertal vs Graz 99ers [00:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309213-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/5aad80fa954e300a83dec69f422a4ab7.png!w80",tvg-name="KK Torus Skopje vs Dziki Warszawa vs KK Torus Skopje",Basketball - KK Torus Skopje vs Dziki Warszawa vs KK Torus Skopje [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309219-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",tvg-name="Kentucky vs Sacred Heart vs Kentucky",Basketball - Kentucky vs Sacred Heart vs Kentucky [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309220-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/58a49a90b49e43ebbce503229e40a1ef.png!w80",tvg-name="St. Peter's vs Kean University vs St. Peter's",Basketball - St. Peter's vs Kean University vs St. Peter's [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309221-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",tvg-name="North Carolina State vs Alabama A&M vs North Carolina State",Basketball - North Carolina State vs Alabama A&M vs North Carolina State [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309222-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/e0ad34577326a5c9fc33eafe5cda78b5.png!w80",tvg-name="Georgia State vs coastal ga. vs Georgia State",Basketball - Georgia State vs coastal ga. vs Georgia State [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309223-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",tvg-name="New Hampshire vs Fairfield University vs New Hampshire",Basketball - New Hampshire vs Fairfield University vs New Hampshire [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309225-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/90c5c7e17b715630750b213c8d1cb19b.jpg!w80",tvg-name="Texas San Antonio vs Huston Tillotson vs Texas San Antonio",Basketball - Texas San Antonio vs Huston Tillotson vs Texas San Antonio [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309226-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/30ceddea56f974bc8c71bfa811697aa1.png!w80",tvg-name="Aquila Basket Trento vs JL Bourg-en-Bresse vs Aquila Basket Trento",Basketball - Aquila Basket Trento vs JL Bourg-en-Bresse vs Aquila Basket Trento [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309227-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f570b18f2f1218ec9279de34006d06ad.png!w80",tvg-name="Slask Wroclaw vs Chemcats Chemnitz vs Slask Wroclaw",Basketball - Slask Wroclaw vs Chemcats Chemnitz vs Slask Wroclaw [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309228-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1393376.png",tvg-name="Aris Tt Bank vs Rostock Seawolves vs Aris Tt Bank",Basketball - Aris Tt Bank vs Rostock Seawolves vs Aris Tt Bank [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309229-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/67baf004348840e9b812f1573eb7958f.png!w80",tvg-name="Central Florida vs Towson University vs Central Florida",Basketball - Central Florida vs Towson University vs Central Florida [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309303-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/16c9c8ed0e40475580c57533f30e3c7f.png!w80",tvg-name="Furman Women vs Wake Forest Women vs Furman Women",Basketball - Furman Women vs Wake Forest Women vs Furman Women [01:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310727-2&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309444-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png!w80",tvg-name="Ghazl El Mahallah vs Arab Contractors",Football - Ghazl El Mahallah vs Arab Contractors [01:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -179,6 +119,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-ghazl-el-mahallah-vs-arab-contrac
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-ghazl-el-mahallah-vs-arab-contractors-luc-0100-ngay-23-12-2026-34kgmioj86vheko&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png!w80",tvg-name="Ghazl El Mahallah vs Arab Contractors",Football - Ghazl El Mahallah vs Arab Contractors [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-ghazl-el-mahallah-vs-arab-contractors-luc-0100-ngay-23-12-2026-34kgmioj86vheko&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/31f3149a6e207008059cd6bb40a4a423.png!w80",tvg-name="NBE SC vs CLB Olympic El Qanal",Football - NBE SC vs CLB Olympic El Qanal [01:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -215,3 +159,63 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-fc-porto-b-vs-sporting-cp-b-luc-0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4475390-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f9a7beccdb7a483396fe40e3c1b3da1c.png!w80",tvg-name="Leganes Women vs CAB Estepona Women vs Leganes Women",Basketball - Leganes Women vs CAB Estepona Women vs Leganes Women [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309211-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/6e0e3b5ea69e49a990af2dd2d8837bf6.jpg!w80",tvg-name="Gernika Bizkaia Women vs Universidad Pais Vsaco San Sebastian Woman vs Gernika Bizkaia Women",Basketball - Gernika Bizkaia Women vs Universidad Pais Vsaco San Sebastian Woman vs Gernika Bizkaia Women [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309212-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Lacturale Araski Women vs Zaragoza Women vs Lacturale Araski Women",Basketball - Lacturale Araski Women vs Zaragoza Women vs Lacturale Araski Women [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309213-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/5aad80fa954e300a83dec69f422a4ab7.png!w80",tvg-name="KK Torus Skopje vs Dziki Warszawa vs KK Torus Skopje",Basketball - KK Torus Skopje vs Dziki Warszawa vs KK Torus Skopje [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309219-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/58a49a90b49e43ebbce503229e40a1ef.png!w80",tvg-name="St. Peter's vs Kean University vs St. Peter's",Basketball - St. Peter's vs Kean University vs St. Peter's [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309221-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/e0ad34577326a5c9fc33eafe5cda78b5.png!w80",tvg-name="Georgia State vs coastal ga. vs Georgia State",Basketball - Georgia State vs coastal ga. vs Georgia State [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309223-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",tvg-name="Old Dominion vs Newport News Apprentice School vs Old Dominion",Basketball - Old Dominion vs Newport News Apprentice School vs Old Dominion [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309224-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/160.png",tvg-name="New Hampshire vs Fairfield University vs New Hampshire",Basketball - New Hampshire vs Fairfield University vs New Hampshire [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309225-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/90c5c7e17b715630750b213c8d1cb19b.jpg!w80",tvg-name="Texas San Antonio vs Huston Tillotson vs Texas San Antonio",Basketball - Texas San Antonio vs Huston Tillotson vs Texas San Antonio [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309226-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/30ceddea56f974bc8c71bfa811697aa1.png!w80",tvg-name="Aquila Basket Trento vs JL Bourg-en-Bresse vs Aquila Basket Trento",Basketball - Aquila Basket Trento vs JL Bourg-en-Bresse vs Aquila Basket Trento [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309227-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f570b18f2f1218ec9279de34006d06ad.png!w80",tvg-name="Slask Wroclaw vs Chemcats Chemnitz vs Slask Wroclaw",Basketball - Slask Wroclaw vs Chemcats Chemnitz vs Slask Wroclaw [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309228-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1393376.png",tvg-name="Aris Tt Bank vs Rostock Seawolves vs Aris Tt Bank",Basketball - Aris Tt Bank vs Rostock Seawolves vs Aris Tt Bank [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309229-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/67baf004348840e9b812f1573eb7958f.png!w80",tvg-name="Central Florida vs Towson University vs Central Florida",Basketball - Central Florida vs Towson University vs Central Florida [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309303-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/16c9c8ed0e40475580c57533f30e3c7f.png!w80",tvg-name="Furman Women vs Wake Forest Women vs Furman Women",Basketball - Furman Women vs Wake Forest Women vs Furman Women [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310727-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/58625.png",tvg-name="Torrelavega vs Barcelona vs Torrelavega",Torrelavega vs Barcelona vs Torrelavega [01:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309619-16&ch=0
