@@ -1,268 +1,364 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxipEp3k4o5KXDn5C.m3u8?auth_key=1797941640-0-0-75c776e0008d2d79db4e957657e6b8b5
-#EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxipEp3k4o5KXDn5C.flv?auth_key=1797941340-0-0-bdb6a447eebcd6316e75a2fbca7d6a49
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5800539_2/playlist.m3u8?wsSecret=3a99a2b17678fd629c9843cbd7c47a7c&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5800539_2/playlist.m3u8?wsSecret=af56e6f27e4d81a9dc91b0b191056e91&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Hoang Anh Gia Lai VS Hong Linh Ha Tinh [2026-12-22 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5800539_2.flv?wsSecret=d63af51ce96694b6328313bc07198e3a&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5800539_2.flv?wsSecret=57430f0ffbbb92eece522ff9eb7b874f&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrY4Xb3qTFM89EbG.m3u8?auth_key=1797941640-0-0-660a539c3ce717edb45d12906c08af79
+http://pullal-ac.njyg56.com/live/sd-6wXrY4Xb3qTFM89EbG.m3u8?auth_key=1797941701-0-0-1a17ea351c2c7a8ac71d0cb506ce1564
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrY4Xb3qTFM89EbG.flv?auth_key=1797941340-0-0-a27757a9c04ad3ac37fb028d113766f0
+http://pullalra-ac.njyg56.com/live/sd-6wXrY4Xb3qTFM89EbG.flv?auth_key=1797941401-0-0-5e6d9661a69bf933e706e553f488ec88
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5800575_1/playlist.m3u8?wsSecret=e17e7a524b4e55b43be1ec183451e2c0&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/201_5800575_1/playlist.m3u8?wsSecret=df2fe55a9680484be47d64aee4f8dd50&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Seoul Samsung Thunders VS Ulsan Mobis Phoebus [2026-12-22 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5800575_1.flv?wsSecret=73a5be787c1860c942c00601fb8352c4&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/201_5800575_1.flv?wsSecret=e208a5d713b4a3489baf14dd44e87661&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d64fec6aac979781c6835229b2588b26.png" group-title="live eleventh [vip tes]",Basket B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsnNGxjPvgFohtm4.m3u8?auth_key=1797941640-0-0-a80111a92857fa0efd2c42daa6479f40
+http://pullal-ac.njyg56.com/live/sd-6wXsnNGxjPvgFohtm4.m3u8?auth_key=1797941701-0-0-7d2a4b88ebe135d44d4ffe50d4cf4309
 #EXTINF:-1 tvg-id="" tvg-name="B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d64fec6aac979781c6835229b2588b26.png" group-title="live eleventh [vip tes]",Basket B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsnNGxjPvgFohtm4.flv?auth_key=1797941340-0-0-60fee2b9eedbd4ab77f436c3317b7e0d
+http://pullalra-ac.njyg56.com/live/sd-6wXsnNGxjPvgFohtm4.flv?auth_key=1797941401-0-0-8eeb9392b919ea22a1f51691c621e210
+#EXTINF:-1 tvg-id="" tvg-name="B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d64fec6aac979781c6835229b2588b26.png" group-title="live eleventh [vip tes]",Basket B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6188399_1/playlist.m3u8?wsSecret=cfb6690323a1ff04617751561ca937f1&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d64fec6aac979781c6835229b2588b26.png" group-title="live eleventh [vip tes]",Basket B.League Next Shinagawa City BC VS Viatin Mie [2026-12-22 17:05] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6188399_1.flv?wsSecret=8a2e217f36a1cf152af94539fc3caea1&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/30a07d99f1e998754b127edb48f9fbd9.png" group-title="live eleventh [vip tes]",Sepak Bola Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxgaWnCkjoVow5abp.m3u8?auth_key=1797941640-0-0-b3f62c6dc6fcebf5cdd0e296c9946f0d
+http://pullal-ac.njyg56.com/live/sd-6MxgaWnCkjoVow5abp.m3u8?auth_key=1797941701-0-0-45900433ec761151e5209e3c6db50a2d
 #EXTINF:-1 tvg-id="" tvg-name="Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/30a07d99f1e998754b127edb48f9fbd9.png" group-title="live eleventh [vip tes]",Sepak Bola Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxgaWnCkjoVow5abp.flv?auth_key=1797941340-0-0-f78e78ead1bbbd57d48ed3711c2aafe7
+http://pullalra-ac.njyg56.com/live/sd-6MxgaWnCkjoVow5abp.flv?auth_key=1797941401-0-0-5f9a465659110a2b470f4a78c91331b5
+#EXTINF:-1 tvg-id="" tvg-name="Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/30a07d99f1e998754b127edb48f9fbd9.png" group-title="live eleventh [vip tes]",Sepak Bola Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_6188256_1/playlist.m3u8?wsSecret=34f5e8835100ac1ae0e685e1daa3a0b2&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/30a07d99f1e998754b127edb48f9fbd9.png" group-title="live eleventh [vip tes]",Sepak Bola Ethiopian Higher League Sululta Ketema VS Dire Dawa City [2026-12-22 17:10] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_6188256_1.flv?wsSecret=448f08f32d90e4efc200be642227fc29&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MwarKAFK68axEiQSA.m3u8?auth_key=1797941640-0-0-49aa06f76486ea456af58234f151a20c
+http://pullal-ac.njyg56.com/live/sd-6MwarKAFK68axEiQSA.m3u8?auth_key=1797941701-0-0-e740be0381ef192310036ad4139499ed
 #EXTINF:-1 tvg-id="" tvg-name="Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MwarKAFK68axEiQSA.flv?auth_key=1797941340-0-0-9503fe863811634c44898ad80465f57f
+http://pullalra-ac.njyg56.com/live/sd-6MwarKAFK68axEiQSA.flv?auth_key=1797941401-0-0-59689325c6284d9f43c0b7edc65c247b
 #EXTINF:-1 tvg-id="" tvg-name="Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5800541_1/playlist.m3u8?wsSecret=07adfad5e1929a4c5262299058c91841&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5800541_1/playlist.m3u8?wsSecret=7e2cf1f9d295e8e5d37e808a5d71fe5e&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 Rayong FC VS Sisaket United [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5800541_1.flv?wsSecret=c56ef411ed0e3ae467da93c58ce05fac&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5800541_1.flv?wsSecret=3ce0112d3b09426918515002ff6b80da&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxipEp3k2bbT3PrvJ.m3u8?auth_key=1797941640-0-0-2c8a1a250d39f5cfa2ff51fb23ed83a7
+http://pullal-ac.njyg56.com/live/sd-6MxipEp3k2bbT3PrvJ.m3u8?auth_key=1797941701-0-0-a53f63a4ae9fcbcc0cbe413721bbe529
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxipEp3k2bbT3PrvJ.flv?auth_key=1797941340-0-0-89a0ce0c543656c690c02a7adcf96735
+http://pullalra-ac.njyg56.com/live/sd-6MxipEp3k2bbT3PrvJ.flv?auth_key=1797941401-0-0-ecf41f36c57475463309a16cc2051c34
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5800542_2/playlist.m3u8?wsSecret=ff212cb25642b6627f2a9679dbc15ef9&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5800542_2/playlist.m3u8?wsSecret=c12de9cac744f4b916bbe52068747789&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5800542_2.flv?wsSecret=904127824c8ed34a9455aef2e59c5718&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5800542_2.flv?wsSecret=65c437107baa592181a3fa3617a6cba5&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5800542_1/playlist.m3u8?wsSecret=faef9947cc634dabfbf0e2e4548a6970&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5800542_1/playlist.m3u8?wsSecret=d942591f042cdc2b690f944b6fcb925d&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="live eleventh [vip tes]",Sepak Bola Vietnam National Champion League Ninh Binh FC VS The Cong-Viettel [2026-12-22 18:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5800542_1.flv?wsSecret=cb51d4c39b1882482d7ea2631cba53c2&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5800542_1.flv?wsSecret=47b457b10c774e86483bc8b3ff46635c&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mxia8vu3NFSK1pzLW.m3u8?auth_key=1797941640-0-0-98b43dfcbb3185bad9841112a609cdd7
+http://pullal-ac.njyg56.com/live/sd-6Mxia8vu3NFSK1pzLW.m3u8?auth_key=1797941701-0-0-0968bd65906c7f339fe707abef00f614
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mxia8vu3NFSK1pzLW.flv?auth_key=1797941340-0-0-4e356fa8a78118b8e5e933b1154f966e
+http://pullalra-ac.njyg56.com/live/sd-6Mxia8vu3NFSK1pzLW.flv?auth_key=1797941401-0-0-84d085a3c88411c9c0a0147c07b1c4b5
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5803848_1/playlist.m3u8?wsSecret=0e3063df1fc7898134ba42f31e077c82&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5803848_1/playlist.m3u8?wsSecret=832dc69aa1021f88cf7b699fd97121d6&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Farense U23 VS Penafiel U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5803848_1.flv?wsSecret=e9ef09ff14feb035f25bf923fbc309c0&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5803848_1.flv?wsSecret=5c5c1bd67f443f8a5df31200c286d059&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/2204e8ba30d8257e51c73945acb01dff.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mxia8uQu7EpysL66S.m3u8?auth_key=1797941640-0-0-4c14471cdebaed610a3a31499f102ce5
+http://pullal-ac.njyg56.com/live/sd-6Mxia8uQu7EpysL66S.m3u8?auth_key=1797941701-0-0-dd1b24c92cc0521e700c28cf31e3792c
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/2204e8ba30d8257e51c73945acb01dff.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mxia8uQu7EpysL66S.flv?auth_key=1797941340-0-0-a53854a1025d4ec6528b6f9a88fabec4
+http://pullalra-ac.njyg56.com/live/sd-6Mxia8uQu7EpysL66S.flv?auth_key=1797941401-0-0-8374bbf64c4517d50ccd750eab9898e2
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/2204e8ba30d8257e51c73945acb01dff.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5803850_1/playlist.m3u8?wsSecret=1bcf9302f62f3b91be1d6dec50c97363&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5803850_1/playlist.m3u8?wsSecret=87e35cd8c834ff12eecf0c171f47c73b&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/2204e8ba30d8257e51c73945acb01dff.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Portimonense U23 VS Leixoes U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5803850_1.flv?wsSecret=7b9b47dc8ad6f94f0a986ce9a88dd4d7&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5803850_1.flv?wsSecret=24d4e921b48504d0814f599ffe980d1d&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/b6a144b441bfd3ff6d4179d4b04b9693.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mxia8uQtxSuVx2RUr.m3u8?auth_key=1797941640-0-0-d8231bd30e0d5fd04f7f2666d94b0ee2
+http://pullal-ac.njyg56.com/live/sd-6Mxia8uQtxSuVx2RUr.m3u8?auth_key=1797941701-0-0-7f51c5783124126fec9ab9824655b499
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/b6a144b441bfd3ff6d4179d4b04b9693.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mxia8uQtxSuVx2RUr.flv?auth_key=1797941340-0-0-f0fc2e1f3fa9da2a50df2911742d6052
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs3SkHGtWDQ2Epte.m3u8?auth_key=1797941640-0-0-659610fb39d98c1c455a077f2f12e8f8
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHGtWDQ2Epte.flv?auth_key=1797941340-0-0-52c135151635cdddae708fd9d841e9c5
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
+http://pullalra-ac.njyg56.com/live/sd-6Mxia8uQtxSuVx2RUr.flv?auth_key=1797941401-0-0-37b4ee4f8e3a4d90b42236e1ff6bbf1d
+#EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/b6a144b441bfd3ff6d4179d4b04b9693.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6009174_1/playlist.m3u8?wsSecret=125e7f1f1a124839bc61a8a6b64e3f3d&wsABSTime=6B2A6988
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
+https://pullws-tob.yiom1.com/sport/202_5803853_1/playlist.m3u8?wsSecret=3e2c7afb0c1323b71f1585dbb9cf267b&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/b6a144b441bfd3ff6d4179d4b04b9693.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese U23 League Braga U23 VS Estrela FC U23 [2026-12-22 18:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6009174_1.flv?wsSecret=b33330e954427ca8d44b0849cf04d706&wsABSTime=6B2A685C
-#EXTINF:-1 tvg-id="" tvg-name="Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d936e1d6a62d4c558fdf69e3d851173a.png" group-title="live eleventh [vip tes]",Basket Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6185274_1/playlist.m3u8?wsSecret=15e884297893d7eb1c8f61c786689fee&wsABSTime=6B2A6988
-#EXTINF:-1 tvg-id="" tvg-name="Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d936e1d6a62d4c558fdf69e3d851173a.png" group-title="live eleventh [vip tes]",Basket Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6185274_1.flv?wsSecret=8f66d4c9e572ee2d86ea197b5afb1663&wsABSTime=6B2A685C
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mxjomb3ZeudouwN9L.m3u8?auth_key=1797941640-0-0-34fd63e6f484e89a8ad717eef5be6d59
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mxjomb3ZeudouwN9L.flv?auth_key=1797941340-0-0-517a9aeac5415f2d39e3b31b1f852a04
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6148538_2/playlist.m3u8?wsSecret=5af0ebbc5baa1aff6ae966dfed27fad7&wsABSTime=6B2A6988
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6148538_2.flv?wsSecret=570970038808ec29a367e4b37e1d4bd0&wsABSTime=6B2A685C
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6148538_1/playlist.m3u8?wsSecret=a255ec6aacbc6d96bfa5b78c19c2b587&wsABSTime=6B2A6988
-#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6148538_1.flv?wsSecret=f1964c9bc4255e9c3152b2e2463380f7&wsABSTime=6B2A685C
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs3SkHGYitZhoaWa.m3u8?auth_key=1797941640-0-0-0c5b4283eb80258ac27aeb417f4726fb
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHGYitZhoaWa.flv?auth_key=1797941340-0-0-6eaebaa11592a9daab512774e93c2414
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs3SkHH3J8swYVWE.m3u8?auth_key=1797941640-0-0-e672daf410ed7d159c47d6c80478254f
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHH3J8swYVWE.flv?auth_key=1797941340-0-0-3b3688777fadcf150d39f0f4d235bcb2
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6009177_1/playlist.m3u8?wsSecret=17b4e580e3112e79470421b520a9461a&wsABSTime=6B2A6988
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6009177_1.flv?wsSecret=cb0443484e1cb6b31a79207f57b9eb5d&wsABSTime=6B2A685C
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs3SkHH5VckRNQf8.m3u8?auth_key=1797941640-0-0-614dc09cd0bbd5d4e4502f5198c0a83f
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHH5VckRNQf8.flv?auth_key=1797941340-0-0-be00133ebae9e77b3015362894662bb8
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs3SkHGxuB8ytfCS.m3u8?auth_key=1797941640-0-0-5e7a77b0c56f445d4e80c467179bf80d
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHGxuB8ytfCS.flv?auth_key=1797941340-0-0-006af6c2d0ee943b011a1aa788be8dcd
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs3SkHH16f1TiaML.m3u8?auth_key=1797941640-0-0-228ad44bc6211d88345f9410f9ad524e
-#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHH16f1TiaML.flv?auth_key=1797941340-0-0-e0e0bb3400ee88603e5a9cf17aceb874
+https://pullws-ac.yiom1.com/sport/202_5803853_1.flv?wsSecret=71d5cc7f0cc08e743f8486d1e9c8b12a&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="live eleventh [vip tes]",Sepak Bola Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxjK4V2ntWdSDoSMk.m3u8?auth_key=1797941640-0-0-3dae37efc545d3eb43270c35a4f5d576
+http://pullal-ac.njyg56.com/live/sd-6MxjK4V2ntWdSDoSMk.m3u8?auth_key=1797941701-0-0-41c2b20886ff1813dd141bc92cf0442b
 #EXTINF:-1 tvg-id="" tvg-name="Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="live eleventh [vip tes]",Sepak Bola Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxjK4V2ntWdSDoSMk.flv?auth_key=1797941340-0-0-bd93abe20fa2f8c47689e78a72a81cfa
+http://pullalra-ac.njyg56.com/live/sd-6MxjK4V2ntWdSDoSMk.flv?auth_key=1797941401-0-0-ca93987c3d02417e2d190b365375df0a
+#EXTINF:-1 tvg-id="" tvg-name="Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="live eleventh [vip tes]",Sepak Bola Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_5890533_1/playlist.m3u8?wsSecret=c290840809b8b8fd9576cf34f734a97f&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="live eleventh [vip tes]",Sepak Bola Indian Super League Bengaluru FC VS Minerva Punjab [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_5890533_1.flv?wsSecret=d775ffe19a433eba98189a7aa46cea36&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d936e1d6a62d4c558fdf69e3d851173a.png" group-title="live eleventh [vip tes]",Basket Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6185274_1/playlist.m3u8?wsSecret=cbc34ca7cad8abedd39c71fce0f9537b&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/d936e1d6a62d4c558fdf69e3d851173a.png" group-title="live eleventh [vip tes]",Basket Zhejiang City Basketball League Yongkang VS Fuyang [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6185274_1.flv?wsSecret=4bb1ba337c3b73d7c8f5f8a3ac296d69&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6Mxjomb3ZeudouwN9L.m3u8?auth_key=1797941701-0-0-280b3cd5fee1a22d3fd4383abb0f74c4
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6Mxjomb3ZeudouwN9L.flv?auth_key=1797941401-0-0-f3a84cd99288ba0f8bfdbc4467a32106
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_6148538_2/playlist.m3u8?wsSecret=a2157b0e8a1de06be5a200049d6df65c&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_6148538_2.flv?wsSecret=1d591c399e4e33320d7ccfbd56c06ee7&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_6148538_1/playlist.m3u8?wsSecret=3a83fa0a5cb0ebf4d74f8a99ca51992f&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/df788219029240c7d067b3e9c69cc56e.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Konyaspor VS Umraniyespor [2026-12-22 18:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_6148538_1.flv?wsSecret=0c5b363a93154b5298f80787ce90aecf&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXs3SkHGYitZhoaWa.m3u8?auth_key=1797941701-0-0-a0d28e7f2d25dee9c1d5c9c0c2ecc258
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHGYitZhoaWa.flv?auth_key=1797941401-0-0-32d6e308bdca9fd3b7d8df065a754aca
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6009176_1/playlist.m3u8?wsSecret=f77ece23218df4100fe976eef9202d02&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/1fc01a1c1284848305881929497c06cb.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Henan Jiyuan Women VS Shanxi Zhuyeqing Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6009176_1.flv?wsSecret=22b55048075b595a65ef113ebf056156&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXs3SkHH3J8swYVWE.m3u8?auth_key=1797941701-0-0-483148c07548f81f63ba7c26d617bc6b
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHH3J8swYVWE.flv?auth_key=1797941401-0-0-5c09229c2fbb2fec1cd01db9b852b595
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6009177_1/playlist.m3u8?wsSecret=41edc60015220b8a73b9bcc96f64f846&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Hebei Win Power Women VS Dalian Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6009177_1.flv?wsSecret=1e454ac9d27aa67c8b544780e74bc290&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXs3SkHH5VckRNQf8.m3u8?auth_key=1797941701-0-0-407e73a5ecd17d0c522e59adb8a8e2d5
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHH5VckRNQf8.flv?auth_key=1797941401-0-0-f0fb0bc491a04d4c6bb0d1a57ee4d6f1
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6009172_1/playlist.m3u8?wsSecret=72152887a772a1d639b84103c97820d4&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Sichuan Jinqiang Women's VS Wuhan Shengfan Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6009172_1.flv?wsSecret=fc985ac443ae3184e84a2c85be44d3eb&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXs3SkHGxuB8ytfCS.m3u8?auth_key=1797941701-0-0-63e65ecc53741c50181b6db10697269f
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Guangxi Jinhai Women VS Fujian Jinlan Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHGxuB8ytfCS.flv?auth_key=1797941401-0-0-fdc973e8555e645536742e3d3db3b84b
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXs3SkHH16f1TiaML.m3u8?auth_key=1797941701-0-0-ab82b3ffbd805bae8c591d01dc476adc
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHH16f1TiaML.flv?auth_key=1797941401-0-0-13f6db0919d3871321a4a353fb513acb
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6009173_1/playlist.m3u8?wsSecret=037a1b8ee75b44e0fd6bd6143554f93b&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Shaanxi Tianze Women's VS Guizhou Jiguang Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6009173_1.flv?wsSecret=c3e3b36192b706d56acc5eb1eaf4578b&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXs3SkHGtWDQ2Epte.m3u8?auth_key=1797941701-0-0-8ee458fb9254fe4d17aad3716c361c7d
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXs3SkHGtWDQ2Epte.flv?auth_key=1797941401-0-0-73c994db7c5707e885b0fbeede8c7500
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6009174_1/playlist.m3u8?wsSecret=134055663df9e20427dc63fe8535da1a&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png" group-title="live eleventh [vip tes]",Basket China Women's Basketball Association Beijing Ducks Women VS Zhejiang Chouzhou Bank Women [2026-12-22 18:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6009174_1.flv?wsSecret=d8ad375e00dc45ef428136c4319415f3&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsHKX4FNFkrb45Mx.m3u8?auth_key=1797941640-0-0-66d712b5505ec00cdcbbbe492d630cae
+http://pullal-ac.njyg56.com/live/sd-6wXsHKX4FNFkrb45Mx.m3u8?auth_key=1797941701-0-0-c6d59a567a9e2227d0c370a851fb023f
 #EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsHKX4FNFkrb45Mx.flv?auth_key=1797941340-0-0-45c1967fd0d15add6414a72c885a85f2
+http://pullalra-ac.njyg56.com/live/sd-6wXsHKX4FNFkrb45Mx.flv?auth_key=1797941401-0-0-03371b27634c501e4140ab8eddf13d3e
+#EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5820407_1/playlist.m3u8?wsSecret=03d5e79369523bf3a1b1baae22ec9a0e&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Beijing Shougang Ducks VS Jiangsu Dragons Kentier [2026-12-22 18:35] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5820407_1.flv?wsSecret=ce87715bdef712b0358b6512bbb33da3&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/0ef4bf20fbdcd89b1d7cb4a9b29f0f5a.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsHKWHvCDk7Guh5p.m3u8?auth_key=1797941640-0-0-bcabe9e6d1a6debfaa24bdc5c5fa395b
+http://pullal-ac.njyg56.com/live/sd-6wXsHKWHvCDk7Guh5p.m3u8?auth_key=1797941701-0-0-3c4fb485d37959d7cf19671c4f13a831
 #EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/0ef4bf20fbdcd89b1d7cb4a9b29f0f5a.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsHKWHvCDk7Guh5p.flv?auth_key=1797941340-0-0-3a672fea81062c7fd0d963c93cddefaf
+http://pullalra-ac.njyg56.com/live/sd-6wXsHKWHvCDk7Guh5p.flv?auth_key=1797941401-0-0-0dc1b36341ae7055f4e8f867d06452b2
+#EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/0ef4bf20fbdcd89b1d7cb4a9b29f0f5a.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5820406_1/playlist.m3u8?wsSecret=c2547f6a0e6e2b88a38e851be3e887d9&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/0ef4bf20fbdcd89b1d7cb4a9b29f0f5a.png" group-title="live eleventh [vip tes]",Basket Chinese Basketball Association Jilin Northeast Tigers VS Shandong Hi-Speed Kirin [2026-12-22 18:35] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5820406_1.flv?wsSecret=faba3dee8a1157be47f1c1252cbb1377&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="live eleventh [vip tes]",Basket China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsn9CmHfBa2aMMe6.m3u8?auth_key=1797941640-0-0-eb86d69c6253bc46d14703a5f8f02548
+http://pullal-ac.njyg56.com/live/sd-6wXsn9CmHfBa2aMMe6.m3u8?auth_key=1797941701-0-0-9c054ed6ca7df18e4cc178e862ef5418
 #EXTINF:-1 tvg-id="" tvg-name="China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="live eleventh [vip tes]",Basket China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsn9CmHfBa2aMMe6.flv?auth_key=1797941340-0-0-a415fec63ffb6b53805439e2d6c6616b
+http://pullalra-ac.njyg56.com/live/sd-6wXsn9CmHfBa2aMMe6.flv?auth_key=1797941401-0-0-ddd4ddaa556df4f1fabed91ad607218b
+#EXTINF:-1 tvg-id="" tvg-name="China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="live eleventh [vip tes]",Basket China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6059999_1/playlist.m3u8?wsSecret=cb7c338db8ad3477f02d669569488e80&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="live eleventh [vip tes]",Basket China National Basketball League Guizhou Raptors VS Chongqing Suke [2026-12-22 19:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6059999_1.flv?wsSecret=8e5b4fafdef79bc110db269119da74e6&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="Indonesian Super League Persatuan Sepakbola Indonesia Jepara VS Persatuan Sepakbola Indonesia Jakarta [2026-12-22 19:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png" group-title="live eleventh [vip tes]",Sepak Bola Indonesian Super League Persatuan Sepakbola Indonesia Jepara VS Persatuan Sepakbola Indonesia Jakarta [2026-12-22 19:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_5800544_1/playlist.m3u8?wsSecret=92dea5998c6c9800955fc8d8be53fe3a&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Indonesian Super League Persatuan Sepakbola Indonesia Jepara VS Persatuan Sepakbola Indonesia Jakarta [2026-12-22 19:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png" group-title="live eleventh [vip tes]",Sepak Bola Indonesian Super League Persatuan Sepakbola Indonesia Jepara VS Persatuan Sepakbola Indonesia Jakarta [2026-12-22 19:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_5800544_1.flv?wsSecret=79898241cde97c168ccb638b4e6e3874&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="Indonesian Super League Persebaya Surabaya VS Persatuan sepak bola Indonesia Kediri [2026-12-22 19:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="live eleventh [vip tes]",Sepak Bola Indonesian Super League Persebaya Surabaya VS Persatuan sepak bola Indonesia Kediri [2026-12-22 19:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_5800545_1/playlist.m3u8?wsSecret=40d45443c7dff22c4a0f270c0a9bf2cb&wsABSTime=6B2A69C5
+#EXTINF:-1 tvg-id="" tvg-name="Indonesian Super League Persebaya Surabaya VS Persatuan sepak bola Indonesia Kediri [2026-12-22 19:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="live eleventh [vip tes]",Sepak Bola Indonesian Super League Persebaya Surabaya VS Persatuan sepak bola Indonesia Kediri [2026-12-22 19:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_5800545_1.flv?wsSecret=981352ea218405b1f94cafe900937bc0&wsABSTime=6B2A6899
+#EXTINF:-1 tvg-id="" tvg-name="Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6MwarKAF9jEtyjf3Yi.m3u8?auth_key=1797941701-0-0-def04943bbe99c12fd7d188702cf7657
+#EXTINF:-1 tvg-id="" tvg-name="Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6MwarKAF9jEtyjf3Yi.flv?auth_key=1797941401-0-0-e8b0318f9ac5aea6499c9f7ff6c85e8f
 #EXTINF:-1 tvg-id="" tvg-name="Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5800543_1/playlist.m3u8?wsSecret=d157d114bd7f9253c9f01c579bd080f2&wsABSTime=6B2A6988
+https://pullws-tob.yiom1.com/sport/202_5800543_1/playlist.m3u8?wsSecret=7169f0629244791b62c3fce5bab9bbca&wsABSTime=6B2A69C5
 #EXTINF:-1 tvg-id="" tvg-name="Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="live eleventh [vip tes]",Sepak Bola Thai League 1 True Bangkok United VS Singha Chiangrai United [2026-12-22 19:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5800543_1.flv?wsSecret=403c9de9bdd03b9af73cc2741c272407&wsABSTime=6B2A685C
+https://pullws-ac.yiom1.com/sport/202_5800543_1.flv?wsSecret=8bf29b7f6fa4fa3c14090a8921e8e54b&wsABSTime=6B2A6899
 #EXTINF:-1 tvg-id="" tvg-name="Indian Super League - Bangalore vs Punjab [LIVE]" tvg-logo="https://img-prod.51lxlg.com/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="live eleventh [vip tes]",Sepak Bola Indian Super League - Bangalore vs Punjab [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
