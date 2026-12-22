@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png!w80",tvg-name="New Zealand Breakers vs Brisbane Bullets vs New Zealand Breakers",Basketball - New Zealand Breakers vs Brisbane Bullets vs New Zealand Breakers [13:30 22/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308736-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Third Place Putri: Merpati Jaya vs Yogamaya vs Third Place Putri: Merpati Jaya",Volleyball - Third Place Putri: Merpati Jaya vs Yogamaya vs Third Place Putri: Merpati Jaya [14:00 22/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -51,3 +47,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-psim-yogyakarta-vs-garudayaksa-fc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-psim-yogyakarta-vs-garudayaksa-fc-luc-1530-ngay-22-12-2026-g6763i5xje8uo7r&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/585847.png",tvg-name="Java United F.C. vs PSS Sleman vs Java United F.C.",Football - Java United F.C. vs PSS Sleman vs Java United F.C. [15:30 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4474822-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/585847.png",tvg-name="Java United F.C. vs PSS Sleman vs Java United F.C.",Football - Java United F.C. vs PSS Sleman vs Java United F.C. [15:30 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4474822-1&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/971d8ffad95cbdfb0e3d54245656a603.png!w80",tvg-name="Brothers Union vs Fortis FC vs Brothers Union",Football - Brothers Union vs Fortis FC vs Brothers Union [15:30 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4516502-1&ch=0
