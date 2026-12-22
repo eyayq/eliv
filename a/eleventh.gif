@@ -1,212 +1,180 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3ffc7c468bbf72b4e7f86e468351272d.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrniyyjs8KqHBRLA.m3u8?auth_key=1797974580-0-0-7772547244379a120f67578292954d0c
-#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3ffc7c468bbf72b4e7f86e468351272d.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrniyyjs8KqHBRLA.flv?auth_key=1797974280-0-0-83c743543aa3bcf66bef6f282273a9fc
-#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3ffc7c468bbf72b4e7f86e468351272d.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803932_1/playlist.m3u8?wsSecret=de618bc3f74ef2559b7f376b9e76693c&wsABSTime=6B2AEA34
-#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3ffc7c468bbf72b4e7f86e468351272d.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803932_1.flv?wsSecret=c51353d5cd674bbbb695da32a0124c86&wsABSTime=6B2AE908
 #EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrYd7YrSYgm1GjKt.m3u8?auth_key=1797974580-0-0-94d4b7ae214d8cba966d5e26e026fd86
+http://pullal-ac.njyg56.com/live/sd-6wXrYd7YrSYgm1GjKt.m3u8?auth_key=1797974701-0-0-a5230500138b4f7e2d089ba9440729da
 #EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrYd7YrSYgm1GjKt.flv?auth_key=1797974280-0-0-27bab59a5b3bd6fc65646e09af128ed4
+http://pullalra-ac.njyg56.com/live/sd-6wXrYd7YrSYgm1GjKt.flv?auth_key=1797974401-0-0-4b60f2bfdd29aa6acaa3222efbd199f3
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 960x540" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Basket National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 960x540 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXs2tAM9g7im8JaNA.m3u8?auth_key=1797974580-0-0-58fef3f0f01af882a31894e7b964c0ef
+http://pullal-ac.njyg56.com/live/sd-6wXs2tAM9g7im8JaNA.m3u8?auth_key=1797974701-0-0-dd3c20ae5feb92c901795ea38f49fec9
 #EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 960x540" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Basket National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 960x540 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXs2tAM9g7im8JaNA.flv?auth_key=1797974280-0-0-554a78486697594287e43cdc7c09ea32
-#EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 640x360" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Basket National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 640x360 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5963766_1/playlist.m3u8?wsSecret=363c67a2e22c78b3a2a70bf41b0b8886&wsABSTime=6B2AEA34
-#EXTINF:-1 tvg-id="" tvg-name="National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 640x360" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/b60c026d0c03af082035714ac096d1b0.png" group-title="live eleventh [vip tes]",Basket National Collegiate Athletic Association Davidson VS Tennessee-Martin [2026-12-23 02:00] 640x360 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5963766_1.flv?wsSecret=cebe6043aa5157f6f4cb899e0a8416c6&wsABSTime=6B2AE908
+http://pullalra-ac.njyg56.com/live/sd-6wXs2tAM9g7im8JaNA.flv?auth_key=1797974401-0-0-ee1417c8f971fab3eb5f11b18bd473bd
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/a9bf9e2c9da5953e311a586d3755d989.png" group-title="live eleventh [vip tes]",Basket National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsnJv46VkZWbbZjt.m3u8?auth_key=1797974580-0-0-4dd07878e901d3a31e2541d883cd43cc
+http://pullal-ac.njyg56.com/live/sd-6wXsnJv46VkZWbbZjt.m3u8?auth_key=1797974701-0-0-5198b6011582762d6b86a6c716b957c6
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/a9bf9e2c9da5953e311a586d3755d989.png" group-title="live eleventh [vip tes]",Basket National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsnJv46VkZWbbZjt.flv?auth_key=1797974280-0-0-ddf9d9197758aa77ecad2758cd7a9a03
+http://pullalra-ac.njyg56.com/live/sd-6wXsnJv46VkZWbbZjt.flv?auth_key=1797974401-0-0-24548d86711adcfe3224217eafd81397
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/a9bf9e2c9da5953e311a586d3755d989.png" group-title="live eleventh [vip tes]",Basket National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6184507_1/playlist.m3u8?wsSecret=f77f0ff55c16fa713259b0162d5359b9&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/201_6184507_1/playlist.m3u8?wsSecret=e34d06016b2597aadb6d8006211a27fc&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/a9bf9e2c9da5953e311a586d3755d989.png" group-title="live eleventh [vip tes]",Basket National Basketball Association G League Laketown Squadron VS Iowa Wolves [2026-12-23 02:20] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6184507_1.flv?wsSecret=12a0eff10a726adf2a3bf57513aac5ef&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/201_6184507_1.flv?wsSecret=758502a55c6a4ec9ee32a5ca66e31f5c&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/54019fa403eae4a98efc46cab4badde8.png" group-title="live eleventh [vip tes]",Basket EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrniwkSwxVLED48v.m3u8?auth_key=1797974580-0-0-dd5636cfcdd353b00bc2212d3b03b272
+http://pullal-ac.njyg56.com/live/sd-6wXrniwkSwxVLED48v.m3u8?auth_key=1797974701-0-0-d27bafba9b0cdb6770362b8f326a6686
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/54019fa403eae4a98efc46cab4badde8.png" group-title="live eleventh [vip tes]",Basket EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrniwkSwxVLED48v.flv?auth_key=1797974280-0-0-ef95f07aad45e51157d155f4d065d722
+http://pullalra-ac.njyg56.com/live/sd-6wXrniwkSwxVLED48v.flv?auth_key=1797974401-0-0-e8e02839e4dbeb3ce700af5e8fc1adb2
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/54019fa403eae4a98efc46cab4badde8.png" group-title="live eleventh [vip tes]",Basket EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803948_1/playlist.m3u8?wsSecret=eb79263ae515ba57a7a94018295c73e4&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/201_5803948_1/playlist.m3u8?wsSecret=7c3e637eae080244469923767a578820&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/54019fa403eae4a98efc46cab4badde8.png" group-title="live eleventh [vip tes]",Basket EuroLeague Virtus Bologna VS Real Madrid [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803948_1.flv?wsSecret=d99741bb9ad3378797109d648f989a50&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/201_5803948_1.flv?wsSecret=9b0e5849038d332348ece0f4194044c7&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="Ligue Nationale de Basket Pro B J.A. Vichy‑Clermont VS Fos Ouest [2026-12-23 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/07a7d92679f150d59a4ddd3580d71f98.png" group-title="live eleventh [vip tes]",Basket Ligue Nationale de Basket Pro B J.A. Vichy‑Clermont VS Fos Ouest [2026-12-23 02:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5894295_1/playlist.m3u8?wsSecret=b7f8088a92e0e00364daf8ad268a0f32&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/201_5894295_1/playlist.m3u8?wsSecret=331c95a7b1c7f30ba5702ba938c03da2&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="Ligue Nationale de Basket Pro B J.A. Vichy‑Clermont VS Fos Ouest [2026-12-23 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/07a7d92679f150d59a4ddd3580d71f98.png" group-title="live eleventh [vip tes]",Basket Ligue Nationale de Basket Pro B J.A. Vichy‑Clermont VS Fos Ouest [2026-12-23 02:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5894295_1.flv?wsSecret=5caea73002c57e873ed71f50854f9656&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/201_5894295_1.flv?wsSecret=3b165359a8021e3f60da8c7d96e199a0&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="Ligue Nationale de Basket Pro B Saint-Chamond VS Entente Orleanaise [2026-12-23 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/07a7d92679f150d59a4ddd3580d71f98.png" group-title="live eleventh [vip tes]",Basket Ligue Nationale de Basket Pro B Saint-Chamond VS Entente Orleanaise [2026-12-23 02:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5894300_1/playlist.m3u8?wsSecret=0ea666680ae803a6c82a923c29514ac6&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/201_5894300_1/playlist.m3u8?wsSecret=009ba8d5d6c98feb698a26fe70ad2e78&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="Ligue Nationale de Basket Pro B Saint-Chamond VS Entente Orleanaise [2026-12-23 02:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/07a7d92679f150d59a4ddd3580d71f98.png" group-title="live eleventh [vip tes]",Basket Ligue Nationale de Basket Pro B Saint-Chamond VS Entente Orleanaise [2026-12-23 02:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5894300_1.flv?wsSecret=163ed42d7150938bd3891ceb84f48ef2&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/201_5894300_1.flv?wsSecret=8c4dfaa59cee2d19f6d1259c90ba72c5&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsn5wmNUV3oGbHCA.m3u8?auth_key=1797974580-0-0-cbfdd2dfb36c9050f963ac5154b74a59
+http://pullal-ac.njyg56.com/live/sd-6wXsn5wmNUV3oGbHCA.m3u8?auth_key=1797974701-0-0-28bdd42425868d113fbf27ed909ea5c3
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsn5wmNUV3oGbHCA.flv?auth_key=1797974280-0-0-c1541e4de4e8b4b06eb0ad322d57bf75
+http://pullalra-ac.njyg56.com/live/sd-6wXsn5wmNUV3oGbHCA.flv?auth_key=1797974401-0-0-442c59e5ae5b9493c96d7fbd4e731045
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6088109_1/playlist.m3u8?wsSecret=c8137efd5390870802cae4250d27f9f7&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/201_6088109_1/playlist.m3u8?wsSecret=bda7a83891eb677320a73325ce9c5710&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball San Pablo Burgos VS Derthona Basket [2026-12-23 02:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6088109_1.flv?wsSecret=090af82aaeb0243fc24f379983de236f&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/201_6088109_1.flv?wsSecret=b014f70ed9acd751cbe58aef3f297ab0&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 960x540" tvg-logo="https://img-prod.51lxlg.com/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 960x540 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweZzfVyHKrCAaJES.m3u8?auth_key=1797974580-0-0-91f815b32845fa92294f2d1b90b15f91
+http://pullal-ac.njyg56.com/live/sd-6MweZzfVyHKrCAaJES.m3u8?auth_key=1797974701-0-0-8e4c31d9b0e8ea76478f04957333aa69
 #EXTINF:-1 tvg-id="" tvg-name="English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 960x540" tvg-logo="https://img-prod.51lxlg.com/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 960x540 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweZzfVyHKrCAaJES.flv?auth_key=1797974280-0-0-9a060a99eb667a084f50fe0a0b2fcd98
-#EXTINF:-1 tvg-id="" tvg-name="English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 1920x1078 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5543715_1/playlist.m3u8?wsSecret=a364723c2ca02b2c1f4a9e29cac3532d&wsABSTime=6B2AEA34
-#EXTINF:-1 tvg-id="" tvg-name="English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League One Mansfield Town VS Leyton Orient [2026-12-23 02:45] 1920x1078 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5543715_1.flv?wsSecret=7220ee62413760fc395e222cca3afb69&wsABSTime=6B2AE908
+http://pullalra-ac.njyg56.com/live/sd-6MweZzfVyHKrCAaJES.flv?auth_key=1797974401-0-0-cc388c2db01ac30572aab3e5b90fac55
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXsHbqV7GCSH5E2mc.m3u8?auth_key=1797974580-0-0-3b031d9302654a0ed7162f4a99c7d35b
+http://pullal-ac.njyg56.com/live/sd-6wXsHbqV7GCSH5E2mc.m3u8?auth_key=1797974701-0-0-935ce88ac35c87baef58a4faf5e3214f
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXsHbqV7GCSH5E2mc.flv?auth_key=1797974280-0-0-0de8f92d34c63eb6b0f5b350877a1053
+http://pullalra-ac.njyg56.com/live/sd-6wXsHbqV7GCSH5E2mc.flv?auth_key=1797974401-0-0-ae6cf31d4636c6471f8b562eb3523ac0
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5851784_1/playlist.m3u8?wsSecret=1d2fc7e35e8a0690e662b79d5d8efb4a&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/201_5851784_1/playlist.m3u8?wsSecret=254cbafa241975b7f1ba4b61fdbd6ea3&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball BC Roma SPQR VS La Bruixa d'Or Manresa [2026-12-23 03:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5851784_1.flv?wsSecret=1834a5e009f72eba0e6230084a199d23&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/201_5851784_1.flv?wsSecret=b0ced01887aff346cceb64246c429cd0&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1797974580-0-0-03670984c1eed078f2a211d5288f94d7
+http://pullal-ac.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1797974701-0-0-0af359b069e8f5c85b35073bf39b5f3a
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.flv?auth_key=1797974280-0-0-49b89bfa2c07a191d522f7f8281b9c7a
+http://pullalra-ac.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.flv?auth_key=1797974401-0-0-cbceb95d0416c418be812a0ceb4fbac5
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5875914_4/playlist.m3u8?wsSecret=fc16cdca57dc3404fcca1aaabc869a69&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/202_5875914_4/playlist.m3u8?wsSecret=e539ec5900bd3f842ac0cc3dc5666a5f&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5875914_4.flv?wsSecret=808e474a24dd5b3a7cbf0f6cd675ebe5&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/202_5875914_4.flv?wsSecret=d6a9ac73acec77e22e73aea2e67a6a74&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5875914_2/playlist.m3u8?wsSecret=136dbfb98fd71d0e1a993c3e0280e5f1&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/202_5875914_2/playlist.m3u8?wsSecret=d6b149323c381e6a7814cd5030f7a810&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5875914_2.flv?wsSecret=d4dbeb14532790aef8f45c0f4e27cc18&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/202_5875914_2.flv?wsSecret=260c2bd877a9b98add300d09d8599023&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5875914_1/playlist.m3u8?wsSecret=f31615eb4a7661e8bbc3c4239d11b0cf&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/202_5875914_1/playlist.m3u8?wsSecret=9ab72b26a9c989e8cb3357cf2066902e&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5875914_1.flv?wsSecret=db8cde6b37150de5b352b4395cc25908&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/202_5875914_1.flv?wsSecret=c8c554b0a0c07aaee07449d1b7a779e9&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5875914_3/playlist.m3u8?wsSecret=69cf51acd3d866f02167422a6c354965&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/202_5875914_3/playlist.m3u8?wsSecret=acfd0b45b22c7209aa0aec365a8b9edc&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5875914_3.flv?wsSecret=a801a0a343de58196c94482d380521fa&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/202_5875914_3.flv?wsSecret=22bac066ee20ed56d0b73872c9d70703&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/hd-en-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1797974580-0-0-37709b52c7ec33b651647277f519f520
+http://pullal-ac.njyg56.com/live/hd-en-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1797974701-0-0-2eb8c36e4cd045e1ef4b7678dba96d57
 #EXTINF:-1 tvg-id="" tvg-name="EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="live eleventh [vip tes]",Sepak Bola EA SPORTS FC Supercup Inter Milan VS Lazio [2026-12-23 03:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/hd-en-6MxjK7jGt7ncx7Nhnn.flv?auth_key=1797974280-0-0-7a0fbfe8d834f417eb20fa2fb96b8f32
+http://pullalra-ac.njyg56.com/live/hd-en-6MxjK7jGt7ncx7Nhnn.flv?auth_key=1797974401-0-0-7b9a64312118c9bb1411b1fc795bf972
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweLB35hpANahTBJN.m3u8?auth_key=1797974580-0-0-af749442596ad83f62611af2ed0f8d46
+http://pullal-ac.njyg56.com/live/sd-6MweLB35hpANahTBJN.m3u8?auth_key=1797974701-0-0-bb41443759b3602614f771240d1f07d6
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweLB35hpANahTBJN.flv?auth_key=1797974280-0-0-c96eeaeff886911c80b8187f0a070e6c
+http://pullalra-ac.njyg56.com/live/sd-6MweLB35hpANahTBJN.flv?auth_key=1797974401-0-0-c904c93a880b20040acb5c7b5c5679cb
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5796784_1/playlist.m3u8?wsSecret=5887d943758e6e5dfe5dd723b40e8595&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/202_5796784_1/playlist.m3u8?wsSecret=e7aa9e323c8231880d2fc4aee6291fdf&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5796784_1.flv?wsSecret=f80663a2e04a563de234aae3fc13172a&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/202_5796784_1.flv?wsSecret=73304492a7db18756d5689f64f6542ed&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5796784_2/playlist.m3u8?wsSecret=b1e288b870f673cd64408d8766dac43f&wsABSTime=6B2AEA34
+https://pullws-tob.yiom1.com/sport/202_5796784_2/playlist.m3u8?wsSecret=fad3d5d91ae83198780a8ba6dab368ab&wsABSTime=6B2AEAAD
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting CP VS Estoril [2026-12-23 03:45] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5796784_2.flv?wsSecret=6dde34a767ab3732aae8e8d69dbc8ee3&wsABSTime=6B2AE908
+https://pullws-ac.yiom1.com/sport/202_5796784_2.flv?wsSecret=40e280e2b494ef8752087fa5250cb095&wsABSTime=6B2AE981
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
