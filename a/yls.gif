@@ -3,9 +3,19 @@
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Dongbu Promy Reserves vs Jung Kwan Jang Red Boosters Reserves [22 Dec 2026 13:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187511_1.m3u8?auth_key=1798007814-0-0-4339ba008b000afbf5484421d17f35c1
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187511_1.m3u8?auth_key=1798008034-0-0-51fd5515a1c73a68f48a0dc1362fe81c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Dongbu Promy Reserves vs Jung Kwan Jang Red Boosters Reserves [svr2] [22 Dec 2026 13:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187511_1.flv?auth_key=1798007814-0-0-b6541524a860aa1bbb55d432acb0cece
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6187511_1.flv?auth_key=1798008034-0-0-6bb285b946075b00889637413895633c
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201df2b123157babadbffac511d6a62055c.png" group-title="live yls [vip tes]",Basketball Breakers vs Brisbane Bullets [22 Dec 2026 13:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5800573_1.m3u8?auth_key=1798008114-0-0-e5717c5c2d7ffd0b2e7f55dd7e1d3eb4
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201df2b123157babadbffac511d6a62055c.png" group-title="live yls [vip tes]",Basketball Breakers vs Brisbane Bullets [svr2] [22 Dec 2026 13:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5800573_1.flv?auth_key=1798008114-0-0-a651f54097c89990888579172b929d4a
