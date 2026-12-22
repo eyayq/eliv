@@ -1,244 +1,260 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Narodni Basketbalova Liga Srsni Pisek VS NH Ostrava [2026-12-23 00:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/62f79e179e0f60e3e781f1e4321cf40a.png" group-title="live eleventh [vip tes]",Basket Narodni Basketbalova Liga Srsni Pisek VS NH Ostrava [2026-12-23 00:00] 1280x720 [vip tes]
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5571392_1/playlist.m3u8?wsSecret=eda6a66d89e064ba9f25b1ab6cafe5ba&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="Narodni Basketbalova Liga Srsni Pisek VS NH Ostrava [2026-12-23 00:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/62f79e179e0f60e3e781f1e4321cf40a.png" group-title="live eleventh [vip tes]",Basket Narodni Basketbalova Liga Srsni Pisek VS NH Ostrava [2026-12-23 00:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXrYd7Ygn59pfc3DG.m3u8?auth_key=1797968040-0-0-bf9a37dd1f58aecd1a2e6caffc61dea9
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5571392_1.flv?wsSecret=a6992c5f790aefa5c8b0ce89afc9c6c2&wsABSTime=6B2ACF04
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXrYd7Ygn59pfc3DG.flv?auth_key=1797967740-0-0-36d724a68bedd7596f3a8066b030d658
 #EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6Mxjomb3Zci9wS7SzS.m3u8?auth_key=1797967920-0-0-5e4163ad9d5a9feacdb33504d8d3559f
+http://pullal-ac.njyg56.com/live/sd-6Mxjomb3Zci9wS7SzS.m3u8?auth_key=1797968040-0-0-852209ed7884847fefd51dba8fabe4d0
 #EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6Mxjomb3Zci9wS7SzS.flv?auth_key=1797967620-0-0-2e75afafb5bb6bcc2c2d71819c9865bf
+http://pullalra-ac.njyg56.com/live/sd-6Mxjomb3Zci9wS7SzS.flv?auth_key=1797967740-0-0-53ddde6f7302b88ea844157388f60890
 #EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6148551_2/playlist.m3u8?wsSecret=f3b7f8a4d8b4b1d47e2106efec946620&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/202_6148551_2/playlist.m3u8?wsSecret=64eaa018167127004da88370141866d8&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6148551_2.flv?wsSecret=def8b4e75357ce088c76b9805b1dd6fd&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/202_6148551_2.flv?wsSecret=1b7daeba0a6d8f106f22d33c70db191f&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6148551_1/playlist.m3u8?wsSecret=551b36e868b1f0b160f94664fb63cc13&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/202_6148551_1/playlist.m3u8?wsSecret=3f02159b1d22154972c5ad5022aabc1b&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/dff00f1fd4a7dd2feac000b462416867.png" group-title="live eleventh [vip tes]",Sepak Bola Turkish Cup Fenerbahce VS Erzincanspor [2026-12-23 00:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6148551_1.flv?wsSecret=0a25ca25d92a0bf9f07af13ce6a17a30&wsABSTime=6B2ACF04
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrYd7Ygn59pfc3DG.m3u8?auth_key=1797967920-0-0-1cf0e694b7d78bb9a25b9e0aed182274
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrYd7Ygn59pfc3DG.flv?auth_key=1797967620-0-0-e9eb84aff381a8e8f9ba408ee015895c
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803924_1/playlist.m3u8?wsSecret=19a202a8012a2a56b6642c208eccec0f&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Brose Bamberg VS Peristeri Betsson B.C. [2026-12-23 00:30] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803924_1.flv?wsSecret=5c86cc7c519118a9926baf4490b1ef3d&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/202_6148551_1.flv?wsSecret=76fd18f9fb9a191c008f94e51f2d835a&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Aris Thessaloniki B.C. VS Rostock Seawolves [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Aris Thessaloniki B.C. VS Rostock Seawolves [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6088108_2/playlist.m3u8?wsSecret=472b0e400d8df09df35577d18361c74b&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_6088108_2/playlist.m3u8?wsSecret=567e7ac5a0700402d48c574bdbb55ce7&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Aris Thessaloniki B.C. VS Rostock Seawolves [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Aris Thessaloniki B.C. VS Rostock Seawolves [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6088108_2.flv?wsSecret=7b9ac141f948571dfaa549d525db8ebc&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_6088108_2.flv?wsSecret=4f55ec68e1bd17ec921d7f25026cdef1&wsABSTime=6B2ACF7C
+#EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 512x288" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 512x288 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXsn5wmsEimPQdrce.m3u8?auth_key=1797968040-0-0-276204c74184a1dbdf69b48b387a2022
+#EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 512x288" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 512x288 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXsn5wmsEimPQdrce.flv?auth_key=1797967740-0-0-78ece7b847592b4059877482f8c40d0f
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6088106_2/playlist.m3u8?wsSecret=ea483106db8d368d32a4f4851a171b19&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_6088106_2/playlist.m3u8?wsSecret=4aa85bf4b493273d4d4156a7f78d5b73&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Slask Wroclaw VS Chemcats Chemnitz [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6088106_2.flv?wsSecret=2e510494b51c4d2b97ed39fe59b93e45&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_6088106_2.flv?wsSecret=82e9454a1da14d9032506cd190f9d966&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Aquila Basket Trento VS JL Bourg-en-Bresse [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Aquila Basket Trento VS JL Bourg-en-Bresse [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6088107_2/playlist.m3u8?wsSecret=274656097d7a04f86df0b12ec12dd906&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_6088107_2/playlist.m3u8?wsSecret=8aa2c0debda7dca2ee54f505415d2420&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="EuroCup Basketball Aquila Basket Trento VS JL Bourg-en-Bresse [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/9711cb0a31b4722be19d2dcc8d64b438.png" group-title="live eleventh [vip tes]",Basket EuroCup Basketball Aquila Basket Trento VS JL Bourg-en-Bresse [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6088107_2.flv?wsSecret=02315230b5f6f557fae0c36810735d2b&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_6088107_2.flv?wsSecret=25f588cc531ce81d8f1493edb053ed9d&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="FIBA Europe Cup MZT Skopje VS Dziki Warszawa [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/50c7818d0f5f7f9b18a9ee5471bc4776.png" group-title="live eleventh [vip tes]",Basket FIBA Europe Cup MZT Skopje VS Dziki Warszawa [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5858837_2/playlist.m3u8?wsSecret=f2ed0224aeebed08fd79d73df31a95a2&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_5858837_2/playlist.m3u8?wsSecret=72aa8ad6982ea33e79503117b1dac8e3&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="FIBA Europe Cup MZT Skopje VS Dziki Warszawa [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/50c7818d0f5f7f9b18a9ee5471bc4776.png" group-title="live eleventh [vip tes]",Basket FIBA Europe Cup MZT Skopje VS Dziki Warszawa [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5858837_2.flv?wsSecret=3288eaf96d5e2f8942740fbf3fdc3d8c&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5858837_2.flv?wsSecret=1f17fb3318350e3551abf3c9134fe9ef&wsABSTime=6B2ACF7C
+#EXTINF:-1 tvg-id="" tvg-name="FIBA Europe Cup ONYX Levice VS Basquet Girona [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/50c7818d0f5f7f9b18a9ee5471bc4776.png" group-title="live eleventh [vip tes]",Basket FIBA Europe Cup ONYX Levice VS Basquet Girona [2026-12-23 01:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXsHbuCDR1fCRyFCr.m3u8?auth_key=1797968040-0-0-68b23a7f7d9582e57183e91f6bc9c73d
+#EXTINF:-1 tvg-id="" tvg-name="FIBA Europe Cup ONYX Levice VS Basquet Girona [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/50c7818d0f5f7f9b18a9ee5471bc4776.png" group-title="live eleventh [vip tes]",Basket FIBA Europe Cup ONYX Levice VS Basquet Girona [2026-12-23 01:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXsHbuCDR1fCRyFCr.flv?auth_key=1797967740-0-0-f0fd3cf389f64967a8a2b990f60dd206
 #EXTINF:-1 tvg-id="" tvg-name="Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweKnKJ3qGgvbCpsY.m3u8?auth_key=1797967920-0-0-f9c6a81816e77e5eb0bc86a8c2598e36
+http://pullal-ac.njyg56.com/live/sd-6MweKnKJ3qGgvbCpsY.m3u8?auth_key=1797968040-0-0-5262711240c6e2b8775fb81f06a47dd6
 #EXTINF:-1 tvg-id="" tvg-name="Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweKnKJ3qGgvbCpsY.flv?auth_key=1797967620-0-0-b1198f20f04a700c90e5c8074e21f038
-#EXTINF:-1 tvg-id="" tvg-name="Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5800525_1/playlist.m3u8?wsSecret=edd9f931bf073601b6142e3313703e4e&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png" group-title="live eleventh [vip tes]",Sepak Bola Liga Portugal 2 Porto B VS Sporting CP B [2026-12-23 01:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5800525_1.flv?wsSecret=4a25ed7d6f0d7eec905ad26293fe6fdc&wsABSTime=6B2ACF04
-#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA Heidelberg VS RheinStars Köln [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA Heidelberg VS RheinStars Köln [2026-12-23 01:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803929_1/playlist.m3u8?wsSecret=da818e506b1154b46cd80b83afafdf4f&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA Heidelberg VS RheinStars Köln [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA Heidelberg VS RheinStars Köln [2026-12-23 01:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803929_1.flv?wsSecret=2d46060cf9ea643500fe2abc30e84b5c&wsABSTime=6B2ACF04
+http://pullalra-ac.njyg56.com/live/sd-6MweKnKJ3qGgvbCpsY.flv?auth_key=1797967740-0-0-de433e4539d000872eaf4ff1cd9539f0
 #EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA Kirchheim VS BG Gottingen [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA Kirchheim VS BG Gottingen [2026-12-23 01:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803926_1/playlist.m3u8?wsSecret=fc3ce0c0a21c7989ed7233128f5331f9&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_5803926_1/playlist.m3u8?wsSecret=41b9b008d7de50c3f92353efa92bf072&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA Kirchheim VS BG Gottingen [2026-12-23 01:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA Kirchheim VS BG Gottingen [2026-12-23 01:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803926_1.flv?wsSecret=57c8edcc86ab487b87550c48852e8a99&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5803926_1.flv?wsSecret=70c4e695e8caa990d1c8b4685e95413b&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/31f3149a6e207008059cd6bb40a4a423.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxiKay2Ccs5aRjqNN.m3u8?auth_key=1797967920-0-0-a60b11dde34e5dd562c1760b9c3b6210
+http://pullal-ac.njyg56.com/live/sd-6MxiKay2Ccs5aRjqNN.m3u8?auth_key=1797968040-0-0-1492d2e5a62abeef475b9467bf8b9c8d
 #EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/31f3149a6e207008059cd6bb40a4a423.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxiKay2Ccs5aRjqNN.flv?auth_key=1797967620-0-0-0d207e39df158ef6675c14c91bcd6f9d
+http://pullalra-ac.njyg56.com/live/sd-6MxiKay2Ccs5aRjqNN.flv?auth_key=1797967740-0-0-391d5c6379ccee11e936a8f6003997b4
 #EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/31f3149a6e207008059cd6bb40a4a423.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5803854_1/playlist.m3u8?wsSecret=22d82525ba4bf581d8d2f5ca2a74aaac&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/202_5803854_1/playlist.m3u8?wsSecret=cdc0f75718fb52144e0951cfae408620&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/31f3149a6e207008059cd6bb40a4a423.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Bank El Ahly VS Olympic El Qanal [2026-12-23 01:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5803854_1.flv?wsSecret=9f04c97d72deaabd6dd03d755782cc4f&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/202_5803854_1.flv?wsSecret=1f5279fd70a519c362cd591a095e7a1b&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxiKay2Cf4ZSuZkXG.m3u8?auth_key=1797967920-0-0-5c5d6daa1df0b3f60cb8947f90b5886e
+http://pullal-ac.njyg56.com/live/sd-6MxiKay2Cf4ZSuZkXG.m3u8?auth_key=1797968040-0-0-78ac1eea91d09b32f2490a921aa445ed
 #EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxiKay2Cf4ZSuZkXG.flv?auth_key=1797967620-0-0-353288d4a1ef2321d4706f3494a08059
-#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080 [vip tes]
+http://pullalra-ac.njyg56.com/live/sd-6MxiKay2Cf4ZSuZkXG.flv?auth_key=1797967740-0-0-ac2411c0d97c66802e0e9147965cee2d
+#EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803930_1/playlist.m3u8?wsSecret=94206f2750217019cd9895b83f7aaef0&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080 [vip tes]
+https://pullws-tob.yiom1.com/sport/202_5803855_1/playlist.m3u8?wsSecret=bd20b2c26d2ad1502697f5f359b735fd&wsABSTime=6B2AD0A8
+#EXTINF:-1 tvg-id="" tvg-name="Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png" group-title="live eleventh [vip tes]",Sepak Bola Egyptian Premier League Ghazl El Mahallah VS El Mokawloon El Arab [2026-12-23 01:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803930_1.flv?wsSecret=08b1810329f1fc7f68ff47b6766380a4&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/202_5803855_1.flv?wsSecret=a1f32e7e668b0444c8eb9f878d0ffe0d&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="Lebanon Federation Libanaise De Basketball Nadim Sueed College VS Chabeb Batroun [2026-12-23 01:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/8afa3f6de62eec12eb5ab2f7449b7f02.png" group-title="live eleventh [vip tes]",Basket Lebanon Federation Libanaise De Basketball Nadim Sueed College VS Chabeb Batroun [2026-12-23 01:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_6189801_1/playlist.m3u8?wsSecret=6d744e8fc74db77d1f6e638cc4f87c1b&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_6189801_1/playlist.m3u8?wsSecret=9915c6744ee99045e5bd801de161bb35&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="Lebanon Federation Libanaise De Basketball Nadim Sueed College VS Chabeb Batroun [2026-12-23 01:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/8afa3f6de62eec12eb5ab2f7449b7f02.png" group-title="live eleventh [vip tes]",Basket Lebanon Federation Libanaise De Basketball Nadim Sueed College VS Chabeb Batroun [2026-12-23 01:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_6189801_1.flv?wsSecret=b3662f8bfa808893439770e2ee360a4e&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_6189801_1.flv?wsSecret=c8a9ecd0b28a2d3d3b67948a59b98fb8&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Salon Vilpas VS Falco KC-Szombathely [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Salon Vilpas VS Falco KC-Szombathely [2026-12-23 01:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5879580_2/playlist.m3u8?wsSecret=f4034b7cacad1ed60eb8122aa60d2cf6&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_5879580_2/playlist.m3u8?wsSecret=ac743774ab9f09de62b78771291a64a9&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Salon Vilpas VS Falco KC-Szombathely [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Salon Vilpas VS Falco KC-Szombathely [2026-12-23 01:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5879580_2.flv?wsSecret=1ccdba830217ea3547b1f1d137604e75&wsABSTime=6B2ACF04
-#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA Eisbaren Bremerhaven VS Artland Dragons [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA Eisbaren Bremerhaven VS Artland Dragons [2026-12-23 01:30] 1920x1080 [vip tes]
+https://pullws-ac.yiom1.com/sport/201_5879580_2.flv?wsSecret=664f690d3d91e42ad3d8ff4448343bdf&wsABSTime=6B2ACF7C
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6wXrYd6nXJi9tAxGCe.m3u8?auth_key=1797968040-0-0-2f80619f44d69e88dfaf43e2f57f9b9b
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6wXrYd6nXJi9tAxGCe.flv?auth_key=1797967740-0-0-8bc9c7452373e17ae837d5e2dec1db3c
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803931_1/playlist.m3u8?wsSecret=30ec5863c6c334de6f7d87efb39e787e&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA Eisbaren Bremerhaven VS Artland Dragons [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA Eisbaren Bremerhaven VS Artland Dragons [2026-12-23 01:30] 1920x1080 [vip tes]
+https://pullws-tob.yiom1.com/sport/201_5803949_2/playlist.m3u8?wsSecret=ef0e3a69ea1f791d9f6779f7e53042f5&wsABSTime=6B2AD0A8
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Port of Antwerp Giants VS AEK B.C. [2026-12-23 01:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803931_1.flv?wsSecret=524a33e1b100c3c3b0056f9ab8c7b6fe&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5803949_2.flv?wsSecret=687403f61650907f4b7aaac091a45977&wsABSTime=6B2ACF7C
+#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5803930_1/playlist.m3u8?wsSecret=38092e3b435ab2054309b60cd3113138&wsABSTime=6B2AD0A8
+#EXTINF:-1 tvg-id="" tvg-name="2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3706b4aafb0eee8c664034e4350c52e6.png" group-title="live eleventh [vip tes]",Basket 2.Basketball Bundesliga ProA ETB Miners VS Paderborn Baskets [2026-12-23 01:30] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5803930_1.flv?wsSecret=b2c0e20e29861f9fdb1567768c180deb&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Hapoel Tel Aviv VS Partizan Mozzart Bet Beograd [2026-12-23 01:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3ffc7c468bbf72b4e7f86e468351272d.png" group-title="live eleventh [vip tes]",Basket EuroLeague Hapoel Tel Aviv VS Partizan Mozzart Bet Beograd [2026-12-23 01:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803927_2/playlist.m3u8?wsSecret=59530b46b0b7e818ca7817219b9d8439&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_5803927_2/playlist.m3u8?wsSecret=4982cfd14f377dbf38f357d52fd3fccd&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Hapoel Tel Aviv VS Partizan Mozzart Bet Beograd [2026-12-23 01:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/3ffc7c468bbf72b4e7f86e468351272d.png" group-title="live eleventh [vip tes]",Basket EuroLeague Hapoel Tel Aviv VS Partizan Mozzart Bet Beograd [2026-12-23 01:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803927_2.flv?wsSecret=e5a927224c9753639f457755359ef748&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5803927_2.flv?wsSecret=f061d0a243cde8d6c9f0106ce83769ff&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/1fe75f826dab40e6e89cbe961c7e9116.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MweLB36Xs9gB31DoC.m3u8?auth_key=1797967920-0-0-ff904970663d743c89de6a5d057670c6
+http://pullal-ac.njyg56.com/live/sd-6MweLB36Xs9gB31DoC.m3u8?auth_key=1797968040-0-0-246bf26fe855ac5cfdf8e008894eb69a
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/team/1fe75f826dab40e6e89cbe961c7e9116.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MweLB36Xs9gB31DoC.flv?auth_key=1797967620-0-0-f56203772471cdb07afd823ca521730a
+http://pullalra-ac.njyg56.com/live/sd-6MweLB36Xs9gB31DoC.flv?auth_key=1797967740-0-0-4822fd6c5f9d4a94ab11b9c9e1eb937d
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/1fe75f826dab40e6e89cbe961c7e9116.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5796787_1/playlist.m3u8?wsSecret=d330f9d9c5d70930e4881a023292b7a6&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/202_5796787_1/playlist.m3u8?wsSecret=0e5282c26fcfd7ccc18fc211563c8e2f&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/team/1fe75f826dab40e6e89cbe961c7e9116.png" group-title="live eleventh [vip tes]",Sepak Bola Portuguese Primeria Liga Sporting Braga VS Viseu [2026-12-23 01:45] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5796787_1.flv?wsSecret=c3e5d8e48068dc295cff88d959f37341&wsABSTime=6B2ACF04
-#EXTINF:-1 tvg-id="" tvg-name="English Football League Trophy Notts County VS Blackpool [2026-12-23 02:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/77ba314de2b78b96acbb57db11119189.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League Trophy Notts County VS Blackpool [2026-12-23 02:00] 1920x1078 [vip tes]
+https://pullws-ac.yiom1.com/sport/202_5796787_1.flv?wsSecret=caa773d656e52ae27d11e45fa8c02236&wsABSTime=6B2ACF7C
+#EXTINF:-1 tvg-id="" tvg-name="English Football League Trophy Luton Town VS Crystal Palace U21 [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/77ba314de2b78b96acbb57db11119189.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League Trophy Luton Town VS Crystal Palace U21 [2026-12-23 02:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
+http://pullal-ac.njyg56.com/live/sd-6MxjopqK12LTy52Ks4.m3u8?auth_key=1797968040-0-0-524e7d91e80752279917803149f7a763
+#EXTINF:-1 tvg-id="" tvg-name="English Football League Trophy Luton Town VS Crystal Palace U21 [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/77ba314de2b78b96acbb57db11119189.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League Trophy Luton Town VS Crystal Palace U21 [2026-12-23 02:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
+http://pullalra-ac.njyg56.com/live/sd-6MxjopqK12LTy52Ks4.flv?auth_key=1797967740-0-0-ed3cf27545614bdb27651783baae46d5
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Alba Berlin VS Slavia Prague ERA NBK [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Alba Berlin VS Slavia Prague ERA NBK [2026-12-23 02:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6137617_1/playlist.m3u8?wsSecret=b736563035fe11293fe574b1973f1f87&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="English Football League Trophy Notts County VS Blackpool [2026-12-23 02:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/77ba314de2b78b96acbb57db11119189.png" group-title="live eleventh [vip tes]",Sepak Bola English Football League Trophy Notts County VS Blackpool [2026-12-23 02:00] 1920x1078 [vip tes]
+https://pullws-tob.yiom1.com/sport/201_5803944_1/playlist.m3u8?wsSecret=c18a3486e1c9357e6ae6991ff9336e77&wsABSTime=6B2AD0A8
+#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Alba Berlin VS Slavia Prague ERA NBK [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Alba Berlin VS Slavia Prague ERA NBK [2026-12-23 02:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6137617_1.flv?wsSecret=b0fee14277ebe3449b978891307267fa&wsABSTime=6B2ACF04
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803945_2/playlist.m3u8?wsSecret=abedec491905d03b30ced2d26cdd4019&wsABSTime=6B2AD030
-#EXTINF:-1 tvg-id="" tvg-name="Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aa9d03051e5c1f8019bb7546a95549e7.png" group-title="live eleventh [vip tes]",Basket Basketball Champions League Bizkaia Bilbao Basket VS KK Igokea [2026-12-23 02:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803945_2.flv?wsSecret=bf8ce55c1fd5e5e58fa1887ea741ac5c&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5803944_1.flv?wsSecret=64288ded96d25020194095dfca235970&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrniyyjs8KqHBRLA.m3u8?auth_key=1797967920-0-0-2d7e8c0f93b57b167143fdd30a09904d
+http://pullal-ac.njyg56.com/live/sd-6wXrniyyjs8KqHBRLA.m3u8?auth_key=1797968040-0-0-faa26703326b01a155f80fcfcb107cb0
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrniyyjs8KqHBRLA.flv?auth_key=1797967620-0-0-0e0fac00cca08fb425e7883a40fcd99f
+http://pullalra-ac.njyg56.com/live/sd-6wXrniyyjs8KqHBRLA.flv?auth_key=1797967740-0-0-440c9d5b28e51d9e9ea9b4c59251d3e4
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803932_1/playlist.m3u8?wsSecret=99d4ce7923326886062bd25020a170d5&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_5803932_1/playlist.m3u8?wsSecret=1015b4cf47f33c7fc1962c6979806045&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803932_1.flv?wsSecret=ada8b2f71d1c72c73bb439455d04d2e5&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5803932_1.flv?wsSecret=c7b5db70ce9a352b6b2ed71bdd3a356d&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5803932_2/playlist.m3u8?wsSecret=a43b21cf46ab80cc3c66687b6f125446&wsABSTime=6B2AD030
+https://pullws-tob.yiom1.com/sport/201_5803932_2/playlist.m3u8?wsSecret=3e5294d664dc5d90a457dd3532c6868d&wsABSTime=6B2AD0A8
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="live eleventh [vip tes]",Basket EuroLeague Lyon-Villeurbanne VS Barcelona [2026-12-23 02:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5803932_2.flv?wsSecret=f1494df46889e4de3e736f90ac22f9d4&wsABSTime=6B2ACF04
+https://pullws-ac.yiom1.com/sport/201_5803932_2.flv?wsSecret=d2d1b1471228fabd1188c42d4a98492c&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/99a5187dc20d019f4fd223a6a6de80a6.png" group-title="live eleventh [vip tes]",Basket EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6wXrnixVRgFpUSEQuC.m3u8?auth_key=1797967920-0-0-a262433f4e542fcc531b996832f00763
+http://pullal-ac.njyg56.com/live/sd-6wXrnixVRgFpUSEQuC.m3u8?auth_key=1797968040-0-0-60a1fa23fa28b05ccaa14aa9f1041837
 #EXTINF:-1 tvg-id="" tvg-name="EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/99a5187dc20d019f4fd223a6a6de80a6.png" group-title="live eleventh [vip tes]",Basket EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6wXrnixVRgFpUSEQuC.flv?auth_key=1797967620-0-0-e18381b92481477d050a9d3f8ce42bf8
+http://pullalra-ac.njyg56.com/live/sd-6wXrnixVRgFpUSEQuC.flv?auth_key=1797967740-0-0-bdda910ee9a3426879648018ab5a1a47
+#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/99a5187dc20d019f4fd223a6a6de80a6.png" group-title="live eleventh [vip tes]",Basket EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5803947_1/playlist.m3u8?wsSecret=d8f13903e7ea65e2257f7daaf530bb08&wsABSTime=6B2AD0A8
+#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/99a5187dc20d019f4fd223a6a6de80a6.png" group-title="live eleventh [vip tes]",Basket EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5803947_1.flv?wsSecret=77675b831c5278d204221f59a3bc7663&wsABSTime=6B2ACF7C
+#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/99a5187dc20d019f4fd223a6a6de80a6.png" group-title="live eleventh [vip tes]",Basket EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_5803947_2/playlist.m3u8?wsSecret=84a34a04a959c769fc7d82d8ca9b3f72&wsABSTime=6B2AD0A8
+#EXTINF:-1 tvg-id="" tvg-name="EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/99a5187dc20d019f4fd223a6a6de80a6.png" group-title="live eleventh [vip tes]",Basket EuroLeague Bayern Munchen VS Olympiacos Piraeus B.C. [2026-12-23 02:00] 1920x1080 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_5803947_2.flv?wsSecret=ef3621e02efe8fe881acdef55bd2a6b7&wsABSTime=6B2ACF7C
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
