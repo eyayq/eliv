@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Final Putri: Popsivo Polwan vs Bivota Inges Lombok vs Final Putri: Popsivo Polwan",Volleyball - Final Putri: Popsivo Polwan vs Bivota Inges Lombok vs Final Putri: Popsivo Polwan [18:30 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310633-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png!w80",tvg-name="Konyaspor vs Umraniyespor",Football - Konyaspor vs Umraniyespor [18:30 22/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -35,10 +39,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308748-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2308749-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Final Putri: Popsivo Polwan vs Bivota Inges Lombok vs Final Putri: Popsivo Polwan",Volleyball - Final Putri: Popsivo Polwan vs Bivota Inges Lombok vs Final Putri: Popsivo Polwan [18:30 22/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310633-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png!w80",tvg-name="Beijing Shougang vs Jiangsu Kendiya",Basketball - Beijing Shougang vs Jiangsu Kendiya [18:35 22/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -175,6 +175,10 @@ https://exsample.d-n-s.name/proxy.php?id=cola-clb-esperance-tunis-vs-zarzis-luc-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-esperance-tunis-vs-zarzis-luc-2000-ngay-22-12-2026-34kgmiorxo5aeko&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/7ef121630bf8f655030b218087beec19.png!w80",tvg-name="3F Galaxy vs Ba Dinh vs 3F Galaxy",Basketball - 3F Galaxy vs Ba Dinh vs 3F Galaxy [20:00 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310620-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png!w80",tvg-name="Dhofar vs Bahla",Football - Dhofar vs Bahla [20:10 22/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
