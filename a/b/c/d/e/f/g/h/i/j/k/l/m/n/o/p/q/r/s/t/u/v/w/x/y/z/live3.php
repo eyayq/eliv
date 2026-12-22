@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated Tue Dec 22 12:26:46 2026
+# Generated Tue Dec 22 12:28:39 2026
 
-#EXTINF:-1 group-title="📁😈SERVER INFO https://trakteer.id/mybhianesse0😈📁" tvg-logo="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",📁😈Donate Support Admin https://trakteer.id/mybhianesse0 • Tuesday 22-12-2026 19:26:28 WIB😈📁
+#EXTINF:-1 group-title="📁😈SERVER INFO https://trakteer.id/mybhianesse0😈📁" tvg-logo="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png",📁😈Donate Support Admin https://trakteer.id/mybhianesse0 • Tuesday 22-12-2026 19:28:21 WIB😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 http://phate.io/listen
@@ -40,11 +40,11 @@ https://tv.heyangstream.com/live/5010876.m3u8?expire=1797955689&sign=6ed791d04d3
 #EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persebaya Surabaya😈 [🆚] 😈Persatuan sepak bola Indonesia Kediri [LIVE]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
-https://tv.heyangstream.com/live/5011289.m3u8?expire=1797956246&sign=f38049051b39f86fd6e67c98ebc40bae
+https://tv.heyangstream.com/live/5007611.m3u8?expire=1797956178&sign=2c390666d578c864e4a25212a64f4eb2
 #EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persebaya Surabaya😈 [🆚] 😈Persatuan sepak bola Indonesia Kediri [LIVE]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
-https://tv.heyangstream.com/live/5007611.m3u8?expire=1797956178&sign=2c390666d578c864e4a25212a64f4eb2
+https://tv.heyangstream.com/live/5011289.m3u8?expire=1797956246&sign=f38049051b39f86fd6e67c98ebc40bae
 #EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persebaya Surabaya😈 [🆚] 😈Persatuan sepak bola Indonesia Kediri [LIVE]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
@@ -60,7 +60,7 @@ https://tv.heyangstream.com/live/5010874.m3u8?expire=1797953974&sign=f15010f3c9f
 #EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persatuan Sepakbola Indonesia Jepara😈 [🆚] 😈Persatuan Sepakbola Indonesia Jakarta [LIVE]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
-https://tv.heyangstream.com/live/5011290.m3u8?expire=1797953197&sign=95d24b790799eb6aa36c5e6cede39069
+https://tv.heyangstream.com/live/5009850.m3u8?expire=1797955864&sign=3ab134f4af993433a2655eb4c84d7e71
 #EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persatuan Sepakbola Indonesia Jepara😈 [🆚] 😈Persatuan Sepakbola Indonesia Jakarta [LIVE]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
@@ -68,60 +68,60 @@ https://tv.heyangstream.com/live/5011282.m3u8?expire=1797956403&sign=518439d3551
 #EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persatuan Sepakbola Indonesia Jepara😈 [🆚] 😈Persatuan Sepakbola Indonesia Jakarta [LIVE]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
-https://tv.heyangstream.com/live/5009850.m3u8?expire=1797955864&sign=3ab134f4af993433a2655eb4c84d7e71
-#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈Kasimpasa😈 [🆚] 😈Yeni Malatyaspor [63m]😈📁
+https://tv.heyangstream.com/live/5011290.m3u8?expire=1797956798&sign=4033eb188b5aa551f112cfb89fe3fafa
+#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈Kasimpasa😈 [🆚] 😈Yeni Malatyaspor [61m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4676855
-#EXTINF:-1 group-title="📁😈 Azerbaijan Premier League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/fef1f81febbe012e11f987726f8fef15.png",📁😈Sumgayit FK😈 [🆚] 😈FK Kapaz Ganca [153m]😈📁
+#EXTINF:-1 group-title="📁😈 Azerbaijan Premier League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/fef1f81febbe012e11f987726f8fef15.png",📁😈Sumgayit FK😈 [🆚] 😈FK Kapaz Ganca [151m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4595673
-#EXTINF:-1 group-title="📁😈 Portuguese U23 League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png",📁😈Santa Clara U23😈 [🆚] 😈Rio Ave U23 [153m]😈📁
+#EXTINF:-1 group-title="📁😈 Portuguese U23 League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png",📁😈Santa Clara U23😈 [🆚] 😈Rio Ave U23 [151m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4609566
-#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈Adana 01 FK😈 [🆚] 😈Amedspor [153m]😈📁
+#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈Adana 01 FK😈 [🆚] 😈Amedspor [151m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4676857
-#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈İstanbul Başakşehir FK😈 [🆚] 😈Bursaspor [183m]😈📁
+#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈İstanbul Başakşehir FK😈 [🆚] 😈Bursaspor [181m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4676860
-#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈Fenerbahce😈 [🆚] 😈Erzincanspor [303m]😈📁
+#EXTINF:-1 group-title="📁😈 Turkish Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/df788219029240c7d067b3e9c69cc56e.png",📁😈Fenerbahce😈 [🆚] 😈Erzincanspor [301m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4676859
-#EXTINF:-1 group-title="📁😈 Liga Portugal 2 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png",📁😈Porto B😈 [🆚] 😈Sporting CP B [333m]😈📁
+#EXTINF:-1 group-title="📁😈 Liga Portugal 2 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png",📁😈Porto B😈 [🆚] 😈Sporting CP B [331m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4577972
-#EXTINF:-1 group-title="📁😈 Egyptian Premier League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/c840aa9f8b4c65b1441bb36459a40642.png",📁😈Ghazl El Mahallah😈 [🆚] 😈El Mokawloon El Arab [333m]😈📁
+#EXTINF:-1 group-title="📁😈 Egyptian Premier League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/c840aa9f8b4c65b1441bb36459a40642.png",📁😈Ghazl El Mahallah😈 [🆚] 😈El Mokawloon El Arab [331m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4614768
-#EXTINF:-1 group-title="📁😈 Egyptian Premier League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/c840aa9f8b4c65b1441bb36459a40642.png",📁😈Bank El Ahly😈 [🆚] 😈Olympic El Qanal [333m]😈📁
+#EXTINF:-1 group-title="📁😈 Egyptian Premier League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/c840aa9f8b4c65b1441bb36459a40642.png",📁😈Bank El Ahly😈 [🆚] 😈Olympic El Qanal [331m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4614769
-#EXTINF:-1 group-title="📁😈 EA SPORTS FC Supercup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png",📁😈Inter Milan😈 [🆚] 😈Lazio [453m]😈📁
+#EXTINF:-1 group-title="📁😈 EA SPORTS FC Supercup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png",📁😈Inter Milan😈 [🆚] 😈Lazio [451m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4654851
-#EXTINF:-1 group-title="📁😈 Portuguese Primeria Liga 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/944fcefc160f78322ddcc68ec995040e.png",📁😈Sporting CP😈 [🆚] 😈Estoril [498m]😈📁
+#EXTINF:-1 group-title="📁😈 Portuguese Primeria Liga 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/944fcefc160f78322ddcc68ec995040e.png",📁😈Sporting CP😈 [🆚] 😈Estoril [496m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4578284
-#EXTINF:-1 group-title="📁😈 Mexico Liga MX Femenil 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/a6350b03022c4e5344c808657c3282bb.png",📁😈Club America Women😈 [🆚] 😈Monterrey Women [813m]😈📁
+#EXTINF:-1 group-title="📁😈 Mexico Liga MX Femenil 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/a6350b03022c4e5344c808657c3282bb.png",📁😈Club America Women😈 [🆚] 😈Monterrey Women [811m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4680174
-#EXTINF:-1 group-title="📁😈 Japanese Emperor's Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/1e9a51d3d03ef9f42d71fea656aeff8a.png",📁😈Machida Zelvia😈 [🆚] 😈Kashiwa Reysol [1263m]😈📁
+#EXTINF:-1 group-title="📁😈 Japanese Emperor's Cup 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/1e9a51d3d03ef9f42d71fea656aeff8a.png",📁😈Machida Zelvia😈 [🆚] 😈Kashiwa Reysol [1261m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4677261
-#EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persib Bandung😈 [🆚] 😈Bhayangkara Presisi Indonesia FC [1413m]😈📁
+#EXTINF:-1 group-title="📁😈 Indonesian Super League 📁😈" tvg-logo="https://cdn.sportnanoapi.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",📁😈Persib Bandung😈 [🆚] 😈Bhayangkara Presisi Indonesia FC [1411m]😈📁
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 #EXTVLCOPT:http-referrer="https://idlive.falou.net/l"
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php&id=4614479
