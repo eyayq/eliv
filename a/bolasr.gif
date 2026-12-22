@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Bangkok United vs Chiangrai United" tvg-logo="https://static.flashscore.com/res/image/data/Y1NdwVVg-YTZHs7OG.png" group-title="live bola SR [tes vip]",Sepak Bola - Thailand League 1 LIVE - Bangkok United vs Chiangrai United [Thailand League 1] (22-12 19:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4591830.m3u8?txSecret=e277284a7c42657769701bd07d96b15d&txTime=6B2BBBF8
 #EXTINF:-1 tvg-id="" tvg-name="Phu Dong Ninh Binh vs Viettel" tvg-logo="https://static.flashscore.com/res/image/data/8h5gFrXH-nD3eT8Ou.png" group-title="live bola SR [tes vip]",Sepak Bola - Vietnam League 1 LIVE - Phu Dong Ninh Binh vs Viettel [Vietnam League 1] (22-12 18:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -11,3 +7,7 @@ https://pul-tenm.gkykp.com/live/sd-1-4636647.m3u8?txSecret=936c392a3128016645a8c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://pul-tenm.gkykp.com/live/sd-1-4591829.m3u8?txSecret=9b266ffb81f4a50865f90f5f2c669fdb&txTime=6B2BAA28
+#EXTINF:-1 tvg-id="" tvg-name="Bangkok United vs Chiangrai United" tvg-logo="https://static.flashscore.com/res/image/data/Y1NdwVVg-YTZHs7OG.png" group-title="live bola SR [tes vip]",Sepak Bola - Thailand League 1 LIVE - Bangkok United vs Chiangrai United [Thailand League 1] (22-12 19:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pul-tenm.gkykp.com/live/sd-1-4591830.m3u8?txSecret=e277284a7c42657769701bd07d96b15d&txTime=6B2BBBF8
