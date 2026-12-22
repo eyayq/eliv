@@ -55,6 +55,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-psim-yogyakarta-vs-garudayaksa-fc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-psim-yogyakarta-vs-garudayaksa-fc-luc-1530-ngay-22-12-2026-g6763i5xje8uo7r&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png!w80",tvg-name="PSIM Yogyakarta vs Garudayaksa FC",Football - PSIM Yogyakarta vs Garudayaksa FC [15:30 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-psim-yogyakarta-vs-garudayaksa-fc-luc-1530-ngay-22-12-2026-g6763i5xje8uo7r&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/585847.png",tvg-name="Java United F.C. vs PSS Sleman vs Java United F.C.",Football - Java United F.C. vs PSS Sleman vs Java United F.C. [15:30 22/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -67,3 +71,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4474822-1&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4516502-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/95ef5a50677bb521f6fdff4168928c44.png!w80",tvg-name="Abahani Limited Dhaka vs Rahmatgonj MFS vs Abahani Limited",Football - Abahani Limited Dhaka vs Rahmatgonj MFS vs Abahani Limited [15:30 22/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4519090-1&ch=0
