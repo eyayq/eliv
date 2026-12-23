@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="OFI Crete vs Asteras Tripolis" tvg-logo="https://www.flashscore.com/res/image/data/ImEBhsEa-xxZ7Px9j.png" group-title="live bola SR [tes vip]",Sepak Bola - Greece Cup LIVE - OFI Crete vs Asteras Tripolis [Greece Cup] (23-12 22:00 WIB)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
-https://pull.rmacdr.cn/sport/202_6152606_1.m3u8?txSecret=a8a995bf6ac8f1f71f0837f44fe2edc6&txTime=6B2C8BED
 #EXTINF:-1 tvg-id="" tvg-name="AE Kifisia FC vs Kalamata" tvg-logo="https://static.flashscore.com/res/image/data/6e1bsUil-CCj2lJ5q.png" group-title="live bola SR [tes vip]",Sepak Bola - Greece Cup LIVE - AE Kifisia FC vs Kalamata [Greece Cup] (23-12 22:00 WIB)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
@@ -15,3 +11,7 @@ https://v4-a0504dae9c72cdb02b00ddedf6df4973.livehwc4.com/pull.chaojiumq.com/live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
 https://play.sxxmxy.com/live/S0001_70981490.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="OFI Crete vs Asteras Tripolis" tvg-logo="https://www.flashscore.com/res/image/data/ImEBhsEa-xxZ7Px9j.png" group-title="live bola SR [tes vip]",Sepak Bola - Greece Cup LIVE - OFI Crete vs Asteras Tripolis [Greece Cup] (23-12 22:00 WIB)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://bolasiar.tesombak88.xyz/
+https://pull.rmacdr.cn/sport/202_6152606_1.m3u8?txSecret=a8a995bf6ac8f1f71f0837f44fe2edc6&txTime=6B2C8BED
