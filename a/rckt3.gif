@@ -11,10 +11,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310672-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309412-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Yangon United FC (W) vs Myawady FC (w) vs Yangon United FC (W)",Football - Yangon United FC (W) vs Myawady FC (w) vs Yangon United FC (W) [16:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4542406-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/1378fd08dd9c93b8b32faec38114cc24.png!w80",tvg-name="Melbourne Tigers vs Cairns Taipans",Basketball - Melbourne Tigers vs Cairns Taipans [16:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -31,6 +27,10 @@ https://exsample.d-n-s.name/proxy.php?id=cola-melbourne-tigers-vs-cairns-taipans
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Yangon United FC (W) vs Myawady FC (w) vs Yangon United FC (W)",Football - Yangon United FC (W) vs Myawady FC (w) vs Yangon United FC (W) [16:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4542406-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png!w80",tvg-name="Machida vs Kashiwa Reysol",Football - Machida vs Kashiwa Reysol [16:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -67,30 +67,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-sanfrecce-hiroshima-vs-gamba-osak
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4542847-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e804869af057dbf7dc9a58a24936a920.png!w80",tvg-name="Woori vs Suwon KEPCO Vixtorm vs Woori",Volleyball - Woori vs Suwon KEPCO Vixtorm vs Woori [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309558-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e804869af057dbf7dc9a58a24936a920.png!w80",tvg-name="Woori vs Suwon KEPCO Vixtorm vs Woori",Volleyball - Woori vs Suwon KEPCO Vixtorm vs Woori [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309558-13&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/51abc08b9395b1fb3c17ca3821770b6e.png!w80",tvg-name="Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women",Volleyball - Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309559-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/51abc08b9395b1fb3c17ca3821770b6e.png!w80",tvg-name="Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women",Volleyball - Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309559-13&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/51abc08b9395b1fb3c17ca3821770b6e.png!w80",tvg-name="Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women",Volleyball - Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309559-13&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Thai Nguyen vs IPM Bac Ninh vs Thai Nguyen",Volleyball - Thai Nguyen vs IPM Bac Ninh vs Thai Nguyen [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310673-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/fa4105f0408ef893d941e70ae003ab4c.png!w80",tvg-name="Shimizu S-Pulse vs Kashima Antlers",Football - Shimizu S-Pulse vs Kashima Antlers [17:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -139,6 +115,18 @@ https://exsample.d-n-s.name/proxy.php?id=cola-bandirmaspor-vs-genclerbirligi-luc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-bandirmaspor-vs-genclerbirligi-luc-1700-ngay-23-12-2026-jr7owiylnr0cgq0&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",tvg-name="Goyang Carrot Jumpers vs Incheon",Basketball - Goyang Carrot Jumpers vs Incheon [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-goyang-carrot-jumpers-vs-incheon-luc-1700-ngay-23-12-2026-8lk2ys6zrm2cz73&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",tvg-name="Goyang Carrot Jumpers vs Incheon",Basketball - Goyang Carrot Jumpers vs Incheon [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-goyang-carrot-jumpers-vs-incheon-luc-1700-ngay-23-12-2026-8lk2ys6zrm2cz73&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",tvg-name="Goyang Carrot Jumpers vs Incheon",Basketball - Goyang Carrot Jumpers vs Incheon [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=cola-goyang-carrot-jumpers-vs-incheon-luc-1700-ngay-23-12-2026-8lk2ys6zrm2cz73&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f6cdc0f1e80f650662078b0c273a6a7e.png!w80",tvg-name="Mingachevir vs CLB MOIK",Football - Mingachevir vs CLB MOIK [17:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -159,18 +147,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-mingachevir-vs-clb-moik-luc-1700-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4542860-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",tvg-name="Goyang Carrot Jumpers vs Incheon",Basketball - Goyang Carrot Jumpers vs Incheon [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-goyang-carrot-jumpers-vs-incheon-luc-1700-ngay-23-12-2026-8lk2ys6zrm2cz73&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",tvg-name="Goyang Carrot Jumpers vs Incheon",Basketball - Goyang Carrot Jumpers vs Incheon [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-goyang-carrot-jumpers-vs-incheon-luc-1700-ngay-23-12-2026-8lk2ys6zrm2cz73&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",tvg-name="Goyang Carrot Jumpers vs Incheon",Basketball - Goyang Carrot Jumpers vs Incheon [17:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.php?id=cola-goyang-carrot-jumpers-vs-incheon-luc-1700-ngay-23-12-2026-8lk2ys6zrm2cz73&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/399d125dacb60ef9298fd790a29c1a32.png!w80",tvg-name="Goyang Carrot Jumpers vs Daegu KOGAS Pegasus vs Goyang Carrot Jumpers",Basketball - Goyang Carrot Jumpers vs Daegu KOGAS Pegasus vs Goyang Carrot Jumpers [17:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -179,6 +155,30 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309356-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309357-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e804869af057dbf7dc9a58a24936a920.png!w80",tvg-name="Woori vs Suwon KEPCO Vixtorm vs Woori",Volleyball - Woori vs Suwon KEPCO Vixtorm vs Woori [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309558-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/e804869af057dbf7dc9a58a24936a920.png!w80",tvg-name="Woori vs Suwon KEPCO Vixtorm vs Woori",Volleyball - Woori vs Suwon KEPCO Vixtorm vs Woori [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309558-13&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/51abc08b9395b1fb3c17ca3821770b6e.png!w80",tvg-name="Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women",Volleyball - Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309559-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/51abc08b9395b1fb3c17ca3821770b6e.png!w80",tvg-name="Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women",Volleyball - Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309559-13&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/51abc08b9395b1fb3c17ca3821770b6e.png!w80",tvg-name="Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women",Volleyball - Hyundai E&C Hillstate Women vs IBK Women vs Hyundai E&C Hillstate Women [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309559-13&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Thai Nguyen vs IPM Bac Ninh vs Thai Nguyen",Volleyball - Thai Nguyen vs IPM Bac Ninh vs Thai Nguyen [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310673-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d8df78ff3d3b135144b73fa48dc888fe.png!w80",tvg-name="Nagasaki verka vs Fubon Braves vs Nagasaki verka",Basketball - Nagasaki verka vs Fubon Braves vs Nagasaki verka [17:10 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
