@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="28" tvg-name="Al Ahli Jeddah vs Al-Nassr Riyadh" tvg-logo="https://static.flashscore.com/res/image/data/rkvFdlDa-tjD2oGGi.png" group-title="live nobabeer [vip tes]",LIVE Al Ahli Jeddah vs Al-Nassr Riyadh [Server 1] | Super Cup
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://pul-tenm.gkykp.com/live/sd-1-4682627.m3u8?txSecret=510c47d17a5c039af39ed975899aa59d&txTime=6B2D4180
-#EXTINF:-1 tvg-id="28" tvg-name="Al Ahli Jeddah vs Al-Nassr Riyadh" tvg-logo="https://static.flashscore.com/res/image/data/rkvFdlDa-tjD2oGGi.png" group-title="live nobabeer [vip tes]",LIVE Al Ahli Jeddah vs Al-Nassr Riyadh [Server 2] | Super Cup
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://tg221gr3uomttgr31hctugazdnptpqb4sa5dzqcssn4jqxfws65jtf3ts65e.100ycdn.com/pullws-ai.yiom1.com/sport/202_6186485_2/playlist.m3u8?wsSecret=2d3e795478dd203cbeb0a97a6b705c64&wsABSTime=6B3133D5&wsSession=f762a7cc9e7486019c2e9a1a-179804192506092&wsIPSercert=eafad38adbbd4bfa59a9093755766e46&wsBindIP=2&wsserid=1168278975936935902
-#EXTINF:-1 tvg-id="28" tvg-name="Renaissance de Berkane vs Widad Temara" tvg-logo="https://static.flashscore.com/res/image/data/pQ0BuXzB-xExOnmQQ.png" group-title="live nobabeer [vip tes]",LIVE Renaissance de Berkane vs Widad Temara | Morocco Botola Pro
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
-https://pull.rmacdr.cn/sport/202_5972509_1.m3u8?txSecret=c723ff29e77b14dcde1b2bcd52986093&txTime=6B2C98CA
 #EXTINF:-1 tvg-id="28" tvg-name="PAOK Thessaloniki vs AEL Larissa" tvg-logo="https://t.resfu.com/img_data/escudos/medium/1919.jpg?size=120x&ext=jpeg" group-title="live nobabeer [vip tes]",LIVE PAOK Thessaloniki vs AEL Larissa | Greece Cup
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
@@ -23,3 +11,11 @@ https://tg221gr3uomttgr31hctugazdnptpqb4sa5dzqcssn4jqxfws65jtf3ts65e.100ycdn.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
 https://tg221gr3uomttgr31hctugazdnptpqb4sa5dzqcssn4jqxfws65jtf3ts65e.100ycdn.com/pullws-ai.yiom1.com/sport/202_5972505_1/playlist.m3u8?wsSecret=c09bce7cbdf2222c75d9ae8eacd98e68&wsABSTime=6B3151D5&wsSession=92f23ec366bcd79a4085026d-179804903778989&wsIPSercert=67226f829cec7a0d4bed2e5ca465f0e3&wsBindIP=2&wsserid=1168235040095812334
+#EXTINF:-1 tvg-id="28" tvg-name="Zamalek vs Talaea El Gaish" tvg-logo="https://www.flashscore.co.id/res/image/data/IsehwwiT-EJoO9TRD.png" group-title="live nobabeer [vip tes]",LIVE Zamalek vs Talaea El Gaish | Egypt Premier League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://kehu01.tyzb.dpdns.org/%E6%96%97%E7%90%83%E7%9B%B4%E6%92%AD/channel6.php?format=.m3u8&match_id=14125238&sport_id=1
+#EXTINF:-1 tvg-id="28" tvg-name="Smouha vs Pyramids" tvg-logo="https://www.flashscore.com/res/image/data/ChzRwiAr-Y1Z3w2bI.png" group-title="live nobabeer [vip tes]",LIVE Smouha vs Pyramids | Egypt Premier League
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://nobartv.tesombak88.xyz/
+https://play.sxxmxy.com/live/S0001_73094247.m3u8
