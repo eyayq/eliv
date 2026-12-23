@@ -31,7 +31,7 @@ jobs:
 
       - name: ✓
         run: |
-          pip install requests beautifulsoup4
+          pip install requests curl-cffi beautifulsoup4
 
       - name: ✓
         run: |
