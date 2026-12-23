@@ -3,14 +3,14 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310671-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Hai Phong Port vs Youth BC Information - BĐ19 vs Hai Phong Port",Volleyball - Hai Phong Port vs Youth BC Information - BĐ19 vs Hai Phong Port [15:00 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310672-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/57d3bf2964a6c5c9e41286a0ec0d2a13.png!w80",tvg-name="Townsville Fire Women vs Tasmania Jewels W vs Townsville Fire Women",Basketball - Townsville Fire Women vs Tasmania Jewels W vs Townsville Fire Women [15:00 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2309354-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Hai Phong Port vs Youth BC Information - BĐ19 vs Hai Phong Port",Volleyball - Hai Phong Port vs Youth BC Information - BĐ19 vs Hai Phong Port [15:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310672-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/509674.png",tvg-name="Adelaide Strikers vs Sydney Thunder vs Adelaide Strikers",Adelaide Strikers vs Sydney Thunder vs Adelaide Strikers [15:15 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -63,6 +63,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-machida-vs-kashiwa-reysol-luc-163
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png!w80",tvg-name="Machida vs Kashiwa Reysol",Football - Machida vs Kashiwa Reysol [16:30 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png!w80",tvg-name="Sanfrecce Hiroshima vs Gamba Osaka",Football - Sanfrecce Hiroshima vs Gamba Osaka [16:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -75,3 +79,23 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-sanfrecce-hiroshima-vs-gamba-osak
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png!w80",tvg-name="Sanfrecce Hiroshima vs Gamba Osaka",Football - Sanfrecce Hiroshima vs Gamba Osaka [16:30 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="CAND vs Ho Chi Minh City Police vs CAND",Football - CAND vs Ho Chi Minh City Police vs CAND [16:30 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4542847-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f6cdc0f1e80f650662078b0c273a6a7e.png!w80",tvg-name="Mingachevir vs CLB MOIK",Football - Mingachevir vs CLB MOIK [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-mingachevir-vs-clb-moik-luc-1700-ngay-23-12-2026-jek33i8lzo2a9ko&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f6cdc0f1e80f650662078b0c273a6a7e.png!w80",tvg-name="Mingachevir vs CLB MOIK",Football - Mingachevir vs CLB MOIK [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-mingachevir-vs-clb-moik-luc-1700-ngay-23-12-2026-jek33i8lzo2a9ko&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f6cdc0f1e80f650662078b0c273a6a7e.png!w80",tvg-name="Mingachevir vs CLB MOIK",Football - Mingachevir vs CLB MOIK [17:00 23/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=cola-mingachevir-vs-clb-moik-luc-1700-ngay-23-12-2026-jek33i8lzo2a9ko&ch=2
