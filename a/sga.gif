@@ -55,7 +55,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tpdofmrr84/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -63,15 +63,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -79,15 +71,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -95,15 +79,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -111,15 +87,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [HD] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -127,15 +95,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] [HD] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Italiano] [HD] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Italiano] [HD] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Italiano] [HD] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Italiano] [HD] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -143,15 +103,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Italiano] [HD] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Italiano] [HD] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -159,15 +111,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -175,15 +119,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -191,15 +127,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -207,15 +135,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Deutsch] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Italiano] | Video 1 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Italiano] | Video 1 | 24-12-2026 02:00 WIB
+#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Italiano] | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Italiano] | 24-12-2026 02:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
@@ -223,11 +143,3 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11dabd359bf306d7067ffd0afc189c00:d43d16916fc854c6a25210754811b868
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qwlxo3kl2q/out/v1/963077cb9fef434da5bee52d977f9e29/cenc.mpd
-#EXTINF:-1 tvg-id="darts" tvg-name="Dash | LIVE | World Darts Championship: D13 Eve [Italiano] | Video 2 | 24-12-2026 02:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/darts.webp" group-title="Darts [vip tes]",Dash | LIVE | World Darts Championship: D13 Eve [Italiano] | Video 2 | 24-12-2026 02:00 WIB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://otte.live.fly.ww.aiv-cdn.net
-#EXTVLCOPT:http-referrer=https://otte.live.fly.ww.aiv-cdn.net/
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=68bade4b4a0d7976a1aac24b182b9552:080a06b66016b1a253686154882c543f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dyfytgsgy/out/v1/4c0267f51ae54db29fba062bbfe17cfc/cenc.mpd
