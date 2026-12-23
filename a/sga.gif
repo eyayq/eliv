@@ -31,6 +31,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/zbc6muqib6/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/zbc6muqib6/out/v1/f5774813052f4d5499e7611d0db33b2f/cenc.mpd
+#EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | Toledo vs Georgia Southern | 23-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | Toledo vs Georgia Southern | 23-12-2026 05:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/zbc6muqib6/out/v1/f5774813052f4d5499e7611d0db33b2f/cenc.mpd
 #EXTINF:-1 tvg-id="ncaaf" tvg-name="Dash | LIVE | Toledo vs Georgia Southern [Español] | 23-12-2026 05:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/ncaaf.webp" group-title="NCAAF [vip tes]",Dash | LIVE | Toledo vs Georgia Southern [Español] | 23-12-2026 05:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -135,6 +143,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5c61e4650c43446bb921f6d779fb750b:ea7e129b738fc3a8466489126f207c1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/n6uenrai3i/out/v1/10f8e95b91114ebc8881fe8fe274d8fb/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New York Rangers vs New Jersey Devils [HD] | 23-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New York Rangers vs New Jersey Devils [HD] | 23-12-2026 07:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3ed3ac728ff6fa7d02d1ce7c32ea0da1:ce12084ff4a463a1b288a58f3e336c8e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jyknevqamv/out/v1/8f4f52bff7194473a4cf42209d3259f4/cenc.mpd
 #EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | New York Rangers vs New Jersey Devils [HD] | 23-12-2026 07:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | New York Rangers vs New Jersey Devils [HD] | 23-12-2026 07:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
