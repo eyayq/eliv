@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [23.21 WIB 23/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [23.23 WIB 23/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1604107" tvg-logo="https://media.chuoichientv.net/media/20251115_112818_2f043d95.png" group-title="[LIVE 21:35 WIB 23/12/26] Hajer vs Damac",[LIVE 21:35 WIB 23/12/26] Hajer vs Damac (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -41,42 +41,42 @@ https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654402" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 8m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor",[UPCOMING 1j 8m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor (HD1)
+#EXTINF:-1 tvg-id="1654402" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 6m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor",[UPCOMING 1j 6m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1654402" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 8m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor",[UPCOMING 1j 8m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor (HD2)
+#EXTINF:-1 tvg-id="1654402" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 6m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor",[UPCOMING 1j 6m 00:30 WIB 24/12/26] Galatasaray vs Muş Menderesspor (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593376" tvg-logo="https://media.chuoichientv.net/media/20251115_115441_21e5da7d.png" group-title="[UPCOMING 1j 38m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC",[UPCOMING 1j 38m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC (HD1)
+#EXTINF:-1 tvg-id="1593376" tvg-logo="https://media.chuoichientv.net/media/20251115_115441_21e5da7d.png" group-title="[UPCOMING 1j 36m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC",[UPCOMING 1j 36m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1593376" tvg-logo="https://media.chuoichientv.net/media/20251115_115441_21e5da7d.png" group-title="[UPCOMING 1j 38m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC",[UPCOMING 1j 38m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC (HD2)
+#EXTINF:-1 tvg-id="1593376" tvg-logo="https://media.chuoichientv.net/media/20251115_115441_21e5da7d.png" group-title="[UPCOMING 1j 36m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC",[UPCOMING 1j 36m 01:00 WIB 24/12/26] Olympiakos Piraeus vs AEK Athens FC (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1576572" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 3j 53m 03:15 WIB 24/12/26] Tondela vs Benfica B",[UPCOMING 3j 53m 03:15 WIB 24/12/26] Tondela vs Benfica B (HD1)
+#EXTINF:-1 tvg-id="1576572" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 3j 51m 03:15 WIB 24/12/26] Tondela vs Benfica B",[UPCOMING 3j 51m 03:15 WIB 24/12/26] Tondela vs Benfica B (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
-#EXTINF:-1 tvg-id="1576572" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 3j 53m 03:15 WIB 24/12/26] Tondela vs Benfica B",[UPCOMING 3j 53m 03:15 WIB 24/12/26] Tondela vs Benfica B (HD2)
+#EXTINF:-1 tvg-id="1576572" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 3j 51m 03:15 WIB 24/12/26] Tondela vs Benfica B",[UPCOMING 3j 51m 03:15 WIB 24/12/26] Tondela vs Benfica B (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654404" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 21j 38m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor",[UPCOMING 21j 38m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor (HD1)
+#EXTINF:-1 tvg-id="1654404" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 21j 36m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor",[UPCOMING 21j 36m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8
-#EXTINF:-1 tvg-id="1654404" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 21j 38m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor",[UPCOMING 21j 38m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor (HD2)
+#EXTINF:-1 tvg-id="1654404" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 21j 36m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor",[UPCOMING 21j 36m 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
