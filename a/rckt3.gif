@@ -3,18 +3,10 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311099-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1404987.png",tvg-name="US Forces Armees vs Rahimo FC vs US Forces Armees",Football - US Forces Armees vs Rahimo FC vs US Forces Armees [22:30 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4527546-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/638bcd1bd439397f381b33178287d372.png!w80",tvg-name="ASF Bobo Dioulasso vs Maya vs ASF Bobo Dioulasso",Football - ASF Bobo Dioulasso vs Maya vs ASF Bobo Dioulasso [22:30 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4527563-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/f8c7062644b431fb16729d2d2ca5d975.png!w80",tvg-name="Majestic FC vs ASFA-Yennega vs Majestic FC",Football - Majestic FC vs ASFA-Yennega vs Majestic FC [22:30 23/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4527589-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png!w80",tvg-name="Ajman vs Al Wasl",Football - Ajman vs Al Wasl [22:35 23/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -215,3 +207,15 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-cau-lac-bo-bong-da-vllaznia-shkod
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-cau-lac-bo-bong-da-vllaznia-shkoder-vs-vora-luc-0030-ngay-24-12-2026-oj7x9ixplnwt47g&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/c25f0689a67120aa381d434bbc896050.png!w80",tvg-name="Galatasaray vs Musspor",Football - Galatasaray vs Musspor [00:30 24/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-galatasaray-vs-musspor-luc-0030-ngay-24-12-2026-zrkn6i1l2vgfwql&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/c25f0689a67120aa381d434bbc896050.png!w80",tvg-name="Galatasaray vs Musspor",Football - Galatasaray vs Musspor [00:30 24/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-galatasaray-vs-musspor-luc-0030-ngay-24-12-2026-zrkn6i1l2vgfwql&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/c25f0689a67120aa381d434bbc896050.png!w80",tvg-name="Galatasaray vs Musspor",Football - Galatasaray vs Musspor [00:30 24/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=cola-galatasaray-vs-musspor-luc-0030-ngay-24-12-2026-zrkn6i1l2vgfwql&ch=2
