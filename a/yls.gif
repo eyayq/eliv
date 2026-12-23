@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Meiji IM University Women vs Shūnan University Women [23 Dec 2026 12:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6191094_1.m3u8?auth_key=1798094994-0-0-74622cbbf2234c5f0c8f00ac7cb1a911
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Meiji IM University Women vs Shūnan University Women [svr2] [23 Dec 2026 12:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6191094_1.flv?auth_key=1798094994-0-0-5e982b1b6fcfae84a719afab242c15d2
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Sapporo University Women vs Chukyo University (w) [23 Dec 2026 12:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6192893_1.m3u8?auth_key=1798095094-0-0-c5e96cb4d13451b3dcb2a9c6faaddef7
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Sapporo University Women vs Chukyo University (w) [svr2] [23 Dec 2026 12:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6192893_1.flv?auth_key=1798095094-0-0-d31c45ee23701e7a2d5b1a2b5292da6e
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Shikoku University (w) vs Niigata University H W Women [23 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
