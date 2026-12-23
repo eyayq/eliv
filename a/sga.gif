@@ -79,7 +79,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -87,6 +87,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 #EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [HD] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [HD] | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
@@ -95,7 +103,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -103,7 +111,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] [HD] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] [HD] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] [HD] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] [HD] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] [HD] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -111,7 +127,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] [HD] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] [HD] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] [HD] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] [HD] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] [HD] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] [HD] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -119,7 +143,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] [HD] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] [HD] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] [HD] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] [HD] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] [HD] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] [HD] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -127,7 +159,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] [HD] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] [HD] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -135,7 +175,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -143,7 +191,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Español] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -151,7 +207,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Deutsch] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +223,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
-#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] | 23-12-2026 23:00 WIB
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Français] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] | Video 1 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] | Video 1 | 23-12-2026 23:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,3 +239,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1ac78fda8ef46ce353a7293b11a6bf12:8fe8d735781598c682f84be832a739dc
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f2itetz3qp/out/v1/708aa75f0b2a41759cbbcd2627516c40/cenc.mpd
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] | Video 2 | 23-12-2026 23:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="Football [vip tes]",Dash | LIVE | SAUDI ARABIA Super Cup Final: Al-Ahli vs Al Nassr [Português] | Video 2 | 23-12-2026 23:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
