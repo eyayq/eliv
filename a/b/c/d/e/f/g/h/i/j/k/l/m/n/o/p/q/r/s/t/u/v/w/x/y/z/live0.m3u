@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 13:30:22 WIB 23-12-2026
-# 🔄 Total Channels: 894
+# ⏰ Latest Updated: 13:32:02 WIB 23-12-2026
+# 🔄 Total Channels: 896
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:30:22 WIB 23-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:32:02 WIB 23-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg" group-title="LIVE EVENT",19:00 WIB Persib Bandung vs FC Bhayangkara | Indonesia Liga 1 | FAWA | Gvision TV
@@ -79,6 +79,10 @@ http://193.47.62.55/hls/DPPPAAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/DPPPAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 21:00 WIB Karagumruk vs Rizespor | Turkey Cup | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/JRRRAAAA.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/228386b1b704899dc028000dbd27cac1.png!w80" group-title="Live Event: ColaTV",19:00 WIB CLB Sivasspor vs CLB Samsunspor | ColaTV | Gvision TV
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bebca8b04365cbdf36703122a59189c.png!w80" group-title="Live Event: ColaTV",19:00 WIB Uthai Thani vs Buriram | ColaTV | Gvision TV
@@ -109,6 +113,8 @@ https://live05.wecile.app/live/33982309.m3u8
 https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b5fde5f7805d6f5ebc8f84cf92521999.png!w80" group-title="Live Event: ColaTV",20:00 WIB Al Salt vs Dogra FC | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d3eabc5ecaf407ef8dc5cae3840930d.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 21:00 WIB Fatih Karagumruk vs Rizespor | ColaTV | Gvision TV
+https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa6d9f240dd67791dd86ff4de072d846.png!w80" group-title="Live Event: ColaTV",17:00 WIB Karvan Evlakh vs FC Sabail | ColaTV | Gvision TV
 https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4fe4cf906ee7b1399a1b0468432c74cd.png!w80" group-title="Live Event: ColaTV",18:00 WIB Pattani vs Chonburi | ColaTV | Gvision TV
