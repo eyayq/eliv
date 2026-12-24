@@ -1,48 +1,48 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Maccabi Yavne vs Maccabi Herzliya - Israel Cup [FT] (0-1) 00:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/8d703148f5fd2edcc4b1714177226d2a.png" group-title="live camelia vip [tes]",Maccabi Yavne vs Maccabi Herzliya - Israel Cup [FT] (0-1) 00:00 WIB 25-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVGbXvepUexfJ7.m3u8?txSecret=15336d9726f44d99f10ecdee2ecf8717&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Ironi Nesher vs Maccabi Bnei Reineh - Israel Cup [FT] (2-3) 00:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/5790a13a8992d5ee474932c1fba9b8f8.png" group-title="live camelia vip [tes]",Ironi Nesher vs Maccabi Bnei Reineh - Israel Cup [FT] (2-3) 00:00 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVGbXp4NsDUuqR.m3u8?txSecret=1481ddc12addad79e3eeaa3507c389b3&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVGbXp4NsDUuqR.m3u8?txSecret=1d97ff0b0976566c4fb99423f41a2aa5&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Maccabi Yavne vs Maccabi Herzliya - Israel Cup [FT] (0-1) 00:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/8d703148f5fd2edcc4b1714177226d2a.png" group-title="live camelia vip [tes]",Maccabi Yavne vs Maccabi Herzliya - Israel Cup [FT] (0-1) 00:00 WIB 25-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxjoVGbXvepUexfJ7.m3u8?txSecret=da30437f720b7b8d6f67be7057fe58c7&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Maccabi Lroni Kiryat Malakhi vs Ironi Tiberias - Israel Cup [FT] (2-2) 00:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/a8402325f92c690387080250c2354774.png" group-title="live camelia vip [tes]",Maccabi Lroni Kiryat Malakhi vs Ironi Tiberias - Israel Cup [FT] (2-2) 00:00 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjoVGbXtTLcB8k9D.m3u8?txSecret=aef3b61657f46b2528228bd7a6fd575f&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxjoVGbXtTLcB8k9D.m3u8?txSecret=9d0fd9832b0e5b5b4723ef4648d0dbda&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Teuta Durres vs Egnatia - Albanian Super league [UPC] (0-0) 00:30 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/f5734e108981b819b16e034c024d7540.png" group-title="live camelia vip [tes]",Teuta Durres vs Egnatia - Albanian Super league [UPC] (0-0) 00:30 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mwb6s5A2yyFxsU8A3.m3u8?txSecret=5126dc7fd840a667061fc6eb6f7c60b3&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mwb6s5A2yyFxsU8A3.m3u8?txSecret=8881bd932139f415ef53642abe9a50c6&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Besiktas JK vs Eskisehirspor - Turkish Cup [UPC] (2-0) 00:30 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png" group-title="live camelia vip [tes]",Besiktas JK vs Eskisehirspor - Turkish Cup [UPC] (2-0) 00:30 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjomb3jr9tvyAZXm.m3u8?txSecret=8fd0edd122ad5b15482bdd387d786ad3&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxjomb3jr9tvyAZXm.m3u8?txSecret=3467f636603538d44399a63827e0f7fc&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Petrojet vs Modern Sport FC - Egyptian Premier League [LIVE] (0-0) 01:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png" group-title="live camelia vip [tes]",Petrojet vs Modern Sport FC - Egyptian Premier League [LIVE] (0-0) 01:00 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiKay23NZqDN9u4s.m3u8?txSecret=99bc512cd03aecc54e3abccb0bba28c7&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Raja Club Athletic vs Wydad Casablanca - The Botola Pro [LIVE] (1-1) 01:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/a3aa0a3edad49e47cf6018481e51054e.png" group-title="live camelia vip [tes]",Raja Club Athletic vs Wydad Casablanca - The Botola Pro [LIVE] (1-1) 01:00 WIB 25-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxip1pHsgyCA84anb.m3u8?txSecret=84dd450f3640ae0833cc82157b378c1f&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiKay23NZqDN9u4s.m3u8?txSecret=ba73e518c8c70563eb9ae0e2bd65c0e6&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Ceramica Cleopatra FC vs Al Ahly FC - Egyptian Premier League [LIVE] (1-0) 01:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png" group-title="live camelia vip [tes]",Ceramica Cleopatra FC vs Al Ahly FC - Egyptian Premier League [LIVE] (1-0) 01:00 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiKay23QmK5qypDm.m3u8?txSecret=ae6e4c59f96f59a7af7c6e1e84c92ca8&txTime=6B2D6584&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiKay23QmK5qypDm.m3u8?txSecret=2bc1c8daa498d5cc1fb1bbc2b11f96f2&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Raja Club Athletic vs Wydad Casablanca - The Botola Pro [LIVE] (1-1) 01:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/a3aa0a3edad49e47cf6018481e51054e.png" group-title="live camelia vip [tes]",Raja Club Athletic vs Wydad Casablanca - The Botola Pro [LIVE] (1-1) 01:00 WIB 25-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxip1pHsgyCA84anb.m3u8?txSecret=15f21c1932acc985ac9a4255ba44e985&txTime=6B2D65EF&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
