@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:45:39 WIB 24-12-2026
+# ⏰ Latest Updated: 18:47:24 WIB 24-12-2026
 # 🔄 Total Channels: 871
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:45:39 WIB 24-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:47:24 WIB 24-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Live Event: Fawa",01:00 WIB Raja Casablanca vs Wydad AC | Morocco Botola Pro | FAWA | Gvision TV
@@ -21,6 +21,10 @@ http://193.47.62.41/hls/MMMMA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/MMMMAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Live Event: Fawa",00:30 WIB Besiktas vs Eskisehirspor | Turkey Cup | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/MMMM.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Live Event: Fawa",23:00 WIB Trabzonspor vs Sebat Spor | Turkey Cup | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -35,8 +39,6 @@ https://live05.wecile.app/live/08552895.m3u8
 https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83ba0474d144e49f060789cfa904e226.png!w80" group-title="Live Event: ColaTV",00:30 WIB Besiktas JK vs Eskisehirspor | ColaTV | Gvision TV
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b292fe77f1c6c63d12782e565ea3e92f.png!w80" group-title="Live Event: ColaTV",23:45 WIB Al Kuwait vs Al-Fahaheel | ColaTV | Gvision TV
-https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/de0b90b1c49a62ed9dcca91f67ac5c90.png!w80" group-title="Live Event: ColaTV",00:30 WIB Dinamo Tirana vs KF Tirana | ColaTV | Gvision TV
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f5734e108981b819b16e034c024d7540.png!w80" group-title="Live Event: ColaTV",00:30 WIB CLB Teuta vs Egnatia | ColaTV | Gvision TV
