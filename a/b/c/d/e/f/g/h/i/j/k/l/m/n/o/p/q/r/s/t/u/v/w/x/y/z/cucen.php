@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [23.05 WIB 24/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [23.07 WIB 24/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1654404" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[LIVE 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor",[LIVE 21:00 WIB 24/12/26] Goztepe vs Yeni Çorumspor (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -41,52 +41,52 @@ https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1654399" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 24m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor",[UPCOMING 1j 24m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor (HD1)
+#EXTINF:-1 tvg-id="1654399" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 22m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor",[UPCOMING 1j 22m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1654399" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 24m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor",[UPCOMING 1j 24m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor (HD2)
+#EXTINF:-1 tvg-id="1654399" tvg-logo="https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png" group-title="[UPCOMING 1j 22m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor",[UPCOMING 1j 22m 00:30 WIB 25/12/26] Besiktas vs Eskişehirspor (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1647261" tvg-logo="https://media.chuoichientv.net/media/20251115_115905_1e95be3e.png" group-title="[UPCOMING 14j 54m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern",[UPCOMING 14j 54m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern (HD1)
+#EXTINF:-1 tvg-id="1647261" tvg-logo="https://media.chuoichientv.net/media/20251115_115905_1e95be3e.png" group-title="[UPCOMING 14j 52m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern",[UPCOMING 14j 52m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1647261" tvg-logo="https://media.chuoichientv.net/media/20251115_115905_1e95be3e.png" group-title="[UPCOMING 14j 54m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern",[UPCOMING 14j 54m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern (HD2)
+#EXTINF:-1 tvg-id="1647261" tvg-logo="https://media.chuoichientv.net/media/20251115_115905_1e95be3e.png" group-title="[UPCOMING 14j 52m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern",[UPCOMING 14j 52m 14:00 WIB 25/12/26] Wofoo Tai Po vs Eastern (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="997224" tvg-logo="https://media.chuoichientv.net/media/20251115_115423_03d25ce2.png" group-title="[UPCOMING 16j 54m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United",[UPCOMING 16j 54m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United (HD1)
+#EXTINF:-1 tvg-id="997224" tvg-logo="https://media.chuoichientv.net/media/20251115_115423_03d25ce2.png" group-title="[UPCOMING 16j 52m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United",[UPCOMING 16j 52m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="997224" tvg-logo="https://media.chuoichientv.net/media/20251115_115423_03d25ce2.png" group-title="[UPCOMING 16j 54m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United",[UPCOMING 16j 54m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United (HD2)
+#EXTINF:-1 tvg-id="997224" tvg-logo="https://media.chuoichientv.net/media/20251115_115423_03d25ce2.png" group-title="[UPCOMING 16j 52m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United",[UPCOMING 16j 52m 16:00 WIB 25/12/26] Ayeyawady United vs Shan United (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1602790" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 19j 54m 19:00 WIB 25/12/26] Chainat vs Police Tero",[UPCOMING 19j 54m 19:00 WIB 25/12/26] Chainat vs Police Tero (HD1)
+#EXTINF:-1 tvg-id="1602790" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 19j 52m 19:00 WIB 25/12/26] Chainat vs Police Tero",[UPCOMING 19j 52m 19:00 WIB 25/12/26] Chainat vs Police Tero (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
-#EXTINF:-1 tvg-id="1602790" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 19j 54m 19:00 WIB 25/12/26] Chainat vs Police Tero",[UPCOMING 19j 54m 19:00 WIB 25/12/26] Chainat vs Police Tero (HD2)
+#EXTINF:-1 tvg-id="1602790" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 19j 52m 19:00 WIB 25/12/26] Chainat vs Police Tero",[UPCOMING 19j 52m 19:00 WIB 25/12/26] Chainat vs Police Tero (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8
-#EXTINF:-1 tvg-id="993615" tvg-logo="https://media.chuoichientv.net/media/20260508_185415_1b4dab26.png" group-title="[UPCOMING 12j 59m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W",[UPCOMING 12j 59m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W (HD1)
+#EXTINF:-1 tvg-id="993615" tvg-logo="https://media.chuoichientv.net/media/20260508_185415_1b4dab26.png" group-title="[UPCOMING 12j 57m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W",[UPCOMING 12j 57m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="993615" tvg-logo="https://media.chuoichientv.net/media/20260508_185415_1b4dab26.png" group-title="[UPCOMING 12j 59m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W",[UPCOMING 12j 59m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W (HD2)
+#EXTINF:-1 tvg-id="993615" tvg-logo="https://media.chuoichientv.net/media/20260508_185415_1b4dab26.png" group-title="[UPCOMING 12j 57m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W",[UPCOMING 12j 57m 12:05 WIB 27/12/26] Astemo Rivale Ibaraki W vs Okayama Seagulls W (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
