@@ -1,1 +1,21 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202bac37810610e8077e1fc764c80f9565f.png" group-title="live yls [vip tes]",Football Shandong U18 Women vs Shanghai (w) U18 [24 Dec 2026 14:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6190465_1.m3u8?auth_key=1798182474-0-0-fbae02d1b895fa2b2cbf43e983fc93f0
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202bac37810610e8077e1fc764c80f9565f.png" group-title="live yls [vip tes]",Football Shandong U18 Women vs Shanghai (w) U18 [svr2] [24 Dec 2026 14:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6190465_1.flv?auth_key=1798182474-0-0-5da425fb415215ead3a9fce9968dd6c4
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202bac37810610e8077e1fc764c80f9565f.png" group-title="live yls [vip tes]",Football Hubei U18 Women vs Guangdong U18 Women [24 Dec 2026 14:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6192786_1.m3u8?auth_key=1798182474-0-0-3df0c577e9bbfee27eb49ebcf239a335
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202bac37810610e8077e1fc764c80f9565f.png" group-title="live yls [vip tes]",Football Hubei U18 Women vs Guangdong U18 Women [svr2] [24 Dec 2026 14:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6192786_1.flv?auth_key=1798182474-0-0-d26035bde47fc2965c7cdd02587171ef
