@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/7d78597b37ccdeee8b8eadcbf5af8009.png!w80",tvg-name="KB Stars vs Samsung Blue Fangs vs KB Stars",Volleyball - KB Stars vs Samsung Blue Fangs vs KB Stars [17:00 24/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310153-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Dak Lak vs Quang Ninh vs Dak Lak",Volleyball - Dak Lak vs Quang Ninh vs Dak Lak [17:00 24/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -67,6 +63,10 @@ https://exsample.d-n-s.name/proxy.php?id=cola-beijing-konggu-vs-qingdao-guoxin-a
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-beijing-konggu-vs-qingdao-guoxin-aquatic-products-luc-1835-ngay-24-12-2026-ezk90sp8d60b1kn&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/df24952191ee427526ee2c88c7a8a60a.png!w80",tvg-name="Altay Basket Barnaul vs UFA vs Altay Basket Barnaul",Basketball - Altay Basket Barnaul vs UFA vs Altay Basket Barnaul [19:00 24/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310321-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/8c04d7e93c287878ef0ddc9f8d214491.png!w80",tvg-name="Keciorengucu vs CLB Kocaelispor",Football - Keciorengucu vs CLB Kocaelispor [19:00 24/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -115,10 +115,6 @@ https://exsample.d-n-s.name/proxy.php?id=cola-al-jazeera-amman-vs-al-arabi-luc-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-al-jazeera-amman-vs-al-arabi-luc-1900-ngay-24-12-2026-j374oi4ddgghgqo&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/df24952191ee427526ee2c88c7a8a60a.png!w80",tvg-name="Altay Basket Barnaul vs UFA vs Altay Basket Barnaul",Basketball - Altay Basket Barnaul vs UFA vs Altay Basket Barnaul [19:00 24/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310321-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Vinh Long vs Dong Nai City vs Vinh Long",Volleyball - Vinh Long vs Dong Nai City vs Vinh Long [19:00 24/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
