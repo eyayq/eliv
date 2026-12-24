@@ -11,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-al-kuwait-vs-al-fahaheel-luc-2345
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-al-kuwait-vs-al-fahaheel-luc-2345-ngay-24-12-2026-o07dnin6pn1smkn&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Al Rayyan vs Qatar SC vs Al Rayyan",Basketball - Al Rayyan vs Qatar SC vs Al Rayyan [00:00 25/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311600-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/543580.png",tvg-name="Maccabi Lroni Kiryat Malakhi vs Ironi Tiberias vs Maccabi Lroni Kiryat Malakhi",Football - Maccabi Lroni Kiryat Malakhi vs Ironi Tiberias vs Maccabi Lroni Kiryat Malakhi [00:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -23,10 +27,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539859-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539860-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Al Rayyan vs Qatar SC vs Al Rayyan",Basketball - Al Rayyan vs Qatar SC vs Al Rayyan [00:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311600-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83ba0474d144e49f060789cfa904e226.png!w80",tvg-name="Besiktas JK vs Eskisehirspor",Football - Besiktas JK vs Eskisehirspor [00:30 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -95,10 +95,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-ceramica-cleopatra-vs-al-ahly-luc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-ceramica-cleopatra-vs-al-ahly-luc-0100-ngay-25-12-2026-vrqwni4ypj6s4qn&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png!w80",tvg-name="Ceramica Cleopatra vs Al Ahly",Football - Ceramica Cleopatra vs Al Ahly [01:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-ceramica-cleopatra-vs-al-ahly-luc-0100-ngay-25-12-2026-vrqwni4ypj6s4qn&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/modern-sport-2024.png",tvg-name="Petrojet vs Modern Sport FC vs Petrojet",Football - Petrojet vs Modern Sport FC vs Petrojet [01:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
