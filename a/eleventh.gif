@@ -423,22 +423,6 @@ https://pullws-tob.yiom1.com/sport/201_6142576_1/playlist.m3u8?wsSecret=a5e3d07f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
 https://pullws-ac.yiom1.com/sport/201_6142576_1.flv?wsSecret=3dccc012440c76b56357a3704bb7c71f&wsABSTime=6B2B2671
-#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
-https://live.fq3nvb.com/live/1861621814074019842_sd.m3u8?auth_key=1798074504-0-0-e5d877574fc4b62a40e9bfbb64fdba2d
-#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
-https://live.fq3nvb.com/live/1861621814074019842_sd.flv?auth_key=1798074504-0-0-2bfec8f080fee306cb7baab332cf5fc5
-#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
-https://live.fq3nvb.com/live/1861621814074019842_ud.m3u8?auth_key=1798074504-0-0-a509e648c43cf365e393dc21ebf7d771
-#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
-https://live.fq3nvb.com/live/1861621814074019842_ud.flv?auth_key=1798074504-0-0-9dd6742dc8d8981a95c1c358cfb5ccdd
 #EXTINF:-1 tvg-id="" tvg-name="Jamaican Premier League - Kingston Waterhouse vs. Hummels [LIVE]" tvg-logo="https://img-prod.51lxlg.com/football/team/49795d03e912a2fba9f26f2fb294695f.png" group-title="live eleventh [vip tes]",Sepak Bola Jamaican Premier League - Kingston Waterhouse vs. Hummels [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
@@ -455,6 +439,22 @@ https://live.fq3nvb.com/live/1861622146099134466_ud.m3u8?auth_key=1798072756-0-0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
 https://live.fq3nvb.com/live/1861622146099134466_ud.flv?auth_key=1798072756-0-0-153f89a98af1c6d8ec107df1d71a6c01
+#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
+https://live.fq3nvb.com/live/1861621814074019842_sd.m3u8?auth_key=1798074504-0-0-e5d877574fc4b62a40e9bfbb64fdba2d
+#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
+https://live.fq3nvb.com/live/1861621814074019842_sd.flv?auth_key=1798074504-0-0-2bfec8f080fee306cb7baab332cf5fc5
+#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
+https://live.fq3nvb.com/live/1861621814074019842_ud.m3u8?auth_key=1798074504-0-0-a509e648c43cf365e393dc21ebf7d771
+#EXTINF:-1 tvg-id="" tvg-name="NBA 76ers vs. Rockets [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="live eleventh [vip tes]",Basket NBA 76ers vs. Rockets [LIVE] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
+https://live.fq3nvb.com/live/1861621814074019842_ud.flv?auth_key=1798074504-0-0-9dd6742dc8d8981a95c1c358cfb5ccdd
 #EXTINF:-1 tvg-id="" tvg-name="NBA Pelicans vs. Thunder [LIVE]" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png" group-title="live eleventh [vip tes]",Basket NBA Pelicans vs. Thunder [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.fq3nvb.com/
