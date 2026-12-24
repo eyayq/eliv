@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/3a3b18b2f52d4f3acc23fe959b84b704.png!w80",tvg-name="Khimki Moscow Region vs Rusis Kursk vs Khimki Moscow Region",Basketball - Khimki Moscow Region vs Rusis Kursk vs Khimki Moscow Region [23:00 24/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310565-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/b292fe77f1c6c63d12782e565ea3e92f.png!w80",tvg-name="Al Kuwait vs Al-Fahaheel",Football - Al Kuwait vs Al-Fahaheel [23:45 24/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -83,6 +79,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-petrojet-vs-fc-tuong-lai-luc-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-clb-petrojet-vs-fc-tuong-lai-luc-0100-ngay-25-12-2026-ndqmliwl6v5irkv&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png!w80",tvg-name="CLB Petrojet vs FC tương lai",Football - CLB Petrojet vs FC tương lai [01:00 25/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-petrojet-vs-fc-tuong-lai-luc-0100-ngay-25-12-2026-ndqmliwl6v5irkv&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png!w80",tvg-name="Ceramica Cleopatra vs Al Ahly",Football - Ceramica Cleopatra vs Al Ahly [01:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -99,3 +99,7 @@ https://exsample.d-n-s.name/proxy.php?id=cola-ceramica-cleopatra-vs-al-ahly-luc-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-ceramica-cleopatra-vs-al-ahly-luc-0100-ngay-25-12-2026-vrqwni4ypj6s4qn&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/modern-sport-2024.png",tvg-name="Petrojet vs Modern Sport FC vs Petrojet",Football - Petrojet vs Modern Sport FC vs Petrojet [01:00 25/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4475386-1&ch=0
