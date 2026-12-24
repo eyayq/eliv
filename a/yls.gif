@@ -1,5 +1,15 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20184dad4b953207526a0da93ec6bd46249.jpeg" group-title="live yls [vip tes]",Basketball Krasnye Krylya B Women vs Vologda Chevakata 2 Women [24 Dec 2026 16:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6196892_1.m3u8?auth_key=1798195674-0-0-87bf98d33c92b212d915801d73df7dbf
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20184dad4b953207526a0da93ec6bd46249.jpeg" group-title="live yls [vip tes]",Basketball Krasnye Krylya B Women vs Vologda Chevakata 2 Women [svr2] [24 Dec 2026 16:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6196892_1.flv?auth_key=1798195674-0-0-1b2b1f975432132e5c5a63674f181afe
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d7c975945fa22cc39788c91fff1efd39.png" group-title="live yls [vip tes]",Football Elite Kings FC vs Yangon City [24 Dec 2026 16:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
