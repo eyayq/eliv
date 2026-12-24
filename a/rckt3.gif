@@ -7,6 +7,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310153-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310153-13&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Dak Lak vs Quang Ninh vs Dak Lak",Volleyball - Dak Lak vs Quang Ninh vs Dak Lak [17:00 24/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310969-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/4fe4cf906ee7b1399a1b0468432c74cd.png!w80",tvg-name="Pattani vs Chonburi",Football - Pattani vs Chonburi [18:00 24/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -119,3 +123,7 @@ https://exsample.d-n-s.name/proxy.php?id=cola-al-jazeera-amman-vs-al-arabi-luc-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-al-jazeera-amman-vs-al-arabi-luc-1900-ngay-24-12-2026-j374oi4ddgghgqo&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Vinh Long vs Dong Nai City vs Vinh Long",Volleyball - Vinh Long vs Dong Nai City vs Vinh Long [19:00 24/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310970-13&ch=0
