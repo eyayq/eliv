@@ -1,41 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20271898cc573a2222e521645a24cf51a0d.png" group-title="live yls [vip tes]",Football USM Alger vs MC Alger [26 Dec 2026 00:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5657455_1.m3u8?auth_key=1798311674-0-0-3c35cdbce8fa0b0d43839a89e18e50df
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20271898cc573a2222e521645a24cf51a0d.png" group-title="live yls [vip tes]",Football USM Alger vs MC Alger [svr2] [26 Dec 2026 00:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5657455_1.flv?auth_key=1798311674-0-0-678726e4a593effb505d95abaf4fae8c
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball New York Knicks vs San Antonio Spurs [26 Dec 2026 00:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_2.m3u8?auth_key=1798311674-0-0-80e817a0d942a9a3346247b438f46392
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_2.m3u8?auth_key=1798311874-0-0-df0d31af71acb3b524e4290de8a3023c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball New York Knicks vs San Antonio Spurs [svr2] [26 Dec 2026 00:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_2.flv?auth_key=1798311674-0-0-51a29b192092e38427a2e916b0d7f354
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_2.flv?auth_key=1798311874-0-0-ce0de876de836ea2b290e73062a7d65e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball New York Knicks vs San Antonio Spurs [26 Dec 2026 00:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_1.m3u8?auth_key=1798311674-0-0-0bb57188a688a1cf663cb418a09c4e2d
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_1.m3u8?auth_key=1798311874-0-0-8475adf4eab5df3afa0de3a4c7173919
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball New York Knicks vs San Antonio Spurs [svr2] [26 Dec 2026 00:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_1.flv?auth_key=1798311674-0-0-b5a115936a1a495bb5b26b5c2b59d6a0
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814984_1.flv?auth_key=1798311874-0-0-2487c0c5364d117a83aa2176659764d2
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Fenerbahce Women vs Nesibe Aydin Women [26 Dec 2026 00:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6192845_1.m3u8?auth_key=1798311674-0-0-b3b4c37375a70999cfa72bf0947e9c9c
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6192845_1.m3u8?auth_key=1798311874-0-0-a9a14209551008ffc438c771ba093310
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201default.png" group-title="live yls [vip tes]",Basketball Fenerbahce Women vs Nesibe Aydin Women [svr2] [26 Dec 2026 00:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6192845_1.flv?auth_key=1798311674-0-0-ba13224f1082bf339c4733d2ecf6bedd
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6192845_1.flv?auth_key=1798311874-0-0-24a23532bfb0bb96ff26c136617c4268
