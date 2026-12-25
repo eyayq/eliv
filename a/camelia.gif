@@ -1,6 +1,12 @@
 #EXTM3U
+#EXTINF:0,tvg-name="Kamba County vs Gyangze County - International Club Friendly [UPC] (0-0) 10:15 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/1d27e33e53aeba38cf3fd3767a4641c1.png" group-title="live camelia vip [tes]",Kamba County vs Gyangze County - International Club Friendly [UPC] (0-0) 10:15 WIB 25-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxgajoS69meVvfWd5.m3u8?txSecret=4ceb4f357db5392d239afa01ab0978ef&txTime=6B2DEF6C&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
 #EXTINF:0,tvg-name="Tokai University vs Toyo University - Japanese University Championship [LIVE] (1-0) 11:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/90c6f3bf6ded405b23770f0e3f8b93ea.png" group-title="live camelia vip [tes]",Tokai University vs Toyo University - Japanese University Championship [LIVE] (1-0) 11:00 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxgajoS6RA1bHSvhM.m3u8?txSecret=1e3b59e6bd71ec05f9b90406afa4ba07&txTime=6B2DEF00&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxgajoS6RA1bHSvhM.m3u8?txSecret=9b1f6c6a2be22179b73e4ad88fe78b27&txTime=6B2DEF6D&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
