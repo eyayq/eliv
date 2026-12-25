@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/5f10d2e029bdf6ff25acbb58765baa6c.png",tvg-name="Iga Świątek vs Jasmine Paolini vs Iga Świątek",Tennis - Iga Świątek vs Jasmine Paolini vs Iga Świątek [16:30 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311617-3&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Women Supreme vs Kanchanaburi Power vs Women Supreme",Volleyball - Women Supreme vs Kanchanaburi Power vs Women Supreme [17:50 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311599-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/ca224b11d94be0f26e2043aa8584db09.png!w80",tvg-name="Hapoel Tel-Aviv vs Galil Elyon vs Hapoel Tel-Aviv",Basketball - Hapoel Tel-Aviv vs Galil Elyon vs Hapoel Tel-Aviv [18:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310585-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f7838d3a287e5d5dde6f99950fa0f1c8.png!w80",tvg-name="Taoyuan Leopards vs New Taipei CTBC DEA vs Taoyuan Leopards",Basketball - Taoyuan Leopards vs New Taipei CTBC DEA vs Taoyuan Leopards [18:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -31,14 +19,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310591-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310592-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/1fb4bb54c865dd2bf5fb98aeb5c31b65.png!w80",tvg-name="Guizhou Jiguang Women vs Fujian Zhongteng Women vs Guizhou Jiguang Women",Basketball - Guizhou Jiguang Women vs Fujian Zhongteng Women vs Guizhou Jiguang Women [18:30 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310593-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/9a6d25bcbf87d415e98a3c5ab544cb24.png!w80",tvg-name="Beijing Ducks Women vs Shanxi TianZe Women vs Beijing Ducks Women",Basketball - Beijing Ducks Women vs Shanxi TianZe Women vs Beijing Ducks Women [18:30 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310594-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/1125281dafbf06dad029825221e83d5a.png!w80",tvg-name="Shanghai vs Shandong Hi-Speed",Basketball - Shanghai vs Shandong Hi-Speed [18:35 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -51,46 +31,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-shanghai-vs-shandong-hi-speed-luc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-shanghai-vs-shandong-hi-speed-luc-1835-ngay-25-12-2026-zrknxs5xl3nfwql&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/ce76c8525e729717552d7ec2d5ae8ab4.png!w80",tvg-name="Nanjing Tongxi vs Zhejiang Chouzhou Golden vs Nanjing Tongxi",Basketball - Nanjing Tongxi vs Zhejiang Chouzhou Golden vs Nanjing Tongxi [18:35 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310596-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/9b17d2feb1397b99fa0530fba4c7385b.png!w80",tvg-name="Ningbo Rockets vs Suzhou Kendiya vs Ningbo Rockets",Basketball - Ningbo Rockets vs Suzhou Kendiya vs Ningbo Rockets [18:35 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310597-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/fb44eee02df789207dee98898982cc16.png!w80",tvg-name="Shenzhen Marco Polo vs Zhejiang East Sunshine vs Shenzhen Marco Polo",Basketball - Shenzhen Marco Polo vs Zhejiang East Sunshine vs Shenzhen Marco Polo [18:35 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310599-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/916442.png",tvg-name="Sichuan Jinrong vs Guangzhou Loong Lions vs Sichuan Jinrong",Basketball - Sichuan Jinrong vs Guangzhou Loong Lions vs Sichuan Jinrong [18:35 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310600-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80",tvg-name="Chainat vs Police Tero",Football - Chainat vs Police Tero [19:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-chainat-vs-police-tero-luc-1900-ngay-25-12-2026-jek33i84w4mb9ko&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80",tvg-name="Chainat vs Police Tero",Football - Chainat vs Police Tero [19:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=cola-chainat-vs-police-tero-luc-1900-ngay-25-12-2026-jek33i84w4mb9ko&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80",tvg-name="Chainat vs Police Tero",Football - Chainat vs Police Tero [19:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.php?id=cola-chainat-vs-police-tero-luc-1900-ngay-25-12-2026-jek33i84w4mb9ko&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8301.png",tvg-name="Hapoel Jerusalem vs Hapoel Haifa vs Hapoel Jerusalem",Football - Hapoel Jerusalem vs Hapoel Haifa vs Hapoel Jerusalem [19:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4536018-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/6280.png",tvg-name="Maccabi Netanya vs Hapoel Kfar Saba vs Maccabi Netanya",Football - Maccabi Netanya vs Hapoel Kfar Saba vs Maccabi Netanya [19:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4538968-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/89753.png",tvg-name="Ironi Modiin vs Hapoel Ramat Gan vs Ironi Modiin",Football - Ironi Modiin vs Hapoel Ramat Gan vs Ironi Modiin [19:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4539131-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/03173dab50b9418d1a834a91104d90a4.png!w80",tvg-name="Liaoning Bengang vs Tianjin Pioneers",Basketball - Liaoning Bengang vs Tianjin Pioneers [19:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -103,14 +43,18 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-liaoning-bengang-vs-tianjin-pione
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-liaoning-bengang-vs-tianjin-pioneers-luc-1900-ngay-25-12-2026-l6kersmox3zivq5&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/b54ffedd1c9a80374581bb3d7096dba6.png!w80",tvg-name="Xinjiang Yili vs Fujian Xunxing vs Xinjiang Yili",Basketball - Xinjiang Yili vs Fujian Xunxing vs Xinjiang Yili [19:00 25/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80",tvg-name="Chainat vs Police Tero",Football - Chainat vs Police Tero [19:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310602-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/6d1630a39e5b554a13934eaf83463398.png!w80",tvg-name="Jiaozuo vs Hangzhou Jingwei vs Jiaozuo",Basketball - Jiaozuo vs Hangzhou Jingwei vs Jiaozuo [19:00 25/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-chainat-vs-police-tero-luc-1900-ngay-25-12-2026-jek33i84w4mb9ko&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80",tvg-name="Chainat vs Police Tero",Football - Chainat vs Police Tero [19:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310603-2&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-chainat-vs-police-tero-luc-1900-ngay-25-12-2026-jek33i84w4mb9ko&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80",tvg-name="Chainat vs Police Tero",Football - Chainat vs Police Tero [19:00 25/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.php?id=cola-chainat-vs-police-tero-luc-1900-ngay-25-12-2026-jek33i84w4mb9ko&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/f3dde7370cf875e4e657b4331b1b4a31.png!w80",tvg-name="Cong An Ha Noi FC vs Bac Ninh",Football - Cong An Ha Noi FC vs Bac Ninh [19:15 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -147,14 +91,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-emirates-club-vs-dubba-al-husun-l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-emirates-club-vs-dubba-al-husun-luc-1945-ngay-25-12-2026-j374oi4829dugqo&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/2573bf2c6c4ddc6dbce17e19c469d228.png!w80",tvg-name="Emirates Club vs Dibba Al-Hisn vs Emirates Club",Football - Emirates Club vs Dibba Al-Hisn vs Emirates Club [19:45 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4520042-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/7238b4b0d6c0b9514b00455e7a021221.png!w80",tvg-name="Al-Shabab SC (Seeb) vs Mjees vs Al Shabab(OMA)",Football - Al-Shabab SC (Seeb) vs Mjees vs Al Shabab(OMA) [19:45 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4540170-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png!w80",tvg-name="Al Jazira vs CLB Al Dhafra",Football - Al Jazira vs CLB Al Dhafra [19:50 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -179,10 +115,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-al-arabi-vs-fc-anh-hung-vung-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.php?id=cola-clb-al-arabi-vs-fc-anh-hung-vung-vinh-luc-1950-ngay-25-12-2026-g6763ipn1lwso7r&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/85e4815a287ffb7dae9cb3235c13de47.png!w80",tvg-name="Al Arabi(UAE) vs Forte Virtus vs Al Arabi(UAE)",Football - Al Arabi(UAE) vs Forte Virtus vs Al Arabi(UAE) [19:50 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4520048-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/7dce2557fda84aa53fac0b709d6581af.png!w80",tvg-name="CLB Stade Tunisien vs Thể thao trẻ Omrane",Football - CLB Stade Tunisien vs Thể thao trẻ Omrane [20:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
