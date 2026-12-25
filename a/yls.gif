@@ -10,16 +10,6 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198926_1.m3u8?auth_key=17982
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198926_1.flv?auth_key=1798262074-0-0-28a00802eeb0de37cc7c7ebcba731b54
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d1fb04a62fcb794d0c1fa734d8b9844a.png" group-title="live yls [vip tes]",Football Kamba County vs Gyangze County [25 Dec 2026 10:15] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198931_1.m3u8?auth_key=1798261854-0-0-f3ddad7dc960ff79f253a43d9dc3f0b7
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d1fb04a62fcb794d0c1fa734d8b9844a.png" group-title="live yls [vip tes]",Football Kamba County vs Gyangze County [svr2] [25 Dec 2026 10:15] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198931_1.flv?auth_key=1798261854-0-0-15a645cbca7a8790e848925f307facae
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Tokai University vs Toyo University [25 Dec 2026 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -29,6 +19,16 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.m3u8?auth_key=17982
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.flv?auth_key=1798262074-0-0-50ea0fdaf51a1e0ca46fbb5ec41739ad
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Jumonji Gakuin University (W) vs Toyo University Women [25 Dec 2026 12:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197798_1.m3u8?auth_key=1798262274-0-0-0c94b8dfb42b588ebf4bee1f93de1cda
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Jumonji Gakuin University (W) vs Toyo University Women [svr2] [25 Dec 2026 12:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197798_1.flv?auth_key=1798262274-0-0-68153a16b71d9537ad40430190bf218d
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201d6200c99eea8111321648bafe1b98601.png" group-title="live yls [vip tes]",Basketball Goyang Sono Skygunners vs Phoebus [25 Dec 2026 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
