@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 16:29:30 WIB 25-12-2026
-# 🔄 Total Channels: 872
+# ⏰ Latest Updated: 16:31:01 WIB 25-12-2026
+# 🔄 Total Channels: 876
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:29:30 WIB 25-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:31:01 WIB 25-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Live Event: Fawa",23:00 WIB Kawkab Marrakech vs FUS Rabat | Morocco Botola Pro | FAWA | Gvision TV
@@ -29,6 +29,18 @@ http://193.47.62.41/hls/NJNJNJA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/NJNJNJ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 00:00 WIB New York Knicks vs San Antonio Spurs | NBA Basketball | Server 1 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/CCCC.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 00:00 WIB New York Knicks vs San Antonio Spurs | NBA Basketball | Server 2 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dcd04541-7220-4f2c-9e7d-e77eb46d791b/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1908941223462608896/nExtT0YJ.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 00:00 WIB USM Alger vs MC Alger | Algeria Ligue 1 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/NJNJNJAAA.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8f6a96375a4c1fb7540460af4bd51c27.png!w80" group-title="Live Event: ColaTV",22:00 WIB AL Minaa vs Al Jolan SC | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png!w80" group-title="Live Event: ColaTV",22:00 WIB Al-Ittifaq vs FC A'Ali | ColaTV | Gvision TV
@@ -37,6 +49,8 @@ https://live05.wecile.app/live/87547578.m3u8
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png!w80" group-title="Live Event: ColaTV",22:35 WIB CLB Al Ahli vs Al Wahda | ColaTV | Gvision TV
 https://live05.wecile.app/live/79665343.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 00:00 WIB New York Knicks vs San Antonio Spurs | ColaTV | Gvision TV
+https://live05.wecile.app/live/41943555.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png!w80" group-title="Live Event: ColaTV",19:30 WIB CLB Sheffield United vs CLB Middlesbrough | ColaTV | Gvision TV
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png!w80" group-title="Live Event: ColaTV",19:30 WIB Club Brugge vs Charleroi | ColaTV | Gvision TV
