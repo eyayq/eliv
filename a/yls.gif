@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202default.png" group-title="live yls [vip tes]",Football Nanchang County vs Yushan County [25 Dec 2026 08:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198882_1.m3u8?auth_key=1798255374-0-0-4f8062e133aa3960b6d9ef251d05e39e
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202default.png" group-title="live yls [vip tes]",Football Nanchang County vs Yushan County [svr2] [25 Dec 2026 08:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198882_1.flv?auth_key=1798255374-0-0-3f3649998c3e29810541a2e844ad9ff8
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202default.png" group-title="live yls [vip tes]",Football Jiangxi Yugan Football Club vs Yuanzhou District [25 Dec 2026 08:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -23,12 +13,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198887_1.flv?auth_key=179825
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Osaka Taiiku University (W) vs Waseda University AFC Women [25 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197463_1.m3u8?auth_key=1798255334-0-0-f6b8879aa0ace7f5885f97bde0562ae9
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197463_1.m3u8?auth_key=1798255554-0-0-c71852ede7ba784bbfa3cfde661f81c2
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Osaka Taiiku University (W) vs Waseda University AFC Women [svr2] [25 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197463_1.flv?auth_key=1798255334-0-0-9fc625eaae1d63c9293af9dafd78b2b3
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197463_1.flv?auth_key=1798255554-0-0-49ff2ba741164d23909193cc3d2b00a9
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Yamanashi Gakuin University Women vs Fukuoka University Women [25 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -43,12 +33,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6197464_1.flv?auth_key=179825
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Aichi Toho University (w) vs Nittaidai SMG Yokohama [25 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198307_1.m3u8?auth_key=1798255354-0-0-bc132c3362d67fefacc6f41e85d3798d
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198307_1.m3u8?auth_key=1798255554-0-0-5f49d70ed7423b22f486e7866c3e46a1
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Aichi Toho University (w) vs Nittaidai SMG Yokohama [svr2] [25 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198307_1.flv?auth_key=1798255354-0-0-6c4fa93f6d3ca417fd8223aa7f828989
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198307_1.flv?auth_key=1798255554-0-0-f742d9f64d1504cba9d98198c3fcb86b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202043f5bdb4caf0d2044ef20c517d483ab.png" group-title="live yls [vip tes]",Football Otemon Gakuin University Women vs Kanagawa University Women [25 Dec 2026 09:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
