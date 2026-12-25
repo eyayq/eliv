@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ca478e90c1777682c31fd052e6788606.png" group-title="live yls [vip tes]",Football Hapoel Jerusalem vs Hapoel Haifa [25 Dec 2026 19:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6100574_1.m3u8?auth_key=1798293534-0-0-a635c3507201e4e04d79c563655a5181
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ca478e90c1777682c31fd052e6788606.png" group-title="live yls [vip tes]",Football Hapoel Jerusalem vs Hapoel Haifa [svr2] [25 Dec 2026 19:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6100574_1.flv?auth_key=1798293534-0-0-a2b368db0c61ae735f9ab857cf17099b
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202c0717422b948c06403d53960fda3ef38.png" group-title="live yls [vip tes]",Football Cong An Ha Noi FC vs Bac Ninh [25 Dec 2026 19:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -89,3 +79,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036453_1.m3u8?auth_key=17982
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/202_6036453_1.flv?auth_key=1798293754-0-0-d9e8c0f85253d3f77cff919d673d428c
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2023f84e31292a88d7ca8f7c1b292f7ad12.png" group-title="live yls [vip tes]",Football Al-Ramtha SC vs Al Wehdat [25 Dec 2026 21:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6106552_1.m3u8?auth_key=1798293974-0-0-ca41c6de6d2403cfa7b79d2dd7839d12
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2023f84e31292a88d7ca8f7c1b292f7ad12.png" group-title="live yls [vip tes]",Football Al-Ramtha SC vs Al Wehdat [svr2] [25 Dec 2026 21:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6106552_1.flv?auth_key=1798293974-0-0-50423da4165d35f37cf7b64a7dac5ca6
