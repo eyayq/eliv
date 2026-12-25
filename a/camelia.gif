@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Chukyo University Women vs Nihon University Women - Japanese Women's University Championship [FT] (0-0) 12:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/1c99f6e4f42f275e473662d441e4de03.png" group-title="live camelia vip [tes]",Chukyo University Women vs Nihon University Women - Japanese Women's University Championship [FT] (0-0) 12:00 WIB 25-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxgajoS5rBoY64BPu.m3u8?txSecret=e4db5e8c7c75b304d676c22ee5ebee69&txTime=6B2E091B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Jumonji Gakuin University Women vs Toyo University Women - Japanese Women's University Championship [UPC] (0-1) 12:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/cc279fb71fe7308aa4d7ee74f0068477.png" group-title="live camelia vip [tes]",Jumonji Gakuin University Women vs Toyo University Women - Japanese Women's University Championship [UPC] (0-1) 12:00 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxgajngSPbNuZiDsM.m3u8?txSecret=81b35eafd43e34a3e12c6c72d5c37723&txTime=6B2E091B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxgajngSPbNuZiDsM.m3u8?txSecret=d12d6bfa6d346ac447a034ccc833f578&txTime=6B2E0983&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Chukyo University Women vs Nihon University Women - Japanese Women's University Championship [FT] (0-0) 12:00 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/1c99f6e4f42f275e473662d441e4de03.png" group-title="live camelia vip [tes]",Chukyo University Women vs Nihon University Women - Japanese Women's University Championship [FT] (0-0) 12:00 WIB 25-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxgajoS5rBoY64BPu.m3u8?txSecret=d9851f59c61137c7fb6451409827eaa7&txTime=6B2E0983&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
