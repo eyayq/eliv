@@ -1,5 +1,25 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d1fb04a62fcb794d0c1fa734d8b9844a.png" group-title="live yls [vip tes]",Football Rutog County vs Qamdo Riwoqe [25 Dec 2026 10:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198926_1.m3u8?auth_key=1798259154-0-0-1e94e19904d30a16a480fdf8b2f53cf8
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d1fb04a62fcb794d0c1fa734d8b9844a.png" group-title="live yls [vip tes]",Football Rutog County vs Qamdo Riwoqe [svr2] [25 Dec 2026 10:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198926_1.flv?auth_key=1798259154-0-0-ac0e47786c5367c1358a7237e693cad0
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d1fb04a62fcb794d0c1fa734d8b9844a.png" group-title="live yls [vip tes]",Football Kamba County vs Gyangze County [25 Dec 2026 10:15] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198931_1.m3u8?auth_key=1798259154-0-0-7acd0a9dfefc317cbe9d123b16ee78fb
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d1fb04a62fcb794d0c1fa734d8b9844a.png" group-title="live yls [vip tes]",Football Kamba County vs Gyangze County [svr2] [25 Dec 2026 10:15] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198931_1.flv?auth_key=1798259154-0-0-cb253688e53285fe2554f8fa431fec8e
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201f54c5a548728d0159322eb6d4bc5dc9c.png" group-title="live yls [vip tes]",Basketball Delhi W vs Punjab Women [25 Dec 2026 10:15] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -13,9 +33,9 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6198932_1.flv?auth_key=179825
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Tokai University vs Toyo University [25 Dec 2026 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.m3u8?auth_key=1798258874-0-0-e400bc9de997a29d0985495607f18ce2
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.m3u8?auth_key=1798259054-0-0-dd07ffa7d50715d3bac4c5f302f0ec89
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Tokai University vs Toyo University [svr2] [25 Dec 2026 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.flv?auth_key=1798258874-0-0-9534bd3bb8da97923c047df30420fb81
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.flv?auth_key=1798259054-0-0-a8d347940150b59d4c8755b687cb5894
