@@ -1,11 +1,21 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201f54c5a548728d0159322eb6d4bc5dc9c.png" group-title="live yls [vip tes]",Basketball Delhi W vs Punjab Women [25 Dec 2026 10:15] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6198932_1.m3u8?auth_key=1798258574-0-0-cd7aa6186c2562767dd26cd558b1638a
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201f54c5a548728d0159322eb6d4bc5dc9c.png" group-title="live yls [vip tes]",Basketball Delhi W vs Punjab Women [svr2] [25 Dec 2026 10:15] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6198932_1.flv?auth_key=1798258574-0-0-2f95b7005f8047b255a1d5b5519cfa72
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Tokai University vs Toyo University [25 Dec 2026 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.m3u8?auth_key=1798258274-0-0-8ba2119a208b276a33d7434e9c6a444d
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.m3u8?auth_key=1798258454-0-0-a2767ce5d1c647234a27f45ab6d81a9d
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202d607ae4d75ae83d204daa712108131d4.png" group-title="live yls [vip tes]",Football Tokai University vs Toyo University [svr2] [25 Dec 2026 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.flv?auth_key=1798258274-0-0-4c2ba0fcff46b563d2df3e05c8c0cc8b
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6198939_1.flv?auth_key=1798258454-0-0-e8df0d01157c436377912f2b57c3c46d
