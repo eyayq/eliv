@@ -1,6 +1,12 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Al-Jazira(UAE) vs Al Dhafra FC - United Arab Emirates Adnoc Pro-League [NS] (0-0) 19:50 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="live camelia vip [tes]",Al-Jazira(UAE) vs Al Dhafra FC - United Arab Emirates Adnoc Pro-League [NS] (0-0) 19:50 WIB 25-12-2026
+#EXTINF:0,tvg-name="Nanchang County vs Yushan County - Jiangxi Provincial County-level Social Football Competition [LIVE] (2-0) 08:30 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/2716fa570f22668f85be9d43c3c1deae.png" group-title="live camelia vip [tes]",Nanchang County vs Yushan County - Jiangxi Provincial County-level Social Football Competition [LIVE] (2-0) 08:30 WIB 25-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxjK1E3DV8wXMHR75.m3u8?txSecret=9589d96ea5bc6eed7538bc00c5796e1b&txTime=6B2DBD8E&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxgajoSbHzAnryFaX.m3u8?txSecret=c6540725b342d2df100c6c817b54bf24&txTime=6B2DCE37&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Yugan County vs Yuanzhou District - Jiangxi Provincial County-level Social Football Competition [LIVE] (0-0) 08:30 WIB 25-12-2026" tvg-logo="https://img.thesports.com/football/team/ccbe6e6790083b6fb221c3ab0a19bae9.png" group-title="live camelia vip [tes]",Yugan County vs Yuanzhou District - Jiangxi Provincial County-level Social Football Competition [LIVE] (0-0) 08:30 WIB 25-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MxgajoSbFngvP9LRd.m3u8?txSecret=260d55730573ea418b97dc6a93640ec8&txTime=6B2DCE38&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
