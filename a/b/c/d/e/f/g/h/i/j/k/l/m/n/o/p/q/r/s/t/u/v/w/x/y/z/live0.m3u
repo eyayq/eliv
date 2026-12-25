@@ -1,18 +1,22 @@
 #EXTM3U
-# ⏰ Latest Updated: 13:30:07 WIB 25-12-2026
-# 🔄 Total Channels: 880
+# ⏰ Latest Updated: 13:31:45 WIB 25-12-2026
+# 🔄 Total Channels: 879
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:30:07 WIB 25-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [13:31:45 WIB 25-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png!w80" group-title="LIVE EVENT",19:00 WIB Persijap Jepara vs PSM Makassar | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",19:00 WIB D3 T20 Trophy | Cricket | T SPORTS - AQ | Gvision TV
 http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",20:30 WIB Al Zawraa vs Al-Karma | Iraq Stars League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/CCCCa.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Live Event: Fawa",20:00 WIB Singida Black Stars vs TRA United | Tanzania Ligi Kuu Bara | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -37,10 +41,6 @@ http://193.47.62.55/hls/CCCCa.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/FFFFa.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 20:30 WIB Al Zawraa vs Al-Karma | Iraq Stars League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/CCCCa.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f3dde7370cf875e4e657b4331b1b4a31.png!w80" group-title="Live Event: ColaTV",19:15 WIB Cong An Ha Noi FC vs Bac Ninh | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png!w80" group-title="Live Event: ColaTV",19:50 WIB Al Jazira vs CLB Al Dhafra | ColaTV | Gvision TV
@@ -59,14 +59,12 @@ https://live05.wecile.app/live/79665343.m3u8
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7dce2557fda84aa53fac0b709d6581af.png!w80" group-title="Live Event: ColaTV",20:00 WIB CLB Stade Tunisien vs The thao tre Omrane | ColaTV | Gvision TV
 https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/17e3cb55af2ada9d234099c573f8a81e.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 20:30 WIB Al Zawraa vs Al Karma | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/17e3cb55af2ada9d234099c573f8a81e.png!w80" group-title="Live Event: ColaTV",20:30 WIB Al Zawraa vs Al Karma | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c2e153d0aab300e5ef811234c98cdbe6.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 21:00 WIB Al Ramtha vs Al Wehdat | ColaTV | Gvision TV
+https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png!w80" group-title="Live Event: ColaTV",18:35 WIB Beijing Shougang vs Guangdong Southern Tigers | ColaTV | Gvision TV
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png!w80" group-title="Live Event: ColaTV",19:00 WIB Persijap Jepara vs PSM Makassar | ColaTV | Gvision TV
-https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png!w80" group-title="Live Event: ColaTV",19:30 WIB Club Brugge vs Charleroi | ColaTV | Gvision TV
-https://live05.wecile.app/live/16226575.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
