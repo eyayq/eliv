@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/6ccda842e75da3d7f3c6893c71355768.png!w80",tvg-name="Rush & Cash vs KAL Jumbos vs Rush & Cash",Volleyball - Rush & Cash vs KAL Jumbos vs Rush & Cash [12:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310488-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/6ccda842e75da3d7f3c6893c71355768.png!w80",tvg-name="Rush & Cash vs KAL Jumbos vs Rush & Cash",Volleyball - Rush & Cash vs KAL Jumbos vs Rush & Cash [12:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310488-13&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f32dc2e6652e5866f55f47e4d9318bf1.png!w80",tvg-name="Samsunglife Blueminx vs Sinhan Bank S-Birds vs Samsunglife Blueminx",Basketball - Samsunglife Blueminx vs Sinhan Bank S-Birds vs Samsunglife Blueminx [14:00 25/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310578-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/27c39fe5d773bd8755d61b4e49abdd3e.png!w80",tvg-name="Daejeon KGC Women vs GS Caltex Women vs Daejeon KGC Women",Volleyball - Daejeon KGC Women vs GS Caltex Women vs Daejeon KGC Women [14:00 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -23,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310489-13&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310489-13&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f32dc2e6652e5866f55f47e4d9318bf1.png!w80",tvg-name="Samsunglife Blueminx vs Sinhan Bank S-Birds vs Samsunglife Blueminx",Basketball - Samsunglife Blueminx vs Sinhan Bank S-Birds vs Samsunglife Blueminx [14:00 25/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310578-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",tvg-name="Seoul Knights vs Seoul Samsung Thunders",Basketball - Seoul Knights vs Seoul Samsung Thunders [14:30 25/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
