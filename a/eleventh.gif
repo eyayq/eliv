@@ -1,52 +1,44 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxgajngSCbyZAaxyc.m3u8?auth_key=1798172040-0-0-223a63e3d2a1494a49947b27b4868d67
-#EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1080 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxgajngSCbyZAaxyc.flv?auth_key=1798171740-0-0-a644e38eea6bdfced25b9d407eca2a06
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1040" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1040 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6197464_1/playlist.m3u8?wsSecret=f40851a1810b494b552400b00d45cd0b&wsABSTime=6B2DED88
+https://pullws-tob.yiom1.com/sport/202_6197464_1/playlist.m3u8?wsSecret=66c2e8051c097009f1d4d1ccd9de1c01&wsABSTime=6B2DEE00
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1040" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Yamanashi Gakuin University (W) VS Fukuoka University Women [2026-12-25 09:00] 1920x1040 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6197464_1.flv?wsSecret=9b0237d45f95720d9970c437273e69d8&wsABSTime=6B2DEC5C
+https://pullws-ac.yiom1.com/sport/202_6197464_1.flv?wsSecret=68aca518456606c8ebdcc1d6317132f0&wsABSTime=6B2DECD4
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Osaka Taiiku University Women VS Waseda University AFC Women [2026-12-25 09:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Osaka Taiiku University Women VS Waseda University AFC Women [2026-12-25 09:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6197463_1/playlist.m3u8?wsSecret=840cf3fdc3624371e1cd874143221f6f&wsABSTime=6B2DED88
+https://pullws-tob.yiom1.com/sport/202_6197463_1/playlist.m3u8?wsSecret=658d796f16ecaf01159d5140f7e8313d&wsABSTime=6B2DEE00
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Osaka Taiiku University Women VS Waseda University AFC Women [2026-12-25 09:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Osaka Taiiku University Women VS Waseda University AFC Women [2026-12-25 09:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6197463_1.flv?wsSecret=dbdd0ac3b1336f003706801de5f387c9&wsABSTime=6B2DEC5C
+https://pullws-ac.yiom1.com/sport/202_6197463_1.flv?wsSecret=76427bf579a7eac747fa1b7ec4225a4c&wsABSTime=6B2DECD4
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullal-ac.njyg56.com/
-http://pullal-ac.njyg56.com/live/sd-6MxgajngRpdArNKoSe.m3u8?auth_key=1798172040-0-0-c2abbfdd217ce1f0afab7348313c25f1
+http://pullal-ac.njyg56.com/live/sd-6MxgajngRpdArNKoSe.m3u8?auth_key=1798172160-0-0-dfd1b63dd85c5001ba386f39f87d226e
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://pullalra-ac.njyg56.com/
-http://pullalra-ac.njyg56.com/live/sd-6MxgajngRpdArNKoSe.flv?auth_key=1798171740-0-0-675ed3849f7f73817d154493cb2bba07
+http://pullalra-ac.njyg56.com/live/sd-6MxgajngRpdArNKoSe.flv?auth_key=1798171860-0-0-2492c756b318432a6f02a9b29102f940
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6198307_1/playlist.m3u8?wsSecret=2232fc0b5b0d87bfc0cf1463fff5f389&wsABSTime=6B2DED88
+https://pullws-tob.yiom1.com/sport/202_6198307_1/playlist.m3u8?wsSecret=0cee87352452152a772e9b22f01d22c8&wsABSTime=6B2DEE00
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Aichi Toho University Women VS Nittaidai SMG Yokohama Women [2026-12-25 09:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6198307_1.flv?wsSecret=e3dc1a405e0e5edeee5f27bec628c601&wsABSTime=6B2DEC5C
+https://pullws-ac.yiom1.com/sport/202_6198307_1.flv?wsSecret=d6eb7b870f08c56ee94124475bdd2ae7&wsABSTime=6B2DECD4
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Otemon Gakuin University Women VS Kanagawa University Women [2026-12-25 09:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Otemon Gakuin University Women VS Kanagawa University Women [2026-12-25 09:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_6198915_1/playlist.m3u8?wsSecret=3bac3484daf11b650da07570f6b3ca56&wsABSTime=6B2DED88
+https://pullws-tob.yiom1.com/sport/202_6198915_1/playlist.m3u8?wsSecret=a613c918016c22ceebac91842447ec3b&wsABSTime=6B2DEE00
 #EXTINF:-1 tvg-id="" tvg-name="Japanese Women's University Championship Otemon Gakuin University Women VS Kanagawa University Women [2026-12-25 09:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/eb67bd3895a1628bdd1d077eb8b8cdaf.png" group-title="live eleventh [vip tes]",Sepak Bola Japanese Women's University Championship Otemon Gakuin University Women VS Kanagawa University Women [2026-12-25 09:00] 1920x1078 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_6198915_1.flv?wsSecret=d565ed44fcda40fce7cf488ccba64ac3&wsABSTime=6B2DEC5C
+https://pullws-ac.yiom1.com/sport/202_6198915_1.flv?wsSecret=7cd635b705e9222c84fcc3775820688f&wsABSTime=6B2DECD4
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
