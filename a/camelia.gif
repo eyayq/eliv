@@ -1,6 +1,18 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Kilmarnock F.C. vs Rangers F.C. - Scottish Premiership [FT] (1-4) 00:45 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png" group-title="live camelia vip [tes]",Kilmarnock F.C. vs Rangers F.C. - Scottish Premiership [FT] (1-4) 00:45 WIB 27-12-2026
+#EXTINF:0,tvg-name="Maghrib Association Tetouan vs AS FAR Rabat - The Botola Pro [FT] (0-2) 01:00 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/5574d954eb871121c52d7b9f52a0d2c6.png" group-title="live camelia vip [tes]",Maghrib Association Tetouan vs AS FAR Rabat - The Botola Pro [FT] (0-2) 01:00 WIB 27-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568361_6ypq3nhvdp86md7.m3u8?txSecret=9cfa99a5632fdb7c2ae10c7707ea5e92&txTime=6B3018FD&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxip1pJDPu4jbf8Yo.m3u8?txSecret=6afc4824d5eaa49739df1f8f7aedb10f&txTime=6B301B46&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Standard Liege vs Union Saint-Gilloise - Belgian Pro League [LIVE] (0-0) 02:45 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png" group-title="live camelia vip [tes]",Standard Liege vs Union Saint-Gilloise - Belgian Pro League [LIVE] (0-0) 02:45 WIB 27-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdqQkW6PMPiS47Aw.m3u8?txSecret=25c32b70492ecf5858bc2c98152b64ca&txTime=6B301B46&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="RAAL La Louvière vs SK Beveren - Belgian Pro League [LIVE] (0-0) 02:45 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/68d4b5edf560156939713dd5872a1627.png" group-title="live camelia vip [tes]",RAAL La Louvière vs SK Beveren - Belgian Pro League [LIVE] (0-0) 02:45 WIB 27-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MwdqQkW6ejkonqXFD.m3u8?txSecret=5a2fd14c2d26ed15a5e9e4a519e056ec&txTime=6B301B46&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
