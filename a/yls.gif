@@ -19,3 +19,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814985_1.m3u8?auth_key=17983
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5814985_1.flv?auth_key=1798344134-0-0-f1753c1298aedeb68b5a5a199d4575b3
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201786cb09cf4a58059b6110387a4eed1a5.png" group-title="live yls [vip tes]",Basketball SMBC Tokyo Solua (W) vs Himeji Egrets(w) [26 Dec 2026 11:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6173501_1.m3u8?auth_key=1798344314-0-0-dfe823e70d4e9d684a9a9bc6bceb9f13
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201786cb09cf4a58059b6110387a4eed1a5.png" group-title="live yls [vip tes]",Basketball SMBC Tokyo Solua (W) vs Himeji Egrets(w) [svr2] [26 Dec 2026 11:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6173501_1.flv?auth_key=1798344314-0-0-ba8f22427986c01ba0770132bbfd4fa0
