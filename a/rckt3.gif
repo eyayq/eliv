@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Day 1 vs Giants Town Stadium vs Day 1",Baseball - Day 1 vs Giants Town Stadium vs Day 1 [06:45 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312006-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/cd9304f60c2064bbee0b1554c32614fa.png!w80",tvg-name="New Zealand vs Australia vs New Zealand",New Zealand vs Australia vs New Zealand [11:49 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -23,6 +19,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310940-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312448-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/0edc625fa92731ea0b4169ba2f91e6bf.png!w80",tvg-name="Osaka Sakai vs JTEKT vs Osaka Sakai",Volleyball - Osaka Sakai vs JTEKT vs Osaka Sakai [13:05 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310941-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/539d090229339fa80d8a72d9edea2d61.png!w80",tvg-name="Tachikawa Dice vs Veltex Shizuoka vs Tachikawa Dice",Basketball - Tachikawa Dice vs Veltex Shizuoka vs Tachikawa Dice [13:05 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -31,14 +31,22 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310807-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310808-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/0edc625fa92731ea0b4169ba2f91e6bf.png!w80",tvg-name="Osaka Sakai vs JTEKT vs Osaka Sakai",Volleyball - Osaka Sakai vs JTEKT vs Osaka Sakai [13:05 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310941-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/0b24bdef691cb75179ec5dc6980196f1.png!w80",tvg-name="Kaohsiung Aquas vs Hsinchu Lioneers vs Kaohsiung Aquas",Basketball - Kaohsiung Aquas vs Hsinchu Lioneers vs Kaohsiung Aquas [13:30 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310811-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/aafc42670c73bd7fb02a9d9cd5d524c4.png!w80",tvg-name="Expressway Co Women vs IBK Women vs Expressway Co Women",Volleyball - Expressway Co Women vs IBK Women vs Expressway Co Women [14:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310942-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/aafc42670c73bd7fb02a9d9cd5d524c4.png!w80",tvg-name="Expressway Co Women vs IBK Women vs Expressway Co Women",Volleyball - Expressway Co Women vs IBK Women vs Expressway Co Women [14:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310942-13&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/aafc42670c73bd7fb02a9d9cd5d524c4.png!w80",tvg-name="Expressway Co Women vs IBK Women vs Expressway Co Women",Volleyball - Expressway Co Women vs IBK Women vs Expressway Co Women [14:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310942-13&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/8488d5d93a28b78eaeae55758ad25fb5.png!w80",tvg-name="Lee Man vs Kowloon City",Football - Lee Man vs Kowloon City [14:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -59,26 +67,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-lee-man-vs-kowloon-city-luc-1400-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4514733-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/0559cb372d75e23616ffdac20aedef84.png!w80",tvg-name="Taichung Sakura Women vs Taipei Brao Women vs Taichung Sakura Women",Football - Taichung Sakura Women vs Taipei Brao Women vs Taichung Sakura Women [14:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4514756-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/b6fed6e49334561da4c04fa89498104d.png!w80",tvg-name="BNK Sum Women vs Woori Bank Wibee vs BNK Sum Women",Basketball - BNK Sum Women vs Woori Bank Wibee vs BNK Sum Women [14:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310812-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/aafc42670c73bd7fb02a9d9cd5d524c4.png!w80",tvg-name="Expressway Co Women vs IBK Women vs Expressway Co Women",Volleyball - Expressway Co Women vs IBK Women vs Expressway Co Women [14:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310942-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/aafc42670c73bd7fb02a9d9cd5d524c4.png!w80",tvg-name="Expressway Co Women vs IBK Women vs Expressway Co Women",Volleyball - Expressway Co Women vs IBK Women vs Expressway Co Women [14:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310942-13&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/aafc42670c73bd7fb02a9d9cd5d524c4.png!w80",tvg-name="Expressway Co Women vs IBK Women vs Expressway Co Women",Volleyball - Expressway Co Women vs IBK Women vs Expressway Co Women [14:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=:///
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310942-13&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/796395.png",tvg-name="Kyoto Hannaryz vs Ryukyu Golden Kings vs Kyoto Hannaryz",Basketball - Kyoto Hannaryz vs Ryukyu Golden Kings vs Kyoto Hannaryz [14:05 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
@@ -111,6 +103,26 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4514761-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312420-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Dong Nai City vs Da Nang Youth vs Dong Nai City",Volleyball - Dong Nai City vs Da Nang Youth vs Dong Nai City [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312449-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/179228.png",tvg-name="Hanoi vs Ho Chi Minh City vs Hanoi",Football - Hanoi vs Ho Chi Minh City vs Hanoi [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4543306-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Hong Kong Eastern vs Taoyuan Pilots vs Hong Kong Eastern",Basketball - Hong Kong Eastern vs Taoyuan Pilots vs Hong Kong Eastern [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311060-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Hong Kong Eastern vs Taoyuan Pilots vs Hong Kong Eastern",Basketball - Hong Kong Eastern vs Taoyuan Pilots vs Hong Kong Eastern [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311060-2&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/a83bdd91c936c745bcf96817e5669d4e.png!w80",tvg-name="Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits",Baseball - Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=:///
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310864-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/5bb229debebf925ddf93351301f54b40.png!w80",tvg-name="Tasmania JackNgười Nhảy vs South East Melbourne",Basketball - Tasmania JackNgười Nhảy vs South East Melbourne [15:30 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=:///
