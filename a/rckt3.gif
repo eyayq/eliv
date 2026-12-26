@@ -47,6 +47,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312420-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4543306-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Dong Nai City vs Da Nang Youth vs Dong Nai City",Volleyball - Dong Nai City vs Da Nang Youth vs Dong Nai City [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312449-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/a83bdd91c936c745bcf96817e5669d4e.png!w80",tvg-name="Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits",Baseball - Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits [15:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310864-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Hong Kong Eastern vs Taoyuan Pilots vs Hong Kong Eastern",Basketball - Hong Kong Eastern vs Taoyuan Pilots vs Hong Kong Eastern [15:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -59,18 +67,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311060-2&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311060-2&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/a83bdd91c936c745bcf96817e5669d4e.png!w80",tvg-name="Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits",Baseball - Brisbane Bandits vs Sydney Blue Sox vs Brisbane Bandits [15:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310864-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/england---cricket.png",tvg-name="South Africa vs England vs South Africa",South Africa vs England vs South Africa [15:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310871-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Dong Nai City vs Da Nang Youth vs Dong Nai City",Volleyball - Dong Nai City vs Da Nang Youth vs Dong Nai City [15:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312449-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1272640.png",tvg-name="Hitachi Sunrockers vs Ibaraki Robots vs Hitachi Sunrockers",Basketball - Hitachi Sunrockers vs Ibaraki Robots vs Hitachi Sunrockers [15:05 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -171,11 +171,11 @@ https://exsample.d-n-s.name/proxy.php?id=cola-western-sydney-vs-newcastle-jets-l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-western-sydney-vs-newcastle-jets-luc-1540-ngay-26-12-2026-ndqmliwex3zhrkv&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/687240b540a94c72a6a4b673b3e95ace.jpg!w80",tvg-name="BB Albirex Niigata Rabbits Women vs Mitsubishi Electric Dolphins Women vs BB Albirex Niigata Rabbits Women",Basketball - BB Albirex Niigata Rabbits Women vs Mitsubishi Electric Dolphins Women vs BB Albirex Niigata Rabbits Women [16:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310821-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Taipei Taishin Mars vs New Taipei Kings vs Taipei Taishin Mars",Basketball - Taipei Taishin Mars vs New Taipei Kings vs Taipei Taishin Mars [16:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310820-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/687240b540a94c72a6a4b673b3e95ace.jpg!w80",tvg-name="BB Albirex Niigata Rabbits Women vs Mitsubishi Electric Dolphins Women vs BB Albirex Niigata Rabbits Women",Basketball - BB Albirex Niigata Rabbits Women vs Mitsubishi Electric Dolphins Women vs BB Albirex Niigata Rabbits Women [16:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310821-2&ch=0
