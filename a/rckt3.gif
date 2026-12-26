@@ -19,10 +19,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312449-13&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310871-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/ea6392002ad65bbc805c272aaf026c7d.png!w80",tvg-name="Perth vs Adelaide Giants vs Perth",Baseball - Perth vs Adelaide Giants vs Perth [17:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310865-4&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/5cdce7d076b38189fac0568940310c0f.png!w80",tvg-name="Maik Ze Fendi vs Fenerbahçe Beko vs Maik Ze Fendi",Basketball - Maik Ze Fendi vs Fenerbahçe Beko vs Maik Ze Fendi [17:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -251,6 +247,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-ca-tp-ho-chi-minh-vs-dong-nai-luc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-ca-tp-ho-chi-minh-vs-dong-nai-luc-1915-ngay-26-12-2026-l6kegi8l3n0fv75&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80",tvg-name="CA TP Hồ Chí Minh vs Đồng Nai",Football - CA TP Hồ Chí Minh vs Đồng Nai [19:15 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-ca-tp-ho-chi-minh-vs-dong-nai-luc-1915-ngay-26-12-2026-l6kegi8l3n0fv75&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png!w80",tvg-name="Cong An Ho Chi Minh City vs Truong Tuoi Dong Nai vs CLB TPHCM",Football - Cong An Ho Chi Minh City vs Truong Tuoi Dong Nai vs CLB TPHCM [19:15 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4497455-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png!w80",tvg-name="Bolton Wanderers vs Burnley",Football - Bolton Wanderers vs Burnley [19:30 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -275,6 +279,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-sheffield-united-vs-middlesbrough
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-sheffield-united-vs-middlesbrough-luc-1930-ngay-26-12-2026-xvkjoi8polgf879&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png!w80",tvg-name="Sheffield United vs Middlesbrough",Football - Sheffield United vs Middlesbrough [19:30 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-sheffield-united-vs-middlesbrough-luc-1930-ngay-26-12-2026-xvkjoi8polgf879&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png!w80",tvg-name="Club Brugge vs Charleroi",Football - Club Brugge vs Charleroi [19:30 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
