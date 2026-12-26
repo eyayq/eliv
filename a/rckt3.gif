@@ -3,10 +3,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2310871-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Hidden Warriors  vs 3F Galaxy By Bda vs Hidden Warriors",Basketball - Hidden Warriors  vs 3F Galaxy By Bda vs Hidden Warriors [18:00 26/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312439-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1801359.png",tvg-name="bắc ninh vs Youth BC Information - BĐ19 vs bắc ninh",Volleyball - bắc ninh vs Youth BC Information - BĐ19 vs bắc ninh [19:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -55,6 +51,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-west-ham-united-vs-norwich-city-l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-west-ham-united-vs-norwich-city-luc-2200-ngay-26-12-2026-m2q15iz3g51be76&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png!w80",tvg-name="West Ham United vs Norwich City",Football - West Ham United vs Norwich City [22:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-west-ham-united-vs-norwich-city-luc-2200-ngay-26-12-2026-m2q15iz3g51be76&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/5759932ca2512c6701d86dfbd58380a7.png!w80",tvg-name="Wolves vs Swansea City",Football - Wolves vs Swansea City [22:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -67,6 +67,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-wolves-vs-swansea-city-luc-2200-n
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-wolves-vs-swansea-city-luc-2200-ngay-26-12-2026-vmqy9iv5p6nigk9&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/5759932ca2512c6701d86dfbd58380a7.png!w80",tvg-name="Wolves vs Swansea City",Football - Wolves vs Swansea City [22:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-wolves-vs-swansea-city-luc-2200-ngay-26-12-2026-vmqy9iv5p6nigk9&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/2bf79e7efd876266b055f68c318ef7ec.png!w80",tvg-name="Kortrijk vs Cercle Brugge KSV",Football - Kortrijk vs Cercle Brugge KSV [22:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -79,6 +83,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-kortrijk-vs-cercle-brugge-ksv-luc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-kortrijk-vs-cercle-brugge-ksv-luc-2200-ngay-26-12-2026-g6763i5o8x3to7r&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/2bf79e7efd876266b055f68c318ef7ec.png!w80",tvg-name="Kortrijk vs Cercle Brugge KSV",Football - Kortrijk vs Cercle Brugge KSV [22:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-kortrijk-vs-cercle-brugge-ksv-luc-2200-ngay-26-12-2026-g6763i5o8x3to7r&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/4952d00987ef86afeda3204d66ac3fd6.png!w80",tvg-name="Celtic vs CLB Motherwell",Football - Celtic vs CLB Motherwell [22:00 26/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -91,3 +99,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-celtic-vs-clb-motherwell-luc-2200
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-celtic-vs-clb-motherwell-luc-2200-ngay-26-12-2026-m2q15izxd8ybe76&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/4952d00987ef86afeda3204d66ac3fd6.png!w80",tvg-name="Celtic vs CLB Motherwell",Football - Celtic vs CLB Motherwell [22:00 26/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-celtic-vs-clb-motherwell-luc-2200-ngay-26-12-2026-m2q15izxd8ybe76&ch=3
