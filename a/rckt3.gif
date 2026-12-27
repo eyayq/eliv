@@ -43,6 +43,10 @@ https://exsample.d-n-s.name/proxy.php?id=3632625556077924160&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=3632625556077924160&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/rRIWGtXH-bojqjUnr.png",tvg-name="Tokyo Sungoliath vs Kobe Steel vs Tokyo Sungoliath",Rugby - Tokyo Sungoliath vs Kobe Steel vs Tokyo Sungoliath [11:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311668-8&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/4eceaeddae174577aa2aed681907c7f7.png!w80",tvg-name="Illawarra Hawks vs New Zealand Breakers",Basketball - Illawarra Hawks vs New Zealand Breakers [11:00 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -59,10 +63,6 @@ https://exsample.d-n-s.name/proxy.php?id=cola-illawarra-hawks-vs-new-zealand-bre
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-illawarra-hawks-vs-new-zealand-breakers-luc-1100-ngay-27-12-2026-527rjsw28d0t4ke&ch=3
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/linlogo/res/image/data/rRIWGtXH-bojqjUnr.png",tvg-name="Tokyo Sungoliath vs Kobe Steel vs Tokyo Sungoliath",Rugby - Tokyo Sungoliath vs Kobe Steel vs Tokyo Sungoliath [11:00 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311668-8&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/0edc625fa92731ea0b4169ba2f91e6bf.png!w80",tvg-name="Osaka Sakai vs JTEKT vs Osaka Sakai",Volleyball - Osaka Sakai vs JTEKT vs Osaka Sakai [11:05 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -131,18 +131,26 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-melbourne-city-nu-vs-sydney-nu-lu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311593-4&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1508272.png",tvg-name="Shimane Susanoo Magic vs Saga Ballooners vs Shimane Susanoo Magic",Basketball - Shimane Susanoo Magic vs Saga Ballooners vs Shimane Susanoo Magic [11:35 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311209-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/d2b821bdda7b31baae4aea2d9f0c47d2.png!w80",tvg-name="Nagoya vs JT Thunders vs Nagoya",Volleyball - Nagoya vs JT Thunders vs Nagoya [11:35 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311523-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1508272.png",tvg-name="Shimane Susanoo Magic vs Saga Ballooners vs Shimane Susanoo Magic",Basketball - Shimane Susanoo Magic vs Saga Ballooners vs Shimane Susanoo Magic [11:35 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311209-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="M Prasertnikornkul vs IAM Navy vs M Prasertnikornkul",Volleyball - M Prasertnikornkul vs IAM Navy vs M Prasertnikornkul [11:50 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312452-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/fb697e1f1b9b574b275351f6e7750b51.png!w80",tvg-name="Samsung Blue Fangs vs Woori vs Samsung Blue Fangs",Volleyball - Samsung Blue Fangs vs Woori vs Samsung Blue Fangs [12:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311524-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/fb697e1f1b9b574b275351f6e7750b51.png!w80",tvg-name="Samsung Blue Fangs vs Woori vs Samsung Blue Fangs",Volleyball - Samsung Blue Fangs vs Woori vs Samsung Blue Fangs [12:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311524-13&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",tvg-name="Seoul Knights vs Mobis Phoebus",Basketball - Seoul Knights vs Mobis Phoebus [12:00 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -163,14 +171,22 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-seoul-knights-vs-mobis-phoebus-lu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311212-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/fb697e1f1b9b574b275351f6e7750b51.png!w80",tvg-name="Samsung Blue Fangs vs Woori vs Samsung Blue Fangs",Volleyball - Samsung Blue Fangs vs Woori vs Samsung Blue Fangs [12:00 27/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/6e272d1f4c1eaf9719f7bf7e84b9f0e6.png!w80",tvg-name="FC Tokyo vs Panasonic Panthers vs FC Tokyo",Volleyball - FC Tokyo vs Panasonic Panthers vs FC Tokyo [12:05 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311524-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/fb697e1f1b9b574b275351f6e7750b51.png!w80",tvg-name="Samsung Blue Fangs vs Woori vs Samsung Blue Fangs",Volleyball - Samsung Blue Fangs vs Woori vs Samsung Blue Fangs [12:00 27/12/26]
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311525-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80",tvg-name="Toray Arrows vs Hokkaido Yellow Stars vs Toray Arrows",Volleyball - Toray Arrows vs Hokkaido Yellow Stars vs Toray Arrows [12:05 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311524-13&ch=1
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311526-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/8180ff885d2632dcb29343c4f825c3de.png!w80",tvg-name="Hitachi Women vs Okayama Seagulls Women vs Hitachi Women",Volleyball - Hitachi Women vs Okayama Seagulls Women vs Hitachi Women [12:05 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311527-13&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/785767cc6b5c1a87a231db426951d44c.png!w80",tvg-name="Himeji Victorina W vs Kurobe Aqua Fairies Women vs Himeji Victorina W",Volleyball - Himeji Victorina W vs Kurobe Aqua Fairies Women vs Himeji Victorina W [12:05 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311528-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/549372.png",tvg-name="Shiga Lake Stars vs Hiroshima Dragonflies vs Shiga Lake Stars",Basketball - Shiga Lake Stars vs Hiroshima Dragonflies vs Shiga Lake Stars [12:05 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -195,19 +211,3 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311218-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311223-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/6e272d1f4c1eaf9719f7bf7e84b9f0e6.png!w80",tvg-name="FC Tokyo vs Panasonic Panthers vs FC Tokyo",Volleyball - FC Tokyo vs Panasonic Panthers vs FC Tokyo [12:05 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311525-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/939f4b68b83aa1948731e31d143b7d40.png!w80",tvg-name="Toray Arrows vs Hokkaido Yellow Stars vs Toray Arrows",Volleyball - Toray Arrows vs Hokkaido Yellow Stars vs Toray Arrows [12:05 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311526-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/8180ff885d2632dcb29343c4f825c3de.png!w80",tvg-name="Hitachi Women vs Okayama Seagulls Women vs Hitachi Women",Volleyball - Hitachi Women vs Okayama Seagulls Women vs Hitachi Women [12:05 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311527-13&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/785767cc6b5c1a87a231db426951d44c.png!w80",tvg-name="Himeji Victorina W vs Kurobe Aqua Fairies Women vs Himeji Victorina W",Volleyball - Himeji Victorina W vs Kurobe Aqua Fairies Women vs Himeji Victorina W [12:05 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311528-13&ch=0
