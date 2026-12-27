@@ -1,72 +1,72 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.11 WIB 27/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.13 WIB 27/12/26]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chicago-bulls-04150c.webp" group-title="[LIVE 08:00 WIB 27/12/26] Chicago Bulls vs Detroit Pistons | Server 1",[LIVE 08:00 WIB 27/12/26] Chicago Bulls vs Detroit Pistons | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1798340712-0-0-bf80b0e358975b6a63f3ab700d861b9b
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1798340892-0-0-adc5e7cb5be5868209928129383e596a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/chicago-bulls-04150c.webp" group-title="[LIVE 08:00 WIB 27/12/26] Chicago Bulls vs Detroit Pistons | Server 2",[LIVE 08:00 WIB 27/12/26] Chicago Bulls vs Detroit Pistons | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798340712-0-0-daefd16dd484b01e209b8c1eb9fc42dd
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798340892-0-0-e8bcbe031a78e249e56a061c7f7e84bf
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dallas-mavericks-6c5eb6.webp" group-title="[LIVE 08:00 WIB 27/12/26] Dallas Mavericks vs Phoenix Suns | Server 1",[LIVE 08:00 WIB 27/12/26] Dallas Mavericks vs Phoenix Suns | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1798340712-0-0-a06e810a53b402bd66bf5f67ca155827
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1798340892-0-0-84c3104fcb92b4602e008310f8a412b6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/dallas-mavericks-6c5eb6.webp" group-title="[LIVE 08:00 WIB 27/12/26] Dallas Mavericks vs Phoenix Suns | Server 2",[LIVE 08:00 WIB 27/12/26] Dallas Mavericks vs Phoenix Suns | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798340712-0-0-13258ba6f41e010961929dd07d4dd1cc
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798340892-0-0-bad4a8865931470700b2129e4548a7d3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/yamanashi-gakuin-university-women-4eb8ac.png" group-title="[LIVE 08:30 WIB 27/12/26] Yamanashi Gakuin University Women vs Waseda University AFC Women | Server 1",[LIVE 08:30 WIB 27/12/26] Yamanashi Gakuin University Women vs Waseda University AFC Women | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-https://pull.fmp.live/sla/1-6b2fcf77b02f0233bbcc31ba.m3u8?auth_key=1798358761-0-0-f213f3dddad17fa47765a006e6ea1835
-#EXTINF:-1 tvg-logo="https://cdn.tv00vibe.org/thesports/football/team/962cfacec42aba388202dc9a143b6e3c.png" group-title="[LIVE 09:00 WIB 27/12/26] Nittaidai Nữ vs Nữ sinh Đại học Otemon Gakuin | Server 1",[LIVE 09:00 WIB 27/12/26] Nittaidai Nữ vs Nữ sinh Đại học Otemon Gakuin | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxgb5PdrgNBwb9rZ2.m3u8?txSecret=d751730c9a0394c81ee330d09b8bbc30&txTime=6B311B4B
+https://pull.fmp.live/sla/1-6b2fcf77b02f0233bbcc31ba.m3u8?auth_key=1798358881-0-0-551b0791a4cd84b7b267167927809404
 #EXTINF:-1 tvg-logo="https://cdn.tv00vibe.org/thesports/football/team/28f5d857035b42f1b573b2f18adb6202.png" group-title="[LIVE 09:00 WIB 27/12/26] Nữ sinh Đại học Yamanashi Gakuin vs Đại học Waseda AFC nữ | Server 1",[LIVE 09:00 WIB 27/12/26] Nữ sinh Đại học Yamanashi Gakuin vs Đại học Waseda AFC nữ | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://live.cds78y11d.org/live/sd-6Mxgb5PdriZfp4ymhv.m3u8?txSecret=4374f01149ef0e91f619633038431c39&txTime=6B311B4B
+https://live.cds78y11d.org/live/sd-6Mxgb5PdriZfp4ymhv.m3u8?txSecret=83d2bd278171eb8808e7d2e48dbea6f0&txTime=6B311CB3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 1",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-534055_lsd.m3u8?txSecret=2aa43d3cca387de374d3b7a7d286405c&txTime=6b30c6b8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://live.cds78y11d.org/live/sd-6Mxjp3obZ7k5ehaWDr.m3u8?txSecret=7b4e3dd1c6cd92e195efe04b79cf4404&txTime=6B311CB3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 2",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=7a22af685b4b436c4b8fb1f96802d0c0&txTime=6b30c6b8
+https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1798340892-0-0-1b6ff987bb615ef29a6c1c1de1137be6
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 3",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912119_lsd.m3u8?auth_key=1798340712-0-0-9c7e26a7601d695c0fa94252a4be9b75
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1798340892-0-0-7d4c48f806cf14225a4f62739ccea25f
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 4",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912119_lhd.m3u8?auth_key=1798340712-0-0-a7a22f8c0b8c26340c048d8399bd07e9
+https://pull.niur.live/live/stream-534055_lsd.m3u8?txSecret=4e71038095afa7fd4e7d200b06d7b5f9&txTime=6b30c76c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 5",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 5 (SVR-BHNS 5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lsd.m3u8?auth_key=1798340712-0-0-6482308e61c41720a83689d08826e517
+https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=f28b1d6d12aff0b1cec1f10a547a78bd&txTime=6b30c76c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 6",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 6 (SVR-BHNS 6)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1798340712-0-0-1eaa92f0b39de08c33b84ddd2af775ab
+https://pull.niues.live/live/stream-620084_lsd.m3u8?auth_key=1798340892-0-0-9708731b19ece3d11da5795b4212a12d
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 7",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 7 (SVR-BHNS 7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-620084_lsd.m3u8?auth_key=1798340712-0-0-3a644e980227798774f4b6ac43a80c1b
+https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1798340892-0-0-a2d865e52ba1119c8cdab21b8a8b7439
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 8",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 8 (SVR-BHNS 8)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1798340712-0-0-1d9c1388d7a7b224c413166230fa53d7
+https://pull.niues.live/live/stream-9912119_lsd.m3u8?auth_key=1798340892-0-0-4ccbc0fc9f1d52886a30d6bebcfb2100
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 9",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 9 (SVR-BHNS 9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1798340712-0-0-354c6b28ec683fc64b027a856d3d9fe4
+https://pull.niues.live/live/stream-9912119_lhd.m3u8?auth_key=1798340892-0-0-4c4319764fe1ef74bb968ca99a9dfe6b
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 10",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 10 (SVR-BHNS 10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1798340712-0-0-f6bd6bbd8fb3bc40fd7ca0b6d5bbbac1
+https://pull.niues.live/live/stream-9912124_lsd.m3u8?auth_key=1798340892-0-0-22a39b2f8c3c1a35b5bec40b8dd40bd7
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 11",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 11 (SVR-BHNS 11)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-406865_lsd.m3u8?txSecret=d50f91eb24176804b1ed36318470874a&txTime=6b30c6b8
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1798340892-0-0-0a7282873b991b640ed0f8d7ae8977e5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 12",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 12 (SVR-BHNS 12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=79a66700629a590109276465bebe3b61&txTime=6b30c6b8
+https://pull.niur.live/live/stream-406865_lsd.m3u8?txSecret=34479a6e22dc6b40d19e8770f44b0d7e&txTime=6b30c76c
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/cs-cartagines-24a483.webp" group-title="[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 13",[LIVE 09:00 WIB 27/12/26] CS Cartagines vs LD Alajuelense | Server 13 (SVR-BHNS 13)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=10d8a04d8eb40f2e6d3db649befefe1f&txTime=6b30c76c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/tasmania-jewels-w-436235.webp" group-title="[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 1",[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 1 (SVR-BHNS 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1798340712-0-0-fd63d750ba4bcf3ebe0c23bb10f81d42
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1798340892-0-0-97984a516715adfa7358138cac8d067c
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/tasmania-jewels-w-436235.webp" group-title="[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 2",[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 2 (SVR-BHNS 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798340712-0-0-6103cb027e1ec2b497373c82555d1aac
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798340892-0-0-2b0e110dc6a68350019ef7a3423cd8e3
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/tasmania-jewels-w-436235.webp" group-title="[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 3",[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 3 (SVR-BHNS 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1798340712-0-0-d872fe33af208ae0e1269a74186e1705
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1798340892-0-0-7a9202c6cc5e5e7278a3bb47e6692174
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/tasmania-jewels-w-436235.webp" group-title="[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 4",[LIVE 09:00 WIB 27/12/26] Tasmania Jewels W vs Bendigo W | Server 4 (SVR-BHNS 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798340712-0-0-59ca53aa8ed9ad7a5e9ff4635d720761
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798340892-0-0-673926b28369da0898224b702812c7a0
