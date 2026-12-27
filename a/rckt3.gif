@@ -3,14 +3,14 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313034-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Da Nang Youth vs Vinh Long vs Da Nang Youth",Volleyball - Da Nang Youth vs Vinh Long vs Da Nang Youth [17:00 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313031-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/team/ea6392002ad65bbc805c272aaf026c7d.png!w80",tvg-name="Perth vs Adelaide Giants vs Perth",Baseball - Perth vs Adelaide Giants vs Perth [17:00 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311595-4&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Da Nang Youth vs Vinh Long vs Da Nang Youth",Volleyball - Da Nang Youth vs Vinh Long vs Da Nang Youth [17:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313031-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="W Khon Kaen Star vs Nakhon Non vs W Khon Kaen Star",Volleyball - W Khon Kaen Star vs Nakhon Non vs W Khon Kaen Star [17:50 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -255,10 +255,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311270-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311271-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/179228.png",tvg-name="bắc ninh vs Ho Chi Minh City vs bắc ninh",Volleyball - bắc ninh vs Ho Chi Minh City vs bắc ninh [19:00 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313032-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/83aad6c30debcc61a0d70cd522f28d43.png!w80",tvg-name="Isla De Tenerife Canarias vs Bizkaia Bilbao Basket vs Isla De Tenerife Canarias",Basketball - Isla De Tenerife Canarias vs Bizkaia Bilbao Basket vs Isla De Tenerife Canarias [19:00 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -271,6 +267,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311273-2&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311275-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/179228.png",tvg-name="bắc ninh vs Ho Chi Minh City vs bắc ninh",Volleyball - bắc ninh vs Ho Chi Minh City vs bắc ninh [19:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313032-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/12fe4d3ee5c01134d48584015c4646f3.png!w80",tvg-name="Pathum United vs Chiến binh Lamphun",Football - Pathum United vs Chiến binh Lamphun [19:00 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -355,6 +355,10 @@ https://exsample.d-n-s.name/proxy.php?id=cola-kuching-city-fc-vs-star-city-luc-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-kuching-city-fc-vs-star-city-luc-1915-ngay-27-12-2026-ezk96i32w4xu1kn&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/07e6508d18e168d071aeccbebc46b79a.png!w80",tvg-name="Pinar Karsiyaka vs Tofas Spor Kulübü vs Pinar Karsiyaka",Basketball - Pinar Karsiyaka vs Tofas Spor Kulübü vs Pinar Karsiyaka [19:30 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311278-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png!w80",tvg-name="Anderlecht vs Sint Truidense",Football - Anderlecht vs Sint Truidense [19:30 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -371,3 +375,15 @@ https://exsample.d-n-s.name/proxy.php?id=cola-anderlecht-vs-sint-truidense-luc-1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-anderlecht-vs-sint-truidense-luc-1930-ngay-27-12-2026-ezk96i3r18ga1kn&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9e/Kelantan_Red_Warrior_FC.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",tvg-name="Kelantan Red Warrior vs Melaka FC",Football - Kelantan Red Warrior vs Melaka FC [20:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-kelantan-red-warrior-vs-melaka-fc-luc-2000-ngay-27-12-2026-zrkn6i4zo1dfwql&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9e/Kelantan_Red_Warrior_FC.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",tvg-name="Kelantan Red Warrior vs Melaka FC",Football - Kelantan Red Warrior vs Melaka FC [20:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-kelantan-red-warrior-vs-melaka-fc-luc-2000-ngay-27-12-2026-zrkn6i4zo1dfwql&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9e/Kelantan_Red_Warrior_FC.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",tvg-name="Kelantan Red Warrior vs Melaka FC",Football - Kelantan Red Warrior vs Melaka FC [20:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=cola-kelantan-red-warrior-vs-melaka-fc-luc-2000-ngay-27-12-2026-zrkn6i4zo1dfwql&ch=2
