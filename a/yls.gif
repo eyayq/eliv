@@ -1,24 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f0405a52c57f2576dfd60a925f1bd449.png" group-title="live yls [vip tes]",Football Persikad Depok (W) vs Bekasi City (W) [27 Dec 2026 15:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6202274_1.m3u8?auth_key=1798451634-0-0-1426b7526d555e9a1798d2897fba63c7
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202f0405a52c57f2576dfd60a925f1bd449.png" group-title="live yls [vip tes]",Football Persikad Depok (W) vs Bekasi City (W) [svr2] [27 Dec 2026 15:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6202274_1.flv?auth_key=1798451634-0-0-955674a8e0898a122f0a691a455fcf86
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b4c7b4ee779c08da5d2752fb59aedfe6.jpeg" group-title="live yls [vip tes]",Football Shan Utd (W) vs Ayeyawady(W) [27 Dec 2026 15:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6202205_1.m3u8?auth_key=1798451634-0-0-009e13834cc2572b26584c5e21de21b7
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6202205_1.m3u8?auth_key=1798451814-0-0-f32f024000b3b2a93c09d3fceecb5fa3
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b4c7b4ee779c08da5d2752fb59aedfe6.jpeg" group-title="live yls [vip tes]",Football Shan Utd (W) vs Ayeyawady(W) [svr2] [27 Dec 2026 15:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6202205_1.flv?auth_key=1798451634-0-0-0b7edf21d5a8b4a08d24908d40abe7e2
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6202205_1.flv?auth_key=1798451814-0-0-3356e3f0857acf17cee58a0af9da411b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a1a5fa70f7a698075369717ae7ba4621.png" group-title="live yls [vip tes]",Football Nib FC vs Sululta Ketema [27 Dec 2026 15:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
