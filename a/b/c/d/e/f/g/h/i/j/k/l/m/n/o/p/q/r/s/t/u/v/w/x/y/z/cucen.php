@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [15.09 WIB 27/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V5: [15.10 WIB 27/12/26]",Donasi server playlist iptv v5 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-id="1593727" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[LIVE 14:00 WIB 27/12/26] Melbourne City vs Auckland",[LIVE 14:00 WIB 27/12/26] Melbourne City vs Auckland (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
@@ -11,62 +11,62 @@ https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1622905" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 0j 20m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri",[UPCOMING 0j 20m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri (HD1)
+#EXTINF:-1 tvg-id="1622905" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 0j 19m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri",[UPCOMING 0j 19m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1622905" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 0j 20m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri",[UPCOMING 0j 20m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri (HD2)
+#EXTINF:-1 tvg-id="1622905" tvg-logo="https://media.chuoichientv.net/media/20251115_115658_47d5d299.png" group-title="[UPCOMING 0j 19m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri",[UPCOMING 0j 19m 15:30 WIB 27/12/26] Bhayangkara FC vs Persik Kediri (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593728" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 0j 50m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners",[UPCOMING 0j 50m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners (HD1)
+#EXTINF:-1 tvg-id="1593728" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 0j 49m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners",[UPCOMING 0j 49m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1593728" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 0j 50m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners",[UPCOMING 0j 50m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners (HD2)
+#EXTINF:-1 tvg-id="1593728" tvg-logo="https://media.chuoichientv.net/media/20251115_115449_831c0031.png" group-title="[UPCOMING 0j 49m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners",[UPCOMING 0j 49m 16:00 WIB 27/12/26] Adelaide United vs Central Coast Mariners (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1598128" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 2j 50m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC",[UPCOMING 2j 50m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC (HD1)
+#EXTINF:-1 tvg-id="1598128" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 2j 49m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC",[UPCOMING 2j 49m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1598128" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 2j 50m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC",[UPCOMING 2j 50m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC (HD2)
+#EXTINF:-1 tvg-id="1598128" tvg-logo="https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png" group-title="[UPCOMING 2j 49m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC",[UPCOMING 2j 49m 18:00 WIB 27/12/26] Chonburi FC vs Sukhothai FC (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1601179" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 50m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka",[UPCOMING 4j 50m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka (HD1)
+#EXTINF:-1 tvg-id="1601179" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 49m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka",[UPCOMING 4j 49m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1601179" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 50m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka",[UPCOMING 4j 50m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka (HD2)
+#EXTINF:-1 tvg-id="1601179" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 49m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka",[UPCOMING 4j 49m 20:00 WIB 27/12/26] Kelantan Red Warrior FC vs Melaka (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1576582" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 12j 20m 03:30 WIB 28/12/26] Farense vs Portimonense",[UPCOMING 12j 20m 03:30 WIB 28/12/26] Farense vs Portimonense (HD1)
+#EXTINF:-1 tvg-id="1576582" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 12j 19m 03:30 WIB 28/12/26] Farense vs Portimonense",[UPCOMING 12j 19m 03:30 WIB 28/12/26] Farense vs Portimonense (HD1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1576582" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 12j 20m 03:30 WIB 28/12/26] Farense vs Portimonense",[UPCOMING 12j 20m 03:30 WIB 28/12/26] Farense vs Portimonense (HD2)
+#EXTINF:-1 tvg-id="1576582" tvg-logo="https://media.chuoichientv.net/media/20251115_111514_aa317319.png" group-title="[UPCOMING 12j 19m 03:30 WIB 28/12/26] Farense vs Portimonense",[UPCOMING 12j 19m 03:30 WIB 28/12/26] Farense vs Portimonense (HD2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1601173" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 5m 19:15 WIB 27/12/26] Kuching FA vs Imigresen",[UPCOMING 4j 5m 19:15 WIB 27/12/26] Kuching FA vs Imigresen (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1601173" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 4m 19:15 WIB 27/12/26] Kuching FA vs Imigresen",[UPCOMING 4j 4m 19:15 WIB 27/12/26] Kuching FA vs Imigresen (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-id="1601173" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 5m 19:15 WIB 27/12/26] Kuching FA vs Imigresen",[UPCOMING 4j 5m 19:15 WIB 27/12/26] Kuching FA vs Imigresen (SVR-BHNS0)
+#EXTINF:-1 tvg-id="1601173" tvg-logo="https://media.chuoichientv.net/media/20251115_112807_cc897047.png" group-title="[UPCOMING 4j 4m 19:15 WIB 27/12/26] Kuching FA vs Imigresen",[UPCOMING 4j 4m 19:15 WIB 27/12/26] Kuching FA vs Imigresen (SVR-BHNS0)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 #EXTVLCOPT:http-origin=https://live.chuoichien.tv
