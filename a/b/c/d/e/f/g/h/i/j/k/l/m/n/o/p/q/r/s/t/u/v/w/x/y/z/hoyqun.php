@@ -1,7 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE frifayerosindestino7
-https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444141846297576317_hd/index.m3u8?expire=1799575492&sign=3cea6393a7fc63cb8d6dfaff8bb097a5
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE frifayerosindestino7
-https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444141846297576317_hd/index.m3u8?expire=1799575495&sign=c58000f5e1b0c1aa09fdb8c41283f591
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE frifayerosindestino7
-https://pull-hls-f16-tt03.tiktokcdn.com/stage/stream-4444141846297576317_hd/index.m3u8?expire=1799575498&sign=a54745fac91626fba3d50a80fed11be1
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE condoritogt200
+https://pull-hls-f16-tt01.tiktokcdn.com/stage/stream-3579450299286029232_hd/index.m3u8?expire=1799575590&sign=d40e61216bd1a08b64affd3ea3dccdb4
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE aymo_offiziell
+https://pull-hls-f16-tt04.tiktokcdn.com/game/stream-1273604899116418381_hd/index.m3u8?expire=1799575594&sign=d4a7f907a44375263a63d05ef522c519
