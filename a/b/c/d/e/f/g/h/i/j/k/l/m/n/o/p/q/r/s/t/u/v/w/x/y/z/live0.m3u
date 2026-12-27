@@ -1,14 +1,228 @@
 #EXTM3U
-# ⏰ Latest Updated: 14:55:14 WIB 27-12-2026
-# 🔄 Total Channels: 858
+# ⏰ Latest Updated: 14:56:49 WIB 27-12-2026
+# 🔄 Total Channels: 921
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [14:55:14 WIB 27-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [14:56:49 WIB 27-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="LIVE EVENT",19:15 WIB Kuching City FC vs Star City | Malaysia Super League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/LTTTAAAAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="LIVE EVENT",20:00 WIB Kelantan Red Warrior vs Melaka FC | Malaysia Super League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/HH888.m3u8
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/XjSVrFGX-480.jpg" group-title="LIVE EVENT",21:00 WIB NEONET NORWID Czestochowa VS Stilon GorzowVollyBre | Gvision TV
+https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/cz27-0on2/chunklist_i0_DVR.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE EVENT",21:00 WIB Coventry vs Chelsea | English Premier League | Server 2 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383489-0-0-8c67263bbf4c0e1c45feb749b8fa31d5&token=4467c67a7e06bce4&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/11/image" group-title="LIVE EVENT",21:00 WIB Coventry City vs Chelsea | Football | SKY SPORTS EPL | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/11/image" group-title="LIVE EVENT",21:00 WIB Coventry City vs Chelsea | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383115-0-0-bdab582bfc3b7f0caa3df4f6d12d8f55&token=af844403f56888c2&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187765/image" group-title="Live Event: CFY",20:30 WIB India vs Sri Lanka | Cricket | WILLOW - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187765/image" group-title="Live Event: CFY",20:30 WIB India vs Sri Lanka | Cricket | WILLOW - ALT | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=df735ecd45f1a56dc8a4e770f31e9f97:b3e5dc1885baae7d2c8da37b060f688d
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8ozoil2bix/out/v1/0ec10a6ef136493980b8d93d295625e8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187765/image" group-title="Live Event: CFY",20:30 WIB India vs Sri Lanka | Cricket | HOTSTAR ENG - IN | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187765/image" group-title="Live Event: CFY",20:30 WIB India vs Sri Lanka | Cricket | HOTSTAR TAM - IN | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?|cookie=hdntl=exp=1797432817~acl=%2f*~hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187765/image" group-title="Live Event: CFY",20:30 WIB India vs Sri Lanka | Cricket | HOTSTAR TEL - IN | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187765/image" group-title="Live Event: CFY",20:30 WIB India vs Sri Lanka | Cricket | HOTSTAR KAN - IN | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?|cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | WILLOW - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | WILLOW - ALT | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | A SPORTS HD | Gvision TV
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/11/image" group-title="Live Event: CFY",21:00 WIB Coventry City vs Chelsea | Football | SKY SPORTS EPL | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/11/image" group-title="Live Event: CFY",21:00 WIB Coventry City vs Chelsea | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383115-0-0-bdab582bfc3b7f0caa3df4f6d12d8f55&token=af844403f56888c2&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/XjSVrFGX-480.jpg" group-title="Live Event: VollyBre",21:00 WIB NEONET NORWID Czestochowa VS Stilon GorzowVollyBre | Gvision TV
+https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/cz27-0on2/chunklist_i0_DVR.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNTQ5ZjE5MmM3NWNiYzczN2EwNWZkNTFlY2FkMzgzZS5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB coventry city vs chelsea | English Premier League | Server 1 | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdquW9XCwX6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNTQ5ZjE5MmM3NWNiYzczN2EwNWZkNTFlY2FkMzgzZS5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB coventry city vs chelsea | English Premier League | Server 2 | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGdquW9XCwX6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi83MGRkM2IxZTY5NzA4ODQyNDQwODkzZjVhOGI0NjYzMi5wbmc%253D" group-title="Live Event: KickLIve",20:00 WIB kelantan red warrior vs melaka fc | Malaysian Super League | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarpVChi6JgCAymr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hNzI1ZTIwY2U4ZmU5OWQwNjdiMDFjOTFhYmQ4OGU0My5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB avs futebol sad vs porto b | Liga Portugal 2 | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MweKnKJ3R6QMK5Pp4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZWQxNzQ4OWVmZWYwNGQ4Y2JmYzdmZmFhZTM2Y2VmNy5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB arezzo vs vicenza | Italian Serie B | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSUPwvmCEhrz4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZWQxNzQ4OWVmZWYwNGQ4Y2JmYzdmZmFhZTM2Y2VmNy5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB catanzaro vs empoli | Italian Serie B | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSUQ2KiwCMhHr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZWQxNzQ4OWVmZWYwNGQ4Y2JmYzdmZmFhZTM2Y2VmNy5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB cremonese vs ascoli | Italian Serie B | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSUQ6iggA1Xbe/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZWQxNzQ4OWVmZWYwNGQ4Y2JmYzdmZmFhZTM2Y2VmNy5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB acd virtus entella vs benevento | Italian Serie B | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSUQ4XCogBcSk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZWQxNzQ4OWVmZWYwNGQ4Y2JmYzdmZmFhZTM2Y2VmNy5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB mantova vs padova | Italian Serie B | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSUPZwxVSShT6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZWQxNzQ4OWVmZWYwNGQ4Y2JmYzdmZmFhZTM2Y2VmNy5wbmc%253D" group-title="Live Event: KickLIve",21:00 WIB sudtirol vs carrarese | Italian Serie B | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarbSTZKyFYhm5Bn/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Coventry vs Chelsea | English Premier League | Server 2 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383489-0-0-8c67263bbf4c0e1c45feb749b8fa31d5&token=4467c67a7e06bce4&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Sudtirol vs Carrarese | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Mantova vs Padova | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Entella vs Benevento | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Cremonese vs Ascoli | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Catanzaro vs Empoli | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Arezzo vs Vicenza | Italy Serie B | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVV.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB AFS vs FC Porto B | Portugal Liga 2 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/NGGG.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Vasteras vs Oskarshamn | Sweden HockeyAllsvenskan | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAAAAQQQQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Sodertalje vs Almtuna | Sweden HockeyAllsvenskan | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAAAAQQQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg" group-title="Live Event: Fawa",21:00 WIB Nybro vs Visby Roma | Sweden HockeyAllsvenskan | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/KVVVAAAAQQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Live Event: Fawa",20:30 WIB India vs Sri Lanka | Cricket | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/HH888AAAX.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="Live Event: Fawa",20:30 WIB Benetton vs Zebre | United Rugby Championship | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/HH888AAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Live Event: Fawa",20:00 WIB Section Paloise vs Clermont | France Rugby Top14 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/HH888AA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Live Event: Fawa",20:00 WIB Kelantan Red Warrior vs Melaka FC | Malaysia Super League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/HH888.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Live Event: Fawa",19:45 WIB Darts PDC World Championship | Darts | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/LTTTAAAAAAQQQQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="Live Event: Fawa",19:15 WIB Kuching City FC vs Star City | Malaysia Super League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/LTTTAAAAAAQ.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Live Event: Fawa",14:30 WIB South Africa vs England | Cricket | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/QAQAQAAAAAaX.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB Genk vs Lommel SK | Belgium Pro League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/NGGGA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB Enppi vs National Bank Egypt | Egypt Premier League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/JRRRA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2109995782245879808/FR4qezIe_400x400.png" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB Edinburgh vs Glasgow Warriors | United Rugby Championship | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/JRRR.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB Vannes vs Stade Rochelais | France Rugby Top14 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/NGGGAAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB USA Perpignan vs Lyon | France Rugby Top14 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/NGGGAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB Montpellier vs Aviron Bayonnais | France Rugby Top14 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/NGGGAAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1660209856731643905/f1K1xeM7_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:00 WIB Castres Olympique vs Bordeaux Begles | France Rugby Top14 | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/NGGGAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 22:05 WIB Exeter Chiefs vs Saracens | English Premiership Rugby | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.44/hls/JRRRAA.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/759f19ccaecadd33a5c09b535e543410.png!w80" group-title="Live Event: ColaTV",21:00 WIB CLB Coventry City vs Chelsea | ColaTV | Gvision TV
+https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9e/Kelantan_Red_Warrior_FC.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Live Event: ColaTV",20:00 WIB Kelantan Red Warrior vs Melaka FC | ColaTV | Gvision TV
+https://live05.wecile.app/live/16226575.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/adf79e68db478e32f1a2b2fe39df4668.png!w80" group-title="Live Event: ColaTV",21:00 WIB Mantova vs Calcio Padova | ColaTV | Gvision TV
+https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b5108109574f7844f3c6c8e6f7b635e4.png!w80" group-title="Live Event: ColaTV",21:00 WIB CLB Entella vs CLB Benevento | ColaTV | Gvision TV
+https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b0e25267dabd15c405070329df5fbdb.png!w80" group-title="Live Event: ColaTV",21:00 WIB U.S. Cremonese vs CLB Ascoli | ColaTV | Gvision TV
+https://live05.wecile.app/live/87547578.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54a1c4ce61684e24789083f545049753.png!w80" group-title="Live Event: ColaTV",21:00 WIB AVS Futebol SAD vs FC Porto B | ColaTV | Gvision TV
+https://live05.wecile.app/live/88508431.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d290c25a10a287144ecd5bc93183c967.png!w80" group-title="Live Event: ColaTV",21:00 WIB Sudtirol vs Carrarese | ColaTV | Gvision TV
+https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Enppi vs NBE SC | ColaTV | Gvision TV
+https://live05.wecile.app/live/99121525.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:00 WIB Racing Genk vs Lommel SK | ColaTV | Gvision TV
+https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
