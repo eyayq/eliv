@@ -31,18 +31,14 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311663-8&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311663-8&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/rugby/teams/500/167124.png",tvg-name="Benetton vs Zebre vs Benetton",Rugby - Benetton vs Zebre vs Benetton [20:30 27/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311675-8&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/sri-lanka---cricket.png",tvg-name="India vs Sri Lanka vs India",India vs Sri Lanka vs India [20:30 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311354-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/bca6f59abd610feb955d9d0f24bb8af4.png!w80",tvg-name="Norwid Czestochowa vs Cuprum vs Norwid Czestochowa",Volleyball - Norwid Czestochowa vs Cuprum vs Norwid Czestochowa [21:00 27/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/rugby/teams/500/167124.png",tvg-name="Benetton vs Zebre vs Benetton",Rugby - Benetton vs Zebre vs Benetton [20:30 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311539-13&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311675-8&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/12/26/6809567b8eee1e927f21bdff705c3080.jpg",tvg-name="Coventry City vs Chelsea",Football - Coventry City vs Chelsea [21:00 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -171,6 +167,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311287-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311287-2&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/bca6f59abd610feb955d9d0f24bb8af4.png!w80",tvg-name="Norwid Czestochowa vs Cuprum vs Norwid Czestochowa",Volleyball - Norwid Czestochowa vs Cuprum vs Norwid Czestochowa [21:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311539-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/436.png",tvg-name="Ilves Tampere vs Adler Mannheim vs Ilves Tampere",Hockey - Ilves Tampere vs Adler Mannheim vs Ilves Tampere [21:10 27/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -211,3 +211,7 @@ https://exsample.d-n-s.name/proxy.php?id=cola-racing-genk-vs-lommel-sk-luc-2200-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-racing-genk-vs-lommel-sk-luc-2200-ngay-27-12-2026-l6kegi8n5omhv75&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/a4d258acc703851ed1b08271c908dcb2.png!w80",tvg-name="Arbaminch Ketema vs Dessie Ketema vs Arba Minch",Football - Arbaminch Ketema vs Dessie Ketema vs Arba Minch [22:00 27/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4543498-1&ch=0
