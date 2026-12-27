@@ -134,10 +134,15 @@ http://193.47.62.44/hls/RPPPA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/OOOAO.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Pyramids vs Zamalek",Pyramids vs Zamalek - 01/12/2026 22:00
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Pyramids vs Zamalek --- CH 1",Pyramids vs Zamalek --- CH 1 - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/RPPPAAAQQQQA.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Pyramids vs Zamalek --- CH 2",Pyramids vs Zamalek --- CH 2 - 01/12/2026 22:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4614781_gqzm.m3u8?auth_key=1798397137-0-0-a64244f73ed92d073ea6ccea5cd79b26&token=476e086e9f471f0a&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1344253261650530304/NhvOsx8h_400x400.png" group-title="live & nantikan [tes vip 1]" tvg-name="Hapoel Tel Aviv vs Maccabi Tel Aviv",Hapoel Tel Aviv vs Maccabi Tel Aviv - 01/12/2026 22:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -164,10 +169,15 @@ http://193.47.62.44/hls/RPPPAAAQQ.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/RPPPAAAQQQ.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="KV Mechelen vs Zulte Waregem",KV Mechelen vs Zulte Waregem - 01/12/2026 22:15
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="KV Mechelen vs Zulte Waregem --- CH 1",KV Mechelen vs Zulte Waregem --- CH 1 - 01/12/2026 22:15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/SIIII.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="KV Mechelen vs Zulte Waregem --- CH 2",KV Mechelen vs Zulte Waregem --- CH 2 - 01/12/2026 22:15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4558975_gqzm.m3u8?auth_key=1798397137-0-0-ecf9d88b2347bcc28c08a48d9246ce4d&token=f9eec440fa1b652a&device=4&platform=rrty
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="live & nantikan [tes vip 1]" tvg-name="Sampdoria vs Verona",Sampdoria vs Verona - 01/12/2026 22:30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
