@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:32:38 WIB 27-12-2026
+# ⏰ Latest Updated: 18:34:15 WIB 27-12-2026
 # 🔄 Total Channels: 918
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:32:38 WIB 27-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:34:15 WIB 27-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/NFASjfnu-480.jpg" group-title="LIVE EVENT",00:00 WIB GKS Katowice VS Jastrzebie BarkomVollyBre | Gvision TV
@@ -186,8 +186,6 @@ http://193.47.62.44/hls/JNNNN.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798399469-0-0-3c29a8d0521b36dba459568dff50463a&token=c705cb83f7195bc0&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80" group-title="Live Event: ColaTV",23:30 WIB Manchester United vs Nottingham Forest | ColaTV | Gvision TV
-https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/59e9be1ed056bdc0025f6064316485fe.png!w80" group-title="Live Event: ColaTV",00:30 WIB KAA Gent vs Antwerp | ColaTV | Gvision TV
 https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/caa1464dfa3740d8e7ba32959576cb66.png!w80" group-title="Live Event: ColaTV",00:30 WIB Egnatia vs Dinamo Tirana | ColaTV | Gvision TV
@@ -200,6 +198,8 @@ https://live05.wecile.app/live/16226575.m3u8
 https://live05.wecile.app/live/97885009.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/50f7236acb882158a34df0e39900acc2.png!w80" group-title="Live Event: ColaTV",01:30 WIB U.C. Sampdoria vs Hellas Verona F.C. | ColaTV | Gvision TV
 https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 02:00 WIB Crystal Palace vs Arsenal | ColaTV | Gvision TV
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80" group-title="Live Event: ColaTV",22:00 WIB Arab Contractors vs CLB Abo Qair Semads | ColaTV | Gvision TV
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80" group-title="Live Event: ColaTV",01:00 WIB Al Ahly vs Al Ittihad Alexandria | ColaTV | Gvision TV
