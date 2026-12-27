@@ -1,21 +1,16 @@
 #EXTM3U
-# ⏰ Latest Updated: 16:16:39 WIB 27-12-2026
-# 🔄 Total Channels: 911
+# ⏰ Latest Updated: 16:18:21 WIB 27-12-2026
+# 🔄 Total Channels: 909
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:16:39 WIB 27-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:18:21 WIB 27-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/XjSVrFGX-480.jpg" group-title="LIVE EVENT",21:00 WIB NEONET NORWID Czestochowa VS Stilon GorzowVollyBre | Gvision TV
 https://hugh.cdn.rumble.cloud/live/k9dr5xi/live-hls/cz27-0on2/chunklist_i0_DVR.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/11/image" group-title="LIVE EVENT",21:00 WIB Coventry City vs Chelsea | Football | SKY SPORTS EPL | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/11/image" group-title="LIVE EVENT",21:00 WIB Coventry City vs Chelsea | Football | HD SERVER | Gvision TV
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383115-0-0-bdab582bfc3b7f0caa3df4f6d12d8f55&token=af844403f56888c2&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://www.jfa.jp/match/acl_elite_2026/img/acl_elite_2026_1200-630.png" group-title="LIVE EVENT",23:00 WIB Al Nassr vs Al Wasl | AFC Champions League | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -176,16 +171,16 @@ https://live05.wecile.app/live/79665343.m3u8
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80" group-title="Live Event: ColaTV",22:30 WIB Santa Clara vs Estrela | ColaTV | Gvision TV
 https://live05.wecile.app/live/16226575.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54a1c4ce61684e24789083f545049753.png!w80" group-title="Live Event: ColaTV",21:00 WIB AVS Futebol SAD vs FC Porto B | ColaTV | Gvision TV
-https://live05.wecile.app/live/88508431.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80" group-title="Live Event: ColaTV",22:00 WIB Enppi vs NBE SC | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5898771001e107f09662d4a57e5de9e0.png!w80" group-title="Live Event: ColaTV",23:15 WIB Cesena vs CLB Pisa | ColaTV | Gvision TV
 https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/volleyball/team/ecae585ec8ef464fc4d2a549fb24f610.png!w80" group-title="Live Event: ColaTV",23:00 WIB Sigel Marsala Women vs Messina Women | ColaTV | Gvision TV
-https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:30 WIB Manchester United vs Nottingham Forest | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/volleyball/team/ecae585ec8ef464fc4d2a549fb24f610.png!w80" group-title="Live Event: ColaTV",23:00 WIB Sigel Marsala Women vs Messina Women | ColaTV | Gvision TV
+https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png!w80" group-title="Live Event: ColaTV",22:00 WIB El Gaish vs Ceramica Cleopatra | ColaTV | Gvision TV
+https://live05.wecile.app/live/07428422.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
