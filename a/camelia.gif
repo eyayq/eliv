@@ -1,12 +1,18 @@
 #EXTM3U
-#EXTINF:0,tvg-name="CS Cartagines vs LD Alajuelense - Costa Rica Primera Division [UPC] (1-0) 09:00 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/9699f5f6a3261c965e09361142dbbdc9.png" group-title="live camelia vip [tes]",CS Cartagines vs LD Alajuelense - Costa Rica Primera Division [UPC] (1-0) 09:00 WIB 27-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxjp3obZ7k5ehaBM9.m3u8?txSecret=44a8c7b31f70fd91325ed874752594b7&txTime=6B30832B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Yamanashi Gakuin University (W) vs Waseda University AFC Women - Japanese Women's University Championship [FT] (1-0) 09:00 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/28f5d857035b42f1b573b2f18adb6202.png" group-title="live camelia vip [tes]",Yamanashi Gakuin University (W) vs Waseda University AFC Women - Japanese Women's University Championship [FT] (1-0) 09:00 WIB 27-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6Mxgb5PdriZfp4ySqD.m3u8?txSecret=28a9a02cea3cf2f6547a48c9e52fbdb6&txTime=6B30832B&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6Mxgb5PdriZfp4ySqD.m3u8?txSecret=5c3d86614f8022d2ac021d8801d44088&txTime=6B30838D&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="CS Cartagines vs LD Alajuelense - Costa Rica Primera Division [FT] (1-0) 09:00 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/9699f5f6a3261c965e09361142dbbdc9.png" group-title="live camelia vip [tes]",CS Cartagines vs LD Alajuelense - Costa Rica Primera Division [FT] (1-0) 09:00 WIB 27-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxjp3obZ7k5ehaBM9.m3u8?txSecret=ab581370a2d6eec5bf6cb01be0e6160b&txTime=6B30838D&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Guangdong U18 vs Jiangsu U18 -  National Youth Men's Football Games [LIVE] (0-1) 09:00 WIB 27-12-2026" tvg-logo="https://img.thesports.com/football/team/8c9ac35d772b5f013062398bc1908f77.png" group-title="live camelia vip [tes]",Guangdong U18 vs Jiangsu U18 -  National Youth Men's Football Games [LIVE] (0-1) 09:00 WIB 27-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6Mxgb5QM1gQrqGE2VD.m3u8?txSecret=112a492105efd6fbd64ba33c6ea466e3&txTime=6B3083A1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
