@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 08:23:02 WIB 28-12-2026
-# 🔄 Total Channels: 876
+# ⏰ Latest Updated: 08:24:38 WIB 28-12-2026
+# 🔄 Total Channels: 881
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:23:02 WIB 28-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:24:38 WIB 28-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="LIVE EVENT",[ Belum Mulai ] 15:30 WIB Arema Malang vs Persita | ColaTV | Gvision TV
@@ -27,6 +27,22 @@ https://live.msnetworks.net/a-sports/master.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",13:30 WIB D3 T20 Trophy | Cricket | T SPORTS - LQ | Gvision TV
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Adelaide Strikers | Cricket | WILLOW - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Adelaide Strikers | Cricket | WILLOW - ALT | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Adelaide Strikers | Cricket | TEN SPORTS HD | Gvision TV
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Adelaide Strikers | Cricket | PTV SPORTS HD | Gvision TV
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187736/image" group-title="Live Event: CFY",15:15 WIB Brisbane Heat vs Adelaide Strikers | Cricket | EUROSPORT HD | Gvision TV
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84NDIyY2Q3YjUxNDViNjUzMzBjMGU1MjIyNjg4OTMxMi5wbmc%253D" group-title="Live Event: KickLIve",14:00 WIB lemi kura (w) vs addis ababa ketema women | Ethiopia HL W | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5R71BiUsaZkfA/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lYzQ1YmFhYjdmM2UyMjcyZTNkYTQ4NzVmZGY3ODViOS5wbmc%253D" group-title="Live Event: KickLIve",14:30 WIB the cong - viettel u19 ii vs pvf vietnam u19 | Vietnam U19 Championship | KickLive | Gvision TV
