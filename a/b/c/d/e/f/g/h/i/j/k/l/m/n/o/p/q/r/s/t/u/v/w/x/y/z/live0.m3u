@@ -1,16 +1,28 @@
 #EXTM3U
-# ⏰ Latest Updated: 08:04:17 WIB 28-12-2026
-# 🔄 Total Channels: 871
+# ⏰ Latest Updated: 08:07:38 WIB 28-12-2026
+# 🔄 Total Channels: 874
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:04:17 WIB 28-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:07:38 WIB 28-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="LIVE EVENT",[ Belum Mulai ] 15:30 WIB Arema Malang vs Persita | ColaTV | Gvision TV
 https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | WILLOW - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | WILLOW - ALT | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187747/image" group-title="Live Event: CFY",15:00 WIB South Africa vs England | Cricket | A SPORTS HD | Gvision TV
+https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",13:30 WIB D3 T20 Trophy | Cricket | T SPORTS - AQ | Gvision TV
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",13:30 WIB D3 T20 Trophy | Cricket | T SPORTS - LQ | Gvision TV
