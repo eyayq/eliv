@@ -29,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6207181_1.m3u8?auth_key=17985
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_6207181_1.flv?auth_key=1798542134-0-0-ffa84d0a2ccfb3965cd54353b48daa19
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20280aa422f690f226242f718bd2d00798b.png" group-title="live yls [vip tes]",Football Warin Chamrap vs Romklao United [28 Dec 2026 18:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6100552_1.m3u8?auth_key=1798542334-0-0-a03478f1ecdcb03a70447ef9a6743280
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20280aa422f690f226242f718bd2d00798b.png" group-title="live yls [vip tes]",Football Warin Chamrap vs Romklao United [svr2] [28 Dec 2026 18:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6100552_1.flv?auth_key=1798542334-0-0-5ec2bf50570f5d9adefd1f75fbd9084c
