@@ -1,18 +1,18 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Olympic El Qanal vs Petrojet - Egyptian Premier League [LIVE] (0-0) 01:00 WIB 29-12-2026" tvg-logo="https://img.thesports.com/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png" group-title="live camelia vip [tes]",Olympic El Qanal vs Petrojet - Egyptian Premier League [LIVE] (0-0) 01:00 WIB 29-12-2026
+#EXTINF:0,tvg-name="Olympic El Qanal vs Petrojet - Egyptian Premier League [LIVE] (0-1) 01:00 WIB 29-12-2026" tvg-logo="https://img.thesports.com/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png" group-title="live camelia vip [tes]",Olympic El Qanal vs Petrojet - Egyptian Premier League [LIVE] (0-1) 01:00 WIB 29-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiKay1Cq1HJnrwaP.m3u8?txSecret=896cca26251a6b50ea8a2c5b0cb11b39&txTime=6B32A770&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
-#EXTINF:0,tvg-name="Maritimo vs Sporting Braga - Primeira Liga [LIVE] (0-0) 01:00 WIB 29-12-2026" tvg-logo="https://img.thesports.com/football/team/a5caa04e895b6b33ba8e816522795c30.png" group-title="live camelia vip [tes]",Maritimo vs Sporting Braga - Primeira Liga [LIVE] (0-0) 01:00 WIB 29-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweLB35XxhSHxeaYX.m3u8?txSecret=0b17c98fb080e6393cd9766c2d9a7f36&txTime=6B32A770&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiKay1Cq1HJnrwaP.m3u8?txSecret=560a70ccf559f965f3c2cc5d5a91711e&txTime=6B32A7D4&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Al Ahly FC vs Ittihad Alexandria SC - Egyptian Premier League [LIVE] (0-0) 01:00 WIB 29-12-2026" tvg-logo="https://img.thesports.com/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png" group-title="live camelia vip [tes]",Al Ahly FC vs Ittihad Alexandria SC - Egyptian Premier League [LIVE] (0-0) 01:00 WIB 29-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MxiKay1CuQF3kWmtB.m3u8?txSecret=b2694d3cecc8e6934215a9a1bea0f04d&txTime=6B32A770&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/sd-6MxiKay1CuQF3kWmtB.m3u8?txSecret=fa3ef3c649fafafc485db67adc5b22fe&txTime=6B32A7D5&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Maritimo vs Sporting Braga - Primeira Liga [LIVE] (0-0) 01:00 WIB 29-12-2026" tvg-logo="https://img.thesports.com/football/team/a5caa04e895b6b33ba8e816522795c30.png" group-title="live camelia vip [tes]",Maritimo vs Sporting Braga - Primeira Liga [LIVE] (0-0) 01:00 WIB 29-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/sd-6MweLB35XxhSHxeaYX.m3u8?txSecret=fe945a8ca612f93f3d54d741f02ec2b1&txTime=6B32A7D5&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
