@@ -3,10 +3,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312931-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/cricket/500/509667.png",tvg-name="Brisbane Heat vs Adelaide Strikers vs Brisbane Heat",Brisbane Heat vs Adelaide Strikers vs Brisbane Heat [15:15 28/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311818-6&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80",tvg-name="Wonju Dongbu Promy vs Busan KTF Sonicboom",Basketball - Wonju Dongbu Promy vs Busan KTF Sonicboom [17:00 28/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -23,6 +19,10 @@ https://exsample.d-n-s.name/proxy.php?id=cola-wonju-dongbu-promy-vs-busan-ktf-so
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-wonju-dongbu-promy-vs-busan-ktf-sonicboom-luc-1700-ngay-28-12-2026-ndkzysnp32xhx73&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png!w80",tvg-name="Hana 1Q vs Samsunglife Blueminx vs Hana 1Q",Basketball - Hana 1Q vs Samsunglife Blueminx vs Hana 1Q [17:00 28/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2311774-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Thai Son Nam Ho Chi Minh City vs Hanoi vs Thai Son Nam Ho Chi Minh City",Football - Thai Son Nam Ho Chi Minh City vs Hanoi vs Thai Son Nam Ho Chi Minh City [17:30 28/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
