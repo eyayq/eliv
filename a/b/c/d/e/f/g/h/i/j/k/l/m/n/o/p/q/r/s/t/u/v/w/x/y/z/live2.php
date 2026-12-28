@@ -1,103 +1,103 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Miami Heat😈VS😈Charlotte Hornets📁|LIVE|Monday 28 December 2026 06:00:00 WIB(Main)
-https://play2.ubiutpp.com/live/121900049712_2102337619.flv?txSecret=d362b1963df674cdcbfae72247486984&txTime=6B31B428&t=1798415896163
+https://play2.ubiutpp.com/live/121900049712_2102337619.flv?txSecret=45c8fb29c9b6d53a7e8300a0981ca38b&txTime=6B31B4A0&t=1798416016836
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Miami Heat😈VS😈Charlotte Hornets📁|LIVE|Monday 28 December 2026 06:00:00 WIB(BLV Cozy)
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Cleveland Cavaliers😈VS😈Washington Wizards📁|LIVE|Monday 28 December 2026 06:00:00 WIB(Main)
-https://play2.ubiutpp.com/live/121935361916_3357346636.flv?txSecret=c8b5685702a037f9953ba1aa6be44368&txTime=6B31B428&t=1798415896163
+https://play2.ubiutpp.com/live/121935361916_3357346636.flv?txSecret=9377e763fecb3a41dbf3df615dd9f12f&txTime=6B31B4A0&t=1798416016837
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Cleveland Cavaliers😈VS😈Washington Wizards📁|LIVE|Monday 28 December 2026 06:00:00 WIB(BLV POCARI)
 https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Detroit Pistons😈VS😈Portland Trail Blazers📁|0d 0h 1m 6s|Monday 28 December 2026 07:00:00 WIB(BLV TARZAAN)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Detroit Pistons😈VS😈Portland Trail Blazers📁|LIVE|Monday 28 December 2026 07:00:00 WIB(BLV TARZAAN)
 https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁San Antonio Spurs😈VS😈Atlanta Hawks📁|0d 0h 1m 6s|Monday 28 December 2026 07:00:00 WIB(BLV ROCKSTAR)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁San Antonio Spurs😈VS😈Atlanta Hawks📁|LIVE|Monday 28 December 2026 07:00:00 WIB(BLV ROCKSTAR)
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Denver Nuggets😈VS😈Indiana Pacers📁|0d 1h 1m 6s|Monday 28 December 2026 08:00:00 WIB(BLV  KHÔNG ĐỘ)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Denver Nuggets😈VS😈Indiana Pacers📁|0d 0h 59m 23s|Monday 28 December 2026 08:00:00 WIB(BLV  KHÔNG ĐỘ)
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Golden State Warriors😈VS😈Minnesota Timberwolves📁|0d 1h 31m 6s|Monday 28 December 2026 08:30:00 WIB(BLV 247)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Golden State Warriors😈VS😈Minnesota Timberwolves📁|0d 1h 29m 23s|Monday 28 December 2026 08:30:00 WIB(BLV 247)
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Los Angeles Lakers😈VS😈Memphis Grizzlies📁|0d 2h 1m 6s|Monday 28 December 2026 09:00:00 WIB(BLV Cozy)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Los Angeles Lakers😈VS😈Memphis Grizzlies📁|0d 1h 59m 23s|Monday 28 December 2026 09:00:00 WIB(BLV Cozy)
 https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Los Angeles Clippers😈VS😈Philadelphia 76ers📁|0d 2h 1m 6s|Monday 28 December 2026 09:00:00 WIB(BLV POCARI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Los Angeles Clippers😈VS😈Philadelphia 76ers📁|0d 1h 59m 23s|Monday 28 December 2026 09:00:00 WIB(BLV POCARI)
 https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80" group-title="📁Giải bóng đá nữ Úc📁",📁WS Wanderers Nữ😈VS😈Canberra Nữ📁|0d 6h 1m 6s|Monday 28 December 2026 13:00:00 WIB(BLV TEPPY)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80" group-title="📁Giải bóng đá nữ Úc📁",📁WS Wanderers Nữ😈VS😈Canberra Nữ📁|0d 5h 59m 23s|Monday 28 December 2026 13:00:00 WIB(BLV TEPPY)
 https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9fc9389ca6217bddda3c8777edeb65d2.png!w80" group-title="📁Giải vô địch bóng đá U19 Việt Nam📁",📁T T Hanoi U19😈VS😈Van Xuan Dan Phuong U19📁|0d 6h 1m 6s|Monday 28 December 2026 13:00:00 WIB(BLV REDBULL)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9fc9389ca6217bddda3c8777edeb65d2.png!w80" group-title="📁Giải vô địch bóng đá U19 Việt Nam📁",📁T T Hanoi U19😈VS😈Van Xuan Dan Phuong U19📁|0d 5h 59m 23s|Monday 28 December 2026 13:00:00 WIB(BLV REDBULL)
 https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="📁Giải vô địch quốc gia Úc📁",📁Sydney FC😈VS😈CLB Macarthur📁|0d 8h 1m 6s|Monday 28 December 2026 15:00:00 WIB(BLV PEPSI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="📁Giải vô địch quốc gia Úc📁",📁Sydney FC😈VS😈CLB Macarthur📁|0d 7h 59m 23s|Monday 28 December 2026 15:00:00 WIB(BLV PEPSI)
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="📁Giải bóng đá Liga 1 Indonesia📁",📁Arema Malang😈VS😈Persita📁|0d 8h 31m 6s|Monday 28 December 2026 15:30:00 WIB(BLV REDBULL)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80" group-title="📁Giải bóng đá Liga 1 Indonesia📁",📁Arema Malang😈VS😈Persita📁|0d 8h 29m 23s|Monday 28 December 2026 15:30:00 WIB(BLV REDBULL)
 https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80" group-title="📁Giải bóng rổ nam Hàn Quốc📁",📁Wonju Dongbu Promy😈VS😈Busan KTF Sonicboom📁|0d 10h 1m 6s|Monday 28 December 2026 17:00:00 WIB(BLV 247)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80" group-title="📁Giải bóng rổ nam Hàn Quốc📁",📁Wonju Dongbu Promy😈VS😈Busan KTF Sonicboom📁|0d 9h 59m 23s|Monday 28 December 2026 17:00:00 WIB(BLV 247)
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9f178b01ba7de64be56f17ce63381fc2.png!w80" group-title="📁Giải vô địch bóng đá U19 Việt Nam📁",📁Cong An Ha Noi U19😈VS😈Thanh Hoa U19📁|0d 10h 1m 6s|Monday 28 December 2026 17:00:00 WIB(BLV SAMURAI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9f178b01ba7de64be56f17ce63381fc2.png!w80" group-title="📁Giải vô địch bóng đá U19 Việt Nam📁",📁Cong An Ha Noi U19😈VS😈Thanh Hoa U19📁|0d 9h 59m 23s|Monday 28 December 2026 17:00:00 WIB(BLV SAMURAI)
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/96108e3d2a3cf92f8f5305e5135f2419.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Zhejiang East Sunshine Medicine😈VS😈Qingdao Guoxin Aquatic Products📁|0d 11h 36m 6s|Monday 28 December 2026 18:35:00 WIB(BLV TARZAAN)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/96108e3d2a3cf92f8f5305e5135f2419.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Zhejiang East Sunshine Medicine😈VS😈Qingdao Guoxin Aquatic Products📁|0d 11h 34m 23s|Monday 28 December 2026 18:35:00 WIB(BLV TARZAAN)
 https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/f7ad4ca154d205eb1799c5a1d1ff3370.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Shanxi Fenjiu😈VS😈Fujian Xunxing📁|0d 11h 36m 6s|Monday 28 December 2026 18:35:00 WIB(BLV ROCKSTAR)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/f7ad4ca154d205eb1799c5a1d1ff3370.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Shanxi Fenjiu😈VS😈Fujian Xunxing📁|0d 11h 34m 23s|Monday 28 December 2026 18:35:00 WIB(BLV ROCKSTAR)
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/nd80e6d5b1e2d6d989b5c3b7790fe0025.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Sichuan😈VS😈Beijing Shougang📁|0d 11h 36m 6s|Monday 28 December 2026 18:35:00 WIB(BLV  KHÔNG ĐỘ)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/nd80e6d5b1e2d6d989b5c3b7790fe0025.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Sichuan😈VS😈Beijing Shougang📁|0d 11h 34m 23s|Monday 28 December 2026 18:35:00 WIB(BLV  KHÔNG ĐỘ)
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png!w80" group-title="📁Giải bóng đá Liga 1 Indonesia📁",📁Pusamania Borneo FC😈VS😈CLB Madura United📁|0d 12h 1m 6s|Monday 28 December 2026 19:00:00 WIB(BLV REVIVE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png!w80" group-title="📁Giải bóng đá Liga 1 Indonesia📁",📁Pusamania Borneo FC😈VS😈CLB Madura United📁|0d 11h 59m 23s|Monday 28 December 2026 19:00:00 WIB(BLV REVIVE)
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Jndal😈VS😈Al Ula FC📁|0d 12h 31m 6s|Monday 28 December 2026 19:30:00 WIB(BLV LAVIE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Jndal😈VS😈Al Ula FC📁|0d 12h 29m 23s|Monday 28 December 2026 19:30:00 WIB(BLV LAVIE)
 https://live05.wecile.app/live/79665343.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Taee😈VS😈Al Jeel📁|0d 12h 31m 6s|Monday 28 December 2026 19:30:00 WIB(BLV SPRITE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Taee😈VS😈Al Jeel📁|0d 12h 29m 23s|Monday 28 December 2026 19:30:00 WIB(BLV SPRITE)
 https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Anwar SA😈VS😈Al-Raed📁|0d 14h 51m 6s|Monday 28 December 2026 21:50:00 WIB(BLV WARRIOR)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Anwar SA😈VS😈Al-Raed📁|0d 14h 49m 23s|Monday 28 December 2026 21:50:00 WIB(BLV WARRIOR)
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁El Gouna😈VS😈Ghazl El Mahallah📁|0d 15h 1m 6s|Monday 28 December 2026 22:00:00 WIB(BLV LAVIE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁El Gouna😈VS😈Ghazl El Mahallah📁|0d 14h 59m 23s|Monday 28 December 2026 22:00:00 WIB(BLV LAVIE)
 https://live05.wecile.app/live/79665343.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁Arab Contractors😈VS😈CLB Abo Qair Semads📁|0d 15h 1m 6s|Monday 28 December 2026 22:00:00 WIB(BLV MONSTER)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁Arab Contractors😈VS😈CLB Abo Qair Semads📁|0d 14h 59m 23s|Monday 28 December 2026 22:00:00 WIB(BLV MONSTER)
 https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80" group-title="📁Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha📁",📁Maritimo😈VS😈Braga📁|0d 18h 1m 6s|Tuesday 29 December 2026 01:00:00 WIB(BLV LAVIE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80" group-title="📁Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha📁",📁Maritimo😈VS😈Braga📁|0d 17h 59m 23s|Tuesday 29 December 2026 01:00:00 WIB(BLV LAVIE)
 https://live05.wecile.app/live/79665343.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁Al Ahly😈VS😈Al Ittihad Alexandria📁|0d 18h 1m 6s|Tuesday 29 December 2026 01:00:00 WIB(BLV MOUNTAIN DEW)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁Al Ahly😈VS😈Al Ittihad Alexandria📁|0d 17h 59m 23s|Tuesday 29 December 2026 01:00:00 WIB(BLV MOUNTAIN DEW)
 https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁CLB Olympic El Qanal😈VS😈CLB Petrojet📁|0d 18h 1m 6s|Tuesday 29 December 2026 01:00:00 WIB(BLV WARRIOR)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁CLB Olympic El Qanal😈VS😈CLB Petrojet📁|0d 17h 59m 23s|Tuesday 29 December 2026 01:00:00 WIB(BLV WARRIOR)
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png!w80" group-title="📁Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha📁",📁Gil Vicente😈VS😈Arouca📁|0d 18h 46m 6s|Tuesday 29 December 2026 01:45:00 WIB(BLV FANTA)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png!w80" group-title="📁Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha📁",📁Gil Vicente😈VS😈Arouca📁|0d 18h 44m 23s|Tuesday 29 December 2026 01:45:00 WIB(BLV FANTA)
 https://live05.wecile.app/live/16226575.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80" group-title="📁Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha📁",📁Porto😈VS😈CLB Nacional📁|0d 20h 46m 6s|Tuesday 29 December 2026 03:45:00 WIB(BLV MOUNTAIN DEW)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80" group-title="📁Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha📁",📁Porto😈VS😈CLB Nacional📁|0d 20h 44m 23s|Tuesday 29 December 2026 03:45:00 WIB(BLV MOUNTAIN DEW)
 https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Toronto Raptors😈VS😈New Orleans Pelicans📁|1d 0h 31m 6s|Tuesday 29 December 2026 07:30:00 WIB(BLV POCARI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Toronto Raptors😈VS😈New Orleans Pelicans📁|1d 0h 29m 23s|Tuesday 29 December 2026 07:30:00 WIB(BLV POCARI)
 https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Đội bóng rổ Boston Celtics😈VS😈Cleveland Cavaliers📁|1d 1h 1m 6s|Tuesday 29 December 2026 08:00:00 WIB(BLV Cozy)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Đội bóng rổ Boston Celtics😈VS😈Cleveland Cavaliers📁|1d 0h 59m 23s|Tuesday 29 December 2026 08:00:00 WIB(BLV Cozy)
 https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Phoenix suns😈VS😈Golden State Warriors📁|1d 2h 1m 6s|Tuesday 29 December 2026 09:00:00 WIB(BLV  KHÔNG ĐỘ)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Phoenix suns😈VS😈Golden State Warriors📁|1d 1h 59m 23s|Tuesday 29 December 2026 09:00:00 WIB(BLV  KHÔNG ĐỘ)
 https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Denver Nuggets😈VS😈Minnesota Timberwolves📁|1d 3h 31m 6s|Tuesday 29 December 2026 10:30:00 WIB(BLV ROCKSTAR)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80" group-title="📁Hiệp hội Bóng rổ Quốc gia📁",📁Denver Nuggets😈VS😈Minnesota Timberwolves📁|1d 3h 29m 23s|Tuesday 29 December 2026 10:30:00 WIB(BLV ROCKSTAR)
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9404836370542c222032ecea12e9b641.png!w80" group-title="📁Giải bóng đá nữ Úc📁",📁Melbourne Victory Nữ😈VS😈Wellington Phoenix Women📁|1d 5h 16m 6s|Tuesday 29 December 2026 12:15:00 WIB(BLV PEPSI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9404836370542c222032ecea12e9b641.png!w80" group-title="📁Giải bóng đá nữ Úc📁",📁Melbourne Victory Nữ😈VS😈Wellington Phoenix Women📁|1d 5h 14m 23s|Tuesday 29 December 2026 12:15:00 WIB(BLV PEPSI)
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80" group-title="📁Liên đoàn Bóng rổ Quốc gia Úc📁",📁Sydney😈VS😈Melbourne Tigers📁|1d 8h 31m 6s|Tuesday 29 December 2026 15:30:00 WIB(BLV 247)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80" group-title="📁Liên đoàn Bóng rổ Quốc gia Úc📁",📁Sydney😈VS😈Melbourne Tigers📁|1d 8h 29m 23s|Tuesday 29 December 2026 15:30:00 WIB(BLV 247)
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/04230721124ae33d7fb527413b54106f.png!w80" group-title="📁Giải vô địch quốc gia Úc📁",📁Melbourne Victory😈VS😈Wellington Phoenix📁|1d 8h 46m 6s|Tuesday 29 December 2026 15:45:00 WIB(BLV GIÀ LÀNG)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/04230721124ae33d7fb527413b54106f.png!w80" group-title="📁Giải vô địch quốc gia Úc📁",📁Melbourne Victory😈VS😈Wellington Phoenix📁|1d 8h 44m 23s|Tuesday 29 December 2026 15:45:00 WIB(BLV GIÀ LÀNG)
 https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80" group-title="📁Giải bóng rổ nam Hàn Quốc📁",📁Anyang KGC😈VS😈LG Sakers📁|1d 10h 1m 6s|Tuesday 29 December 2026 17:00:00 WIB(BLV TARZAAN)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80" group-title="📁Giải bóng rổ nam Hàn Quốc📁",📁Anyang KGC😈VS😈LG Sakers📁|1d 9h 59m 23s|Tuesday 29 December 2026 17:00:00 WIB(BLV TARZAAN)
 https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/b25897e323bba837824c2d7fead03826.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Jiangsu Kendiya😈VS😈Xinjiang Yilite📁|1d 11h 36m 6s|Tuesday 29 December 2026 18:35:00 WIB(BLV POCARI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/b25897e323bba837824c2d7fead03826.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Jiangsu Kendiya😈VS😈Xinjiang Yilite📁|1d 11h 34m 23s|Tuesday 29 December 2026 18:35:00 WIB(BLV POCARI)
 https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/fb44eee02df789207dee98898982cc16.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Shenzhen😈VS😈Ningbo Tingwo📁|1d 11h 36m 6s|Tuesday 29 December 2026 18:35:00 WIB(BLV 247)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/fb44eee02df789207dee98898982cc16.png!w80" group-title="📁Giải bóng rổ nam Trung Quốc📁",📁Shenzhen😈VS😈Ningbo Tingwo📁|1d 11h 34m 23s|Tuesday 29 December 2026 18:35:00 WIB(BLV 247)
 https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Bukayriyah😈VS😈Al Najma📁|1d 12h 26m 6s|Tuesday 29 December 2026 19:25:00 WIB(BLV REDBULL)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Bukayriyah😈VS😈Al Najma📁|1d 12h 24m 23s|Tuesday 29 December 2026 19:25:00 WIB(BLV REDBULL)
 https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al-Okhdood😈VS😈Al-Orubah📁|1d 12h 46m 6s|Tuesday 29 December 2026 19:45:00 WIB(BLV RỒNG ĐỎ)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al-Okhdood😈VS😈Al-Orubah📁|1d 12h 44m 23s|Tuesday 29 December 2026 19:45:00 WIB(BLV RỒNG ĐỎ)
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f1eb0a2465dd34309c64d113ce0c9b96.png!w80" group-title="📁UAE League📁",📁Dubai Hoa Kỳ😈VS😈Khor Fakkan📁|1d 12h 56m 6s|Tuesday 29 December 2026 19:55:00 WIB(BLV GIÀ LÀNG)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f1eb0a2465dd34309c64d113ce0c9b96.png!w80" group-title="📁UAE League📁",📁Dubai Hoa Kỳ😈VS😈Khor Fakkan📁|1d 12h 54m 23s|Tuesday 29 December 2026 19:55:00 WIB(BLV GIÀ LÀNG)
 https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c471de7682d1c900df7981bb2cf6536c.png!w80" group-title="📁UAE League📁",📁Al Sharjah😈VS😈Al Nasr Dubai📁|1d 12h 56m 6s|Tuesday 29 December 2026 19:55:00 WIB(BLV REVIVE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c471de7682d1c900df7981bb2cf6536c.png!w80" group-title="📁UAE League📁",📁Al Sharjah😈VS😈Al Nasr Dubai📁|1d 12h 54m 23s|Tuesday 29 December 2026 19:55:00 WIB(BLV REVIVE)
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37fcff6ce887475329b046767bb348a0.png!w80" group-title="📁Giải bóng đá chuyên nghiệp Jordan📁",📁Al Arabi😈VS😈Al Hussein📁|1d 13h 1m 6s|Tuesday 29 December 2026 20:00:00 WIB(BLV TEPPY)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37fcff6ce887475329b046767bb348a0.png!w80" group-title="📁Giải bóng đá chuyên nghiệp Jordan📁",📁Al Arabi😈VS😈Al Hussein📁|1d 12h 59m 23s|Tuesday 29 December 2026 20:00:00 WIB(BLV TEPPY)
 https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png!w80" group-title="📁Giải Ngoại hạng Iraq📁",📁CLB Al Talaba😈VS😈Mosul FC📁|1d 15h 1m 6s|Tuesday 29 December 2026 22:00:00 WIB(BLV SAMURAI)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png!w80" group-title="📁Giải Ngoại hạng Iraq📁",📁CLB Al Talaba😈VS😈Mosul FC📁|1d 14h 59m 23s|Tuesday 29 December 2026 22:00:00 WIB(BLV SAMURAI)
 https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁CLB Wadi Degla😈VS😈Asyut Petroleum📁|1d 15h 1m 6s|Tuesday 29 December 2026 22:00:00 WIB(BLV MONSTER)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁CLB Wadi Degla😈VS😈Asyut Petroleum📁|1d 14h 59m 23s|Tuesday 29 December 2026 22:00:00 WIB(BLV MONSTER)
 https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁El Gaish😈VS😈Ceramica Cleopatra📁|1d 15h 1m 6s|Tuesday 29 December 2026 22:00:00 WIB(BLV HỔ VẰN)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png!w80" group-title="📁Giải Ngoại hạng Ai Cập📁",📁El Gaish😈VS😈Ceramica Cleopatra📁|1d 14h 59m 23s|Tuesday 29 December 2026 22:00:00 WIB(BLV HỔ VẰN)
 https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Wehda😈VS😈CLB AL Rabeea Jeddah📁|1d 15h 26m 6s|Tuesday 29 December 2026 22:25:00 WIB(BLV BÍ ĐAO)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png!w80" group-title="📁Giải bóng đá Hạng nhất Ả Rập Xê Út📁",📁Al Wehda😈VS😈CLB AL Rabeea Jeddah📁|1d 15h 24m 23s|Tuesday 29 December 2026 22:25:00 WIB(BLV BÍ ĐAO)
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cedb12f9c001f1b1cb11bc532967c33e.png!w80" group-title="📁UAE League📁",📁Al Ain😈VS😈Ajman📁|1d 15h 46m 6s|Tuesday 29 December 2026 22:45:00 WIB(BLV REVIVE)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cedb12f9c001f1b1cb11bc532967c33e.png!w80" group-title="📁UAE League📁",📁Al Ain😈VS😈Ajman📁|1d 15h 44m 23s|Tuesday 29 December 2026 22:45:00 WIB(BLV REVIVE)
 https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png!w80" group-title="📁Giải bóng đá chuyên nghiệp Jordan📁",📁Al Wehdat😈VS😈Al Jazeera Amman📁|1d 16h 1m 6s|Tuesday 29 December 2026 23:00:00 WIB(BLV STING)
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png!w80" group-title="📁Giải bóng đá chuyên nghiệp Jordan📁",📁Al Wehdat😈VS😈Al Jazeera Amman📁|1d 15h 59m 23s|Tuesday 29 December 2026 23:00:00 WIB(BLV STING)
 https://live05.wecile.app/live/14707124.m3u8
