@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Abu Dhabi Grand Prix",Formula 1 - Abu Dhabi Grand Prix - 06/12/2026 08:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/
-https://admin2.formaturamaxi.com.br/f1.m3u8
-
-#EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/New_era_F1_logo.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Formula 1 - Abu Dhabi Grand Prix",Formula 1 - Abu Dhabi Grand Prix - 06/12/2026 08:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/
-https://admin2.formaturamaxi.com.br/f1alt.m3u8
-
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Soccer_ball.svg?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Marítimo vs Sporting Braga",Marítimo vs Sporting Braga - 28/12/2026 13:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
@@ -22,12 +12,12 @@ https://admin2.formaturamaxi.com.br/bein.m3u8
 #EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Army vs Virginia Tech",Army vs Virginia Tech - 28/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
-https://admin2.formaturamaxi.com.br/ncaa.m3u8
+https://admin.formaturamaxi.com.br/ncaa.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Army vs Virginia Tech",Army vs Virginia Tech - 28/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
-https://admin.formaturamaxi.com.br/ncaa.m3u8
+https://admin2.formaturamaxi.com.br/ncaa.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Vegas Golden Knights vs Minnesota Wild",Vegas Golden Knights vs Minnesota Wild - 28/12/2026 14:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -43,16 +33,6 @@ https://admin2.formaturamaxi.com.br/beines.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
 https://admin2.formaturamaxi.com.br/bein.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Duke vs Arizona",Duke vs Arizona - 28/12/2026 17:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/
-https://admin.formaturamaxi.com.br/ncaa2.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="live & nantikan [tes vip 2]" tvg-name="Duke vs Arizona",Duke vs Arizona - 28/12/2026 17:00
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/
-https://admin2.formaturamaxi.com.br/ncaa2.m3u8
 
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_LNH_2025.png?width=200" group-title="live & nantikan [tes vip 2]" tvg-name="Detroit Red Wings vs Buffalo Sabres",Detroit Red Wings vs Buffalo Sabres - 28/12/2026 19:00
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
