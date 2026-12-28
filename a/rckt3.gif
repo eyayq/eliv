@@ -27,10 +27,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312123-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312124-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1534682.png",tvg-name="Jacksonville vs Fort Lauderdale vs Jacksonville",Basketball - Jacksonville vs Fort Lauderdale vs Jacksonville [02:00 29/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312125-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/daaedd1c00a029cd706d6d58bb1c603f.png!w80",tvg-name="St.Bonaventure vs roberts wesleyan university vs St.Bonaventure",Basketball - St.Bonaventure vs roberts wesleyan university vs St.Bonaventure [02:00 29/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -51,6 +47,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312134-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313625-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/c36eb75421ee5c352e314601de45892a.png!w80",tvg-name="Slovakia U20 vs USA U20 vs Slovakia U20",Hockey - Slovakia U20 vs USA U20 vs Slovakia U20 [03:30 29/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312336-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80",tvg-name="Porto vs CLB Nacional",Football - Porto vs CLB Nacional [03:45 29/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -63,3 +63,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-porto-vs-clb-nacional-luc-0345-ng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-porto-vs-clb-nacional-luc-0345-ngay-29-12-2026-o07dni590vycmkn&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80",tvg-name="Porto vs CLB Nacional",Football - Porto vs CLB Nacional [03:45 29/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=cola-porto-vs-clb-nacional-luc-0345-ngay-29-12-2026-o07dni590vycmkn&ch=3
