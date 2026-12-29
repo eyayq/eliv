@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 00:19:58 WIB 29-12-2026
+# ⏰ Latest Updated: 00:21:38 WIB 29-12-2026
 # 🔄 Total Channels: 882
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [00:19:58 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [00:21:38 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="LIVE EVENT",07:00 WIB Toronto Raptors vs New Orleans Pelicans | NBA Basketball | Server 1 | FAWA | Gvision TV
@@ -34,13 +34,13 @@ https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://streamscenter.onli
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:30 WIB Australia vs New Zealand | Cricket | WILLOW - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8d640ff4287e79c0dc779fb24ddf52dd:14961dc75aeef4cb0516f743829d0d41
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mkrleukapl/out/v1/c7f1f4315ac043a08fa9741a30be8beb/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:30 WIB Australia vs New Zealand | Cricket | WILLOW - ALT | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8d640ff4287e79c0dc779fb24ddf52dd:14961dc75aeef4cb0516f743829d0d41
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mkrleukapl/out/v1/c7f1f4315ac043a08fa9741a30be8beb/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=03924ce20f5f349c7744f18ebf042faf:ff127f11989b46eff87bf68fa2ff54c0
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9qbt7fdfzu/out/v1/d57e990b9ac146b1a45960514f7c5b87/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:30 WIB Australia vs New Zealand | Cricket | TEN SPORTS HD | Gvision TV
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:30 WIB Australia vs New Zealand | Cricket | PTV SPORTS HD | Gvision TV
