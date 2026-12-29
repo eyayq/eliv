@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 20:06:46 WIB 29-12-2026
-# 🔄 Total Channels: 1042
+# ⏰ Latest Updated: 20:08:39 WIB 29-12-2026
+# 🔄 Total Channels: 1045
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:06:46 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:08:39 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="LIVE EVENT",01:00 WIB Wrexham vs Blackburn Rovers | English Championship | Server 1 | FAWA | Gvision TV
@@ -211,6 +211,9 @@ http://193.47.62.41/hls/P333AAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/P333AA.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/58/image" group-title="LIVE EVENT",02:45 WIB Bristol City vs Stoke City | Football | HD SERVER | Gvision TV
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4563780.m3u8?txSecret=8fd62798f91b4125fb6aac2439f1ab74&txTime=6B342073|Referer=https://player.on7z.com/
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/6/image" group-title="LIVE EVENT",02:45 WIB Burnley vs Lincoln City | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -225,6 +228,9 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8?auth_key=1798572845-0-
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/su0pvkkjaj/out/v1/908e88fddc344138ace2f27696592da0/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/27/image" group-title="LIVE EVENT",02:45 WIB Derby County vs Sheffield United | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-0-2b8248fb09d83e1744233ec3bb85825c&token=e206c3294c18107d&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/25/image" group-title="LIVE EVENT",02:45 WIB Millwall vs Portsmouth | Football | HD SERVER | Gvision TV
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4563784.m3u8?txSecret=edeafd6d7b74345c9b96dce8a2a8d00c&txTime=6B3421D9|Referer=https://player.on7z.com/
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/263/image" group-title="LIVE EVENT",02:45 WIB Norwich City vs Charlton Athletic | Football | HD SERVER | Gvision TV
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4563785.m3u8?txSecret=45216c14c5ed7e65ff03616d56540f65&txTime=6B34221B|Referer=https://player.on7z.com/
@@ -238,6 +244,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aldq5auxqb/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d65fb7f38e1edcb22ca846451cdf00d9:9e923c3fefb172643d1adc64bc9a88e1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/en3z3pqje1/out/v1/e3e6ad0bcd814e4dba9a22612f5ec19e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/8/image" group-title="LIVE EVENT",02:45 WIB West Bromwich Albion vs Preston North End | Football | HD SERVER | Gvision TV
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4563788.m3u8?txSecret=48658d9da32924d300534d97ab33b79d&txTime=6B342268|Referer=https://player.on7z.com/
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="LIVE EVENT",03:00 WIB Birmingham vs Cardiff City | English Championship | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -250,6 +259,11 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563789_gqzm.m3u8?auth_key=1798576305-0-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/K555AX.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/9/image" group-title="LIVE EVENT",03:00 WIB Birmingham City vs Cardiff City | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE EVENT",[ Belum Mulai ] 03:15 WIB Everton vs Manchester City | English Premier League | Server 2 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -262,22 +276,6 @@ http://193.47.62.55/hls/L111AA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798576305-0-0-8a74a938be0ab0a233ed13304f9a794c&token=e5e01ecff95e60fc&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",23:00 WIB South Africa Women vs India Women | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",23:00 WIB South Africa Women vs India Women | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",23:00 WIB South Africa Women vs India Women | Cricket | A SPORTS HD | Gvision TV
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",23:00 WIB South Africa Women vs India Women | Cricket | HOTSTAR HIN - IN | Gvision TV
-https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",23:00 WIB South Africa Women vs India Women | Cricket | HOTSTAR ENG - IN | Gvision TV
-https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/96/image" group-title="Live Event: CFY",02:30 WIB Hull City vs Leeds United | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798575569-0-0-40fbc039d0358fc364297528ae088ad0&token=da75023f4cb5b0e0&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/96/image" group-title="Live Event: CFY",02:30 WIB Hull City vs Leeds United | Football | Live 2 | Gvision TV
@@ -300,6 +298,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/64/image" group-title="Live Event: CFY",01:00 WIB Wrexham vs Blackburn Rovers | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/58/image" group-title="Live Event: CFY",02:45 WIB Bristol City vs Stoke City | Football | HD SERVER | Gvision TV
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4563780.m3u8?txSecret=8fd62798f91b4125fb6aac2439f1ab74&txTime=6B342073|Referer=https://player.on7z.com/
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/6/image" group-title="Live Event: CFY",02:45 WIB Burnley vs Lincoln City | Football | PARAMOUNT+ - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -314,6 +315,9 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563781_gqzm.m3u8?auth_key=1798572845-0-
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/su0pvkkjaj/out/v1/908e88fddc344138ace2f27696592da0/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/27/image" group-title="Live Event: CFY",02:45 WIB Derby County vs Sheffield United | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-0-2b8248fb09d83e1744233ec3bb85825c&token=e206c3294c18107d&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/25/image" group-title="Live Event: CFY",02:45 WIB Millwall vs Portsmouth | Football | HD SERVER | Gvision TV
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4563784.m3u8?txSecret=edeafd6d7b74345c9b96dce8a2a8d00c&txTime=6B3421D9|Referer=https://player.on7z.com/
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/263/image" group-title="Live Event: CFY",02:45 WIB Norwich City vs Charlton Athletic | Football | HD SERVER | Gvision TV
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4563785.m3u8?txSecret=45216c14c5ed7e65ff03616d56540f65&txTime=6B34221B|Referer=https://player.on7z.com/
@@ -327,8 +331,14 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aldq5auxqb/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d65fb7f38e1edcb22ca846451cdf00d9:9e923c3fefb172643d1adc64bc9a88e1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/en3z3pqje1/out/v1/e3e6ad0bcd814e4dba9a22612f5ec19e/cenc.mpd
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9jODQwYWE5ZjhiNGM2NWIxNDQxYmIzNjQ1OWE0MDY0Mi5wbmc%253D" group-title="Live Event: KickLIve",01:00 WIB modern sport fc vs al masry | Egyptian Premier League | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxiKay22xPYe62nt8/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/8/image" group-title="Live Event: CFY",02:45 WIB West Bromwich Albion vs Preston North End | Football | HD SERVER | Gvision TV
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4563788.m3u8?txSecret=48658d9da32924d300534d97ab33b79d&txTime=6B342268|Referer=https://player.on7z.com/
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/9/image" group-title="Live Event: CFY",03:00 WIB Birmingham City vs Cardiff City | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNTQ5ZjE5MmM3NWNiYzczN2EwNWZkNTFlY2FkMzgzZS5wbmc%253D" group-title="Live Event: KickLIve",02:30 WIB hull city vs leeds united | English Premier League | Server 1 | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2HkshDoTttQ/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNTQ5ZjE5MmM3NWNiYzczN2EwNWZkNTFlY2FkMzgzZS5wbmc%253D" group-title="Live Event: KickLIve",02:30 WIB hull city vs leeds united | English Premier League | Server 2 | KickLive | Gvision TV
@@ -351,14 +361,14 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7PYY3PjBVJ/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7MM4AuuGLQ/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB plymouth argyle vs milton keynes dons | English Football League One | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7TwVnMP1o6/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB sheffield wednesday vs mansfield town | English Football League One | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7Rk1usZ6eC/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB stockport county vs huddersfield town | English Football League One | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7YLTXK2r6t/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB wigan athletic vs notts county | English Football League One | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz7W8yeqCvwz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB wycombe wanderers vs stevenage borough | English Football League One | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz71ZjLbU1xL/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",03:00 WIB reading vs peterborough united | English Football League One | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MweZzgz6yNFU7e6oS/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi82N2E1MzBiMmM4MjM0MGFhMTVkNzA1NzhlNTA2ZGViMi5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB accrington stanley vs rotherham united | English Football League Two | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwNGbdaQ8ucZZi/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi82N2E1MzBiMmM4MjM0MGFhMTVkNzA1NzhlNTA2ZGViMi5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB crewe alexandra vs tranmere rovers | English Football League Two | KickLive | Gvision TV
@@ -397,6 +407,8 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShgRFJxzuEcp/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShfvg4emAKdA/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNDljYWVmYzhlYTIyMGU0ZTg0MDc3NjUwMmE2N2Q5MC5wbmc%253D" group-title="Live Event: KickLIve",02:45 WIB swansea city vs queens park rangers | English Football League Championship | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShWXatonH3ap/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNDljYWVmYzhlYTIyMGU0ZTg0MDc3NjUwMmE2N2Q5MC5wbmc%253D" group-title="Live Event: KickLIve",03:00 WIB birmingham city vs cardiff city | English Football League Championship | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MweZwShftUanHLQUG/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Live Event: Fawa",03:00 WIB Birmingham vs Cardiff City | English Championship | Server 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
