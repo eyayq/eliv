@@ -11,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312566-2&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312566-2&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/100108.png",tvg-name="Switzerland U20 vs Czech Republic U20 vs Switzerland U20",Hockey - Switzerland U20 vs Czech Republic U20 vs Switzerland U20 [01:00 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312799-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/6ee72ef6dd0d994c0fd5fb7d82d5acc9.png!w80",tvg-name="CLB Wrexham vs Blackburn Rovers",Football - CLB Wrexham vs Blackburn Rovers [01:00 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -95,10 +99,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312571-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313584-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="SEVILLA CAJASOL GARDENSTORE BALONCESTO vs C.B. AL-QAZERES EXTREMADURA vs SEVILLA CAJASOL GARDENSTORE BALONCESTO",Basketball - SEVILLA CAJASOL GARDENSTORE BALONCESTO vs C.B. AL-QAZERES EXTREMADURA vs SEVILLA CAJASOL GARDENSTORE BALONCESTO [01:00 30/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="BOSONIT UNIBASKET vs RECOLETAS ZAMORA vs BOSONIT UNIBASKET",Basketball - BOSONIT UNIBASKET vs RECOLETAS ZAMORA vs BOSONIT UNIBASKET [01:00 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313586-2&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313585-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="UNICAJA MIJAS vs MELILLA CIUDAD DEL DEPORTE LA SALLE vs UNICAJA MIJAS",Basketball - UNICAJA MIJAS vs MELILLA CIUDAD DEL DEPORTE LA SALLE vs UNICAJA MIJAS [01:00 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -111,10 +115,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313588-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313589-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/100108.png",tvg-name="Switzerland U20 vs Czech Republic U20 vs Switzerland U20",Hockey - Switzerland U20 vs Czech Republic U20 vs Switzerland U20 [01:00 30/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312799-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/956183.png",tvg-name="PAOK Thessaloniki vs Bahcesehir Koleji vs PAOK Thessaloniki",Basketball - PAOK Thessaloniki vs Bahcesehir Koleji vs PAOK Thessaloniki [01:30 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -303,6 +303,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-burnley-vs-lincoln-luc-0245-n
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-clb-burnley-vs-lincoln-luc-0245-ngay-30-12-2026-jr7owip4jzphgq0&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png!w80",tvg-name="CLB Burnley vs Lincoln",Football - CLB Burnley vs Lincoln [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=cola-clb-burnley-vs-lincoln-luc-0245-ngay-30-12-2026-jr7owip4jzphgq0&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png!w80",tvg-name="CLB Derby County vs CLB Sheffield United",Football - CLB Derby County vs CLB Sheffield United [02:45 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -315,6 +319,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-clb-derby-county-vs-clb-sheffield
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-clb-derby-county-vs-clb-sheffield-united-luc-0245-ngay-30-12-2026-9gklzi1d3n5hm7x&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png!w80",tvg-name="CLB Derby County vs CLB Sheffield United",Football - CLB Derby County vs CLB Sheffield United [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=cola-clb-derby-county-vs-clb-sheffield-united-luc-0245-ngay-30-12-2026-9gklzi1d3n5hm7x&ch=3
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png!w80",tvg-name="Watford vs Wolverhampton Wanderers",Football - Watford vs Wolverhampton Wanderers [02:45 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -327,3 +335,47 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-watford-vs-wolverhampton-wanderer
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-watford-vs-wolverhampton-wanderers-luc-0245-ngay-30-12-2026-9gklzi1d3n2im7x&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png!w80",tvg-name="Watford vs Wolverhampton Wanderers",Football - Watford vs Wolverhampton Wanderers [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=cola-watford-vs-wolverhampton-wanderers-luc-0245-ngay-30-12-2026-9gklzi1d3n2im7x&ch=3
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/8663a7bedcf20394242d069637e67219.png!w80",tvg-name="West Bromwich Albion vs Preston North End vs West Bromwich(WBA)",Football - West Bromwich Albion vs Preston North End vs West Bromwich(WBA) [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419874-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8451.png",tvg-name="Norwich City vs Charlton Athletic vs Norwich City",Football - Norwich City vs Charlton Athletic vs Norwich City [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419890-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8451.png",tvg-name="Norwich City vs Charlton Athletic vs Norwich City",Football - Norwich City vs Charlton Athletic vs Norwich City [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419890-1&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/stoke-city-fc-2026.png",tvg-name="Bristol City vs Stoke City vs Bristol City",Football - Bristol City vs Stoke City vs Bristol City [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419894-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/stoke-city-fc-2026.png",tvg-name="Bristol City vs Stoke City vs Bristol City",Football - Bristol City vs Stoke City vs Bristol City [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419894-1&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8462.png",tvg-name="Millwall vs Portsmouth vs Millwall",Football - Millwall vs Portsmouth vs Millwall [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419897-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8462.png",tvg-name="Millwall vs Portsmouth vs Millwall",Football - Millwall vs Portsmouth vs Millwall [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4419897-1&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/luton-2024.png",tvg-name="AFC Wimbledon vs Luton Town vs AFC Wimbledon",Football - AFC Wimbledon vs Luton Town vs AFC Wimbledon [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4421594-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/127585ec5516604f658eae23497c65f5.png!w80",tvg-name="Wycombe Wanderers vs Stevenage Borough vs Wycombe Wanderers",Football - Wycombe Wanderers vs Stevenage Borough vs Wycombe Wanderers [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4421606-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/8197.png",tvg-name="Leyton Orient vs Leicester City vs Leyton Orient",Football - Leyton Orient vs Leicester City vs Leyton Orient [02:45 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4421610-1&ch=0
