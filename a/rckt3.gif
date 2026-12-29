@@ -3,10 +3,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312759-6&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/e94a01b2e6999be502090c3f4630d5e4.png!w80",tvg-name="CSU Asesoft Ploiesti vs SCM Craiova vs CSU Asesoft Ploiesti",Basketball - CSU Asesoft Ploiesti vs SCM Craiova vs CSU Asesoft Ploiesti [00:00 30/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312099-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/311519bbeb0a77b80d21e0e1af747054.png!w80",tvg-name="Elitzur Ashkelon vs Maccabi Raanana vs Elitzur Ashkelon",Basketball - Elitzur Ashkelon vs Maccabi Raanana vs Elitzur Ashkelon [00:00 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -15,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312555-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312558-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/94adfa6d58ed143333d7b47935bb713d.png!w80",tvg-name="CBM Elche Mustang Women vs Malaga Costa del Sol Women vs CBM Elche Mustang Women",CBM Elche Mustang Women vs Malaga Costa del Sol Women vs CBM Elche Mustang Women [00:30 30/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312913-16&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/459591.png",tvg-name="Hapoel Kiryat Shmona vs Hapoel Jerusalem vs Hapoel Kiryat Shmona",Football - Hapoel Kiryat Shmona vs Hapoel Jerusalem vs Hapoel Kiryat Shmona [00:30 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -27,10 +27,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4417294-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312560-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/v2/team/94adfa6d58ed143333d7b47935bb713d.png!w80",tvg-name="CBM Elche Mustang Women vs Malaga Costa del Sol Women vs CBM Elche Mustang Women",CBM Elche Mustang Women vs Malaga Costa del Sol Women vs CBM Elche Mustang Women [00:30 30/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2312913-16&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/10185.png",tvg-name="Hapoel Petah Tikva vs Maccabi Haifa vs Hapoel Petah Tikva",Football - Hapoel Petah Tikva vs Maccabi Haifa vs Hapoel Petah Tikva [00:45 30/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
