@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 20:23:52 WIB 29-12-2026
-# 🔄 Total Channels: 1044
+# ⏰ Latest Updated: 20:25:26 WIB 29-12-2026
+# 🔄 Total Channels: 1049
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:23:52 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [20:25:26 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE EVENT",02:30 WIB Tottenham vs Brighton | English Premier League | Server 2 | FAWA | Gvision TV
@@ -256,6 +256,24 @@ http://193.47.62.55/hls/L111AA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798576305-0-0-8a74a938be0ab0a233ed13304f9a794c&token=e5e01ecff95e60fc&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/48/image" group-title="LIVE EVENT",03:15 WIB Everton vs Manchester City | Football | SKY SPORT PL - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/48/image" group-title="LIVE EVENT",03:15 WIB Everton vs Manchester City | Football | SKY SPORTS EPL | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/48/image" group-title="LIVE EVENT",03:15 WIB Everton vs Manchester City | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798573223-0-0-a78903ec0ca44d20e3aaa6c203eb2b48&token=9909198214c5e29c&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/45/image" group-title="LIVE EVENT",03:15 WIB Southampton vs West Ham United | Football | PARAMOUNT+ - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f832b074cae6e2f3067daab7e07d7c80:f611e614ea1a4ce6a759c6bb8291ce54
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqyskcweg/out/v1/fc6ec75f996348058859c480f17bf91c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/45/image" group-title="LIVE EVENT",03:15 WIB Southampton vs West Ham United | Football | HD SERVER | Gvision TV
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798573223-0-0-1a3caf8a454ed2f1117dc5bb46ee2700&token=aa86788cdecf8c2a&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/96/image" group-title="Live Event: CFY",02:30 WIB Hull City vs Leeds United | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798575569-0-0-40fbc039d0358fc364297528ae088ad0&token=da75023f4cb5b0e0&device=4&platform=rrty
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/96/image" group-title="Live Event: CFY",02:30 WIB Hull City vs Leeds United | Football | Live 2 | Gvision TV
