@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 21:50:48 WIB 29-12-2026
-# 🔄 Total Channels: 953
+# ⏰ Latest Updated: 21:52:35 WIB 29-12-2026
+# 🔄 Total Channels: 949
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [21:50:48 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [21:52:35 WIB 29-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1933644695852216320/wQhK_eGO_400x400.jpg" group-title="LIVE EVENT",00:00 WIB MMA Oktagon 100 | MMA Fighting | FAWA | Gvision TV
@@ -197,16 +197,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/96/image" group-title="Live Event: CFY",02:30 WIB Hull City vs Leeds United | Football | HD SERVER | Gvision TV
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798575569-0-0-40fbc039d0358fc364297528ae088ad0&token=da75023f4cb5b0e0&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/96/image" group-title="Live Event: CFY",02:30 WIB Hull City vs Leeds United | Football | Live 2 | Gvision TV
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-1-4558742.m3u8?txSecret=eed500f46935e38ec0f35fa75f35b5d8&txTime=6B341FA6|Referer=https://player.on7z.com/
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/33/image" group-title="Live Event: CFY",02:30 WIB Tottenham Hotspur vs Brighton Hove Albion | Football | HD SERVER | Gvision TV
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798575569-0-0-4d63204264a5af01599d18409ca565b8&token=9e53ed709d98aa82&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/33/image" group-title="Live Event: CFY",02:30 WIB Tottenham Hotspur vs Brighton Hove Albion | Football | Live 2 | Gvision TV
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-1-4558751.m3u8?txSecret=1026247ae35264c3992fef80fd5e8cb5&txTime=6B341EBF|Referer=https://player.on7z.com/
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/48/image" group-title="Live Event: CFY",03:15 WIB Everton vs Manchester City | Football | SKY SPORT PL - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
