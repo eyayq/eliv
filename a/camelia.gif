@@ -1,18 +1,18 @@
 #EXTM3U
-#EXTINF:0,tvg-name="Manchester United vs Sunderland - Premier League [NS] (0-0) 02:30 WIB 31-12-2026" tvg-logo="https://img.thesports.com/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="live camelia vip [tes]",Manchester United vs Sunderland - Premier League [NS] (0-0) 02:30 WIB 31-12-2026
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12551407_y39mp1h68n0lmoj.m3u8?txSecret=adb9eac59354ee5ebdf4ba93bb208777&txTime=6B355B87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-
 #EXTINF:0,tvg-name="Coventry City vs Brentford - Premier League [NS] (0-0) 02:30 WIB 31-12-2026" tvg-logo="https://img.thesports.com/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="live camelia vip [tes]",Coventry City vs Brentford - Premier League [NS] (0-0) 02:30 WIB 31-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568363_l7oqdehgzkx4r51.m3u8?txSecret=683b98405a3e33c997355dbe58cf37e9&txTime=6B355B87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568363_l7oqdehgzkx4r51.m3u8?txSecret=71861356c607888dd799ae194ebfd2f5&txTime=6B355BEB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
 
 #EXTINF:0,tvg-name="Newcastle United vs Nottingham Forest - Premier League [NS] (0-0) 02:30 WIB 31-12-2026" tvg-logo="https://img.thesports.com/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="live camelia vip [tes]",Newcastle United vs Nottingham Forest - Premier League [NS] (0-0) 02:30 WIB 31-12-2026
 #EXTVLCOPT:http-origin=https://www.camel1.tv
 #EXTVLCOPT:http-referrer=https://www.camel1.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/27551_12568362_k82rekhgd407rep.m3u8?txSecret=1d815c9c0e130eb7e494f39b391cbf91&txTime=6B355B87&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+https://live123.bhns.workers.dev/live/27551_12568362_k82rekhgd407rep.m3u8?txSecret=73f52c70b18ef17ced8734a2a67cf58a&txTime=6B355BEB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
+
+#EXTINF:0,tvg-name="Manchester United vs Sunderland - Premier League [NS] (0-0) 02:30 WIB 31-12-2026" tvg-logo="https://img.thesports.com/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="live camelia vip [tes]",Manchester United vs Sunderland - Premier League [NS] (0-0) 02:30 WIB 31-12-2026
+#EXTVLCOPT:http-origin=https://www.camel1.tv
+#EXTVLCOPT:http-referrer=https://www.camel1.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://live123.bhns.workers.dev/live/27551_12551407_y39mp1h68n0lmoj.m3u8?txSecret=e66b08ae8fd0b308e1263df477a2c1ad&txTime=6B355BEB&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
