@@ -91,6 +91,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313263-6&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313082-9&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/39e483976b4aa06ac9ea6923c654c0e0.png!w80",tvg-name="Tours vs Poitiers vs Tours",Volleyball - Tours vs Poitiers vs Tours [00:00 31/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313437-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/356273eea313b4c02512fb84534e03fc.png!w80",tvg-name="Chemal FC vs AS Armee vs Chemal FC",Football - Chemal FC vs AS Armee vs Chemal FC [00:00 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -131,10 +135,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313120-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313121-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/1535575.png",tvg-name="Rigas Zelli vs San Pablo Burgos vs Rigas Zelli",Basketball - Rigas Zelli vs San Pablo Burgos vs Rigas Zelli [00:00 31/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313121-2&ch=1
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/289293.png",tvg-name="Tofas Spor Kulübü vs Slask Wroclaw vs Tofas Spor Kulübü",Basketball - Tofas Spor Kulübü vs Slask Wroclaw vs Tofas Spor Kulübü [00:00 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -143,10 +143,18 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313122-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2314484-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/39e483976b4aa06ac9ea6923c654c0e0.png!w80",tvg-name="Tours vs Poitiers vs Tours",Volleyball - Tours vs Poitiers vs Tours [00:00 31/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/1902ecefc5af92576300b30eda2b25f5.jpg!w80",tvg-name="Anadolu Efes Sports Club vs Winterthur F.C. Barcelona vs Anadolu Efes Sports Club",Basketball - Anadolu Efes Sports Club vs Winterthur F.C. Barcelona vs Anadolu Efes Sports Club [00:30 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313437-13&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313128-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/1902ecefc5af92576300b30eda2b25f5.jpg!w80",tvg-name="Anadolu Efes Sports Club vs Winterthur F.C. Barcelona vs Anadolu Efes Sports Club",Basketball - Anadolu Efes Sports Club vs Winterthur F.C. Barcelona vs Anadolu Efes Sports Club [00:30 31/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313128-2&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/1902ecefc5af92576300b30eda2b25f5.jpg!w80",tvg-name="Anadolu Efes Sports Club vs Winterthur F.C. Barcelona vs Anadolu Efes Sports Club",Basketball - Anadolu Efes Sports Club vs Winterthur F.C. Barcelona vs Anadolu Efes Sports Club [00:30 31/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313128-2&ch=2
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png!w80",tvg-name="Feirense vs CD Tondela",Football - Feirense vs CD Tondela [01:00 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
