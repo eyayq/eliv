@@ -1,9 +1,13 @@
 #EXTM3U
 #EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE myname_is_afnisa
-https://pull-hls-q5-sg01.tiktokcdn.com/game/stream-1850087271701676136_hd/index.m3u8?expire=1799855891&sign=60f5c7f1e76b4221c6e8a23284d9dfa2
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE robertojeda16
-https://pull-hls-f16-sg01.tiktokcdn.com/stage/stream-1850086691898130501_hd/index.m3u8?expire=1799855901&sign=d9d6882be038beb3cff882e3af7e6d63
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE bottonj
-https://pull-hls-f16-sg01.tiktokcdn.com/game/stream-1561856424450457684_hd/index.m3u8?expire=1799855904&sign=d5c29fbcd4cf27da3278943d919ce832
-#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE sajinatamang1
-https://pull-hls-q5-sg01.tiktokcdn.com/stage/stream-1561856858107150379_hd/index.m3u8?expire=1799855908&sign=1ad951b3d6cf4d23f3bec3c0f1c5612f
+https://pull-hls-q5-sg01.tiktokcdn.com/game/stream-1850087271701676136_hd/index.m3u8?expire=1799855990&sign=8034404a39c4607016dc2406fa864f94
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE karaman405
+https://pull-hls-f16-tt04.tiktokcdn.com/game/stream-1273626350397949261_hd/index.m3u8?expire=1799855999&sign=add84709f52df6f87277f4b7029be07c
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE edithanyamene
+https://pull-hls-f16-tt04.tiktokcdn.com/stage/stream-1273625804469175617_hd/index.m3u8?expire=1799856002&sign=150c3f00c23fe765521cb345140a269c
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE trollmanyedek
+https://pull-hls-f16-sg01.tiktokcdn.com/stage/stream-1561856764809576494_hd/index.m3u8?expire=1799856008&sign=d6d8d00c1107dd40807d938d1714be31
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE adelynheng9318
+https://pull-hls-w5-sg01.tiktokcdn.com/game/stream-1561856585298870364_hd/index.m3u8?expire=1799856013&sign=037426dbc9b09f00452f0cb3f7fc51ac
+#EXTINF:-1 group-title="📢MY PACAR LIVE🍜",TIKTOK LIVE orinimelissa
+https://pull-hls-f16-tt04.tiktokcdn.com/stage/stream-1273625755077051713_hd/index.m3u8?expire=1799856018&sign=1f33f296f3e7169990541fb403dd638b
