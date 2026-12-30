@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 15:44:03 WIB 30-12-2026
+# ⏰ Latest Updated: 15:45:49 WIB 30-12-2026
 # 🔄 Total Channels: 883
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:44:03 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:45:49 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1638733016985145344/DlS5U4Qj_400x400.jpg" group-title="LIVE EVENT",19:15 WIB Kuching City FC vs Penang | Malaysia Super League | FAWA | Gvision TV
@@ -23,6 +23,10 @@ https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdXW53bAgueoAQ/playlist.m3u8
 https://apxvf0ws91.yarncdn.live/live/hd-en-6MxiZdXW53bAgueoAQ/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zZjE3Mzc0OGM2MTMwNDQzY2ViM2MxOTUyNDk0NzgxMS5wbmc%253D" group-title="Live Event: KickLIve",22:15 WIB al seeb sc vs al-shabab sc (seeb) | Oman Professional League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5RrKYYirJXpsr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Live Event: Fawa",22:45 WIB Al Jazira vs Bani Yas | UAE League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JJ777AA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Live Event: Fawa",21:40 WIB Al Adalah vs Al Zulfi | Saudi Division 1 | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -31,26 +35,6 @@ http://193.47.62.41/hls/JJ777AAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/6III.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",20:30 WIB Al Naft vs Al Zawraa | Iraq Stars League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JV444AA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",20:30 WIB Al Minaa vs Al Shorta | Iraq Stars League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JV444A.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/637495443774140416/Ek5Gmtj2_400x400.jpg" group-title="Live Event: Fawa",20:00 WIB Fountain Gate vs Geita Gold | Tanzania Ligi Kuu Bara | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.55/hls/JJ777AAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1822960052237398016/a8ib4bau.jpg" group-title="Live Event: Fawa",20:00 WIB Al Buqaa vs Shabab Al Ordon | Jordan Premier League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JV444.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Live Event: Fawa",19:55 WIB Shabab Al Ahli Dubai vs Ittihad Kalba | UAE League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/JJ777AA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Live Event: Fawa",19:55 WIB Al Wahda vs Hatta | UAE League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -67,11 +51,29 @@ http://193.47.62.41/hls/JJ777.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.44/hls/55666.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1995612160613920768/jdwbOzZi_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 23:00 WIB Tennis ATP The Six Kings Slam | Tennis ATP | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/6IIIAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 23:00 WIB Widad Temara vs Raja Casablanca | Morocco Botola Pro | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/6IIIA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 23:00 WIB Newroz vs Erbil | Iraq Stars League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JV444AA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 23:00 WIB Al Quwa Al Jawiya vs Al Golan | Iraq Stars League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JV444A.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1822960052237398016/a8ib4bau.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 23:00 WIB Al Faisaly Amman vs Al Salt | Jordan Premier League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.41/hls/JV444.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png!w80" group-title="Live Event: ColaTV",21:40 WIB Al-Adalah vs Al Zulfi | ColaTV | Gvision TV
 https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e705b2f0f397a980fc71a0529cb972f8.png!w80" group-title="Live Event: ColaTV",20:30 WIB Al Naft vs Al Zawraa | ColaTV | Gvision TV
-https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 22:45 WIB Al Jazira vs Bani Yas | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png!w80" group-title="Live Event: ColaTV",22:45 WIB Al Jazira vs Bani Yas | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d24ce6a9273a1f719aa3b590e27a7a78.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:00 WIB Newroz SC(IRQ) vs Erbil | ColaTV | Gvision TV
 https://live05.wecile.app/live/79665343.m3u8
