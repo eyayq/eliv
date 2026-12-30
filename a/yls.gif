@@ -1,24 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2022869b9647eebfe17c493226119695360.png" group-title="live yls [vip tes]",Football Brisbane Roar Women vs Perth Glory Women [30 Dec 2026 12:50] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5828971_1.m3u8?auth_key=1798703114-0-0-fc4ed6e1ad09d174489c90f33c8279b4
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2022869b9647eebfe17c493226119695360.png" group-title="live yls [vip tes]",Football Brisbane Roar Women vs Perth Glory Women [svr2] [30 Dec 2026 12:50] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5828971_1.flv?auth_key=1798703114-0-0-ee8cd24636e4a2c46cb26b995ab8a3f6
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20252d8cd404df6ba9795e142cadc4cf2a8.png" group-title="live yls [vip tes]",Football PVF Vietnam U23 vs Hanoi Police U19 [30 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6211042_1.m3u8?auth_key=1798703114-0-0-5f52a09dfc4163c21eb084870586ebb4
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6211042_1.m3u8?auth_key=1798703334-0-0-fc2aa872817c81af4f6e724689f6aea8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20252d8cd404df6ba9795e142cadc4cf2a8.png" group-title="live yls [vip tes]",Football PVF Vietnam U23 vs Hanoi Police U19 [svr2] [30 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6211042_1.flv?auth_key=1798703114-0-0-26d65347bc11758fafbd36e284922a70
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6211042_1.flv?auth_key=1798703334-0-0-7917a651830b9edf795bcabd50f3d390
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20117a1a0b6b3ff0245684fead6e75fb9f9.png" group-title="live yls [vip tes]",Basketball Outlanders vs Phantoms [30 Dec 2026 14:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
