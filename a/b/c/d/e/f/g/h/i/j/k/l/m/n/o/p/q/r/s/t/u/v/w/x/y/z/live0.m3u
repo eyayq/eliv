@@ -1,58 +1,14 @@
 #EXTM3U
-# ⏰ Latest Updated: 06:13:33 WIB 30-12-2026
-# 🔄 Total Channels: 871
+# ⏰ Latest Updated: 06:15:19 WIB 30-12-2026
+# 🔄 Total Channels: 858
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [06:13:33 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [06:15:19 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="LIVE EVENT",10:30 WIB Los Angeles Lakers vs Houston Rockets | NBA Basketball | Server 1 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/TTTTAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="LIVE EVENT",10:30 WIB Los Angeles Lakers vs Houston Rockets | NBA Basketball | Server 2 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:00 WIB Australia vs New Zealand | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2c19d0298c5dce45b32cd36b1d70e2c9:834a97a8263018b96da3449e2ffb07ef
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:00 WIB Australia vs New Zealand | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2c19d0298c5dce45b32cd36b1d70e2c9:834a97a8263018b96da3449e2ffb07ef
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ndgwfbyjud/out/v1/ae7220b5ac7b4468913ccc11c0b33d68/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:00 WIB Australia vs New Zealand | Cricket | TEN SPORTS HD | Gvision TV
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187746/image" group-title="Live Event: CFY",06:00 WIB Australia vs New Zealand | Cricket | PTV SPORTS HD | Gvision TV
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zMzkxYzUyN2Q3Y2ZiMzdmZjZmNWM5YzA1MDQyODY5Yi5wbmc%253D" group-title="Live Event: KickLIve",12:50 WIB brisbane roar women vs perth glory women | Australia W-League | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4gGftzMB9xk9GL/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",12:50 WIB Brisbane Roar W vs Perth W | Australia A-League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/J666.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Live Event: Fawa",10:30 WIB Los Angeles Lakers vs Houston Rockets | NBA Basketball | Server 1 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/TTTTAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="Live Event: Fawa",10:30 WIB Los Angeles Lakers vs Houston Rockets | NBA Basketball | Server 2 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg" group-title="Live Event: Fawa",06:00 WIB Australia vs New Zealand | Cricket | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/55666.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png!w80" group-title="Live Event: ColaTV",12:50 WIB Brisbane Roar Nu vs Perth Nu | ColaTV | Gvision TV
-https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80" group-title="Live Event: ColaTV",10:30 WIB Los Angeles Lakers vs Houston Rockets | ColaTV | Gvision TV
-https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
