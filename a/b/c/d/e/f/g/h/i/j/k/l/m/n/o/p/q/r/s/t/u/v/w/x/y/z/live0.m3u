@@ -1,14 +1,16 @@
 #EXTM3U
-# ⏰ Latest Updated: 19:13:12 WIB 30-12-2026
-# 🔄 Total Channels: 905
+# ⏰ Latest Updated: 19:15:02 WIB 30-12-2026
+# 🔄 Total Channels: 906
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:13:12 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:15:02 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/td5uke40-480.jpg" group-title="LIVE EVENT",02:00 WIB Sir Susa Scai Perugia - Vero Volley Monza | Del Monte Coppa Italia SuperLega - QFsVollyBre | Gvision TV
+https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.m3u8
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/213118/image" group-title="Live Event: CFY",23:00 WIB South Africa Women vs India Women | Cricket | WILLOW - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
