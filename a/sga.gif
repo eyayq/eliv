@@ -151,7 +151,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | 30-12-2026 10:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 1 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 1 | 30-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -159,7 +159,15 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | 30-12-2026 10:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 2 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 2 | 30-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 1 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 1 | 30-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -167,7 +175,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | 30-12-2026 10:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 2 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 2 | 30-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 1 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 1 | 30-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -175,7 +191,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | 30-12-2026 10:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 2 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs [HD] | Video 2 | 30-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 1 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 1 | 30-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -183,7 +207,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | 30-12-2026 10:00 WIB
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 2 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 2 | 30-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 1 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 1 | 30-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
 #EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
@@ -191,6 +223,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="hockey" tvg-name="Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 2 | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp" group-title="Hockey [vip tes]",Dash | LIVE | Anaheim Ducks vs Toronto Maple Leafs | Video 2 | 30-12-2026 10:00 WIB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
+#EXTVLCOPT:http-referrer=https://otte.cache.aiv-cdn.net/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
 #EXTINF:-1 tvg-id="basketball" tvg-name="Dash | LIVE | San Diego State vs 10 UCLA [HD] | 30-12-2026 10:00 WIB" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp" group-title="Basketball [vip tes]",Dash | LIVE | San Diego State vs 10 UCLA [HD] | 30-12-2026 10:00 WIB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://otte.cache.aiv-cdn.net
