@@ -1,66 +1,14 @@
 #EXTM3U
-# ⏰ Latest Updated: 11:47:37 WIB 30-12-2026
-# 🔄 Total Channels: 878
+# ⏰ Latest Updated: 11:49:18 WIB 30-12-2026
+# 🔄 Total Channels: 858
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:47:37 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [11:49:18 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Sydney Thunder | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Sydney Thunder | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Sydney Thunder | Cricket | TEN SPORTS HD | Gvision TV
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Sydney Thunder | Cricket | PTV SPORTS HD | Gvision TV
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187735/image" group-title="Live Event: CFY",15:15 WIB Perth Scorchers vs Sydney Thunder | Cricket | EUROSPORT HD | Gvision TV
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8wZGNlOGJkODI4OTA2MzA1MTRiYWZiZjE3MGY5OWY1ZS5wbmc%253D" group-title="Live Event: KickLIve",18:00 WIB preah khan reach svay rieng fc vs phnom penh crown fc | Cambodian Premier League | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxipEnZGHqzmJDZTn/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9lYzQ1YmFhYjdmM2UyMjcyZTNkYTQ4NzVmZGY3ODViOS5wbmc%253D" group-title="Live Event: KickLIve",16:50 WIB thanh hoa u19 vs song lam nghe an u19 | Vietnam U19 Championship | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5TKxmwFVxCjdA/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",18:00 WIB buriram united vs bg pathum united | Thai League 1 | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MwarK9UerXsRbyhdS/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi81NjhmNGI1NDRmM2QyODZiZTg4ZWNmZmViYjEzMjcyNi5wbmc%253D" group-title="Live Event: KickLIve",18:00 WIB singha chiangrai united vs port fc | Thai League 1 | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6MxipX9FmZjsnTJyRA/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi83NDYzNDAwZGJmNzZkMDZjYmE0MjRmNDM2NWJhY2Q4MS5wbmc%253D" group-title="Live Event: KickLIve",18:00 WIB nagaworld fc vs isi dangkor senchey fc | Cambodia Cup | KickLive | Gvision TV
-https://apxvf0ws91.yarncdn.live/live/sd-6Mxgb5RqK58Gv2nmCU/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Live Event: Fawa",18:00 WIB Buriram vs Pathum United | Thailand Thai league 1 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/K333A.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Live Event: Fawa",18:00 WIB Chiangrai Utd vs Port FC | Thailand Thai league 1 | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/K333.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="Live Event: Fawa",15:15 WIB Perth Scorchers vs Sydney Thunder | Cricket BBL | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.44/hls/55666.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/649a85f258f62ec83a62983488e4b347.png!w80" group-title="Live Event: ColaTV",18:00 WIB Buriram vs Pathum United | ColaTV | Gvision TV
-https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png!w80" group-title="Live Event: ColaTV",18:00 WIB Chiangrai Utd vs Port FC | ColaTV | Gvision TV
-https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8e93da8386dc5b378446762993400ca7.png!w80" group-title="Live Event: ColaTV",17:00 WIB Mobis Phoebus vs Incheon | ColaTV | Gvision TV
-https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8265cde14b18d7e3716bb1e0b0aed623.png!w80" group-title="Live Event: ColaTV",18:35 WIB Qingdao Guoxin Aquatic Products vs Shanghai | ColaTV | Gvision TV
-https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/f7ad4ca154d205eb1799c5a1d1ff3370.png!w80" group-title="Live Event: ColaTV",18:35 WIB Shanxi Fenjiu vs Beijing Konggu | ColaTV | Gvision TV
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/96108e3d2a3cf92f8f5305e5135f2419.png!w80" group-title="Live Event: ColaTV",18:35 WIB Zhejiang East Sunshine Medicine vs Jiutai Rural Commercial Bank | ColaTV | Gvision TV
-https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:15 WIB Kuching City FC vs Penang | ColaTV | Gvision TV
-https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
