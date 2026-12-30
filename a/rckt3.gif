@@ -3,10 +3,6 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313150-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/e674f853cdfbf6c4544a78fe89059820.png!w80",tvg-name="Napoli Basket vs Neptunas Klaipeda vs Napoli Basket",Basketball - Napoli Basket vs Neptunas Klaipeda vs Napoli Basket [02:00 31/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313160-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/81d22bd3b658ae6ff77aceb191e9e468.jpg!w80",tvg-name="Hapoel Jerusalem vs Le Mans Sarthe vs Hapoel Jerusalem",Basketball - Hapoel Jerusalem vs Le Mans Sarthe vs Hapoel Jerusalem [02:00 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -15,6 +11,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313161-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313372-11&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/35f6430b91a590acbdb5a45a7eeea775.png!w80",tvg-name="Trentino vs Verona vs Trentino",Volleyball - Trentino vs Verona vs Trentino [02:30 31/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313453-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/03/13/63eba0d48bad5073adf9e89d659741ba.jpg",tvg-name="Manchester United vs Sunderland",Football - Manchester United vs Sunderland [02:30 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -167,10 +167,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313162-2&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313163-2&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/35f6430b91a590acbdb5a45a7eeea775.png!w80",tvg-name="Trentino vs Verona vs Trentino",Volleyball - Trentino vs Verona vs Trentino [02:30 31/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313453-13&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png!w80",tvg-name="Dundee Utd vs Celtic",Football - Dundee Utd vs Celtic [02:45 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -235,10 +231,10 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313174-2&ch=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4542333-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/643cec02806b6e82d15d0570d39febca.png!w80",tvg-name="Renaissance de Berkane vs FUS Rabat vs Renaissance Sportive de Berkane",Football - Renaissance de Berkane vs FUS Rabat vs Renaissance Sportive de Berkane [03:00 31/12/26]
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",tvg-name="Kentucky vs Penn State vs Kentucky",NFL - Kentucky vs Penn State vs Kentucky [03:00 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4498044-1&ch=0
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313634-9&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/team/ff72f737712274ec5124e6da29814c45.png!w80",tvg-name="DHJ Difaa Hassani Jadidi vs Maghreb Fez vs DHJ Difaa Hassani Jadidi",Football - DHJ Difaa Hassani Jadidi vs Maghreb Fez vs DHJ Difaa Hassani Jadidi [03:00 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -267,10 +263,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313177-2&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313177-2&ch=1
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",tvg-name="Kentucky vs Penn State vs Kentucky",NFL - Kentucky vs Penn State vs Kentucky [03:00 31/12/26]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313634-9&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2025/03/13/0cf890fdc1c1863b0d9f7f2d132f9c85.jpg",tvg-name="Aston Villa vs Liverpool",Football - Aston Villa vs Liverpool [03:15 31/12/26]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -335,3 +327,11 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4430128-1&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4430128-1&ch=1
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="UD Oliveirense vs Portimonense SC vs UD Oliveirense",Basketball - UD Oliveirense vs Portimonense SC vs UD Oliveirense [04:00 31/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313179-2&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/d21df7de2d5f4591bb7af198a16368e4.png!w80",tvg-name="CP Esgueira Women vs Quinta Dos Lombos Women vs CP Esgueira Women",Basketball - CP Esgueira Women vs Quinta Dos Lombos Women vs CP Esgueira Women [04:00 31/12/26]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313180-2&ch=0
