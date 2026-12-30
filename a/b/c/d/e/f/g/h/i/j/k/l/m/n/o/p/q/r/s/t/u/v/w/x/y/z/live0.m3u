@@ -1,18 +1,27 @@
 #EXTM3U
-# ⏰ Latest Updated: 19:35:33 WIB 30-12-2026
-# 🔄 Total Channels: 919
+# ⏰ Latest Updated: 19:37:12 WIB 30-12-2026
+# 🔄 Total Channels: 922
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:35:33 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [19:37:12 WIB 30-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/td5uke40-480.jpg" group-title="LIVE EVENT",02:00 WIB Sir Susa Scai Perugia - Vero Volley Monza | Del Monte Coppa Italia SuperLega - QFsVollyBre | Gvision TV
 https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.m3u8
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/OCyMjA3r-480.jpg" group-title="LIVE EVENT",02:30 WIB Itas Trentino - Rana Verona | Del Monte Coppa Italia SuperLega - QFsVollyBre | Gvision TV
+http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=led-stadium
+#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/39/image" group-title="Live Event: CFY",02:30 WIB Newcastle United vs Nottingham Forest | Football | SKY SPORT PL - AQ | Gvision TV
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/td5uke40-480.jpg" group-title="Live Event: VollyBre",02:00 WIB Sir Susa Scai Perugia - Vero Volley Monza | Del Monte Coppa Italia SuperLega - QFsVollyBre | Gvision TV
 https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/4uzv-qbok/chunklist_i0_DVR.m3u8
+#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/OCyMjA3r-480.jpg" group-title="Live Event: VollyBre",02:30 WIB Itas Trentino - Rana Verona | Del Monte Coppa Italia SuperLega - QFsVollyBre | Gvision TV
+http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=led-stadium
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hY2FhZTc4NDBlNzgzMzdmMWZjZGZmZDM0MzBlNDIwNS5wbmc%253D" group-title="Live Event: KickLIve",01:30 WIB maccabi tel aviv vs hapoel beer sheva | Israel Premier League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6Mwdq1puAbna6Nv14U/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8zNTQ5ZjE5MmM3NWNiYzczN2EwNWZkNTFlY2FkMzgzZS5wbmc%253D" group-title="Live Event: KickLIve",02:30 WIB crystal palace vs bournemouth afc | English Premier League | Server 1 | KickLive | Gvision TV
@@ -199,10 +208,10 @@ https://live05.wecile.app/live/88508431.m3u8
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png!w80" group-title="Live Event: ColaTV",01:00 WIB Feirense vs CD Tondela | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 02:45 WIB Rangers vs Dundee FC | ColaTV | Gvision TV
-https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 02:45 WIB Dundee Utd vs Celtic | ColaTV | Gvision TV
 https://live05.wecile.app/live/87547578.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 02:45 WIB Rangers vs Dundee FC | ColaTV | Gvision TV
+https://live05.wecile.app/live/49572724.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
