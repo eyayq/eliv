@@ -1,34 +1,18 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:22:52 WIB 31-12-2026
-# 🔄 Total Channels: 887
+# ⏰ Latest Updated: 12:24:28 WIB 31-12-2026
+# 🔄 Total Channels: 883
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:22:52 WIB 31-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:24:28 WIB 31-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",13:30 WIB D3 T20 Trophy | Cricket | T SPORTS - AQ | Gvision TV
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",13:30 WIB D3 T20 Trophy | Cricket | T SPORTS - LQ | Gvision TV
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187763/image" group-title="Live Event: CFY",15:15 WIB Adelaide Strikers vs Melbourne Stars | Cricket | WILLOW - AQ | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187763/image" group-title="Live Event: CFY",15:15 WIB Adelaide Strikers vs Melbourne Stars | Cricket | WILLOW - ALT | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187763/image" group-title="Live Event: CFY",15:15 WIB Adelaide Strikers vs Melbourne Stars | Cricket | TEN SPORTS HD | Gvision TV
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187763/image" group-title="Live Event: CFY",15:15 WIB Adelaide Strikers vs Melbourne Stars | Cricket | PTV SPORTS HD | Gvision TV
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187763/image" group-title="Live Event: CFY",15:15 WIB Adelaide Strikers vs Melbourne Stars | Cricket | EUROSPORT HD | Gvision TV
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/kCP70wVZ-480.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 23:30 WIB BKS ZGO Bielsko-Biala - UNI Opole | Round 13VollyBre | Gvision TV
 insertar.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8wNDkxYjc3MTk3OWY2NDVmMzAxNTRiN2FiMjEyNWY2OS5wbmc%253D" group-title="Live Event: KickLIve",19:00 WIB dogra fc vs al-ramtha sc | Jordan Premier League | KickLive | Gvision TV
@@ -77,6 +61,8 @@ http://193.47.62.41/hls/F777AAAQA.m3u8
 https://live05.wecile.app/live/75915087.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7befd62affd9e077714c9942164be43c.png!w80" group-title="Live Event: ColaTV",18:15 WIB Duhok vs Al Kahraba | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5f0fa2c7f5502f43700281d32ee636d2.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:40 WIB Dhamk vs Al Jabalain | ColaTV | Gvision TV
+https://live05.wecile.app/live/33860426.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80" group-title="Live Event: ColaTV",17:00 WIB Busan KTF Sonicboom vs Goyang Carrot Jumpers | ColaTV | Gvision TV
 https://live05.wecile.app/live/90865415.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/21f6e246791eccf1b9b3822f8d08c8d4.png!w80" group-title="Live Event: ColaTV",18:15 WIB Al Karkh vs CLB Zakho | ColaTV | Gvision TV
