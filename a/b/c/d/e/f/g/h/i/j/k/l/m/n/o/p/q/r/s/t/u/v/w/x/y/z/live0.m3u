@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 15:15:12 WIB 31-12-2026
-# 🔄 Total Channels: 886
+# ⏰ Latest Updated: 15:16:46 WIB 31-12-2026
+# 🔄 Total Channels: 884
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:15:12 WIB 31-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [15:16:46 WIB 31-12-2026]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",20:10 WIB Al Ettifaq vs Al Fayha | Saudi Premier League | FAWA | Gvision TV
@@ -23,6 +23,8 @@ insertar.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjof3amvMaJMp3Vi/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi8wNTA0YjI0Zjk4ZjhjMDgzNDM5ODE2ODY0ZmNmNDg1Yy5wbmc%253D" group-title="Live Event: KickLIve",20:30 WIB al gharraf vs al karma | Iraq Stars League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4cwzPXrmKs556G/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi85MTE1ZTkzZDIyMzgwYjg3ZTIzMTU3M2IwYTc5NmYyNy5wbmc%253D" group-title="Live Event: KickLIve",22:10 WIB al kholood vs al hazem | Saudi Professional League | KickLive | Gvision TV
+https://apxvf0ws91.yarncdn.live/live/sd-6MwarmChyPJA9WHjhz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",20:30 WIB Al Gharraf vs Al Karma | Iraq Stars League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -47,14 +49,6 @@ http://193.47.62.41/hls/F777AAAQA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.41/hls/F777AAAQ.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",18:15 WIB Naft Missan vs Karbala | Iraq Stars League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/F777AAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg" group-title="Live Event: Fawa",18:15 WIB Al Karkh vs Zakho | Iraq Stars League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.41/hls/F777AA.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Live Event: Fawa",18:15 WIB Alpine Skiing World Cup Austria | Alpine Skiing | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -63,16 +57,14 @@ http://193.47.62.55/hls/JJJJA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/JJJJAA.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/381dd852484f06350b771097612cf08e.png!w80" group-title="Live Event: ColaTV",20:10 WIB Al Ettifaq vs CLB Al Fayha | ColaTV | Gvision TV
-https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png!w80" group-title="Live Event: ColaTV",20:00 WIB Zamalek vs Enppi | ColaTV | Gvision TV
-https://live05.wecile.app/live/79665343.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/068aa9b10aa4d47ab3a8fdbe8b716518.png!w80" group-title="Live Event: ColaTV",22:10 WIB Al Kholood vs CLB Al Hazm | ColaTV | Gvision TV
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png!w80" group-title="Live Event: ColaTV",20:00 WIB Pyramids vs NBE SC | ColaTV | Gvision TV
 https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/771fa17ef16aa90cf6b7c4fab7a5d2ce.png!w80" group-title="Live Event: ColaTV",20:30 WIB Al Gharraf vs Al Karma | ColaTV | Gvision TV
 https://live05.wecile.app/live/97885009.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/068aa9b10aa4d47ab3a8fdbe8b716518.png!w80" group-title="Live Event: ColaTV",22:10 WIB Al Kholood vs CLB Al Hazm | ColaTV | Gvision TV
-https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c3b8d20e9dfa2c4e81773a78b673413d.png!w80" group-title="Live Event: ColaTV",19:50 WIB Abha vs Al Fateh | ColaTV | Gvision TV
+https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2acb7fc9250a5b52c5e6248039d25d2e.png!w80" group-title="Live Event: ColaTV",22:00 WIB Birmingham City vs CLB Portsmouth | ColaTV | Gvision TV
 https://live05.wecile.app/live/87547578.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e76b7c07aa13158e4041c101a87578dc.png!w80" group-title="Live Event: ColaTV",22:00 WIB Cau lac bo bong da Bristol City vs West Ham United | ColaTV | Gvision TV
