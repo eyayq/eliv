@@ -1,11 +1,1 @@
 #EXTM3U
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201df2b123157babadbffac511d6a62055c.png" group-title="live yls [vip tes]",Basketball Hawks vs South East Melbourne Phoenix [31 Dec 2026 13:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5834803_1.m3u8?auth_key=1798792694-0-0-0174a4ee4ff6e3fa0c50d90dc65435c6
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201df2b123157babadbffac511d6a62055c.png" group-title="live yls [vip tes]",Basketball Hawks vs South East Melbourne Phoenix [svr2] [31 Dec 2026 13:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5834803_1.flv?auth_key=1798792694-0-0-edcc9be21f981e7199204d93422e1803
