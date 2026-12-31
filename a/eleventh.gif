@@ -1,76 +1,68 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Australia A-League Central Coast Mariners VS Melbourne City [2026-12-31 15:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/a84499fb6fbf42729271d6b70d22492d.png" group-title="live eleventh [vip tes]",Olahraga Australia A-League Central Coast Mariners VS Melbourne City [2026-12-31 15:00] 1920x1078 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/202_5832623_1/playlist.m3u8?wsSecret=b441d4ed6de6e72dac2e1510de6b8110&wsABSTime=6B362B60
-#EXTINF:-1 tvg-id="" tvg-name="Australia A-League Central Coast Mariners VS Melbourne City [2026-12-31 15:00] 1920x1078" tvg-logo="https://img-prod.51lxlg.com/football/competition/a84499fb6fbf42729271d6b70d22492d.png" group-title="live eleventh [vip tes]",Olahraga Australia A-League Central Coast Mariners VS Melbourne City [2026-12-31 15:00] 1920x1078 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/202_5832623_1.flv?wsSecret=da729fc5d769b00d28252ee89c3dde46&wsABSTime=6B362A34
-#EXTINF:-1 tvg-id="" tvg-name="Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aec71798541a567ed9ba8543fb3390bd.png" group-title="live eleventh [vip tes]",Basket Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5834802_2/playlist.m3u8?wsSecret=4737dd35b0ef1f337b3c012b879caa86&wsABSTime=6B362B60
-#EXTINF:-1 tvg-id="" tvg-name="Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aec71798541a567ed9ba8543fb3390bd.png" group-title="live eleventh [vip tes]",Basket Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1280x720 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5834802_2.flv?wsSecret=537dc6cad739f198293eb101fb7938a1&wsABSTime=6B362A34
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aec71798541a567ed9ba8543fb3390bd.png" group-title="live eleventh [vip tes]",Basket Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltx-new.cqsycw.com/
-https://pulltx-new.cqsycw.com/live/hd-en-6wXrnnFiJiZURUQtPQ.m3u8?txSecret=9ebe2a2878c7f451b69b440d287eecf5&txTime=6B362B60
+https://pulltx-new.cqsycw.com/live/hd-en-6wXrnnFiJiZURUQtPQ.m3u8?txSecret=0eae39a1fedba3cd7c8d2274eca079ed&txTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/aec71798541a567ed9ba8543fb3390bd.png" group-title="live eleventh [vip tes]",Basket Women's National Basketball League Townsville Fire Women VS Bendigo Spirit Women [2026-12-31 15:00] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltxra-new.qqtidg.com/
-https://pulltxra-new.qqtidg.com/live/hd-en-6wXrnnFiJiZURUQtPQ.flv?txSecret=be7051cef3f0ed617c0069deff210ea0&txTime=6B362A34
+https://pulltxra-new.qqtidg.com/live/hd-en-6wXrnnFiJiZURUQtPQ.flv?txSecret=177f7027e3cbc5ee4a4f3fcec10eb54d&txTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltx-new.cqsycw.com/
-https://pulltx-new.cqsycw.com/live/sd-6wXrnnGScnxfpKmUhC.m3u8?txSecret=aa203f88d13b04cd332c5ddeda6d2fd9&txTime=6B362B60
+https://pulltx-new.cqsycw.com/live/sd-6wXrnnGScnxfpKmUhC.m3u8?txSecret=bf4edaf79ad3f0f55e59a66b7b8b401f&txTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltxra-new.qqtidg.com/
-https://pulltxra-new.qqtidg.com/live/sd-6wXrnnGScnxfpKmUhC.flv?txSecret=583bb871f7936504a096e89e48f51e63&txTime=6B362A34
+https://pulltxra-new.qqtidg.com/live/sd-6wXrnnGScnxfpKmUhC.flv?txSecret=833f33411b5cf2926cfcf92911e48bad&txTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5834804_1/playlist.m3u8?wsSecret=b5fa0e6a2f7fa1697593b965ffdbf9d4&wsABSTime=6B362B60
+https://pullws-tob.yiom1.com/sport/201_5834804_1/playlist.m3u8?wsSecret=50d8a8e96779bcd421577e0d9a9500ab&wsABSTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5834804_1.flv?wsSecret=2867bc1a630ab6ddc13144bfeb4d474d&wsABSTime=6B362A34
+https://pullws-ac.yiom1.com/sport/201_5834804_1.flv?wsSecret=58b88d39315607ec090cda50a5fca641&wsABSTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5834804_2/playlist.m3u8?wsSecret=0a54a5ed824a577fb8e5c1659e91e418&wsABSTime=6B362B60
+https://pullws-tob.yiom1.com/sport/201_5834804_2/playlist.m3u8?wsSecret=d44f06dd1126e865fb1bccd0119513bd&wsABSTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5834804_2.flv?wsSecret=26066483e73d5b48959b38f9ac2ea5aa&wsABSTime=6B362A34
+https://pullws-ac.yiom1.com/sport/201_5834804_2.flv?wsSecret=299e3ca1cf5fe43fd238c96f39f48db3&wsABSTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltx-new.cqsycw.com/
-https://pulltx-new.cqsycw.com/live/hd-en-6wXrnnGScnxfpKmUhC.m3u8?txSecret=c5cacb523712bbcca9c6bc29527e31df&txTime=6B362B60
+https://pulltx-new.cqsycw.com/live/hd-en-6wXrnnGScnxfpKmUhC.m3u8?txSecret=0b0fefa3892a393719a3bf3d976a84c2&txTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080" tvg-logo="https://img-prod.51lxlg.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="live eleventh [vip tes]",Basket National Basketball League Cairns Taipans VS New Zealand Breakers [2026-12-31 15:30] 1920x1080 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltxra-new.qqtidg.com/
-https://pulltxra-new.qqtidg.com/live/hd-en-6wXrnnGScnxfpKmUhC.flv?txSecret=fb16fa4ca3c9b42b148ac9748ace1bc2&txTime=6B362A34
+https://pulltxra-new.qqtidg.com/live/hd-en-6wXrnnGScnxfpKmUhC.flv?txSecret=6e9760308156b4756d46ef2e059c9ecf&txTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/624b1a84ff50919f44835640108bdd42.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltx-new.cqsycw.com/
-https://pulltx-new.cqsycw.com/live/sd-6wXrY4W6FGKq6wQpGn.m3u8?txSecret=6db7c6005ed89e89fc72c03fa6504343&txTime=6B362B60
+https://pulltx-new.cqsycw.com/live/sd-6wXrY4W6FGKq6wQpGn.m3u8?txSecret=fd1823a9d95c264ef35c4eebd46f2927&txTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/624b1a84ff50919f44835640108bdd42.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pulltxra-new.qqtidg.com/
-https://pulltxra-new.qqtidg.com/live/sd-6wXrY4W6FGKq6wQpGn.flv?txSecret=1b9a67ea09c7f0e7bc5f9ca2accf6c5b&txTime=6B362A34
+https://pulltxra-new.qqtidg.com/live/sd-6wXrY4W6FGKq6wQpGn.flv?txSecret=82c3af58134b17d90375cdd0d3a1d2ff&txTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/624b1a84ff50919f44835640108bdd42.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
-https://pullws-tob.yiom1.com/sport/201_5834805_1/playlist.m3u8?wsSecret=8f30dad93fded946655b8dcbe554e231&wsABSTime=6B362B60
+https://pullws-tob.yiom1.com/sport/201_5834805_1/playlist.m3u8?wsSecret=df4ad37c94d8f5187b405240ccc72d53&wsABSTime=6B362B9C
 #EXTINF:-1 tvg-id="" tvg-name="Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/basketball/team/624b1a84ff50919f44835640108bdd42.png" group-title="live eleventh [vip tes]",Basket Korean Basketball League Suwon KT Sonicboom VS Goyang Sono Skygunners [2026-12-31 17:00] 1280x720 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
-https://pullws-ac.yiom1.com/sport/201_5834805_1.flv?wsSecret=5b0530d1cec718e9aeaf6e49d42269d7&wsABSTime=6B362A34
+https://pullws-ac.yiom1.com/sport/201_5834805_1.flv?wsSecret=8818d83a5cb284fb22914f36b4f03810&wsABSTime=6B362A70
+#EXTINF:-1 tvg-id="" tvg-name="Ethiopian Higher League Lideta Sub City VS Addis Ketema [2026-12-31 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/30a07d99f1e998754b127edb48f9fbd9.png" group-title="live eleventh [vip tes]",Olahraga Ethiopian Higher League Lideta Sub City VS Addis Ketema [2026-12-31 17:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/202_6214737_1/playlist.m3u8?wsSecret=d80cba6a202b2a427652a4640cb611cd&wsABSTime=6B362B9C
+#EXTINF:-1 tvg-id="" tvg-name="Ethiopian Higher League Lideta Sub City VS Addis Ketema [2026-12-31 17:00] 1280x720" tvg-logo="https://img-prod.51lxlg.com/football/competition/30a07d99f1e998754b127edb48f9fbd9.png" group-title="live eleventh [vip tes]",Olahraga Ethiopian Higher League Lideta Sub City VS Addis Ketema [2026-12-31 17:00] 1280x720 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/202_6214737_1.flv?wsSecret=e9c9f812db1e25d3632f9e2a93beb011&wsABSTime=6B362A70
 #EXTINF:-1 tvg-id="" tvg-name="USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE]" tvg-logo="https://img.smzb166.com/scUpload/b267603a865046818e11cf94951af7bd.jpg" group-title="live eleventh [vip tes]",Aktivitas USDT usage tutorial: how to trade virtual currencies quickly and safely [LIVE] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.edcfkah.com/
