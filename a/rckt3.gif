@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Utica City FC vs Baltimore Blast vs Utica City FC",Football - Utica City FC vs Baltimore Blast vs Utica City FC [03:00 01/01/27]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4544190-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Lehigh Valley Spirits vs Tacoma Stars vs Lehigh Valley Spirits",Football - Lehigh Valley Spirits vs Tacoma Stars vs Lehigh Valley Spirits [03:00 01/01/27]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4544191-1&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/365.png",tvg-name="Vegas Golden Knights vs St. Louis Blues vs Vegas Golden Knights",Hockey - Vegas Golden Knights vs St. Louis Blues vs Vegas Golden Knights [03:00 01/01/27]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313773-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/f0ae3f3e5d9ef92f86241d743568dfc4.png",tvg-name="Atlanta Hawks vs Milwaukee Bucks",Basketball - Atlanta Hawks vs Milwaukee Bucks [03:00 01/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -71,6 +59,18 @@ https://exsample.d-n-s.name/proxy.php?id=2083387284262473536&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=2083387284262473536&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Utica City FC vs Baltimore Blast vs Utica City FC",Football - Utica City FC vs Baltimore Blast vs Utica City FC [03:00 01/01/27]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4544190-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Lehigh Valley Spirits vs Tacoma Stars vs Lehigh Valley Spirits",Football - Lehigh Valley Spirits vs Tacoma Stars vs Lehigh Valley Spirits [03:00 01/01/27]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4544191-1&ch=0
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/enet/365.png",tvg-name="Vegas Golden Knights vs St. Louis Blues vs Vegas Golden Knights",Hockey - Vegas Golden Knights vs St. Louis Blues vs Vegas Golden Knights [03:00 01/01/27]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313773-11&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://storage.lsmedia1.com/images/team/medium/teambadge/slovak-ice-hockey-2024.png",tvg-name="Finland U20 vs Slovakia U20 vs Finland U20",Hockey - Finland U20 vs Slovakia U20 vs Finland U20 [03:30 01/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -79,10 +79,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313776-11&ch=0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2314051-9&ch=0
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Milwaukee Wave vs San Diego Sockers vs Milwaukee Wave",Football - Milwaukee Wave vs San Diego Sockers vs Milwaukee Wave [04:00 01/01/27]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4544192-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/21f1c3a48f0f3afc555a05115cab1378.png",tvg-name="Minnesota Timberwolves vs Denver Nuggets",Basketball - Minnesota Timberwolves vs Denver Nuggets [04:00 01/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -103,6 +99,10 @@ https://exsample.d-n-s.name/proxy.php?id=7127418866917336104&ch=3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=7127418866917336104&ch=4
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="",tvg-name="Milwaukee Wave vs San Diego Sockers vs Milwaukee Wave",Football - Milwaukee Wave vs San Diego Sockers vs Milwaukee Wave [04:00 01/01/27]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-4544192-1&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/4258b56c139147dc95c738805a2684af.png!w80",tvg-name="Pepperdine University Women vs San Francisco Women vs Pepperdine University Women",Basketball - Pepperdine University Women vs San Francisco Women vs Pepperdine University Women [04:00 01/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
