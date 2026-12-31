@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2017a79fd513558e65ce9b4e1cad154a1ce.png" group-title="live yls [vip tes]",Basketball Al Wakrah vs Al Ahli Doha [31 Dec 2026 22:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6206958_1.m3u8?auth_key=1798822294-0-0-e00ef76c62f4321de8159f02be238a4f
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2017a79fd513558e65ce9b4e1cad154a1ce.png" group-title="live yls [vip tes]",Basketball Al Wakrah vs Al Ahli Doha [svr2] [31 Dec 2026 22:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6206958_1.flv?auth_key=1798822294-0-0-e3ab4de9f9e500c75a277e09d5bd7f34
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20230c4cc842cb1e48aed75efe636a8ade3.png" group-title="live yls [vip tes]",Football Al Kholood vs Al Hazem [31 Dec 2026 22:10] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -23,12 +13,12 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/202_5755236_1.flv?auth_key=179882
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2024490e426459af91b02329f0a57c1b06d.png" group-title="live yls [vip tes]",Football Sohar SC vs Saham SC [31 Dec 2026 22:20] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6207792_1.m3u8?auth_key=1798822214-0-0-af5c93402593ceee57fa1c807eee04a4
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6207792_1.m3u8?auth_key=1798822394-0-0-8a50ee09e30f88e6a9fef586b84d1509
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2024490e426459af91b02329f0a57c1b06d.png" group-title="live yls [vip tes]",Football Sohar SC vs Saham SC [svr2] [31 Dec 2026 22:20] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6207792_1.flv?auth_key=1798822214-0-0-fa0857491d6d0d5eb8b3c1e2d3e022cf
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6207792_1.flv?auth_key=1798822394-0-0-27b6d718233ae70c71b933acc8a35fd9
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a9465ee77c1b387df187a5af3ae0fabe.png" group-title="live yls [vip tes]",Football Naft Missan vs Karbala'a [31 Dec 2026 23:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
