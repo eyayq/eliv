@@ -3,12 +3,12 @@
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202086cc11dc9685edf5094c77a9a76a176.png" group-title="live yls [vip tes]",Football Auckland FC vs Adelaide United [01 Jan 2027 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836906_1.m3u8?auth_key=1798866694-0-0-312d57426e4f2c40692e84aabdf751f2
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836906_1.m3u8?auth_key=1798866894-0-0-41b6848802dda9b5cdacfb80f78b98bf
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202086cc11dc9685edf5094c77a9a76a176.png" group-title="live yls [vip tes]",Football Auckland FC vs Adelaide United [svr2] [01 Jan 2027 11:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836906_1.flv?auth_key=1798866694-0-0-2c486a1acbea67763d84ae687041f7ae
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836906_1.flv?auth_key=1798866894-0-0-07c3976eb7cb0887a92ca62f33d9b7e2
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [01 Jan 2027 11:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -29,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5836970_1.m3u8?auth_key=17988
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5836970_1.flv?auth_key=1798866754-0-0-612cafa95f4c74c5b717712462aeae01
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2011fd82d3ea6fc5802552bfdbe3772c467.png" group-title="live yls [vip tes]",Basketball Kobe Storks vs Warriors [01 Jan 2027 12:05] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5836971_1.m3u8?auth_key=1798866914-0-0-8304473868eb22d58e8d52e14fce045a
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/2011fd82d3ea6fc5802552bfdbe3772c467.png" group-title="live yls [vip tes]",Basketball Kobe Storks vs Warriors [svr2] [01 Jan 2027 12:05] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5836971_1.flv?auth_key=1798866914-0-0-9567bc2362aa2f5eb21f98dd1afbd4ba
