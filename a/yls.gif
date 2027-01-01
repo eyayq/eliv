@@ -1,15 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202dc2a2387bce051f52d31035ec963939d.png" group-title="live yls [vip tes]",Football Burnley vs Sheffield United [02 Jan 2027 00:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836955_1.m3u8?auth_key=1798917834-0-0-bd457902cffed86d2b11b5d2d0618dc8
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202dc2a2387bce051f52d31035ec963939d.png" group-title="live yls [vip tes]",Football Burnley vs Sheffield United [svr2] [02 Jan 2027 00:30] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836955_1.flv?auth_key=1798917834-0-0-4da7def4fccf2cf2147b87696626198b
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Oregon St Women vs Princeton Women [02 Jan 2027 01:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
@@ -23,22 +13,22 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229655_1.flv?auth_key=179891
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Siena Women vs Iona (W) [02 Jan 2027 01:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229656_1.m3u8?auth_key=1798918054-0-0-2be55c96c8559788ee2bf094bad24435
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229656_1.m3u8?auth_key=1798918254-0-0-037abf066720a94f3a361e2f01f2ac3b
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Siena Women vs Iona (W) [svr2] [02 Jan 2027 01:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229656_1.flv?auth_key=1798918054-0-0-77344829f6f1aedaff7202392d2452e4
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229656_1.flv?auth_key=1798918254-0-0-993f7f539d7e8db816ce341692be45e6
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Quinnipiac vs Saint Peter's Peacocks [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.m3u8?auth_key=1798917974-0-0-4677966e137d3c383dcc318a9d5368db
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.m3u8?auth_key=1798918254-0-0-ce23900dcc9e8da29b6445faacc42d72
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Quinnipiac vs Saint Peter's Peacocks [svr2] [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.flv?auth_key=1798917974-0-0-2ac07a7aa8f30fd06febafeaeba4bdd1
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.flv?auth_key=1798918254-0-0-c6c92324c23245d2db0a5edcf6797509
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball South Carolina Upstate vs UNC Asheville [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -53,19 +43,19 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964044_1.flv?auth_key=179891
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Winthrop vs Gardner Webb [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964046_1.m3u8?auth_key=1798918054-0-0-d6e0257f36335208006e7ed902488283
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964046_1.m3u8?auth_key=1798918254-0-0-bb76eb9808e784af67a2d3ba6f2e470d
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Winthrop vs Gardner Webb [svr2] [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964046_1.flv?auth_key=1798918054-0-0-bb01153b1367e174aeda0c205b8faa2a
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964046_1.flv?auth_key=1798918254-0-0-04a0d7c97a6d41c1a7bf3ca2cd8839ef
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Rider Women vs Fairfield Women [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229977_1.m3u8?auth_key=1798918054-0-0-58fcd87a2c021cc3b49caf909cb12192
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229977_1.m3u8?auth_key=1798918254-0-0-f972017eed6a7b058d7e0252fd7a80eb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Rider Women vs Fairfield Women [svr2] [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229977_1.flv?auth_key=1798918054-0-0-85cf32e5e7f1cdb97f59f07d920770db
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229977_1.flv?auth_key=1798918254-0-0-991a7d4d130da0dd603a750f29dfaaef
