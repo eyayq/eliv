@@ -69,3 +69,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840701_1.m3u8?auth_key=17989
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840701_1.flv?auth_key=1798909654-0-0-de6a9637c1023a140700c04117494019
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Michigan Women vs Purdue (w) [02 Jan 2027 00:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229630_1.m3u8?auth_key=1798909854-0-0-eedcc169b9d7aea32672165b173631b3
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Michigan Women vs Purdue (w) [svr2] [02 Jan 2027 00:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229630_1.flv?auth_key=1798909854-0-0-2c6ce2eef37791cbfaeb789c5bc533b2
