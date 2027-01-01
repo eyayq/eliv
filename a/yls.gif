@@ -1,21 +1,11 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b027b633e380647657fc07d16ec42bbc.png" group-title="live yls [vip tes]",Football Sagaing United vs Yangon United [01 Jan 2027 16:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6213370_1.m3u8?auth_key=1798886994-0-0-e04042b1a18147d5de44ce57f7a59592
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b027b633e380647657fc07d16ec42bbc.png" group-title="live yls [vip tes]",Football Sagaing United vs Yangon United [svr2] [01 Jan 2027 16:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6213370_1.flv?auth_key=1798886994-0-0-f2b412f399cbae0274105d7d8d2c6b58
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a1a5fa70f7a698075369717ae7ba4621.png" group-title="live yls [vip tes]",Football Homosha Shenga vs Bench Maji Buna FC [01 Jan 2027 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6217110_1.m3u8?auth_key=1798886994-0-0-297e6fea8f986eae45a5f5e97bb0aa57
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6217110_1.m3u8?auth_key=1798887194-0-0-8e66478fac206a3deda90fd7add03631
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202a1a5fa70f7a698075369717ae7ba4621.png" group-title="live yls [vip tes]",Football Homosha Shenga vs Bench Maji Buna FC [svr2] [01 Jan 2027 17:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6217110_1.flv?auth_key=1798886994-0-0-e238c99a0478fcc70b53444d8aeb7199
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6217110_1.flv?auth_key=1798887194-0-0-e253e896bf16edea8c470b2e424569b4
