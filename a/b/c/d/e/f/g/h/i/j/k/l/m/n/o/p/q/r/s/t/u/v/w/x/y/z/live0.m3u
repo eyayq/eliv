@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 16:19:14 WIB 01-01-2027
-# 🔄 Total Channels: 1015
+# ⏰ Latest Updated: 16:25:45 WIB 01-01-2027
+# 🔄 Total Channels: 1014
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:19:14 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [16:25:45 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/530631/image" group-title="LIVE EVENT",21:00 WIB Neom SC vs Al-Ahli | Football | SportDigital FussBall | Gvision TV
@@ -264,11 +264,6 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563800_gqzm.m3u8?auth_key=1798818796-0-
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/64/image" group-title="Live Event: CFY",22:00 WIB Wrexham vs Bolton Wanderers | Football | HD SERVER | Gvision TV
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798818671-0-0-faea9592e9637898cb3402f6dfdccc65&token=95b48a7a82da1741&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/530631/image" group-title="Live Event: CFY",21:00 WIB Neom SC vs Al-Ahli | Football | SportDigital FussBall | Gvision TV
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/kCP70wVZ-480.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 23:30 WIB BKS ZGO Bielsko-Biala - UNI Opole | Round 13VollyBre | Gvision TV
 insertar.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi84OWQxY2M0MGQ0NmM1NTNjYjMxMWI4MjIwYmZhM2Q1ZC5wbmc%253D" group-title="Live Event: KickLIve",22:00 WIB afc wimbledon vs peterborough united | English Football League One | KickLive | Gvision TV
@@ -499,6 +494,8 @@ http://193.47.62.55/hls/BSSSAAAAAQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:30 WIB Al-Nassr vs Al Hilal | ColaTV | Gvision TV
+https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80" group-title="Live Event: ColaTV",22:00 WIB Southampton vs CLB Cardiff City | ColaTV | Gvision TV
 https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e76b7c07aa13158e4041c101a87578dc.png!w80" group-title="Live Event: ColaTV",22:00 WIB Cau lac bo bong da Bristol City vs West Ham United | ColaTV | Gvision TV
@@ -521,8 +518,6 @@ https://live05.wecile.app/live/88508431.m3u8
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80" group-title="Live Event: ColaTV",22:00 WIB Al Ahly vs CLB Petrojet | ColaTV | Gvision TV
 https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:30 WIB Al-Nassr vs Al Hilal | ColaTV | Gvision TV
-https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/742a82b60ad554c3c3d0d908d1a21f9d.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 23:30 WIB AC Monopoli vs CLB Team Altamura | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
