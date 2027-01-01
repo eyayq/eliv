@@ -1,54 +1,24 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Marist vs Canisius [02 Jan 2027 01:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964042_1.m3u8?auth_key=1798923114-0-0-f9c7e273176dde555af4de87d4de6526
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Marist vs Canisius [svr2] [02 Jan 2027 01:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964042_1.flv?auth_key=1798923114-0-0-9a3730285f4ca4ff8f4f7740e7124a74
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Manhattan vs Merrimack Warriors [02 Jan 2027 01:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964045_1.m3u8?auth_key=1798919994-0-0-22dcbe3de5e0899c0f5f5de376b66010
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Manhattan vs Merrimack Warriors [svr2] [02 Jan 2027 01:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964045_1.flv?auth_key=1798919994-0-0-8edd4c6c47c16d70aeb0f925270da4ba
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Sacred Heart vs Niagara [02 Jan 2027 01:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964047_1.m3u8?auth_key=1798923094-0-0-f2d85efdafa9b9845bc5c641f0992828
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964047_1.m3u8?auth_key=1798923374-0-0-e2750b21c5441c42c42ebd8e1a7de6dd
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Sacred Heart vs Niagara [svr2] [02 Jan 2027 01:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964047_1.flv?auth_key=1798923094-0-0-bb1e68472c5cedf2e1bcd0823742e3b8
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964047_1.flv?auth_key=1798923374-0-0-bd32bded7eb58196cc8df3f09c61c10a
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Quinnipiac vs Saint Peter's Peacocks [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.m3u8?auth_key=1798923194-0-0-4823deb3301b5449c5ab9ad376cdb6cb
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.m3u8?auth_key=1798923374-0-0-b7a7431ffd21f291fc133852a26a8ce8
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Quinnipiac vs Saint Peter's Peacocks [svr2] [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.flv?auth_key=1798923194-0-0-335f91893e03d6529a83c5e3a1530f94
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball South Carolina Upstate vs UNC Asheville [02 Jan 2027 02:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964044_1.m3u8?auth_key=1798923054-0-0-6e05bb80e85c2c14eb169d80c0910ff2
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball South Carolina Upstate vs UNC Asheville [svr2] [02 Jan 2027 02:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964044_1.flv?auth_key=1798923054-0-0-6ad7b75d0e14a0d9c640c6c43247e480
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964043_1.flv?auth_key=1798923374-0-0-541e77c2943fdd92af6eeda34d5055fb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png" group-title="live yls [vip tes]",Basketball Winthrop vs Gardner Webb [02 Jan 2027 02:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -63,19 +33,19 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5964046_1.flv?auth_key=179892
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b9961fb7412df4ce9c7de5832200119a.png" group-title="live yls [vip tes]",Football Leeds United vs Everton [02 Jan 2027 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_2.m3u8?auth_key=1798923174-0-0-641a28b1ea918e2914f5fc1c6055e53a
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_2.m3u8?auth_key=1798923374-0-0-0bd4470dcafedf1af4abd8d9f7475f65
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b9961fb7412df4ce9c7de5832200119a.png" group-title="live yls [vip tes]",Football Leeds United vs Everton [svr2] [02 Jan 2027 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_2.flv?auth_key=1798923174-0-0-c9ce7bcdd0ec2457afa5055b7ffe9f24
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_2.flv?auth_key=1798923374-0-0-8550e0b111a17cdc85ee9bd7cd2afd6e
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b9961fb7412df4ce9c7de5832200119a.png" group-title="live yls [vip tes]",Football Leeds United vs Everton [02 Jan 2027 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_1.m3u8?auth_key=1798923174-0-0-0378b398dfb60f32794e64d74d4a89f3
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_1.m3u8?auth_key=1798923374-0-0-75ecff37ad7e3d10f9e28c1e335679eb
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202b9961fb7412df4ce9c7de5832200119a.png" group-title="live yls [vip tes]",Football Leeds United vs Everton [svr2] [02 Jan 2027 03:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_1.flv?auth_key=1798923174-0-0-d67b025aa65cf22dcf2097c1453dbb37
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_5840484_1.flv?auth_key=1798923374-0-0-dcf7dab7a8563e129f8aae5013e14e22
