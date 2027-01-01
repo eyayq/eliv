@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 18:43:54 WIB 01-01-2027
-# 🔄 Total Channels: 876
+# ⏰ Latest Updated: 18:45:36 WIB 01-01-2027
+# 🔄 Total Channels: 877
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:43:54 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [18:45:36 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="LIVE EVENT",00:30 WIB Burnley vs Sheffield United | English Championship | Server 1 | FAWA | Gvision TV
@@ -61,6 +61,10 @@ http://193.47.62.55/hls/BSSSAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 02:15 WIB Darts PDC World Championship | Darts | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/BSSSA.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png!w80" group-title="Live Event: ColaTV",00:30 WIB CLB Burnley vs CLB Sheffield United | ColaTV | Gvision TV
 https://live05.wecile.app/live/18812304.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/62572999d107f777efa4aeb907443527.png!w80" group-title="Live Event: ColaTV",22:00 WIB Cau lac bo Bong da Nottingham Forest vs Cau lac bo bong da Fulham | ColaTV | Gvision TV
