@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 08:00:21 WIB 01-01-2027
-# 🔄 Total Channels: 880
+# ⏰ Latest Updated: 08:01:57 WIB 01-01-2027
+# 🔄 Total Channels: 881
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:00:21 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:01:57 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&amp;s=10" group-title="Live Event: CFY",14:45 WIB D3 T20 Trophy | Cricket | T SPORTS - AQ | Gvision TV
@@ -40,6 +40,10 @@ insertar.m3u8
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdZiXinJFDwY6L/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi85MGI1NjU5MDIwNGRhM2MzMmU5YmYxZDU0MGI5Y2M0Mi5wbmc%253D" group-title="Live Event: KickLIve",13:30 WIB aba prefecture team vs yibin team | Sichuan City Football League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6Mxjof27JMSab3ops2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",15:00 WIB WS Wanderers vs Macarthur FC | Australia A-League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.50/hls/SSSS.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",13:00 WIB Newcastle W vs Wellington Phoenix W | Australia A-League | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -56,26 +60,24 @@ http://193.47.62.50/hls/BUUUAAAAFF.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/SSSSAAQ.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",11:00 WIB Auckland FC vs Adelaide United | Australia A-League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.50/hls/SSSS.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 15:00 WIB WS Wanderers vs Macarthur FC | Australia A-League | FAWA | Gvision TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.50/hls/SSSS.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 15:15 WIB Brisbane Heat vs Hobart Hurricanes | Cricket BBL | FAWA | Gvision TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/SSSSAA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818146563342139392/HfVvVvXW_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 15:30 WIB Tasmania JackJumpers vs Perth | Basketball NBL | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.50/hls/SSSSAAQQ.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png!w80" group-title="Live Event: ColaTV",13:00 WIB Newcastle Nu vs Wellington Phoenix Women | ColaTV | Gvision TV
 https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/65ad5821ea90c2eb91c4c159c6e62745.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 15:00 WIB CLB Western Sydney vs CLB Macarthur | ColaTV | Gvision TV
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/65ad5821ea90c2eb91c4c159c6e62745.png!w80" group-title="Live Event: ColaTV",15:00 WIB CLB Western Sydney vs CLB Macarthur | ColaTV | Gvision TV
 https://live05.wecile.app/live/14830711.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png!w80" group-title="Live Event: ColaTV",14:00 WIB North District FC vs Eastern AA | ColaTV | Gvision TV
 https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8e93da8386dc5b378446762993400ca7.png!w80" group-title="Live Event: ColaTV",14:30 WIB Mobis Phoebus vs Seoul Knights | ColaTV | Gvision TV
 https://live05.wecile.app/live/56998120.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/5bb229debebf925ddf93351301f54b40.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 15:30 WIB Tasmania JackNguoi Nhay vs Perth Wildcats | ColaTV | Gvision TV
+https://live05.wecile.app/live/19919577.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
