@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png!w80",tvg-name="Woori Bank Wibee vs KB Stars vs Woori Bank Wibee",Basketball - Woori Bank Wibee vs KB Stars vs Woori Bank Wibee [14:00 01/01/27]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313715-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/volleyball/team/91e2c70ddc763b4cf1e6baba9d11d9ca.png!w80",tvg-name="GS Caltex Women vs AI Peppers Women vs GS Caltex Women",Volleyball - GS Caltex Women vs AI Peppers Women vs GS Caltex Women [14:00 01/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -11,10 +15,6 @@ https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313829-13&ch=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313829-13&ch=2
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png!w80",tvg-name="Woori Bank Wibee vs KB Stars vs Woori Bank Wibee",Basketball - Woori Bank Wibee vs KB Stars vs Woori Bank Wibee [14:00 01/01/27]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2313715-2&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png!w80",tvg-name="North District FC vs Eastern AA",Football - North District FC vs Eastern AA [14:00 01/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
