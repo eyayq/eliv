@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 12:20:07 WIB 01-01-2027
-# 🔄 Total Channels: 872
+# ⏰ Latest Updated: 12:21:43 WIB 01-01-2027
+# 🔄 Total Channels: 875
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:20:07 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [12:21:43 WIB 01-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="LIVE EVENT",[ Belum Mulai ] 19:30 WIB Millwall vs Wolves | English Championship | Server 1 | FAWA | Gvision TV
@@ -17,6 +17,10 @@ http://193.47.62.50/hls/BSSSAAAAAQQ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563797_gqzm.m3u8?auth_key=1798809133-0-0-4fe253b79eb318d171b0f5998716cc57&token=ad7d3cff26e48185&device=4&platform=rrty
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="LIVE EVENT",[ Belum Mulai ] 19:50 WIB Abha vs Al Fateh | Saudi Premier League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/BSSSAA.m3u8
 #EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/kCP70wVZ-480.jpg" group-title="Live Event: VollyBre",[Belum Mulai] 23:30 WIB BKS ZGO Bielsko-Biala - UNI Opole | Round 13VollyBre | Gvision TV
 insertar.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi85MGI1NjU5MDIwNGRhM2MzMmU5YmYxZDU0MGI5Y2M0Mi5wbmc%253D" group-title="Live Event: KickLIve",18:35 WIB zigong team vs dazhou team | Sichuan City Football League | KickLive | Gvision TV
@@ -47,12 +51,18 @@ http://193.47.62.55/hls/BSSSA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.55/hls/BSSS.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="Live Event: Fawa",[ Belum Mulai ] 19:50 WIB Abha vs Al Fateh | Saudi Premier League | FAWA | Gvision TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+http://193.47.62.55/hls/BSSSAA.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8265cde14b18d7e3716bb1e0b0aed623.png!w80" group-title="Live Event: ColaTV",18:35 WIB Qingdao Guoxin Aquatic Products vs Shanxi Fenjiu | ColaTV | Gvision TV
 https://live05.wecile.app/live/82054853.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/1125281dafbf06dad029825221e83d5a.png!w80" group-title="Live Event: ColaTV",18:35 WIB Shanghai vs Beijing Shougang | ColaTV | Gvision TV
 https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:30 WIB Millwall vs Wolverhampton Wanderers | ColaTV | Gvision TV
 https://live05.wecile.app/live/33982309.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c3b8d20e9dfa2c4e81773a78b673413d.png!w80" group-title="Live Event: ColaTV",[ Belum Mulai ] 19:50 WIB Abha vs Al Fateh | ColaTV | Gvision TV
+https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
