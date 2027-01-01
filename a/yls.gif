@@ -1,24 +1,14 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202086cc11dc9685edf5094c77a9a76a176.png" group-title="live yls [vip tes]",Football Auckland FC vs Adelaide United [01 Jan 2027 11:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836906_1.m3u8?auth_key=1798869434-0-0-57febe8f95c81d810ff9f6dd14c8b12c
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202086cc11dc9685edf5094c77a9a76a176.png" group-title="live yls [vip tes]",Football Auckland FC vs Adelaide United [svr2] [01 Jan 2027 11:00] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_5836906_1.flv?auth_key=1798869434-0-0-179627222350bb1159699c4d30bc06ed
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [01 Jan 2027 11:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.m3u8?auth_key=1798869434-0-0-3ad87db8db5a8b371c9e5d0092abf5cc
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.m3u8?auth_key=1798869714-0-0-c3881fa5dfff1e47156621276fe6ac7c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [svr2] [01 Jan 2027 11:45] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.flv?auth_key=1798869434-0-0-2c08df612341786b1334ab46e773c329
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.flv?auth_key=1798869714-0-0-2b5c18ff8c1dc5d0b33fc6f58121f305
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201d6200c99eea8111321648bafe1b98601.png" group-title="live yls [vip tes]",Basketball Wonju Dongbu Promy vs Changwon LG Sakers [01 Jan 2027 12:00] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -39,3 +29,13 @@ https://yallavoide.yalla-shoot-zhubo.com/sport/201_5836971_1.m3u8?auth_key=17988
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5836971_1.flv?auth_key=1798869634-0-0-9fe90a17278388c3a2f8b45736da0a4f
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/team/2028246f3f6d8687321ae85667d2ee978d3.png" group-title="live yls [vip tes]",Football Wuhua Huajing vs Yangjiang Team [01 Jan 2027 12:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6228472_1.m3u8?auth_key=1798869814-0-0-370dc8501ce5c9ec56567dd6bd992e92
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/team/2028246f3f6d8687321ae85667d2ee978d3.png" group-title="live yls [vip tes]",Football Wuhua Huajing vs Yangjiang Team [svr2] [01 Jan 2027 12:30] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/202_6228472_1.flv?auth_key=1798869814-0-0-a85e1c1861c30fee1d9616c75c9f9cc4
