@@ -1,25 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [01 Jan 2027 11:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.m3u8?auth_key=1798874934-0-0-0a422757411418a3620e84bc8fccc7a6
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [svr2] [01 Jan 2027 11:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.flv?auth_key=1798874934-0-0-66ed136787129efbcc36e21cacc6193f
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [01 Jan 2027 11:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.m3u8?auth_key=1798872934-0-0-1d3bc2e2dfa75d245f28dc8440b6fd0f
-
-#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202ab0fb3a9cc31b957cf980bbf108ffe24.png" group-title="live yls [vip tes]",Football Kashima Antlers vs Gamba Osaka [svr2] [01 Jan 2027 11:45] [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/202_6204911_1.flv?auth_key=1798872934-0-0-a6f605d7f37ab51ec5e6f17370611936
-
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/202408a22853e70711cd36f0c23ff31b867.png" group-title="live yls [vip tes]",Football Wuhua Huajing vs Yangjiang Team [01 Jan 2027 12:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
