@@ -1,39 +1,51 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.15 WIB 02/01/27]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
+#EXTINF:-1 tvg-id="donasi" tvg-name="Donasi" tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="Update V4: [09.17 WIB 02/01/27]",Donasi server playlist iptv v4 https://trakteer.id/mybhianesse0 dana ovo gopay 085795119808
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/toronto-raptors-c81af9.webp" group-title="[LIVE 07:30 WIB 02/01/27] Toronto Raptors vs Los Angeles Clippers | Server 1",[LIVE 07:30 WIB 02/01/27] Toronto Raptors vs Los Angeles Clippers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1798859472-0-0-67032c9539111757071abc3abc3e5a52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1798859652-0-0-c7d91bf0e3452b11f1eac59b8fba1fcd
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/toronto-raptors-c81af9.webp" group-title="[LIVE 07:30 WIB 02/01/27] Toronto Raptors vs Los Angeles Clippers | Server 2",[LIVE 07:30 WIB 02/01/27] Toronto Raptors vs Los Angeles Clippers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798859472-0-0-ae99bda1f7091a850e46fb70fc8d2d2a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798859652-0-0-77beea997b105b044527a7a16fa1a755
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 1",[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1798859472-0-0-1450b872262d0afe1d67808fe03aa3e3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1798859652-0-0-15dea33efd68074e5d60e1b867a23369
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 2",[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798859472-0-0-e605e27fcd7f9c45d8aaaf6b237b9f8f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798859652-0-0-1d51a4a114e33564d58fac3677f77d07
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 3",[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1798859472-0-0-721c316d5372e6bdb99f42eca8134297
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lsd.m3u8?auth_key=1798859652-0-0-620a5f3420c91e8096a4ac9cea9545ac
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/detroit-pistons-baffdd.webp" group-title="[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 4",[LIVE 07:30 WIB 02/01/27] Detroit Pistons vs Orlando Magic | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798859472-0-0-25f8536bac9e9fe5cffb9cda17ffd9a4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798859652-0-0-2d772f77bd6d50b694181fb6a174e344
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/milwaukee-bucks-1dc8d8.webp" group-title="[LIVE 08:00 WIB 02/01/27] Milwaukee Bucks vs Philadelphia 76ers | Server 1",[LIVE 08:00 WIB 02/01/27] Milwaukee Bucks vs Philadelphia 76ers | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1798859472-0-0-8af2c7ea783393765d36879b79d94bb6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912115_lsd.m3u8?auth_key=1798859652-0-0-5cdc244a6a62c14557ac2022d4a7e09a
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/milwaukee-bucks-1dc8d8.webp" group-title="[LIVE 08:00 WIB 02/01/27] Milwaukee Bucks vs Philadelphia 76ers | Server 2",[LIVE 08:00 WIB 02/01/27] Milwaukee Bucks vs Philadelphia 76ers | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798859472-0-0-41232e20df533665747a68845a9c6d93
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798859652-0-0-8eb987fb5a259095043264b4bec9dbbf
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 1",[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 1 (SVR-BHNS 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1798859472-0-0-afc0ea802f25b47616ce7ac5e80d64ea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1798859652-0-0-80f7307c60af2f3b228db4eb3355cd18
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 2",[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 2 (SVR-BHNS 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798859472-0-0-24fecef482ca815e0d6b4fa4df364952
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798859652-0-0-e52a5b9775d47d72e12a2d0a943640b5
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 3",[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 3 (SVR-BHNS 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lsd.m3u8?auth_key=1798859472-0-0-4821ab5a38669d44cc1dd1f1169bed9d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lsd.m3u8?auth_key=1798859652-0-0-769b490b04817aa5929c81adda89ac50
 #EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/houston-rockets-c6224b.webp" group-title="[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 4",[LIVE 08:30 WIB 02/01/27] Houston Rockets vs Dallas Mavericks | Server 4 (SVR-BHNS 4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798859472-0-0-4250db2fb476a51ae7bb5e7412d41e72
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798859652-0-0-dc1997967154d6f9eb9ffa823b4223f3
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/utah-jazz-f3be8f.webp" group-title="[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 1",[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 1 (SVR-BHNS 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lsd.m3u8?auth_key=1798859652-0-0-15dea33efd68074e5d60e1b867a23369
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/utah-jazz-f3be8f.webp" group-title="[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 2",[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 2 (SVR-BHNS 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798859652-0-0-1d51a4a114e33564d58fac3677f77d07
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/utah-jazz-f3be8f.webp" group-title="[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 3",[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 3 (SVR-BHNS 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lsd.m3u8?auth_key=1798859652-0-0-c7d91bf0e3452b11f1eac59b8fba1fcd
+#EXTINF:-1 tvg-logo="https://cdn.1xapi.com/images/teams/utah-jazz-f3be8f.webp" group-title="[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 4",[LIVE 09:30 WIB 02/01/27] Utah Jazz vs Boston Celtics | Server 4 (SVR-BHNS 4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Mobile/15E148 Safari/604.1
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798859652-0-0-77beea997b105b044527a7a16fa1a755
