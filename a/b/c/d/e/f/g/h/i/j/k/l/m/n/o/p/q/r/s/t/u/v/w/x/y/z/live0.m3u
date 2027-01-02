@@ -1,12 +1,12 @@
 #EXTM3U
-# ⏰ Latest Updated: 10:10:27 WIB 02-01-2027
-# 🔄 Total Channels: 884
+# ⏰ Latest Updated: 10:12:03 WIB 02-01-2027
+# 🔄 Total Channels: 890
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [10:10:27 WIB 02-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [10:12:03 WIB 02-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187758/image" group-title="Live Event: CFY",15:15 WIB Sydney Thunder vs Perth Scorchers | Cricket | WILLOW - AQ | Gvision TV
@@ -81,6 +81,18 @@ http://193.47.62.55/hls/bbbbAAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="Live Event: ColaTV",15:40 WIB Sydney FC vs CLB Brisbane Roar | ColaTV | Gvision TV
+https://live05.wecile.app/live/75915087.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png!w80" group-title="Live Event: ColaTV",15:30 WIB Shan United vs Yangon City | ColaTV | Gvision TV
+https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png!w80" group-title="Live Event: ColaTV",15:30 WIB Adelaide 36ers vs South East Melbourne | ColaTV | Gvision TV
+https://live05.wecile.app/live/87379114.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d6a96f7603b190bb46e2de96cf41d9a0.png!w80" group-title="Live Event: ColaTV",16:00 WIB Hantharwady Utd vs FC Dagon Star | ColaTV | Gvision TV
+https://live05.wecile.app/live/16226575.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/111187735403171f460903cb8cd42bcf.png!w80" group-title="Live Event: ColaTV",17:00 WIB Lecce U19 vs Empoli U19 | ColaTV | Gvision TV
+https://live05.wecile.app/live/33860426.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/df779a10612c24a6fcd4885ba3767f7e.png!w80" group-title="Live Event: ColaTV",17:00 WIB Juventus U19 vs Bologna U19 | ColaTV | Gvision TV
+https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://images.indihometv.com/images/channels/imageCir_MNC-180x180_2025_11_06_13_06_02.jpg" group-title="Nasional",MNCTV (VS OS6)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
