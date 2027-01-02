@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/3bacfa353a5ad7a57512dcc77e53786f.png",tvg-name="Houston Rockets vs Dallas Mavericks",Basketball - Houston Rockets vs Dallas Mavericks [08:30 02/01/27]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=2227502472338236456&ch=0
 #EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://pbcdn.aoneroom.com/image/2026/04/29/964d286218b0ce928e54a4330916c74d.png",tvg-name="Utah Jazz vs Boston Celtics",Basketball - Utah Jazz vs Boston Celtics [09:30 02/01/27]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -39,3 +35,7 @@ https://exsample.d-n-s.name/proxy.m3u8?id=cola-wellington-phoenix-vs-newcastle-j
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.php?id=cola-wellington-phoenix-vs-newcastle-jets-luc-1100-ngay-02-01-2027-vrqwni4dogoh4qn&ch=2
+#EXTINF:-1,group-title="rckt3 live [vip tes]",tvg-logo="https://img.cltvap.cc/football/team/1162efa593827d2a7566b5862dee72e4.png!w80",tvg-name="Wellington Phoenix vs Newcastle Jets",Football - Wellington Phoenix vs Newcastle Jets [11:00 02/01/27]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.php?id=cola-wellington-phoenix-vs-newcastle-jets-luc-1100-ngay-02-01-2027-vrqwni4dogoh4qn&ch=3
