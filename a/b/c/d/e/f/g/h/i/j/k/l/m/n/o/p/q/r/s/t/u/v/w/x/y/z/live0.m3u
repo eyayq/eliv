@@ -1,16 +1,14 @@
 #EXTM3U
-# ⏰ Latest Updated: 08:41:36 WIB 02-01-2027
-# 🔄 Total Channels: 893
+# ⏰ Latest Updated: 08:43:09 WIB 02-01-2027
+# 🔄 Total Channels: 891
 # ❤️ Donate: https://trakteer.id/mybhianesse0
 # ☕ Donate: https://sociabuzz.com/mybhianesse0/tribe
 # 🌐 Web Drama: https://mmkywo.vercel.app
 # 🌐 Web Animeversary: https://animeversary.vercel.app
 
-#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:41:36 WIB 02-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
+#EXTINF:-1 tvg-logo="https://viiip.kitashinsaku.com//0.php" group-title="DONASI [08:43:09 WIB 02-01-2027]",DANA OVO GOPAY 085795119808 https://my.bianet.es/all
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
 
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/vqduiEjX-480.jpg" group-title="LIVE EVENT",12:12 WIB Aleeza Aichi - Kurobe Aquafairies Toyama | Round 11-AVollyBre | Gvision TV
-http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187758/image" group-title="Live Event: CFY",15:15 WIB Sydney Thunder vs Perth Scorchers | Cricket | WILLOW - AQ | Gvision TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -30,8 +28,6 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://img.sofascore.com/api/v1/team/187758/image" group-title="Live Event: CFY",15:15 WIB Sydney Thunder vs Perth Scorchers | Cricket | EUROSPORT HD | Gvision TV
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/vqduiEjX-480.jpg" group-title="Live Event: VollyBre",12:12 WIB Aleeza Aichi - Kurobe Aquafairies Toyama | Round 11-AVollyBre | Gvision TV
-http://gvisiontv2.channell.my.id/ch/tch/kick.php/.m3u8?id=tvperu
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9mM2YzYzA5MDNkZTViNWFhOTBkMzI4MTk3ZDhjNzYxMC5wbmc%253D" group-title="Live Event: KickLIve",14:00 WIB eastern district vs lee man | Chinese Hong Kong Premier League | KickLive | Gvision TV
 https://apxvf0ws91.yarncdn.live/live/sd-6MxiZdZiXVbR2Lz3Ax/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?fit=cover&bg=FFFFFF&url=https%3A%2F%2Fwww.kickofftv.id%2Fcdn%2Fteam%2FaHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC9jb21wZXRpdGlvbi9hZThiOWU2YjUxMTNiNzBkMjNkZjhmNzc2OWViMzFlZC5wbmc%253D" group-title="Live Event: KickLIve",15:30 WIB abahani limited dhaka vs fortis fc | Bangladesh Premier League | KickLive | Gvision TV
