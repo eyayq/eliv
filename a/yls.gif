@@ -1,41 +1,51 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Valparaiso Women vs Bradley Women [02 Jan 2027 07:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229978_1.m3u8?auth_key=1798937514-0-0-870455b138ed94bb9ae910f2ef601af0
+
+#EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/20139806ace21704b77e405f9a9af791fe0.png" group-title="live yls [vip tes]",Basketball Valparaiso Women vs Bradley Women [svr2] [02 Jan 2027 07:00] [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_6229978_1.flv?auth_key=1798937514-0-0-e13c05f894fd93ad5d80c98e0bbe9b2d
+
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Toronto Raptors vs Clippers [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_2.m3u8?auth_key=1798937214-0-0-0bb0267da036720f6e3513b14c46c106
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_2.m3u8?auth_key=1798937414-0-0-b1fc1ec7cde7fc51d82f9350e65ac16f
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Toronto Raptors vs Clippers [svr2] [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_2.flv?auth_key=1798937214-0-0-513b612e1715c9bebddb2880f2007ad7
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_2.flv?auth_key=1798937414-0-0-07fe67534c2d8c66e9ae382469034016
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Toronto Raptors vs Clippers [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_1.m3u8?auth_key=1798937214-0-0-9630e1610685ca2e7e1269b923ab1df2
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_1.m3u8?auth_key=1798937414-0-0-20c75e3e52ee56bbb1e653123b5dc7a5
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Toronto Raptors vs Clippers [svr2] [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_1.flv?auth_key=1798937214-0-0-2a9d4cedb2d5fd168facc56a72a7a502
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840704_1.flv?auth_key=1798937414-0-0-855cf7bf26ae248c02a1fc0cd37e57cf
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Detroit Pistons vs Orlando Magic [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_2.m3u8?auth_key=1798937214-0-0-c6b9755947cdf571b282c0b28a37b343
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_2.m3u8?auth_key=1798937414-0-0-47f834df194f89bbce0f9f5b88563183
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Detroit Pistons vs Orlando Magic [svr2] [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_2.flv?auth_key=1798937214-0-0-bb9622c036b855e812178a33f2887ae5
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_2.flv?auth_key=1798937414-0-0-6646150eb553fbb1c4678f57d2a33e0c
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Detroit Pistons vs Orlando Magic [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_1.m3u8?auth_key=1798937214-0-0-af96846828d96f91f28a26f2d94ac91a
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_1.m3u8?auth_key=1798937414-0-0-73a1edd849c77a571ae1dea8370b6103
 
 #EXTINF:-1 tvg-logo="https://oss.yalla-shoot-admin.com/league/201a003f39f26683e29d6634c432cff0194.png" group-title="live yls [vip tes]",Basketball Detroit Pistons vs Orlando Magic [svr2] [02 Jan 2027 07:30] [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_1.flv?auth_key=1798937214-0-0-ca0fdb3aca1cb154e77151596a3b31a3
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5840705_1.flv?auth_key=1798937414-0-0-4bcf18452c24e4f866a9978bc7a7a841
